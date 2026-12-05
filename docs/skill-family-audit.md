@@ -13,6 +13,24 @@ It also lists 71 families that can learn a payoff requiring an external setup an
 at least one payoff available before its setup. These are review flags under the mixed-element
 rules. A partner can set up a payoff, and the attacks remain usable on their own.
 
+All 109 flagged payoff grants have base attack power and charges. The 34 off-element opening families learn their
+first native attack at level 20. Light Prismwyr opens with a native attack and has four Light moves in an eight-move
+library. The 71 families account for 87 external-setup grants. Before the Frostbite change, 52 grants had a partner
+available at the same or an earlier unlock level whose condition could survive a switch.
+
+### Frostbite through a party switch
+
+Seven Glacier Needle families lack an authored Frostbite setup of their own. They learn the payoff at level 5,
+and the earliest Rimeshard Volley partner learns the setup at level 10. Rimeshard Volley now applies Frostbite for
+three rounds, leaving one round for Glacier Needle after the setup turn and one voluntary switch. Frostbite Fang
+applies two rounds.
+
+The source-domain probe matched 64 seeds. Frostbite survived the switch in zero of 64 two-round trials and all 64
+three-round trials. Mean payoff damage rose from 49 to 95, with mean damage received at 159 in both groups.
+Each cast cost one move charge and switching took one turn. All 57 cases in the focused Unity EditMode batch passed,
+including the published pair with legal equipment on two Ice companions. The receipts are `frostbite-probe/results-lab.log`
+under `GodMonBetaStabilization/full-d92bccc72/` and `GodMonBetaStabilization/focused-frostbite-edit/results.xml`.
+
 ## Reference roster
 
 The reference is `9c9a531895d7670f17825e1b87f8fae60d3c0528`. It has 218 family definitions. The active roster contains 122 Wild and 52 Divine families. The other 44 definitions retain their saved identities. The 32 active Hybrid families use Hybrid for elemental matchups and learn individual-element moves.

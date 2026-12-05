@@ -192,6 +192,7 @@ namespace Aevareth.Tests.EditMode
         [TestCase("fire-flarecaster-salvo", "air-emberwake-gale", ElementalCondition.Burn, true)]
         [TestCase("fire-flarecaster-salvo", "fire-pyreclaw-swipe", ElementalCondition.Burn, false)]
         [TestCase("electric-chainspark-lash", "electric-voltstride-knee", ElementalCondition.Shock, true)]
+        [TestCase("ice-rimeshard-volley", "ice-glacier-needle", ElementalCondition.Frostbite, true)]
         public void PublishedComboSurvivesPartySwitchAndResolvesFromLegalLoadouts(
             string setupId, string payoffId, ElementalCondition condition, bool consumes)
         {

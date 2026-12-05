@@ -441,7 +441,7 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(boss.PlayerLevel, Is.EqualTo(11));
             Assert.That(boss.EnemyLevel, Is.EqualTo(12));
             Assert.That(boss.EnemyMaxHp, Is.EqualTo(105));
-            Assert.That(boss.Skills.Select(move => move.Id), Is.EqualTo(new[] { "fire-cinder-brand", "fire-kiln-heart", "fire-flarecaster-salvo" }));
+            Assert.That(boss.Skills.Select(move => move.Id), Is.EqualTo(new[] { "fire-cinder-brand", "air-featherfan-flurry", "fire-flarecaster-salvo" }));
             yield return WinSoloFlampioGuardianViaControls(boss, draught.Id, stock + 1);
             Assert.That(rested || world.Progress.GetItemCount(draught.Id) == stock, Is.True,
                 "The route used either real Home recovery or the earned battle heal.");
@@ -482,7 +482,6 @@ namespace Aevareth.Tests.PlayMode
         private IEnumerator WinSoloFlampioGuardianViaControls(BattleState battle, string draughtId, int initialDraughts)
         {
             var world = AppRoot.Instance.World;
-            int kilnHeart = battle.Skills.Select((move, index) => (move, index)).Single(pair => pair.move.Id == "fire-kiln-heart").index;
             for (int turn = 0; turn < 20 && !battle.IsOver; turn++)
             {
                 int before = battle.TurnNumber;
@@ -530,9 +529,6 @@ namespace Aevareth.Tests.PlayMode
                 }
                 else
                 {
-                    if (battle.CanUseSkill(kilnHeart) && enemyHpAndShield >= 4 * damage &&
-                        battle.GetStatusHits(false, StatusKind.Empower) == 0 && battle.GetStatusTurns(false, StatusKind.Empower) == 0)
-                        choice = kilnHeart;
                     int uses = battle.GetSkillUses(choice);
                     var card = SceneComponent<BattleSkillPanel>().MoveButton(choice);
                     yield return Click(card);

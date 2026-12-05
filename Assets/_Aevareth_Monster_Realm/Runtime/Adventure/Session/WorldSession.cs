@@ -1337,7 +1337,7 @@ namespace Aevareth.Adventure
                 return true;
             }
 
-            string temporaryPath = _savePath + ".tmp-" + Guid.NewGuid().ToString("N");
+            string temporaryPath = JourneyFileReplacement.TemporarySiblingPath(_savePath);
 #if AEVARETH_ADVENTURE_PROFILE
             double writeStarted = Core.AdventurePlaytestProfile.Now;
 #endif

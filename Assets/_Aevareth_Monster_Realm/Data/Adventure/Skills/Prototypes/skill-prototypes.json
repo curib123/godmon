@@ -764,7 +764,7 @@
    "finisherThreshold": 0,
    "finisherBonus": 0,
    "applies": "Frostbite",
-   "conditionTurns": 2,
+   "conditionTurns": 3,
    "exploits": "None",
    "exploitBonus": 0,
    "consumes": false,

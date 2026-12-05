@@ -532,7 +532,7 @@ namespace Aevareth.Core
         {
             string directory = Path.GetDirectoryName(Path.GetFullPath(path));
             Directory.CreateDirectory(directory);
-            string temporary = path + ".tmp-" + Guid.NewGuid().ToString("N");
+            string temporary = JourneyFileReplacement.TemporarySiblingPath(path);
             try
             {
                 using (var stream = new FileStream(temporary, FileMode.CreateNew, FileAccess.Write, FileShare.None))

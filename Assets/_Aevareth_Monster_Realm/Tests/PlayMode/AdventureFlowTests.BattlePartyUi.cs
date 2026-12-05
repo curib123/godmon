@@ -20,15 +20,16 @@ namespace Aevareth.Tests.PlayMode
         [UnityTest]
         public IEnumerator ResultQueueDisplaysAndAllocatesToEachParticipatingMonster()
         {
-            File.WriteAllText(WorldPath,"{\"version\":" + WorldSession.CurrentSaveVersion + ",\"storyFlags\":[\"campaign-legacy-access:clearpane-terraces\"],\"activeMonsterId\":\"flampio\","+
+            File.WriteAllText(WorldPath,"{\"version\":" + WorldSession.CurrentSaveVersion + ",\"skillSeed\":17,\"storyFlags\":[\"campaign-legacy-access:clearpane-terraces\"],\"activeMonsterId\":\"flampio\","+
                 "\"capturedMonsterIds\":[\"leafkit\"],\"equippedMonsterIds\":[\"flampio\",\"leafkit\"],"+
                 "\"monsterExperience\":[{\"monsterId\":\"flampio\",\"experience\":"+MonsterGrowth.ExperienceForLevel(80)+"},"+
                 "{\"monsterId\":\"leafkit\",\"experience\":"+MonsterGrowth.ExperienceForLevel(40)+"}],"+
-                "\"statAllocations\":[{\"monsterId\":\"flampio\",\"offence\":40,\"defence\":15},"+
+                "\"statAllocations\":[{\"monsterId\":\"flampio\",\"offence\":40,\"defence\":15,\"hp\":20},"+
                 "{\"monsterId\":\"leafkit\",\"defence\":15,\"hp\":15}]}");
             yield return LoadScene(MapPath);
             var map=WorldMaps().Single(candidate=>candidate.Id=="clearpane-terraces");
-            yield return OpenFixtureBattle(map, PilotNode(map, "gameplay-trainer-003", NodeTrigger.Trainer), requireRegisteredCourse: true);
+            yield return OpenFixtureBattle(map, PilotNode(map, "gameplay-trainer-003", NodeTrigger.Trainer),
+                requireRegisteredCourse: true, battleSeed: 17);
             var screen=CurrentBattleScreen();var battle=screen.State;var session=AppRoot.Instance.World;
             for(int i=0;i<8&&battle.ActiveEnemyIndex==0&&!battle.IsOver;i++)
             {
@@ -92,7 +93,7 @@ namespace Aevareth.Tests.PlayMode
         [UnityTest]
         public IEnumerator ClearpaneTrainerSendsNextCompanionBeforeCommittingVictory()
         {
-            File.WriteAllText(WorldPath,"{\"version\":" + WorldSession.CurrentSaveVersion + ",\"storyFlags\":[\"campaign-legacy-access:clearpane-terraces\"],\"monsterExperience\":[{\"monsterId\":\"flampio\",\"experience\":"+
+            File.WriteAllText(WorldPath,"{\"version\":" + WorldSession.CurrentSaveVersion + ",\"skillSeed\":17,\"storyFlags\":[\"campaign-legacy-access:clearpane-terraces\"],\"monsterExperience\":[{\"monsterId\":\"flampio\",\"experience\":"+
                 MonsterGrowth.ExperienceForLevel(80)+"}],\"statAllocations\":[{\"monsterId\":\"flampio\",\"offence\":40,\"defence\":15}]}");
             yield return LoadScene(MapPath);
             int trainerDeployments = 0;
@@ -101,7 +102,7 @@ namespace Aevareth.Tests.PlayMode
             var node=PilotNode(map, "gameplay-trainer-003", NodeTrigger.Trainer);
             Assert.That(node.TryGetTrainerTeam(out var team, out string error), Is.True, error);
             Assert.That(team, Has.Length.EqualTo(2));
-            yield return OpenFixtureBattle(map, node, requireRegisteredCourse: true);
+            yield return OpenFixtureBattle(map, node, requireRegisteredCourse: true, battleSeed: 17);
             var screen=CurrentBattleScreen();var battle=screen.State;var session=AppRoot.Instance.World;
             Assert.That(battle.EnemyTeamCount,Is.EqualTo(2));
             Assert.That(battle.EnemyMonster, Is.SameAs(team[0].Monster));

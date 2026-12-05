@@ -32,9 +32,12 @@ namespace Aevareth.Core
             return backup;
         }
 
+        internal static string TemporarySiblingPath(string path) =>
+            Path.Combine(Path.GetDirectoryName(path) ?? string.Empty, ".tmp-" + Guid.NewGuid().ToString("N"));
+
         internal static void CopyAtomic(string source, string destination)
         {
-            string temporary = destination + ".tmp-" + Guid.NewGuid().ToString("N");
+            string temporary = TemporarySiblingPath(destination);
             try
             {
                 using (var input = new FileStream(source, FileMode.Open, FileAccess.Read, FileShare.Read))

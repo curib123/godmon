@@ -91,6 +91,47 @@ namespace Aevareth.Tests.PlayMode
             yield return Click(arrow.Target.GetComponent<Button>());
         }
 
+        private static IEnumerator AssertTutorialArrowBlink(TutorialArrowPresenter arrow)
+        {
+            bool flash = AevarethUiPreferences.ReducedFlash, motion = AevarethUiPreferences.ReducedMotion;
+            try
+            {
+                var group = arrow.GetComponent<CanvasGroup>();
+                AevarethUiPreferences.ReducedFlash = false;
+                AevarethUiPreferences.ReducedMotion = false;
+                yield return WaitFor(() => arrow.Visibility >= 1f, "Measure the pulse after the entrance fade has finished.");
+                float low = 1f, high = 0f;
+                yield return WaitFor(() =>
+                {
+                    low = Mathf.Min(low, group.alpha);
+                    high = Mathf.Max(high, group.alpha);
+                    return high - low > .2f;
+                }, "The arrow blinks smoothly.");
+                Assert.That(low, Is.GreaterThan(.3f), "It never disappears while blinking.");
+
+                AevarethUiPreferences.ReducedFlash = true;
+                AevarethUiPreferences.ReducedMotion = true;
+                yield return null;
+                yield return null;
+                low = 1f;
+                high = 0f;
+                float started = Time.unscaledTime;
+                for (int frames = 0; frames < 12 || Time.unscaledTime - started < 1.3f; frames++)
+                {
+                    low = Mathf.Min(low, group.alpha);
+                    high = Mathf.Max(high, group.alpha);
+                    yield return null;
+                }
+                Assert.That(high - low, Is.LessThan(.01f), "Reduced Motion/Flash gives a stable arrow.");
+                Assert.That(low, Is.GreaterThan(.95f), "The stable arrow is fully visible.");
+            }
+            finally
+            {
+                AevarethUiPreferences.ReducedFlash = flash;
+                AevarethUiPreferences.ReducedMotion = motion;
+            }
+        }
+
         [UnityTest, Timeout(900000)]
         public IEnumerator HomeTutorialGuidesEachRealControlAndFinishesThroughContinueAdventure()
         {
@@ -120,21 +161,7 @@ namespace Aevareth.Tests.PlayMode
             var monster = home.ActiveMonster;
             Assert.That(world.IsMonsterSleeping(monster), Is.False, "Nothing is slept for the player.");
             yield return WaitForArrowOn(arrow, "Home Sleep Toggle");
-            // Blinks gently in normal mode; stable under Reduced Flash/Motion.
-            float low = 1f, high = 0f;
-            for (float t = 0; t < 1.3f; t += Time.unscaledDeltaTime)
-            { float alpha = arrow.GetComponent<CanvasGroup>().alpha; low = Mathf.Min(low, alpha); high = Mathf.Max(high, alpha); yield return null; }
-            Assert.That(high - low, Is.GreaterThan(.2f), "The arrow blinks smoothly.");
-            Assert.That(low, Is.GreaterThan(.3f), "It never disappears while blinking.");
-            bool flash = AevarethUiPreferences.ReducedFlash, motion = AevarethUiPreferences.ReducedMotion;
-            AevarethUiPreferences.ReducedFlash = true; AevarethUiPreferences.ReducedMotion = true;
-            yield return null; yield return null;
-            low = 1f; high = 0f;
-            for (float t = 0; t < 1.3f; t += Time.unscaledDeltaTime)
-            { float alpha = arrow.GetComponent<CanvasGroup>().alpha; low = Mathf.Min(low, alpha); high = Mathf.Max(high, alpha); yield return null; }
-            Assert.That(high - low, Is.LessThan(.01f), "Reduced Motion/Flash gives a stable arrow.");
-            Assert.That(low, Is.GreaterThan(.95f), "The stable arrow is fully visible.");
-            AevarethUiPreferences.ReducedFlash = flash; AevarethUiPreferences.ReducedMotion = motion;
+            yield return AssertTutorialArrowBlink(arrow);
             yield return ClickArrowTarget(arrow, "Home Sleep Toggle");
             Assert.That(world.IsMonsterSleeping(monster), Is.True, "The real Sleep control ran.");
             yield return WaitForDialogue(dialogue, "Sleeping recovers");

@@ -134,7 +134,7 @@ namespace Aevareth.Core
                 levelUpTutorialStatus=(int)profile.LevelUpTutorial,
                 levelUpTutorialStep=profile.LevelUpTutorialStep
             };
-            string temporaryPath = FilePath + ".tmp-" + Guid.NewGuid().ToString("N");
+            string temporaryPath = JourneyFileReplacement.TemporarySiblingPath(FilePath);
             try
             {
                 using (var stream = new FileStream(temporaryPath, FileMode.CreateNew, FileAccess.Write,

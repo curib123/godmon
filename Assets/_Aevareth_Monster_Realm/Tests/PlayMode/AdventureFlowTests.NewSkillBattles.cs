@@ -192,16 +192,29 @@ namespace Aevareth.Tests.PlayMode
             int turn = battle.TurnNumber, uses = battle.GetSkillUses(slot), hp = battle.EnemyHp;
 
             // Interrupted before the contact marker: nothing is spent and every pose is back at once.
-            yield return Click(FindButton("BattleMoveButton" + slot));
+            var move = FindButton("BattleMoveButton" + slot);
             BattleSkillPresentation interruptedFormation = null;
-            if (targetStage == 0) yield return new WaitForSecondsRealtime(.65f);
+            if (targetStage == 0)
+            {
+                yield return Click(move);
+                yield return new WaitForSecondsRealtime(.65f);
+            }
             else
             {
-                float forming = Mathf.Lerp(presentation.ReleaseTime, contact, .28f);
-                yield return WaitFor(() => player.IsPlaying && player.NormalizedTime >= forming, "The local formation should appear before contact.");
+                move.onClick.Invoke();
+                yield return WaitFor(() => player.IsPlaying && player.NormalizedTime >= presentation.ReleaseTime,
+                    "The cast must reach release before interruption.");
                 Assert.That(player.NormalizedTime, Is.LessThan(contact));
+                Assert.That(player.HasImpacted, Is.False);
                 interruptedFormation = NativeField<BattleSkillPresentation>(player, "_active");
                 bool casterFormation = battle.Skills[slot].Kind == SkillKind.Shield;
+                var layout = casterImage.GetComponentInParent<BattleStageLayout>();
+                Vector2 from = casterFormation ? layout.HitPoint(casterImage) : layout.CastPoint(casterImage);
+                Vector2 to = casterFormation ? from : layout.HitPoint(targetImage);
+                float forming = Mathf.Lerp(presentation.ReleaseTime, contact, .28f);
+                // Sample the released artwork without relying on an Editor frame landing between the two markers.
+                interruptedFormation.Sample(from, to, forming, reducedMotion, false,
+                    layout.GroundPoint(casterFormation ? casterImage : targetImage));
                 Assert.That(interruptedFormation.AuthoredSequence.Sprites.Any(track => track.Image != null && track.Image.enabled &&
                     track.Image.color.a > .03f &&
                     (casterFormation ? track.Anchor == SkillAuthoredSequence.Anchor.Caster :
@@ -232,7 +245,7 @@ namespace Aevareth.Tests.PlayMode
             }
 
             // A full cast: one committed turn, no effects before contact, enemy still until then, everything restored.
-            yield return Click(FindButton("BattleMoveButton" + slot));
+            yield return Click(move);
             if (interruptedFormation != null)
                 Assert.That(NativeField<BattleSkillPresentation>(player, "_active"), Is.SameAs(interruptedFormation),
                     "The replay uses the same pooled formation.");

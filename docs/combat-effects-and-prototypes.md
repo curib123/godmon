@@ -74,7 +74,7 @@ Cleansing items and skills remove conditions. Each condition has a clear setup (
 | Electric | Chainspark Lash applies Shock for three rounds. | Voltstride Knee adds 30% power and consumes Shock. |
 | Grass | Bramblequake Stomp applies Rooted for two rounds. | Rootbind Crush adds 30% power and consumes Rooted. |
 | Wood | Acorn Knock applies Rooted for three rounds. | Bough Lever adds 20% power and consumes Rooted. |
-| Ice | Rimeshard Volley and Frostbite Fang apply Frostbite for two rounds. | Glacier Needle gains Piercing's Frostbite interaction, adds 40% power and consumes it. |
+| Ice | Rimeshard Volley applies Frostbite for three rounds. Frostbite Fang applies it for two rounds. | Glacier Needle gains Piercing's Frostbite interaction, adds 40% power and consumes it. The longer setup covers one voluntary switch. |
 | Poison | Venomglass Dart has a 90% application chance and three incoming-hit charges. | Venom Rupture and Miasma Bloom gain 12% power per remaining charge, up to three, and consume Poison. |
 | Dark | Hexfang Bite applies Curse for two rounds. Hollow Curse has a 95% chance and lasts three incoming attacks. | Curse halves healing. Dawnward Purge and other published cleansing effects clear it. |
 | Psychic | Psyshard Sigil applies Mark for two rounds. | The next confirmed damaging cast gains 25 critical points. |

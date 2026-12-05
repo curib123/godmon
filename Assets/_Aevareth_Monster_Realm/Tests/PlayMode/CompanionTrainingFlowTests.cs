@@ -235,15 +235,18 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(new WorldSession(WorldPath).Progress.GetAllocation(TraineeId).Defence,Is.EqualTo(1));Assert.That(new WorldSession(WorldPath).Progress.GetEquippedSkills(trainee)[0].Id,Is.EqualTo(skill.Id));
             Assert.That(session.Progress.ActiveMonsterId,Is.EqualTo(StarterId));string afterTraining=File.ReadAllText(WorldPath);
             var library=Find<ScrollRect>("Codex Skill Library");Assert.That(library.content.rect.height,Is.GreaterThan(library.viewport.rect.height));
-            var familySkills = SkillLearning.Progression(trainee);
-            EventSystem.current.SetSelectedGameObject(CodexSkill(familySkills[0].Id).gameObject);yield return null;yield return null;
-            yield return PressControllerDown();Assert.That(EventSystem.current.currentSelectedGameObject,Is.SameAs(CodexSkill(familySkills[1].Id).gameObject));
-            for(int i=2;i<familySkills.Count;i++){yield return Press(Key.DownArrow);Assert.That(EventSystem.current.currentSelectedGameObject,Is.SameAs(CodexSkill(familySkills[i].Id).gameObject));}
-            var last=familySkills.Last();var locked=CodexSkill(last.Id);Assert.That(SkillLearning.UnlockLevel(trainee, last),Is.GreaterThan(session.Progress.GetMonsterLevel(TraineeId)));
+            var progression = session.Progress.GetSkillProgression(trainee);
+            EventSystem.current.SetSelectedGameObject(CodexSkill(progression[0].Id).gameObject);yield return null;yield return null;
+            yield return PressControllerDown();Assert.That(EventSystem.current.currentSelectedGameObject,Is.SameAs(CodexSkill(progression[1].Id).gameObject));
+            for(int i=2;i<progression.Count;i++){yield return Press(Key.DownArrow);Assert.That(EventSystem.current.currentSelectedGameObject,Is.SameAs(CodexSkill(progression[i].Id).gameObject));}
+            var last = progression.Last();
+            var locked = CodexSkill(last.Id);
+            int unlockLevel = session.Progress.GetSkillUnlockLevel(trainee, last);
+            Assert.That(unlockLevel, Is.GreaterThan(session.Progress.GetMonsterLevel(TraineeId)));
             Assert.That(locked.GetComponent<SkillCardPanel>().GetComponentsInChildren<Text>().Single(t=>t.name=="Skill State").text,Does.Contain("Locked"));
             Bounds visible=RectTransformUtility.CalculateRelativeRectTransformBounds(library.viewport,(RectTransform)locked.transform);
             Assert.That(visible.min.y,Is.GreaterThanOrEqualTo(library.viewport.rect.yMin-1));Assert.That(visible.max.y,Is.LessThanOrEqualTo(library.viewport.rect.yMax+1));
-            yield return Press(Key.Enter);Assert.That(Find<Text>("Monster Skill Notice").text,Does.Contain("Unlocks at level " + SkillLearning.UnlockLevel(trainee, last)));Assert.That(session.Progress.GetKnownSkillIds(trainee),Does.Not.Contain(last.Id));
+            yield return Press(Key.Enter);Assert.That(Find<Text>("Monster Skill Notice").text,Does.Contain("Unlocks at level " + unlockLevel));Assert.That(session.Progress.GetKnownSkillIds(trainee),Does.Not.Contain(last.Id));
             Assert.That(File.ReadAllText(WorldPath),Is.EqualTo(afterTraining));
             yield return Press(Key.Escape);
             yield return WaitFor(() => !home.IsCollectionOpen && !collection.IsOpen, "Escape must finish closing the skill details.");

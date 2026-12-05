@@ -1006,11 +1006,28 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(world.HasPendingBattle, Is.False);
             string saved = System.IO.File.ReadAllText(WorldPath);
             yield return PressCollectionKey(Key.Escape);
-            yield return WaitFor(() => world.Encounter == null && screen.IsPlatformerOpen, "Deferring the trainer returns to its course.");
+            yield return WaitFor(() => world.Encounter == null && screen.IsPlatformerOpen && !dialogue.CoversInput &&
+                screen.CanProcessPlatformerStory, "Deferring the trainer returns control to its course.");
             Assert.That(world.Progress.HasGameplayEncounterVictory(mapId, trainer.Id), Is.False);
             Assert.That(System.IO.File.ReadAllText(WorldPath), Is.EqualTo(saved));
+
+            var course = ActiveCampaignCourse();
+            var point = course.GetComponentsInChildren<PlatformerStoryPoint>().Single(candidate => candidate.Matches(mapId, trainer.Id));
+            var trigger = point.GetComponent<Collider2D>();
+            var body = CampaignPlayerBody(course.GetComponentInChildren<PlatformerMotor>());
+            var collider = body.GetComponent<Collider2D>();
+            body.linearVelocity = Vector2.zero;
+            body.position += Vector2.right * (trigger.bounds.max.x - collider.bounds.min.x + .25f);
+            body.transform.position = new Vector3(body.position.x, body.position.y, body.transform.position.z);
+            Physics2D.SyncTransforms();
+            yield return new WaitForFixedUpdate();
+            yield return new WaitForFixedUpdate();
+            Assert.That(trigger.bounds.Intersects(collider.bounds), Is.False, "Leaving the trainer trigger rearms it.");
+            Assert.That(world.Encounter, Is.Null);
+
             yield return ReachCourseLocation(trainer);
-            Assert.That(world.Encounter?.Enemy, Is.SameAs(team[0].Monster));
+            yield return WaitFor(() => dialogue.IsOpen && world.Encounter != null, "Re-entering the trainer opens its preview again.");
+            Assert.That(world.Encounter.Enemy, Is.SameAs(team[0].Monster));
             yield return EnterPilotBattle(trainer);
             Assert.That(world.HasPendingBattle, Is.True);
             Assert.That(world.Progress.HasGameplayEncounterVictory(mapId, trainer.Id), Is.False);

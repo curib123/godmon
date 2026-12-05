@@ -229,44 +229,73 @@ namespace Aevareth.Tests.PlayMode
                 var renderer = new GameObject("Current Battle artwork").AddComponent<SpriteRenderer>();
                 renderer.transform.SetParent(actor.transform, false);
                 actor.GetComponent<BattleMonsterVisual>().ConfigureRenderer(renderer);
-                foreach (string id in new[] { "fire-kiln-heart", "poison-venomglass-dart", "grass-root-aegis" })
+                foreach (string id in new[] { "grass-root-aegis", "glass-clearvault-ward" })
                 {
                     var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(Root + "Prefabs/Skills/" + id + ".prefab");
                     Assert.That(prefab, Is.Not.Null, id);
                     var source = prefab.GetComponentInChildren<SkillStatusPresentation>(true);
                     Assert.That(source, Is.Not.Null, id);
-                    var status=Object.Instantiate(source,host.transform,false);
-                    status.SetStatus(3,100,0,1,120,true);
-                    status.BindEnergy(image, id);
-                    var energy = status.Energy;
-                    Assert.That(energy, Is.Not.Null, id);
-                    Assert.That(energy.StyleId, Is.EqualTo(id));
-                    var ambient = energy.Particles;
-                    float start = Time.unscaledTime;
-                    status.Sample(start + 1f, false, false);
-                    Assert.That(ambient.particleCount, Is.GreaterThan(0), id + " must emit the authored activation particles.");
-                    float beforeSeek = ambient.time;
-                    status.Sample(start + 500f, false, false);
-                    Assert.That(ambient.time - beforeSeek, Is.InRange(0f,.11f),
-                        id + " must bound persistent particle simulation on a large forward seek.");
-                    status.Sample(start + energy.Buildup * .2f, false, false);
-                    Assert.That(ambient.particleCount, Is.Zero, id + " must clear particles from the later pose.");
-                    Assert.That(ambient.time, Is.LessThan(.02f),
-                        id + " must restart ambient particles on a backwards seek.");
+                    var status = Object.Instantiate(source, host.transform, false);
+                    var aura = status.Aura;
+                    Assert.That(aura, Is.Not.Null, id);
+                    Assert.That(aura.HasShieldOrbit, Is.True, id);
+                    aura.FitShieldOrbit(image, image.rectTransform.rect, -300f, 300f);
+                    status.SetStatus(3, 100, 0, 1, 120, true);
+                    status.Sample(0f, false, false);
+                    status.Sample(1f, false, false);
+                    Assert.That(aura.FrontRibbon.enabled && aura.RearRibbon.enabled, Is.True, id);
+                    status.Sample(500f, false, false);
+                    status.Sample(0f, false, false);
+                    Assert.That(aura.FrontRibbon.enabled || aura.RearRibbon.enabled, Is.False, id);
                     status.ReactToHit();
-                    status.Sample(start + 1000f, false, false);
-                    Assert.That(ambient.particleCount, Is.GreaterThan(0), id + " must be able to play the activation again.");
+                    status.Sample(1000f, false, false);
+                    Assert.That(aura.FrontRibbon.enabled && aura.RearRibbon.enabled, Is.True, id);
+                    Assert.That(aura.ObservedHits, Is.EqualTo(3));
                     Assert.That(status.RemainingHits, Is.EqualTo(3));
-                    if (status.IsShield) Assert.That(status.ShieldHp, Is.EqualTo(100));
+                    Assert.That(status.ShieldHp, Is.EqualTo(100));
                     status.SetStatus(2, 80, 0, 1, 120, true);
-                    status.Sample(start + 1001f, false, true);
+                    status.Sample(1001f, false, true);
+                    Assert.That(aura.ObservedHits, Is.EqualTo(2));
                     Assert.That(status.RemainingHits, Is.EqualTo(2));
-                    if (status.IsShield) Assert.That(status.ShieldHp, Is.EqualTo(80));
+                    Assert.That(status.ShieldHp, Is.EqualTo(80));
                     status.ClearStatus();
-                    Assert.That(ambient.particleCount, Is.Zero);
-                    Assert.That(energy.Rim.enabled || energy.Aura.enabled, Is.False);
-                    Object.DestroyImmediate(status.gameObject);yield return null;
+                    Assert.That(aura.ObservedHits, Is.Zero);
+                    Assert.That(aura.FrontRibbon.enabled || aura.RearRibbon.enabled, Is.False);
+                    Object.DestroyImmediate(status.gameObject);
+                    yield return null;
                 }
+
+                var fallback = Resources.Load<SkillStatusPresentation>(SkillStatusPresentation.FallbackResource);
+                Assert.That(fallback, Is.Not.Null);
+                var itemStatus = Object.Instantiate(fallback, host.transform, false);
+                itemStatus.CopyDesign(fallback, null, StatusKind.None, true);
+                itemStatus.SetStatus(3, 100, 0, 1, 120);
+                itemStatus.BindEnergy(image, ItemIds.AegisTonic);
+                var energy = itemStatus.Energy;
+                Assert.That(energy, Is.Not.Null);
+                Assert.That(energy.StyleId, Is.EqualTo(ItemIds.AegisTonic));
+                var ambient = energy.Particles;
+                float start = Time.unscaledTime;
+                itemStatus.Sample(start + 1f, false, false);
+                Assert.That(ambient.particleCount, Is.GreaterThan(0), "The shield item emits its authored activation particles.");
+                float beforeSeek = ambient.time;
+                itemStatus.Sample(start + 500f, false, false);
+                Assert.That(ambient.time - beforeSeek, Is.InRange(0f, .11f), "A forward seek keeps particle simulation bounded.");
+                itemStatus.Sample(start + energy.Buildup * .2f, false, false);
+                Assert.That(ambient.particleCount, Is.Zero, "A rewind clears particles from the later pose.");
+                Assert.That(ambient.time, Is.LessThan(.02f));
+                itemStatus.ReactToHit();
+                itemStatus.Sample(start + 1000f, false, false);
+                Assert.That(ambient.particleCount, Is.GreaterThan(0));
+                Assert.That(itemStatus.RemainingTurns, Is.EqualTo(3));
+                Assert.That(itemStatus.ShieldHp, Is.EqualTo(100));
+                itemStatus.SetStatus(2, 80, 0, 1, 120);
+                itemStatus.Sample(start + 1001f, false, true);
+                Assert.That(itemStatus.RemainingTurns, Is.EqualTo(2));
+                Assert.That(itemStatus.ShieldHp, Is.EqualTo(80));
+                itemStatus.ClearStatus();
+                Assert.That(ambient.particleCount, Is.Zero);
+                Assert.That(energy.Rim.enabled || energy.Aura.enabled, Is.False);
             }
             finally{Object.DestroyImmediate(host);}
         }

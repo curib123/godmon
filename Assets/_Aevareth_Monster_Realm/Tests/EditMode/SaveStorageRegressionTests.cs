@@ -475,6 +475,26 @@ namespace Aevareth.Tests.EditMode
             }
         }
 
+        [Test] public void LegacyWorldMigrationRetainsOriginalInALongSaveDirectory()
+        {
+            using (var fixture = new Fixture())
+            {
+                const string legacyWorld = "{\"version\":26,\"coins\":7}";
+                string directory = Path.Combine(fixture.Root, new string('n', Math.Max(1, 145 - fixture.Root.Length - 1)));
+                Directory.CreateDirectory(directory);
+                string path = Path.Combine(directory, "world-progress.json");
+                File.WriteAllText(path, legacyWorld);
+
+                var world = new WorldSession(path);
+                Require(world.Save(), world.LastError);
+                string[] backups = Directory.GetFiles(directory, "world-progress.json.backup-migration-*");
+                Require(backups.Length == 1 && File.ReadAllText(backups[0]) == legacyWorld,
+                    "Migration must retain the original bytes in the same save directory.");
+                Require(new WorldSession(path).Progress.Coins == 7, "The migrated journey must reload with its progress.");
+                Require(Directory.GetFiles(directory, "*.tmp-*").Length == 0, "Migration leaked a temporary file.");
+            }
+        }
+
         [Test] public void MigrationAndCorruptionEvidenceSurvivesRepeatedRoutineSaves()
         {
             using (var fixture = new Fixture())

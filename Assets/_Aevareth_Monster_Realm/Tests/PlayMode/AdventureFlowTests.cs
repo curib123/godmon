@@ -480,11 +480,11 @@ namespace Aevareth.Tests.PlayMode
             int afterAttack = state.EnemyHp;
             Assert.That(SceneComponent<BattleSkillPanel>().IsOpen,Is.True);
             Assert.That(state.EnemyHp, Is.EqualTo(afterAttack), "Browsing skills must not consume a turn.");
-            int supportUses = state.GetSkillUses(1);
+            int secondMoveUses = state.GetSkillUses(1);
             yield return Click(FindButton("BattleMoveButton1"));
             yield return WaitForBattleAction();
-            Assert.That(state.LastPlayerSkill?.Id, Is.EqualTo("fire-kiln-heart"));
-            Assert.That(state.GetSkillUses(1), Is.EqualTo(supportUses - 1));
+            Assert.That(state.LastPlayerSkill?.Id, Is.EqualTo("air-featherfan-flurry"));
+            Assert.That(state.GetSkillUses(1), Is.EqualTo(secondMoveUses - 1));
 
             yield return WinCurrentBattle(state);
             Assert.That(state.IsOver, Is.True);
@@ -2030,10 +2030,12 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(FindImage("Enemy Front Art").sprite, Is.SameAs(encounter.Enemy.GetCanonicalForStage(encounter.Stage)));
         }
 
-        private IEnumerator OpenFixtureBattle(MapDefinition map, MapNodeDefinition node, bool requireRegisteredCourse = false)
+        private IEnumerator OpenFixtureBattle(MapDefinition map, MapNodeDefinition node, bool requireRegisteredCourse = false,
+            int? battleSeed = null)
         {
             // These presentation checks start from a saved battle checkpoint. The live-course tests exercise walking and quest rewards.
-            CurrentMapScreen().OpenWorldSelection();
+            var mapScreen = CurrentMapScreen();
+            mapScreen.OpenWorldSelection();
             var session = AppRoot.Instance.World;
             Assert.That(session.IsWorldUnlocked(map), Is.True,
                 "Seed an accessible saved world before opening a presentation fixture: " + map.Id);
@@ -2045,10 +2047,16 @@ namespace Aevareth.Tests.PlayMode
                 ArriveAtBattleFixtureLocation(session, map, EntryNode(map));
             ArriveAtBattleFixtureLocation(session, map, node);
             if (requireRegisteredCourse)
-                Assert.That(CurrentMapScreen().CanEnterPlatformerWorld(map), Is.True,
+                Assert.That(mapScreen.CanEnterPlatformerWorld(map), Is.True,
                     map.Id + "/" + node.Id + " must be a restorable checkpoint in the registered course.");
             Assert.That(session.VisitNode(map, node.Id, 17), Is.EqualTo(NodeVisitResult.Battle), session.LastError);
             var encounter = session.Encounter;
+            if (battleSeed.HasValue)
+            {
+                var monsters = NativeField<MonsterDefinition[]>(mapScreen, "_monsterCatalog");
+                session.CreateBattle(AppRoot.Instance.Profile.StarterId, monsters, battleSeed.Value);
+                Assert.That(session.HasPendingBattle, Is.True, session.LastError);
+            }
             yield return LoadScene(BattlePath);
             var screen=CurrentBattleScreen();
             const System.Reflection.BindingFlags flags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic;
@@ -2414,10 +2422,10 @@ namespace Aevareth.Tests.PlayMode
             AsyncOperation loading = SceneManager.LoadSceneAsync(path, LoadSceneMode.Single);
             Assert.That(loading, Is.Not.Null);
             yield return loading;
-            yield return WaitForScene(path);
             if (path == MapPath)
-                yield return WaitFor(() => CurrentMapScreen() != null && CurrentMapScreen().CurrentMap != null,
-                    "The independent starting course must load before the world is ready.");
+                yield return WaitFor(() => CurrentMapScreen().CurrentMap != null,
+                    "The independent starting course must load before the world is ready.", SceneLoadTimeoutSeconds);
+            yield return WaitForScene(path);
             if (path == BattlePath)
                 yield return WaitFor(() => !CurrentBattleScreen().IsPresentingAction,
                     "The authored prism deployment must finish before battle pointer interaction.");

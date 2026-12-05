@@ -65,8 +65,16 @@ namespace Aevareth.Tests.PlayMode
             yield return WaitForBuffIndicatorGather(cinematic, skill, actor);
             Assert.That(statuses.ActiveCount, Is.Zero, "Persistent indicators wait for the skill's confirmed contact.");
             proof?.Capture("gather");
+            int strikes = skill.Effects?.Hits ?? 1;
+            if (strikes > 1)
+            {
+                yield return WaitFor(() => cinematic.IsPlaying && NativeField<Image>(cinematic, "_caster") == actor &&
+                    cinematic.HasImpacted, id + " must land its first strike.");
+                Assert.That(statuses.ActiveCount, Is.Zero, "The first strike does not activate a multi-hit buff.");
+            }
             yield return WaitFor(() => cinematic.IsPlaying && NativeField<Image>(cinematic, "_caster") == actor &&
-                cinematic.HasImpacted, id + " must reach its real self-support contact.");
+                cinematic.HasImpacted && (strikes == 1 || (enemy ? battle.LastEnemyHits : battle.LastPlayerHits) == strikes),
+                id + " must reach the contact that grants its buff.");
 
             int modelHits = enemy ? battle.GetStatusHits(true, skill.Status) : battle.StatusAfterPlayerAction(false).Hits(skill.Status);
             Assert.That(modelHits, Is.EqualTo(skill.DurationHits));
@@ -338,9 +346,18 @@ namespace Aevareth.Tests.PlayMode
         private static IEnumerator WaitForBuffIndicatorGather(BattleCinematicPlayer cinematic, BattleSkill skill, Image actor)
         {
             var presentation = cinematic.Catalog.Find(skill.Id);
-            yield return WaitFor(() => cinematic.IsPlaying && NativeField<Image>(cinematic, "_caster") == actor &&
-                cinematic.NormalizedTime >= Mathf.Lerp(presentation.PreparationTime, presentation.ReleaseTime, .65f),
-                skill.Id + " must gather before contact.");
+            float gather = Mathf.Lerp(presentation.PreparationTime, presentation.ReleaseTime, .65f);
+            float observed = -1f;
+            float deadline = Time.realtimeSinceStartup + TimeoutSeconds;
+            while (observed < gather && Time.realtimeSinceStartup < deadline)
+            {
+                if (cinematic.IsPlaying && NativeField<Image>(cinematic, "_caster") == actor)
+                    observed = cinematic.NormalizedTime;
+                if (observed < gather) yield return null;
+            }
+            var battle = CurrentBattleScreen().State;
+            Assert.That(observed, Is.GreaterThanOrEqualTo(gather),
+                $"{skill.Id} must gather before contact. Turn {battle.TurnNumber}, player move {battle.LastPlayerSkill?.Id}, enemy move {battle.LastEnemySkill?.Id}.");
             Assert.That(cinematic.HasImpacted, Is.False);
         }
 

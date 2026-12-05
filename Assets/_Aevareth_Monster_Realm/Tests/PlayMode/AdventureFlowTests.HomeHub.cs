@@ -196,7 +196,8 @@ namespace Aevareth.Tests.PlayMode
             yield return Click(FindButton("Monster Skills Tab"));
             Assert.That(view.IsDetailOpen,Is.True);
             var visible=view.GetComponentsInChildren<SkillCardPanel>().Where(panel=>panel.name.StartsWith("CodexSkill_")).ToArray();
-            Assert.That(visible.Select(panel=>panel.Skill.Id),Is.EqualTo(SkillLearning.Progression(monster).Select(skill=>skill.Id)));
+            var progression = AppRoot.Instance.World.Progress.GetSkillProgression(monster);
+            Assert.That(visible.Select(panel => panel.Skill.Id), Is.EqualTo(progression.Select(skill => skill.Id)));
             Assert.That(view.GetComponentsInChildren<Transform>(true).Any(item=>item.name=="Monster Skill Filters"),Is.False);
             yield return Click(FindButton("Monster Growth Tab"));
             Assert.That(view.IsDetailOpen,Is.True);

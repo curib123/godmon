@@ -82,7 +82,8 @@ namespace Aevareth.Tests.PlayMode
             yield return Click(Find<Button>("Monster Skills Tab"));
             string profile = File.ReadAllText(ProfilePath), world = File.ReadAllText(WorldPath);
             var library=view.GetComponentsInChildren<SkillCardPanel>().Where(panel=>panel.name.StartsWith("CodexSkill_",StringComparison.Ordinal)).ToArray();
-            Assert.That(library.Select(panel=>panel.Skill.Id),Is.EqualTo(SkillLearning.Progression(card.Monster).Select(skill=>skill.Id)));
+            var progression = AppRoot.Instance.World.Progress.GetSkillProgression(card.Monster);
+            Assert.That(library.Select(panel => panel.Skill.Id), Is.EqualTo(progression.Select(skill => skill.Id)));
             Assert.That(view.GetComponentsInChildren<Transform>(true).Any(item=>item.name=="Monster Skill Filters"),Is.False);
             var finalSkill=library.Last().GetComponent<Button>();
             EventSystem.current.SetSelectedGameObject(finalSkill.gameObject);yield return null;yield return null;

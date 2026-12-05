@@ -57,13 +57,16 @@ namespace Aevareth.Tests.EditMode
                 var score = Prefab(id).AuthoredSequence;
                 if (id == RootAegisAuthoring.Id)
                 {
-                    var sprite = SkillArtworkView.Resolve(BattleSkills.Find(id));
+                    var sprite = AssetDatabase.LoadAssetAtPath<Sprite>(
+                        "Assets/_Aevareth_Monster_Realm/Art/VFX/ElementalShields/grass.png");
                     Assert.That(sprite, Is.Not.Null);
-                    Assert.That(score.Sprites, Is.Not.Empty);
-                    foreach (var track in score.Sprites)
+                    var activeTracks = score.Sprites.Where(track => !track.Suppressed).ToArray();
+                    Assert.That(activeTracks, Is.Not.Empty);
+                    foreach (var track in activeTracks)
                     {
                         Assert.That(track.Frames, Is.Not.Empty);
                         Assert.That(track.Frames.All(frame => frame == sprite), Is.True, track.Image.name);
+                        Assert.That(track.Image.sprite, Is.SameAs(sprite), track.Image.name);
                     }
                     continue;
                 }

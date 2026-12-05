@@ -72,7 +72,7 @@ namespace Aevareth.UI
             if (_style == null || source == null || source.sprite == null || _target == null) { Hide(); return; }
             if (age < _lastAge)
             {
-                Particles.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+                Particles.Simulate(0f, true, true, false);
                 _activated = false;
                 _lastAge = -1f;
             }

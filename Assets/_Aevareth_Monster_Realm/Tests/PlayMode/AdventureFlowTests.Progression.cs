@@ -17,7 +17,7 @@ namespace Aevareth.Tests.PlayMode
     public sealed partial class AdventureFlowTests
     {
         private const string SkillChoiceCompanionId = "emberlyn";
-        private const string LevelFortySkillId = "fire-smoke-screen-hex";
+        private const string LevelFortySkillId = "fire-cinderstorm-nova";
 
         private IEnumerator OpenProgressionBattle()
         {
