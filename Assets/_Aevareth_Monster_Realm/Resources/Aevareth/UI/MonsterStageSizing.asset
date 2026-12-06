@@ -2137,8 +2137,8 @@ MonoBehaviour:
     OpticalSpan: 0.47052225
     CoreX: {x: 0.15234375, y: 0.80859375}
   - Sprite: {fileID: 21300000, guid: 72ec6e9d3290449ba559484e383782cf, type: 3}
-    OpticalSpan: 0.39654252
-    CoreX: {x: 0.123697914, y: 0.8619792}
+    OpticalSpan: 0.49332
+    CoreX: {x: 0.125, y: 0.83203125}
   - Sprite: {fileID: -2690792559708188323, guid: 8db37ee0d42fcd8439efffda03d2d11b, type: 3}
     OpticalSpan: 0.4908164
     CoreX: {x: 0.16276042, y: 0.85286456}
@@ -2149,8 +2149,8 @@ MonoBehaviour:
     OpticalSpan: 0.52925503
     CoreX: {x: 0.18098958, y: 0.81380206}
   - Sprite: {fileID: 21300000, guid: 05ae5e52006d4d52b0565421e2c3120c, type: 3}
-    OpticalSpan: 0.3261798
-    CoreX: {x: 0.1796875, y: 0.8255208}
+    OpticalSpan: 0.5259947
+    CoreX: {x: 0.17447917, y: 0.80859375}
   - Sprite: {fileID: 21300000, guid: f6923ba810f9441a902819f6258b9653, type: 3}
     OpticalSpan: 0.35399044
     CoreX: {x: 0.21744792, y: 0.8359375}
@@ -2161,11 +2161,11 @@ MonoBehaviour:
     OpticalSpan: 0.38172597
     CoreX: {x: 0.15755208, y: 0.8619792}
   - Sprite: {fileID: 21300000, guid: e6fd6d94aa0e4fb3b583acf7334cb3cf, type: 3}
-    OpticalSpan: 0.34921235
-    CoreX: {x: 0.16796875, y: 0.84765625}
+    OpticalSpan: 0.5443456
+    CoreX: {x: 0.1484375, y: 0.8411458}
   - Sprite: {fileID: 21300000, guid: b5750ef2afdd42cbb75e9286eab2ea95, type: 3}
-    OpticalSpan: 0.31554353
-    CoreX: {x: 0.1484375, y: 0.85546875}
+    OpticalSpan: 0.56219643
+    CoreX: {x: 0.1640625, y: 0.85286456}
   - Sprite: {fileID: 2622741462206141062, guid: 687c96a8fe1327c4bb6bab39b34fde9f, type: 3}
     OpticalSpan: 0.572356
     CoreX: {x: 0.17838542, y: 0.81901044}
@@ -2176,8 +2176,8 @@ MonoBehaviour:
     OpticalSpan: 0.4216329
     CoreX: {x: 0.24088542, y: 0.80859375}
   - Sprite: {fileID: 21300000, guid: c8318e3ade9b4eff8cd8844033e033c4, type: 3}
-    OpticalSpan: 0.30461484
-    CoreX: {x: 0.20052083, y: 0.80338544}
+    OpticalSpan: 0.5320861
+    CoreX: {x: 0.16927083, y: 0.8567708}
   - Sprite: {fileID: 21300000, guid: 47a30e2986954eeba547e49d95a4b48d, type: 3}
     OpticalSpan: 0.38989308
     CoreX: {x: 0.17447917, y: 0.79296875}
@@ -2191,11 +2191,11 @@ MonoBehaviour:
     OpticalSpan: 0.32756534
     CoreX: {x: 0.2265625, y: 0.76432294}
   - Sprite: {fileID: 21300000, guid: 436e042d24d24947b90af0c1687c558c, type: 3}
-    OpticalSpan: 0.3326373
-    CoreX: {x: 0.21354167, y: 0.8567708}
+    OpticalSpan: 0.5845027
+    CoreX: {x: 0.20572917, y: 0.85286456}
   - Sprite: {fileID: 21300000, guid: 7b28aaff770a41febbae49f271026c8e, type: 3}
-    OpticalSpan: 0.3136991
-    CoreX: {x: 0.21614583, y: 0.8072917}
+    OpticalSpan: 0.5620329
+    CoreX: {x: 0.18229167, y: 0.84505206}
   - Sprite: {fileID: 9207541054723020084, guid: 62fd36cf0e4ca4f47a814453d62364fe, type: 3}
     OpticalSpan: 0.44261268
     CoreX: {x: 0.19140625, y: 0.8411458}
@@ -2206,8 +2206,8 @@ MonoBehaviour:
     OpticalSpan: 0.26369822
     CoreX: {x: 0.28125, y: 0.73567706}
   - Sprite: {fileID: 21300000, guid: 3f218a7b20594add8a4a5e202380275d, type: 3}
-    OpticalSpan: 0.23930779
-    CoreX: {x: 0.23697917, y: 0.7630208}
+    OpticalSpan: 0.5464597
+    CoreX: {x: 0.21614583, y: 0.80338544}
   - Sprite: {fileID: 21300000, guid: 9fe171a68a8b73645b5ecac17779e388, type: 3}
     OpticalSpan: 0.5402562
     CoreX: {x: 0.17447917, y: 0.87109375}
@@ -2215,197 +2215,197 @@ MonoBehaviour:
     OpticalSpan: 0.47346446
     CoreX: {x: 0.20963542, y: 0.83723956}
   - Sprite: {fileID: 21300000, guid: f8499c2d1328dc74dbe0f40c84281363, type: 3}
-    OpticalSpan: 0.2360876
-    CoreX: {x: 0.23046875, y: 0.765625}
+    OpticalSpan: 0.57319796
+    CoreX: {x: 0.19401042, y: 0.8098958}
   - Sprite: {fileID: 21300000, guid: d207439bf7c73194a800a73b5404338f, type: 3}
     OpticalSpan: 0.30312437
     CoreX: {x: 0.21614583, y: 0.7838542}
   - Sprite: {fileID: 21300000, guid: a548266d25184814f86f2c3dc3054532, type: 3}
-    OpticalSpan: 0.2528805
-    CoreX: {x: 0.20963542, y: 0.80598956}
+    OpticalSpan: 0.572742
+    CoreX: {x: 0.13932292, y: 0.8411458}
   - Sprite: {fileID: 21300000, guid: 231806bce8cacc9459ee4f26650df804, type: 3}
-    OpticalSpan: 0.22946008
-    CoreX: {x: 0.20052083, y: 0.77213544}
+    OpticalSpan: 0.5869111
+    CoreX: {x: 0.171875, y: 0.8541667}
   - Sprite: {fileID: 21300000, guid: 172743eea36fcdc46a5317f746b0c3f6, type: 3}
-    OpticalSpan: 0.24949908
-    CoreX: {x: 0.23567708, y: 0.7786458}
+    OpticalSpan: 0.4920404
+    CoreX: {x: 0.18489583, y: 0.78776044}
   - Sprite: {fileID: 21300000, guid: 9a341588d56320e42b91c7dba963f0ac, type: 3}
-    OpticalSpan: 0.24912545
-    CoreX: {x: 0.21744792, y: 0.7864583}
+    OpticalSpan: 0.47569433
+    CoreX: {x: 0.22005208, y: 0.75130206}
   - Sprite: {fileID: 21300000, guid: 2759f26bdc8d1164793dfc1073117c33, type: 3}
-    OpticalSpan: 0.2890806
-    CoreX: {x: 0.21875, y: 0.7890625}
+    OpticalSpan: 0.55022395
+    CoreX: {x: 0.19921875, y: 0.83203125}
   - Sprite: {fileID: 21300000, guid: 24e32571ad51a664db4bdf1f130d8ccb, type: 3}
-    OpticalSpan: 0.26300076
-    CoreX: {x: 0.21223958, y: 0.796875}
+    OpticalSpan: 0.47520924
+    CoreX: {x: 0.14713542, y: 0.84244794}
   - Sprite: {fileID: 21300000, guid: 7e9aa1417cf0f4a488e0cb39c1841cbc, type: 3}
-    OpticalSpan: 0.25404432
-    CoreX: {x: 0.19270833, y: 0.8072917}
+    OpticalSpan: 0.5643925
+    CoreX: {x: 0.17447917, y: 0.8385417}
   - Sprite: {fileID: 21300000, guid: f28ca4b788e035d45a6296ec404ccce9, type: 3}
-    OpticalSpan: 0.22253618
-    CoreX: {x: 0.21614583, y: 0.8020833}
+    OpticalSpan: 0.51825386
+    CoreX: {x: 0.17317708, y: 0.78776044}
   - Sprite: {fileID: 21300000, guid: cec0d18f1454b73468b1fa012a435e46, type: 3}
-    OpticalSpan: 0.25802243
-    CoreX: {x: 0.234375, y: 0.77473956}
+    OpticalSpan: 0.59839445
+    CoreX: {x: 0.14453125, y: 0.85286456}
   - Sprite: {fileID: 21300000, guid: 5229bb1d03f15dc47813ad969d605d2a, type: 3}
-    OpticalSpan: 0.25728756
-    CoreX: {x: 0.21614583, y: 0.79557294}
+    OpticalSpan: 0.54273444
+    CoreX: {x: 0.14973958, y: 0.8541667}
   - Sprite: {fileID: 21300000, guid: 7e8db39eebdcd4a4a8a98220e3dcee7c, type: 3}
-    OpticalSpan: 0.23861623
-    CoreX: {x: 0.18619792, y: 0.83463544}
+    OpticalSpan: 0.51474243
+    CoreX: {x: 0.15234375, y: 0.84765625}
   - Sprite: {fileID: 21300000, guid: b3c552efcad494046a1bc0530803d45f, type: 3}
-    OpticalSpan: 0.26920602
-    CoreX: {x: 0.20572917, y: 0.81380206}
+    OpticalSpan: 0.433852
+    CoreX: {x: 0.234375, y: 0.7526042}
   - Sprite: {fileID: 21300000, guid: 2772d422a0118fd488e99b260a850305, type: 3}
-    OpticalSpan: 0.26096335
-    CoreX: {x: 0.20442708, y: 0.79296875}
+    OpticalSpan: 0.5525893
+    CoreX: {x: 0.20833333, y: 0.8020833}
   - Sprite: {fileID: 21300000, guid: 1152ca7657075d04fa9f9c390895963f, type: 3}
-    OpticalSpan: 0.24189778
-    CoreX: {x: 0.203125, y: 0.7916667}
+    OpticalSpan: 0.5587437
+    CoreX: {x: 0.17708333, y: 0.84765625}
   - Sprite: {fileID: 21300000, guid: 3524b5897566c004a87cc0d09549b4ab, type: 3}
-    OpticalSpan: 0.27035862
-    CoreX: {x: 0.20182292, y: 0.80598956}
+    OpticalSpan: 0.5377794
+    CoreX: {x: 0.203125, y: 0.8072917}
   - Sprite: {fileID: 21300000, guid: 71b540418ce194e4aa73c45d6c998de6, type: 3}
-    OpticalSpan: 0.25259006
-    CoreX: {x: 0.22526042, y: 0.77994794}
+    OpticalSpan: 0.50387704
+    CoreX: {x: 0.19401042, y: 0.7994792}
   - Sprite: {fileID: 21300000, guid: a4ca5eb96aed1694a8042680f5652d33, type: 3}
-    OpticalSpan: 0.28873435
-    CoreX: {x: 0.21614583, y: 0.80598956}
+    OpticalSpan: 0.44001302
+    CoreX: {x: 0.15885417, y: 0.85546875}
   - Sprite: {fileID: 21300000, guid: c921ec5687602dd4ea49bce3467c613a, type: 3}
     OpticalSpan: 0.28273925
     CoreX: {x: 0.22526042, y: 0.7734375}
   - Sprite: {fileID: 21300000, guid: 5cd5d031de332be488404469cfb8dde9, type: 3}
-    OpticalSpan: 0.2527414
-    CoreX: {x: 0.2109375, y: 0.78515625}
+    OpticalSpan: 0.5483363
+    CoreX: {x: 0.18880208, y: 0.80598956}
   - Sprite: {fileID: 21300000, guid: 8613bc5a18d1c30499667ab5584bc8a6, type: 3}
-    OpticalSpan: 0.2279752
-    CoreX: {x: 0.22526042, y: 0.78776044}
+    OpticalSpan: 0.55401194
+    CoreX: {x: 0.14322917, y: 0.8515625}
   - Sprite: {fileID: 21300000, guid: ba845b1154cf06d4f9bd4a8dc2bb359f, type: 3}
-    OpticalSpan: 0.28071737
-    CoreX: {x: 0.22265625, y: 0.77213544}
+    OpticalSpan: 0.57026863
+    CoreX: {x: 0.20703125, y: 0.79296875}
   - Sprite: {fileID: 21300000, guid: e71540d9eaa0a934a984cef4f5d2f900, type: 3}
-    OpticalSpan: 0.26271853
-    CoreX: {x: 0.19921875, y: 0.80338544}
+    OpticalSpan: 0.44130385
+    CoreX: {x: 0.111979164, y: 0.85286456}
   - Sprite: {fileID: 21300000, guid: 11808d96a5370934dbfb5663f43fcd50, type: 3}
-    OpticalSpan: 0.27899203
-    CoreX: {x: 0.20052083, y: 0.7890625}
+    OpticalSpan: 0.49330616
+    CoreX: {x: 0.13020833, y: 0.8671875}
   - Sprite: {fileID: 21300000, guid: ab7aab0891741644eaa741ddc921c76c, type: 3}
-    OpticalSpan: 0.23197201
-    CoreX: {x: 0.22786458, y: 0.7682292}
+    OpticalSpan: 0.52312493
+    CoreX: {x: 0.17447917, y: 0.79296875}
   - Sprite: {fileID: 21300000, guid: f0c7d004f2f2e9942bdd4ca8abaeb95a, type: 3}
-    OpticalSpan: 0.25524917
-    CoreX: {x: 0.21744792, y: 0.75651044}
+    OpticalSpan: 0.53917867
+    CoreX: {x: 0.22005208, y: 0.79817706}
   - Sprite: {fileID: 21300000, guid: 82f8c63d89021c74a91daece94d82206, type: 3}
-    OpticalSpan: 0.25741926
-    CoreX: {x: 0.203125, y: 0.8072917}
+    OpticalSpan: 0.55220336
+    CoreX: {x: 0.16145833, y: 0.82942706}
   - Sprite: {fileID: 21300000, guid: 137fd221e4d0be9458c2261ae3241e94, type: 3}
-    OpticalSpan: 0.26349297
-    CoreX: {x: 0.23046875, y: 0.7916667}
+    OpticalSpan: 0.55495036
+    CoreX: {x: 0.14192708, y: 0.859375}
   - Sprite: {fileID: 21300000, guid: 1ff0e51ace42dc646bd3fa3c64d852b5, type: 3}
     OpticalSpan: 0.30599615
     CoreX: {x: 0.23697917, y: 0.78776044}
   - Sprite: {fileID: 21300000, guid: cc9c8e653a4087345959eb08cff14059, type: 3}
-    OpticalSpan: 0.26697612
-    CoreX: {x: 0.22005208, y: 0.8125}
+    OpticalSpan: 0.48555192
+    CoreX: {x: 0.16276042, y: 0.859375}
   - Sprite: {fileID: 21300000, guid: f9edf71357bf4ad4197abc3703bb1325, type: 3}
-    OpticalSpan: 0.24716493
-    CoreX: {x: 0.1875, y: 0.82421875}
+    OpticalSpan: 0.5137692
+    CoreX: {x: 0.17708333, y: 0.84244794}
   - Sprite: {fileID: 21300000, guid: 7e7f61ef70d07bf41bb391793379c68c, type: 3}
-    OpticalSpan: 0.25871
-    CoreX: {x: 0.21875, y: 0.7942708}
+    OpticalSpan: 0.5985301
+    CoreX: {x: 0.16015625, y: 0.85807294}
   - Sprite: {fileID: 21300000, guid: a5f49bd2ab891bb4b99e28cc18e8309b, type: 3}
-    OpticalSpan: 0.26679364
-    CoreX: {x: 0.1953125, y: 0.7994792}
+    OpticalSpan: 0.55518305
+    CoreX: {x: 0.16927083, y: 0.8463542}
   - Sprite: {fileID: 21300000, guid: c73b0858a7d5b1546ae26cfae5238434, type: 3}
-    OpticalSpan: 0.23955935
-    CoreX: {x: 0.23567708, y: 0.796875}
+    OpticalSpan: 0.51948154
+    CoreX: {x: 0.17578125, y: 0.8229167}
   - Sprite: {fileID: 21300000, guid: 7e001bb4164931d47b27dd3afef442ba, type: 3}
-    OpticalSpan: 0.30475098
-    CoreX: {x: 0.21614583, y: 0.81119794}
+    OpticalSpan: 0.53168565
+    CoreX: {x: 0.14322917, y: 0.8515625}
   - Sprite: {fileID: 21300000, guid: dcdcd1c67df237f4eb6f3c68da51f220, type: 3}
-    OpticalSpan: 0.2257257
-    CoreX: {x: 0.24609375, y: 0.7604167}
+    OpticalSpan: 0.49851742
+    CoreX: {x: 0.20703125, y: 0.7604167}
   - Sprite: {fileID: 21300000, guid: ad156b7b15c9a1e49be768f2e7c6498f, type: 3}
-    OpticalSpan: 0.29081357
-    CoreX: {x: 0.19921875, y: 0.8177083}
+    OpticalSpan: 0.5049854
+    CoreX: {x: 0.1484375, y: 0.8229167}
   - Sprite: {fileID: 21300000, guid: 39f0b4f55f19017428e47bb58b816334, type: 3}
-    OpticalSpan: 0.2229938
-    CoreX: {x: 0.23177083, y: 0.7916667}
+    OpticalSpan: 0.5164327
+    CoreX: {x: 0.16666667, y: 0.78125}
   - Sprite: {fileID: 21300000, guid: 9ddbf72e5c543404a9d7543717d5cf2f, type: 3}
-    OpticalSpan: 0.23588988
-    CoreX: {x: 0.19401042, y: 0.7942708}
+    OpticalSpan: 0.4423129
+    CoreX: {x: 0.19010417, y: 0.78255206}
   - Sprite: {fileID: 21300000, guid: 2deb103f46730d04aafe3cdf2033fc80, type: 3}
-    OpticalSpan: 0.25004825
-    CoreX: {x: 0.22916667, y: 0.76953125}
+    OpticalSpan: 0.51546615
+    CoreX: {x: 0.15755208, y: 0.84505206}
   - Sprite: {fileID: 21300000, guid: 8de03c39aff003049b1c5797f50812ff, type: 3}
-    OpticalSpan: 0.2704905
-    CoreX: {x: 0.19140625, y: 0.80598956}
+    OpticalSpan: 0.5096994
+    CoreX: {x: 0.16145833, y: 0.8229167}
   - Sprite: {fileID: 21300000, guid: 52eec4995f424e143bbf5d414f981b07, type: 3}
-    OpticalSpan: 0.24452676
-    CoreX: {x: 0.1953125, y: 0.79296875}
+    OpticalSpan: 0.48156175
+    CoreX: {x: 0.1484375, y: 0.84375}
   - Sprite: {fileID: 21300000, guid: 4a9d87903e8704c4dbfcd8a18ade8618, type: 3}
-    OpticalSpan: 0.25692645
-    CoreX: {x: 0.24479167, y: 0.7760417}
+    OpticalSpan: 0.603432
+    CoreX: {x: 0.15494792, y: 0.8515625}
   - Sprite: {fileID: 21300000, guid: 0a1d3a5f807e4e340a349b42ae10c14d, type: 3}
-    OpticalSpan: 0.26584306
-    CoreX: {x: 0.20572917, y: 0.80078125}
+    OpticalSpan: 0.48813325
+    CoreX: {x: 0.14973958, y: 0.84375}
   - Sprite: {fileID: 21300000, guid: ac42d529b9a99e14199eb8699caad8cf, type: 3}
-    OpticalSpan: 0.24233119
-    CoreX: {x: 0.23697917, y: 0.765625}
+    OpticalSpan: 0.53958714
+    CoreX: {x: 0.14453125, y: 0.84375}
   - Sprite: {fileID: 21300000, guid: 92413c8f1f2e10749a8dbd91facdbb14, type: 3}
-    OpticalSpan: 0.27497172
-    CoreX: {x: 0.1875, y: 0.8151042}
+    OpticalSpan: 0.4880967
+    CoreX: {x: 0.18229167, y: 0.76432294}
   - Sprite: {fileID: 21300000, guid: a5273bd7233fa5b479c280112a79fe9b, type: 3}
-    OpticalSpan: 0.26168442
-    CoreX: {x: 0.23177083, y: 0.7786458}
+    OpticalSpan: 0.55070436
+    CoreX: {x: 0.17317708, y: 0.78776044}
   - Sprite: {fileID: 21300000, guid: 8a7562181ab38574983a6c777f63fd03, type: 3}
-    OpticalSpan: 0.250879
-    CoreX: {x: 0.2265625, y: 0.7864583}
+    OpticalSpan: 0.5548829
+    CoreX: {x: 0.22135417, y: 0.7838542}
   - Sprite: {fileID: 21300000, guid: 0be15cf33fcd71045af13b7e20d3620b, type: 3}
-    OpticalSpan: 0.24779575
-    CoreX: {x: 0.24348958, y: 0.76953125}
+    OpticalSpan: 0.5788582
+    CoreX: {x: 0.16536458, y: 0.8255208}
   - Sprite: {fileID: 21300000, guid: 15f0203ea63832b43ac2c222b7e48ba3, type: 3}
-    OpticalSpan: 0.258819
-    CoreX: {x: 0.23828125, y: 0.78776044}
+    OpticalSpan: 0.50041884
+    CoreX: {x: 0.21484375, y: 0.76953125}
   - Sprite: {fileID: 21300000, guid: fa3a0a8e7169a4b49a15cb034f6a59ed, type: 3}
-    OpticalSpan: 0.2571969
-    CoreX: {x: 0.21484375, y: 0.80078125}
+    OpticalSpan: 0.5186059
+    CoreX: {x: 0.18619792, y: 0.796875}
   - Sprite: {fileID: 21300000, guid: 7f54dedf012647a1953c1f0d53e4a220, type: 3}
-    OpticalSpan: 0.30123827
-    CoreX: {x: 0.14192708, y: 0.85026044}
+    OpticalSpan: 0.5433216
+    CoreX: {x: 0.14322917, y: 0.8671875}
   - Sprite: {fileID: 21300000, guid: b088d0f7682515244814f07039051f85, type: 3}
     OpticalSpan: 0.51870143
     CoreX: {x: 0.16927083, y: 0.8671875}
   - Sprite: {fileID: 21300000, guid: 9fa3f18b40ae4682b42d515867065f3b, type: 3}
-    OpticalSpan: 0.2719446
-    CoreX: {x: 0.15364583, y: 0.83984375}
+    OpticalSpan: 0.5347415
+    CoreX: {x: 0.14973958, y: 0.8567708}
   - Sprite: {fileID: -2690792559708188323, guid: 7028e63ff99279d44a4b7480bd51efac, type: 3}
     OpticalSpan: 0.49268577
     CoreX: {x: 0.14322917, y: 0.84244794}
   - Sprite: {fileID: 21300000, guid: 73ac63bf128f46f38c785458460bf6e3, type: 3}
-    OpticalSpan: 0.3424839
-    CoreX: {x: 0.1484375, y: 0.8515625}
+    OpticalSpan: 0.5733281
+    CoreX: {x: 0.14973958, y: 0.82942706}
   - Sprite: {fileID: 21300000, guid: 9c1fb303e80e43c1b4a87b54851cbb4f, type: 3}
-    OpticalSpan: 0.31515062
-    CoreX: {x: 0.19921875, y: 0.81901044}
+    OpticalSpan: 0.5787148
+    CoreX: {x: 0.15885417, y: 0.8619792}
   - Sprite: {fileID: -2690792559708188323, guid: fff78bf39c41af0479e661ec1f6cc99b, type: 3}
     OpticalSpan: 0.52348167
     CoreX: {x: 0.19401042, y: 0.84375}
   - Sprite: {fileID: 21300000, guid: 952f1585299f421ba3358b6ef9e28d2f, type: 3}
-    OpticalSpan: 0.2666319
-    CoreX: {x: 0.18880208, y: 0.77994794}
+    OpticalSpan: 0.5445912
+    CoreX: {x: 0.15494792, y: 0.83984375}
   - Sprite: {fileID: 21300000, guid: 892dccabefd344099bb4e81268f37da1, type: 3}
-    OpticalSpan: 0.3443323
-    CoreX: {x: 0.18880208, y: 0.80338544}
+    OpticalSpan: 0.42915663
+    CoreX: {x: 0.21223958, y: 0.7708333}
   - Sprite: {fileID: 21300000, guid: 4475bb22da6543548a97de21cdc47882, type: 3}
-    OpticalSpan: 0.24475071
-    CoreX: {x: 0.15885417, y: 0.8020833}
+    OpticalSpan: 0.42831853
+    CoreX: {x: 0.14322917, y: 0.8671875}
   - Sprite: {fileID: -2690792559708188323, guid: de7e2beceb30fd64fa6fff6ec37ec8ae, type: 3}
     OpticalSpan: 0.44797912
     CoreX: {x: 0.1875, y: 0.8333333}
   - Sprite: {fileID: 21300000, guid: 89e28a64956f49fda61716af82ec4d3f, type: 3}
-    OpticalSpan: 0.2713191
-    CoreX: {x: 0.1640625, y: 0.8229167}
+    OpticalSpan: 0.5580523
+    CoreX: {x: 0.1640625, y: 0.8333333}
   - Sprite: {fileID: -2690792559708188323, guid: 2a1ec12fbb33fcc4da2781bbcf02d733, type: 3}
     OpticalSpan: 0.54504377
     CoreX: {x: 0.17838542, y: 0.7708333}
@@ -2413,8 +2413,8 @@ MonoBehaviour:
     OpticalSpan: 0.42219776
     CoreX: {x: 0.28385416, y: 0.8229167}
   - Sprite: {fileID: 21300000, guid: 23254c25e9e6439fa2b91d24be64abe6, type: 3}
-    OpticalSpan: 0.3201348
-    CoreX: {x: 0.18098958, y: 0.8177083}
+    OpticalSpan: 0.53954005
+    CoreX: {x: 0.14713542, y: 0.8515625}
   - Sprite: {fileID: -2690792559708188323, guid: d4941c0b8bca6d541b5ee8e99539bc32, type: 3}
     OpticalSpan: 0.48582742
     CoreX: {x: 0.20833333, y: 0.8151042}
@@ -2422,8 +2422,8 @@ MonoBehaviour:
     OpticalSpan: 0.27084383
     CoreX: {x: 0.3359375, y: 0.7473958}
   - Sprite: {fileID: 21300000, guid: 4c5b4c6721f9dbe48b8691a06c0dc81f, type: 3}
-    OpticalSpan: 0.34200558
-    CoreX: {x: 0.19270833, y: 0.796875}
+    OpticalSpan: 0.5759771
+    CoreX: {x: 0.1640625, y: 0.8098958}
   - Sprite: {fileID: 21300000, guid: 6e3963b6eda14cd0960209184f764b95, type: 3}
     OpticalSpan: 0.34582427
     CoreX: {x: 0.21744792, y: 0.79817706}
@@ -2431,8 +2431,8 @@ MonoBehaviour:
     OpticalSpan: 0.37350684
     CoreX: {x: 0.19010417, y: 0.80338544}
   - Sprite: {fileID: 21300000, guid: c03e851f8ee744578d6a37a09af6ba83, type: 3}
-    OpticalSpan: 0.33334443
-    CoreX: {x: 0.20442708, y: 0.80598956}
+    OpticalSpan: 0.45546407
+    CoreX: {x: 0.16927083, y: 0.87369794}
   - Sprite: {fileID: 4333283870218021683, guid: 2259815bb339a2e4f8330ff4c178f35b, type: 3}
     OpticalSpan: 0.34800497
     CoreX: {x: 0.2421875, y: 0.7552083}
@@ -2440,23 +2440,23 @@ MonoBehaviour:
     OpticalSpan: 0.24779731
     CoreX: {x: 0.27864584, y: 0.67057294}
   - Sprite: {fileID: 21300000, guid: 1767f63a710d4738a3bfb6c548cf4f41, type: 3}
-    OpticalSpan: 0.34360003
-    CoreX: {x: 0.17447917, y: 0.78776044}
+    OpticalSpan: 0.5797005
+    CoreX: {x: 0.17057292, y: 0.86067706}
   - Sprite: {fileID: 21300000, guid: ae20e96e6a974bac86f02e4da07bb2cd, type: 3}
-    OpticalSpan: 0.36861685
-    CoreX: {x: 0.14583333, y: 0.84244794}
+    OpticalSpan: 0.5676975
+    CoreX: {x: 0.1484375, y: 0.875}
   - Sprite: {fileID: 21300000, guid: a858e17b9a5742fb8e660cbe40bccca2, type: 3}
-    OpticalSpan: 0.34608504
-    CoreX: {x: 0.16536458, y: 0.82682294}
+    OpticalSpan: 0.6189808
+    CoreX: {x: 0.15755208, y: 0.86328125}
   - Sprite: {fileID: -2690792559708188323, guid: 251475e45866c5b439cb279d97974061, type: 3}
     OpticalSpan: 0.41533834
     CoreX: {x: 0.23697917, y: 0.85286456}
   - Sprite: {fileID: 21300000, guid: 62ee877532dc4d029c232e0d864ecdad, type: 3}
-    OpticalSpan: 0.3161517
-    CoreX: {x: 0.15494792, y: 0.85286456}
+    OpticalSpan: 0.4914676
+    CoreX: {x: 0.16536458, y: 0.87890625}
   - Sprite: {fileID: 21300000, guid: 3e3ca7cb2cb347d89367ea3ced853004, type: 3}
-    OpticalSpan: 0.3252816
-    CoreX: {x: 0.17317708, y: 0.85026044}
+    OpticalSpan: 0.54920805
+    CoreX: {x: 0.15494792, y: 0.83203125}
   - Sprite: {fileID: -2690792559708188323, guid: 276987d5a0d5c65499caa603913b5eb5, type: 3}
     OpticalSpan: 0.53738946
     CoreX: {x: 0.13541667, y: 0.8333333}
@@ -2470,8 +2470,8 @@ MonoBehaviour:
     OpticalSpan: 0.35299784
     CoreX: {x: 0.20442708, y: 0.79817706}
   - Sprite: {fileID: 21300000, guid: 79b99fd59479431cab3b00f6684d4df0, type: 3}
-    OpticalSpan: 0.25693834
-    CoreX: {x: 0.19401042, y: 0.80078125}
+    OpticalSpan: 0.5790659
+    CoreX: {x: 0.16276042, y: 0.84375}
   - Sprite: {fileID: 9207541054723020084, guid: e82b1c41416ba0343834e78602d1bce3, type: 3}
     OpticalSpan: 0.3491688
     CoreX: {x: 0.19921875, y: 0.75}
@@ -2485,8 +2485,8 @@ MonoBehaviour:
     OpticalSpan: 0.5335254
     CoreX: {x: 0.14973958, y: 0.84505206}
   - Sprite: {fileID: 21300000, guid: 0b4613d979ab43d18fdc447cf5cf178e, type: 3}
-    OpticalSpan: 0.307194
-    CoreX: {x: 0.19661458, y: 0.7760417}
+    OpticalSpan: 0.602226
+    CoreX: {x: 0.14973958, y: 0.8333333}
   - Sprite: {fileID: 21300000, guid: d09f49d879b619c4bb919d7cbaf96001, type: 3}
     OpticalSpan: 0.49027753
     CoreX: {x: 0.22786458, y: 0.8255208}
@@ -2494,14 +2494,14 @@ MonoBehaviour:
     OpticalSpan: 0.36042264
     CoreX: {x: 0.1796875, y: 0.82161456}
   - Sprite: {fileID: 21300000, guid: 100ee7c50e52aee49aaf7045c892e4f1, type: 3}
-    OpticalSpan: 0.24674113
-    CoreX: {x: 0.21744792, y: 0.76432294}
+    OpticalSpan: 0.5183149
+    CoreX: {x: 0.15234375, y: 0.8463542}
   - Sprite: {fileID: -2690792559708188323, guid: 816fb6dea4846324a8d77e5fbbede53f, type: 3}
     OpticalSpan: 0.49946055
     CoreX: {x: 0.18619792, y: 0.8463542}
   - Sprite: {fileID: 21300000, guid: 405c9e0ca1f142e2b3ff5a7ff1cc7142, type: 3}
-    OpticalSpan: 0.3190409
-    CoreX: {x: 0.15494792, y: 0.84505206}
+    OpticalSpan: 0.54478294
+    CoreX: {x: 0.16145833, y: 0.83203125}
   - Sprite: {fileID: 21300000, guid: 86afe16a663c4ab29f088741528f3deb, type: 3}
     OpticalSpan: 0.38997447
     CoreX: {x: 0.17708333, y: 0.81380206}
@@ -2509,14 +2509,14 @@ MonoBehaviour:
     OpticalSpan: 0.44180658
     CoreX: {x: 0.23307292, y: 0.80598956}
   - Sprite: {fileID: 21300000, guid: 31f49852accc4d04b85608a4487d25ea, type: 3}
-    OpticalSpan: 0.3543935
-    CoreX: {x: 0.20572917, y: 0.80859375}
+    OpticalSpan: 0.5546545
+    CoreX: {x: 0.21484375, y: 0.81119794}
   - Sprite: {fileID: 21300000, guid: d59b4fa6028e44f1b0a99aa32a2dd0e7, type: 3}
-    OpticalSpan: 0.2707458
-    CoreX: {x: 0.17838542, y: 0.81901044}
+    OpticalSpan: 0.55333483
+    CoreX: {x: 0.14453125, y: 0.8541667}
   - Sprite: {fileID: 21300000, guid: c8624a9564bd05e4a98db023f7e02233, type: 3}
-    OpticalSpan: 0.34857306
-    CoreX: {x: 0.1953125, y: 0.7916667}
+    OpticalSpan: 0.49946487
+    CoreX: {x: 0.15494792, y: 0.8567708}
   - Sprite: {fileID: -2690792559708188323, guid: fc7585e3ad8169f47a0ade7b462a831b, type: 3}
     OpticalSpan: 0.42793778
     CoreX: {x: 0.16276042, y: 0.8072917}
@@ -2524,17 +2524,17 @@ MonoBehaviour:
     OpticalSpan: 0.23001173
     CoreX: {x: 0.3502604, y: 0.6510417}
   - Sprite: {fileID: 21300000, guid: 011805504a5f4199a1188a8a725ef769, type: 3}
-    OpticalSpan: 0.24821304
-    CoreX: {x: 0.23958333, y: 0.76171875}
+    OpticalSpan: 0.52915466
+    CoreX: {x: 0.15494792, y: 0.78776044}
   - Sprite: {fileID: 21300000, guid: 9cb12293c63040b78272383092ba665e, type: 3}
-    OpticalSpan: 0.29010737
-    CoreX: {x: 0.21484375, y: 0.8307292}
+    OpticalSpan: 0.42623776
+    CoreX: {x: 0.19140625, y: 0.83723956}
   - Sprite: {fileID: -2690792559708188323, guid: f0ed28ebf3ee52449aa871448179033c, type: 3}
     OpticalSpan: 0.44913086
     CoreX: {x: 0.21744792, y: 0.8203125}
   - Sprite: {fileID: 21300000, guid: 0c0455f0209d4b848d742242c6eddbf5, type: 3}
-    OpticalSpan: 0.35059944
-    CoreX: {x: 0.19401042, y: 0.8151042}
+    OpticalSpan: 0.5620183
+    CoreX: {x: 0.16536458, y: 0.8333333}
   - Sprite: {fileID: 21300000, guid: b3ed99ba868c8134d9e381cc18ea80b5, type: 3}
     OpticalSpan: 0.46655336
     CoreX: {x: 0.15364583, y: 0.87109375}
@@ -2548,11 +2548,11 @@ MonoBehaviour:
     OpticalSpan: 0.43626207
     CoreX: {x: 0.16796875, y: 0.8203125}
   - Sprite: {fileID: 21300000, guid: 904264e012af45c4b070e9005131f610, type: 3}
-    OpticalSpan: 0.3318529
-    CoreX: {x: 0.19661458, y: 0.84765625}
+    OpticalSpan: 0.57668716
+    CoreX: {x: 0.19921875, y: 0.8255208}
   - Sprite: {fileID: 21300000, guid: 9098fe5053962814db2138d0ad023d20, type: 3}
-    OpticalSpan: 0.33078262
-    CoreX: {x: 0.18489583, y: 0.8125}
+    OpticalSpan: 0.5914477
+    CoreX: {x: 0.13932292, y: 0.85026044}
   - Sprite: {fileID: 9207541054723020084, guid: 31f4015e2ca07524f9da510d556ad043, type: 3}
     OpticalSpan: 0.42496327
     CoreX: {x: 0.21484375, y: 0.8177083}
@@ -2560,11 +2560,11 @@ MonoBehaviour:
     OpticalSpan: 0.47588652
     CoreX: {x: 0.13932292, y: 0.7786458}
   - Sprite: {fileID: 21300000, guid: 0f7f615e2f1fe3c4fb94cdc48eb03e73, type: 3}
-    OpticalSpan: 0.3167871
-    CoreX: {x: 0.17057292, y: 0.84244794}
+    OpticalSpan: 0.5213033
+    CoreX: {x: 0.15364583, y: 0.8515625}
   - Sprite: {fileID: 21300000, guid: 017c07513144497abbcc6bf8c554fd51, type: 3}
-    OpticalSpan: 0.31676257
-    CoreX: {x: 0.19010417, y: 0.85026044}
+    OpticalSpan: 0.58247495
+    CoreX: {x: 0.171875, y: 0.8463542}
   - Sprite: {fileID: 21300000, guid: 6113a060ae182cf4192b8ab69ec5fcc4, type: 3}
     OpticalSpan: 0.32777524
     CoreX: {x: 0.22526042, y: 0.7630208}
@@ -2575,11 +2575,11 @@ MonoBehaviour:
     OpticalSpan: 0.45824897
     CoreX: {x: 0.15625, y: 0.84244794}
   - Sprite: {fileID: 21300000, guid: 10515fa76aa04356b2d156219017edbc, type: 3}
-    OpticalSpan: 0.36735603
-    CoreX: {x: 0.16796875, y: 0.7942708}
+    OpticalSpan: 0.5892335
+    CoreX: {x: 0.17317708, y: 0.84505206}
   - Sprite: {fileID: 21300000, guid: 7483b893e1594a2f8b86c1d7a2a1dd36, type: 3}
-    OpticalSpan: 0.23502372
-    CoreX: {x: 0.21875, y: 0.7630208}
+    OpticalSpan: 0.40075263
+    CoreX: {x: 0.13411458, y: 0.8229167}
   - Sprite: {fileID: 21300000, guid: ee67c7887a454de4286c54d25355ed15, type: 3}
     OpticalSpan: 0.46292695
     CoreX: {x: 0.17057292, y: 0.86328125}
@@ -2599,14 +2599,14 @@ MonoBehaviour:
     OpticalSpan: 0.5143753
     CoreX: {x: 0.16796875, y: 0.80859375}
   - Sprite: {fileID: 21300000, guid: 5df427aa8b73404dabdda6bf90603cd5, type: 3}
-    OpticalSpan: 0.25900432
-    CoreX: {x: 0.22005208, y: 0.76432294}
+    OpticalSpan: 0.6088128
+    CoreX: {x: 0.140625, y: 0.83463544}
   - Sprite: {fileID: -2690792559708188323, guid: 4f85fefdd847a0a45b9dcb58380781a8, type: 3}
     OpticalSpan: 0.43217736
     CoreX: {x: 0.2421875, y: 0.8151042}
   - Sprite: {fileID: 21300000, guid: 5bbb495198a42cb40ad222a975d69bfb, type: 3}
-    OpticalSpan: 0.26215008
-    CoreX: {x: 0.19921875, y: 0.77473956}
+    OpticalSpan: 0.5203044
+    CoreX: {x: 0.123697914, y: 0.8463542}
   - Sprite: {fileID: -2690792559708188323, guid: 133141814044fe045a6543f5d78d00f3, type: 3}
     OpticalSpan: 0.41365713
     CoreX: {x: 0.18489583, y: 0.828125}
@@ -2617,26 +2617,26 @@ MonoBehaviour:
     OpticalSpan: 0.46919972
     CoreX: {x: 0.15494792, y: 0.87369794}
   - Sprite: {fileID: 21300000, guid: cb35650b03ff45bbacd412a441ed9064, type: 3}
-    OpticalSpan: 0.31101963
-    CoreX: {x: 0.17317708, y: 0.83463544}
+    OpticalSpan: 0.5857837
+    CoreX: {x: 0.17317708, y: 0.83984375}
   - Sprite: {fileID: 21300000, guid: 1b73aab28c21cfd44982b67e4b03098e, type: 3}
-    OpticalSpan: 0.2339616
-    CoreX: {x: 0.26822916, y: 0.7578125}
+    OpticalSpan: 0.5043627
+    CoreX: {x: 0.21223958, y: 0.76432294}
   - Sprite: {fileID: -2690792559708188323, guid: 8912b32dd4aa4fd4894ab4d38d57ac85, type: 3}
     OpticalSpan: 0.4459128
     CoreX: {x: 0.140625, y: 0.8619792}
   - Sprite: {fileID: 21300000, guid: 1308d40eeb944038a145395b26283e9c, type: 3}
-    OpticalSpan: 0.3057487
-    CoreX: {x: 0.20442708, y: 0.8177083}
+    OpticalSpan: 0.49632028
+    CoreX: {x: 0.22526042, y: 0.76432294}
   - Sprite: {fileID: 21300000, guid: 3ccb2b75e67c4a368da60c74920fcf6b, type: 3}
-    OpticalSpan: 0.25232497
-    CoreX: {x: 0.22916667, y: 0.8255208}
+    OpticalSpan: 0.51203066
+    CoreX: {x: 0.15625, y: 0.84765625}
   - Sprite: {fileID: 21300000, guid: 2d27c3fb14f73bd48a5f4337c0141b14, type: 3}
     OpticalSpan: 0.4430051
     CoreX: {x: 0.17578125, y: 0.83984375}
   - Sprite: {fileID: 21300000, guid: 6294b760f0e3439988ace780bc4f43f9, type: 3}
-    OpticalSpan: 0.3447273
-    CoreX: {x: 0.14322917, y: 0.8515625}
+    OpticalSpan: 0.54585063
+    CoreX: {x: 0.14713542, y: 0.859375}
   - Sprite: {fileID: -2690792559708188323, guid: 29aa061e0ebc2444595017a8ef7e027f, type: 3}
     OpticalSpan: 0.5084861
     CoreX: {x: 0.15625, y: 0.8125}
@@ -2650,8 +2650,8 @@ MonoBehaviour:
     OpticalSpan: 0.5063028
     CoreX: {x: 0.2109375, y: 0.86588544}
   - Sprite: {fileID: 21300000, guid: 7f4273cd7aa00a743ae39f49dd18e48b, type: 3}
-    OpticalSpan: 0.30048946
-    CoreX: {x: 0.2265625, y: 0.80338544}
+    OpticalSpan: 0.5401077
+    CoreX: {x: 0.14322917, y: 0.83463544}
   - Sprite: {fileID: 21300000, guid: b4f929bdaaf64933aecc2381a0e03f13, type: 3}
     OpticalSpan: 0.3986637
     CoreX: {x: 0.16015625, y: 0.84375}
@@ -2662,8 +2662,8 @@ MonoBehaviour:
     OpticalSpan: 0.4196697
     CoreX: {x: 0.1875, y: 0.7942708}
   - Sprite: {fileID: 21300000, guid: 5655ace0b3744fa9827aba93dc5ab580, type: 3}
-    OpticalSpan: 0.36933652
-    CoreX: {x: 0.16276042, y: 0.84505206}
+    OpticalSpan: 0.5717862
+    CoreX: {x: 0.1640625, y: 0.8411458}
   - Sprite: {fileID: -2690792559708188323, guid: 93607331f03488440bfefdf939e6a3fc, type: 3}
     OpticalSpan: 0.4276824
     CoreX: {x: 0.18489583, y: 0.8515625}
@@ -2671,8 +2671,8 @@ MonoBehaviour:
     OpticalSpan: 0.41761175
     CoreX: {x: 0.2109375, y: 0.7421875}
   - Sprite: {fileID: 21300000, guid: d502e0283c484a36a5a9c33660936293, type: 3}
-    OpticalSpan: 0.2406712
-    CoreX: {x: 0.23177083, y: 0.79036456}
+    OpticalSpan: 0.48844272
+    CoreX: {x: 0.16927083, y: 0.85546875}
   - Sprite: {fileID: 21300000, guid: bf89b8a1958e1174a9fb29690c0734ea, type: 3}
     OpticalSpan: 0.31385046
     CoreX: {x: 0.20703125, y: 0.7890625}
