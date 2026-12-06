@@ -527,7 +527,7 @@ namespace Aevareth.Editor
             charge.Rotation = water ? Curve(0, -48, .66f, 12, 1, 38) : Curve(0, -26, .82f, 4, 1, 0);
 
             var beam = Row(s, root, frames, 1, 4, SkillAuthoredSequence.Anchor.Beam, r, v,
-                water ? 570 : 504, Vector2.zero, false,
+                water ? 1400 : 1280, Vector2.zero, false,
                 water ? Curve(0, .42f, .24f, 1.06f, .46f, .98f, .64f, 1.03f, .83f, .77f, 1, .21f)
                     : Curve(0, .25f, .26f, 1.02f, .65f, .99f, .84f, .67f, 1, .055f),
                 Curve(0, .36f, .21f, .95f, .67f, .93f, .85f, .72f, 1, 0));

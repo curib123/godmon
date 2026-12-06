@@ -5820,7 +5820,7 @@ MonoBehaviour:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    Size: {x: 504, y: 504}
+    Size: {x: 1280, y: 1280}
     Start: 0.3761468
     End: 0.75688076
     FramesPerSecond: 4.8192763
@@ -26476,7 +26476,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 504, y: 504}
+  m_SizeDelta: {x: 1280, y: 1280}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6458944828223100312
 CanvasRenderer:
