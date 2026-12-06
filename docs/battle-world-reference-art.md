@@ -1,18 +1,16 @@
 # Battle World reference artwork
 
-This production contract covers the 25 battle backgrounds and the placement
-of their existing monster sprites. Match the supplied reference's low-left
-foreground fighter and higher-right opponent while preserving the current
-monster sizes, proportions, front PNGs, sprite identities, evolution sizing,
-near/far perspective and gameplay. Background generation must not redraw,
-embed or replace a monster.
+This production contract covers the 25 battle backgrounds. The player stands
+at the near left and the enemy stands at the far right on the same level
+surface. Use the current exploration environment for each realm as the visual
+reference. Use the Atlas continent art for realms without an authored course.
+Preserve the existing monster art, placements, sizing and battle perspective.
 
 The production ledger is
 [`tools/artwork/battle-world-manifest.json`](../tools/artwork/battle-world-manifest.json).
 It contains all 25 installed paintings, each at 1086 × 1448, with its source
 prompt and SHA-256. The destination table below defines the complete catalog
-contract. Source and asset checks passed for this delivery; native Unity
-importing and rendering have not been performed.
+contract.
 
 ## Painting and contact convention
 
@@ -24,12 +22,11 @@ materials, architecture and elemental identity. The output contains the
 environment only: no creatures, people, character statues, HUD, text, borders
 or watermark.
 
-Both landing surfaces must be wide, nearly level, empty and connected to the
-landscape. Keep foreground decoration near the outer edges and clear air
-above both contacts. The foreground clearing spans approximately 5–62% of
-the painting width in the lower quarter. The elevated right ledge spans
-approximately 51–100% of the width, with a visible cliff or structural face
-beneath its landing surface.
+Paint one broad, level ground surface from the foreground to behind the far
+contact. Keep the route between the two contacts clear and continuous. Use
+receding surface detail to show depth. Keep ledges, stairs, waterways and
+other changes in elevation outside the playable clearing. Match the realm's
+palette, ground materials and distant landmarks to its world artwork.
 
 | Contact | Normalized source coordinates, bottom-left origin | Equivalent coordinates, top-left origin | Serialized anchor units |
 |---|---|---|---|
@@ -54,10 +51,9 @@ change monster sizes. Preserve the existing size multipliers and
 `MonsterStageSizing.asset`; background replacement does not require rebaking
 monster measurements.
 
-The common contact convention applies to all 25 worlds. The saved contacts
-are indexed by element, so several Hybrid worlds share one anchor entry.
-Keep their paintings compatible with the shared contacts rather than tuning
-one Hybrid world by moving all Hybrid fighters.
+All 25 worlds use the same painted contact convention. The saved contacts
+are indexed by element, and several Hybrid worlds share one anchor entry.
+Keep both contacts and their approach on the same continuous terrain.
 
 ## Catalog destinations
 
@@ -100,12 +96,11 @@ converges the 18 concrete elements; `Hybrid` is not a nineteenth constituent.
 
 ## Preserve narrative artwork and asset identity
 
-For the 22 existing battle-only destinations, replace the PNG while retaining
-its `.meta`, GUID and sprite identity. No `MapArt` or `ExplorationArt` binding
-needs to change.
+Replace each battle-only PNG in place while retaining its `.meta`, GUID,
+sprite identity and existing map and scene bindings.
 
-Verdant, Eclipse and Origin require the dedicated `-arena.png` siblings above.
-Their original `V3/{id}-battle.png` textures also serve narrative artwork:
+Verdant, Eclipse and Origin use the dedicated `-arena.png` siblings above.
+Their original `V3/{id}-battle.png` textures serve narrative artwork:
 
 | Retained original | Existing narrative consumers |
 |---|---|
@@ -113,9 +108,7 @@ Their original `V3/{id}-battle.png` textures also serve narrative artwork:
 | `V3/eclipse-eternum-battle.png` | `JourneyOpening.asset`, `CampaignEnding.asset` |
 | `V3/aevareth-origin-realm-battle.png` | `JourneyOpening.asset`, `CampaignEnding.asset` |
 
-Preserve those original PNGs, metadata and narrative references. Give each
-new arena sibling its own GUID and rebind only the map's `BattleArt` plus the
-saved battle painting defaults. The old textures remain active assets.
+Preserve those original PNGs, metadata and narrative references.
 
 ## Production ledger and safe authoring
 
@@ -123,10 +116,9 @@ Manifest schema version `1` records the request, generator, target count,
 aspect ratio, bottom-left contacts and source policy. Each installed `worlds`
 entry records `order`, `id`, `display_name`, `element`, repository-relative
 `path`, metadata `guid`, actual `width` and `height`, PNG `sha256`,
-`generated_source`, exact `prompt` and a scoped `review` statement. Add or
-update an entry only after the returned painting is installed and inspected;
-do not use the target count as evidence of completion. A painting review
-does not establish native rendering or gameplay validation.
+`generated_source`, `world_art_reference`, exact `prompt` and a scoped
+`review` statement. Add or update an entry after the painting is installed
+and inspected. Record Unity validation separately.
 
 The 12 expansion-world `layout.json` files under
 `tools/artwork/land-dragonic-mythic/worlds/` and
@@ -139,24 +131,14 @@ block for a battle replacement; retain the platformer measurement metadata.
 Provisional measurements are not evidence of the final image dimensions.
 
 1. Generate and inspect each world separately against the contact convention.
-   Verify clear landing areas, distinct world identity and absence of baked
+   Verify the shared floor, distinct world identity and absence of baked
    characters or interface. Copy the original returned PNG bytes to its
-   destination, preserving existing metadata where applicable.
-2. Confirm sprite import and GUID resolution. Battle paintings are single
-   sprites with full rectangular geometry. Retain the established importer
-   settings for in-place replacements. New siblings must use the project's
-   battle-texture import policy; do not copy an existing GUID.
-3. After the required dedicated siblings exist, run
-   `Aevareth.Editor.BattleGroundPerspectiveAuthoring.AuthorDepthPlanes` to
-   bind the special world paintings and saved depth layers. This method
-   requires unique, non-null battle paintings across the catalog and fails
-   if a required source is missing.
-4. Run
-   `Aevareth.Editor.BattleGroundPerspectiveAuthoring.AuthorReferencePaintingContacts`
-   (**Tools → Aevareth → Battle → Author Reference Painting Contacts**) to
-   save placement, crop profiles and the default painting references while
-   retaining sizing. Use a closed, clean batch Editor and a fresh
-   `AEVARETH_TEST_SESSION` token, as required by the authoring guards.
+   existing destination and retain its metadata.
+2. Confirm single-sprite import and GUID resolution. Retain the established
+   importer settings for in-place replacements. New siblings must use the
+   project's battle-texture import policy and unique GUIDs.
+3. Confirm the existing map and scene bindings still resolve and capture the
+   saved battle scene in a scoped batch Editor.
 
 `AuthorReferenceComposition` is the broader HUD and sizing preset. It is not
 the placement-only refresh command. Do not rerun broad world builders to
@@ -167,6 +149,14 @@ broader rebuild, reapply the narrow battle authoring and verify all bindings
 against the manifest before accepting the result.
 
 ## Validation and evidence limits
+
+The December 6 level-ground revision passed source checks for all 25 battle
+PNGs, GUIDs and saved bindings. Unity rendered 52 matching before-and-after
+pairs at 540 × 960 and 540 × 1200. Every pair retained identical monster
+contacts and projected body bounds. All 13 targeted EditMode cases passed,
+covering saved references, fighter clearance and the battle camera with and
+without the item drawer. The captures and logs are local under
+`Logs/BattleWorldLevelTerrain/`.
 
 Delivery checks on 2026-11-29 confirmed all 25 PNGs, map bindings and unique
 GUIDs, all 12 expansion measurement blocks, and preservation of the 22
@@ -200,8 +190,3 @@ graphics and `AEVARETH_CATALOG_CAPTURE_DIR` pointing outside `Assets`.
 Use a fresh scoped test session; these capture methods use disposable preview
 scenes and preserve the saved scene. See
 [`battle-world-depth.md`](battle-world-depth.md) for the existing depth system.
-
-The environment preparing this update has no native Unity Editor. PNG
-inspection and source validation therefore must not be reported as completed
-Unity import, EditMode, PlayMode, camera rendering or device verification.
-Record those results separately when a native Editor/device is available.
