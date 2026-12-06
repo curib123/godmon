@@ -61,6 +61,8 @@ PALETTE = {
 # Per-skill choreography: duration, motion preset and the four sprite-track names (frames 0-3, 4-7, 8-11, 12-15).
 # Track names are the beats the audio score and art contract refer to; keep them unique within a skill.
 SKILLS = {
+    'proto-light-zenith-crown-ray': (2.18, 'zenith-ray', ('Sun crown calibrates', 'Zenith beam', 'Prism contact', 'Gold filament collapses')),
+    'proto-water-abyssal-pressure-beam': (2.36, 'pressure-beam', ('Undertow compresses', 'Abyssal water jet', 'Hydraulic contact', 'Broken foam drains')),
     'proto-metal-ultimate-plate-latch': (2.12, 'four-gate-ancile', ("Bronze pins unlock in a spiral", "Gates interlock around the caster", "The ancile seats securely", "The latch pins retract")),
     'proto-crystal-ultimate-lattice-spear': (2.28, 'last-lattice-spear', ("Quartz beams rotate off-axis", "The crystal passage comes to a point", "One turquoise spear clears the gate", "Passage facets drift away")),
     'proto-wood-ultimate-bough-lever': (2.41, 'worldbough-lever', ("A dry fork bends under load", "The large bough travels with the caster", "The rooted fulcrum releases", "Cedar grains and bark split away")),
@@ -238,6 +240,8 @@ MARKERS = {'Ranged': (.06, .30, .60, .82), 'Direct': (.08, .26, .56, .82), 'Debu
 
 # A short ranged signature can tighten the shared markers without introducing a runtime timing exception.
 MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
+                    'proto-light-zenith-crown-ray': tuple(time / 2.18 for time in (.09, .82, 1.00, 1.65)),
+                    'proto-water-abyssal-pressure-beam': tuple(time / 2.36 for time in (.11, .88, 1.10, 1.87)),
                     'proto-metal-ultimate-plate-latch': tuple(time / 2.12 for time in (0.13, 0.51, 1.19, 1.72)),
                     'proto-wood-ultimate-bough-lever': tuple(time / 2.41 for time in (0.11, 0.57, 1.42, 1.9)),
                     'proto-fire-ultimate-ember-mantle': tuple(time / 2.06 for time in (0.12, 0.5, 1.22, 1.65)),
@@ -402,6 +406,10 @@ def spec(record):
 
 def art_source(record, s):
     rows = ROWS[s['category']]
+    if s['motion'] in ('zenith-ray', 'pressure-beam'):
+        rows = (rows[0], 'a single left-to-right horizontal beam in four frames, covering the same width',
+                'a receiver lens forms before the beam arrives; native particles own the hit feedback',
+                'the last threads or foam fall away at the caster')
     if s['motion'] in ('ground-crown', 'mirror-bloom', 'grid-shear', 'undertow-collapse', 'wyrmcoil'):
         rows = (rows[0], 'the elemental formation develops in place at the opponent',
                 'runtime contact particle inspiration', 'the last reflection or fragments settle beside the caster')

@@ -40,6 +40,7 @@ namespace Aevareth.Editor
             public float[] accent, edge, core;
             public string atlas, icon, smallIcon, audioPrefix, prefab, artSource, shieldMaster;
             public bool UsesLargeFormation => motion != null && LargeFormations.ContainsKey(motion);
+            public bool UsesBeam => motion is "zenith-ray" or "pressure-beam";
             public bool UsesTargetFormation => UsesLargeFormation || motion is "ground-crown" or "mirror-bloom" or "grid-shear"
                 or "undertow-collapse" or "wyrmcoil" or "alloy-reforge" or "heartwood-cadence" or "clearvault-ward";
             public Color Accent => Rgba(accent);
@@ -348,6 +349,7 @@ namespace Aevareth.Editor
                         else if (spec.motion == "undertow-collapse") UndertowScore(spec, root, score, frames);
                         else if (spec.motion == "wyrmcoil") WyrmcoilScore(spec, root, score, frames);
                         else if (spec.motion == "heartwood-cadence") HeartwoodCadenceScore(spec, root, score, frames);
+                        else if (spec.UsesBeam) BeamScore(spec, root, score, frames);
                         else if (spec.UsesLargeFormation) LargeFormationScore(spec, root, score, frames);
                         else if (spec.UsesTargetFormation) TargetFormationScore(spec, root, score, frames);
                         else RangedScore(spec, root, score, frames);
@@ -508,6 +510,38 @@ namespace Aevareth.Editor
         {
             score.CameraZoom = Curve(0, 1, s.release, 1 + zoom * .35f, s.contact - .01f, 1 + zoom * .6f, s.contact, 1 + zoom, s.recovery, 1 + zoom * .25f, 1, 1);
             score.CameraShake = shake <= 0 ? Curve(0, 0, 1, 0) : Curve(0, 0, s.contact - .005f, 0, s.contact, shake, s.contact + .09f, 0, 1, 0);
+        }
+
+        private static void BeamScore(Spec s, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
+        {
+            bool water = s.motion == "pressure-beam";
+            float r = s.release, c = s.contact, v = s.recovery;
+            score.EmissionOffset = new Vector2(water ? 59 : 51, water ? 41 : 55);
+            score.CasterAnimatesAfterContact = true;
+            score.CasterLean = Curve(0, 0, r - .075f, water ? 4 : 2, c, water ? -5 : -2, v, -1, 1, 0);
+            score.ProjectileProgress = Curve(0, 0, .38f, water ? .32f : .58f, 1, 1);
+
+            var charge = Row(s, root, frames, 0, 4, SkillAuthoredSequence.Anchor.Caster, s.preparation, r,
+                water ? 242 : 234, Vector2.zero, false, Curve(0, .46f, .7f, 1.04f, 1, .94f),
+                Curve(0, 0, .26f, .68f, .76f, .9f, 1, .74f));
+            charge.Rotation = water ? Curve(0, -48, .66f, 12, 1, 38) : Curve(0, -26, .82f, 4, 1, 0);
+
+            var beam = Row(s, root, frames, 1, 4, SkillAuthoredSequence.Anchor.Beam, r, v,
+                water ? 570 : 504, Vector2.zero, false,
+                water ? Curve(0, .42f, .24f, 1.06f, .46f, .98f, .64f, 1.03f, .83f, .77f, 1, .21f)
+                    : Curve(0, .25f, .26f, 1.02f, .65f, .99f, .84f, .67f, 1, .055f),
+                Curve(0, .36f, .21f, .95f, .67f, .93f, .85f, .72f, 1, 0));
+            beam.Image.preserveAspect = false;
+
+            var lens = Row(s, root, frames, 2, 4, SkillAuthoredSequence.Anchor.Target, (s.preparation + r) * .5f, c,
+                water ? 230 : 268, new Vector2(0, 10), false, Curve(0, .66f, .57f, 1, 1, .78f),
+                Curve(0, 0, .31f, .6f, .81f, .8f, 1, .27f));
+            lens.Rotation = water ? Curve(0, -31, .72f, 21, 1, 48) : Curve(0, -42, .62f, -8, 1, 0);
+
+            var recovery = Row(s, root, frames, 3, 4, SkillAuthoredSequence.Anchor.Caster, v, .98f,
+                water ? 186 : 172, Vector2.zero, false, Curve(0, .93f, 1, .73f),
+                Curve(0, .71f, .47f, .38f, 1, 0));
+            score.Sprites = new[] { charge, beam, lens, recovery };
         }
 
         private static void RangedScore(Spec s, GameObject root, SkillAuthoredSequence score, Sprite[] f)

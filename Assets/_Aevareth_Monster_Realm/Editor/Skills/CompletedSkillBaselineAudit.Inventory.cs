@@ -198,6 +198,7 @@ namespace Aevareth.Editor
             evidence["Dawnpetal Mend"] = "docs/grass-skill-expansion.md";
             evidence["Ferric Salvo"] = "docs/metal-skill-expansion.md";
             evidence["Hollow Curse"] = "docs/hollow-curse-presentation.md";
+            evidence["Zenith Crown Ray"] = evidence["Abyssal Pressure Beam"] = "docs/skill-inventory.md#december-6-elemental-beams";
             evidence["Mirrorpool Shield"] = "docs/water-shield-orbit.md";
             evidence["Geode Eruption"] = evidence["Shatter Bloom"] = "docs/target-centered-skill-expansion.md";
             evidence["Grid Shear"] = evidence["Undertow Collapse"] = evidence["Thornbind"] =

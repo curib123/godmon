@@ -7081,6 +7081,112 @@
    "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-",
    "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/tech-ultimate-grid-shear.prefab",
    "artSource": "tools/artwork/sources/ultimate-grid-shear"
+  },
+  {
+   "productionId": "light-zenith-crown-ray",
+   "prototypeId": "proto-light-zenith-crown-ray",
+   "name": "Zenith Crown Ray",
+   "element": "Light",
+   "category": "Ranged",
+   "motion": "zenith-ray",
+   "duration": 2.18,
+   "preparation": 0.041284403669724766,
+   "release": 0.37614678899082565,
+   "contact": 0.4587155963302752,
+   "recovery": 0.756880733944954,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Sun crown calibrates",
+    "Zenith beam",
+    "Prism contact",
+    "Gold filament collapses"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    1,
+    0.9,
+    0.52
+   ],
+   "edge": [
+    0.24,
+    0.17,
+    0.04,
+    0.45
+   ],
+   "core": [
+    1,
+    1,
+    0.9,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/ZenithCrownRay/zenith-crown-ray-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-zenith-crown-ray.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-zenith-crown-ray-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/light-zenith-crown-ray.prefab",
+   "artSource": "tools/artwork/sources/zenith-crown-ray"
+  },
+  {
+   "productionId": "water-abyssal-pressure-beam",
+   "prototypeId": "proto-water-abyssal-pressure-beam",
+   "name": "Abyssal Pressure Beam",
+   "element": "Water",
+   "category": "Ranged",
+   "motion": "pressure-beam",
+   "duration": 2.36,
+   "preparation": 0.046610169491525424,
+   "release": 0.3728813559322034,
+   "contact": 0.46610169491525427,
+   "recovery": 0.7923728813559323,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Undertow compresses",
+    "Abyssal water jet",
+    "Hydraulic contact",
+    "Broken foam drains"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.22,
+    0.66,
+    0.96
+   ],
+   "edge": [
+    0.03,
+    0.12,
+    0.26,
+    0.5
+   ],
+   "core": [
+    0.82,
+    0.96,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/AbyssalPressureBeam/abyssal-pressure-beam-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-abyssal-pressure-beam.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-abyssal-pressure-beam-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/water-abyssal-pressure-beam.prefab",
+   "artSource": "tools/artwork/sources/abyssal-pressure-beam"
   }
  ]
 }

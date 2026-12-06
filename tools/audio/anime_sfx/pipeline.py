@@ -43,6 +43,8 @@ def track_windows(s):
     if s['motion'] == 'godspeed':
         last = s['strikeMarkers'][-1]
         return [(.03, r, 4), (r, last + .035, 4), (c, v, 4), (v, .98, 4)]
+    if s['motion'] in ('zenith-ray', 'pressure-beam'):
+        return [(p, r, 4), (r, v, 4), ((p + r) * .5, c, 4), (v, .98, 4)]
     if s['productionId'] in native_gaps.STORM_SCORES:
         last = (s.get('strikeMarkers') or [c])[-1]
         return [(p, r, 4), (r, min(v, last + .12 / s['duration']), 8), (v, .985, 4)]

@@ -70,6 +70,7 @@ namespace Aevareth.Editor
             "grass-dawnpetal-mend" => new Contact(Gesture.Bloom, 82, 202, 119),
 
             "water-pressure-needle" => new Contact(Gesture.Pierce, 0, 28, 134),
+            "water-abyssal-pressure-beam" => new Contact(Gesture.Rake, 7, 113, 176),
             "water-riptide-lance" => new Contact(Gesture.Orbit, 25, 218, 145),
             "water-tidal-hammerfin" => new Contact(Gesture.Fracture, 101, 146, 185),
             "water-torrent-combo" => new Contact(Gesture.Rake, 17, 94, 145),
@@ -118,6 +119,7 @@ namespace Aevareth.Editor
             "ice-permafrost-seal" => new Contact(Gesture.Seal, 55, 284, 132),
 
             "light-sunpierce-ray" => new Contact(Gesture.Pierce, 0, 30, 159),
+            "light-zenith-crown-ray" => new Contact(Gesture.Pierce, 0, 47, 161),
             "light-radiant-lance-charge" => new Contact(Gesture.Pierce, 8, 63, 177),
             "light-prism-lance-salvo" => new Contact(Gesture.Rake, -12, 88, 140),
             "light-dawnbreak-halo" => new Contact(Gesture.Bloom, 90, 360, 191),

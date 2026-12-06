@@ -30,10 +30,11 @@ MonoBehaviour:
   - wood-bough-lever
   - light-dawnbreak-halo
   - water-breakwater-tsunami
+  - water-abyssal-pressure-beam
   - water-tidebloom-surge
   - water-ultimate-breakwater-tsunami
   - water-tidal-hammerfin
-  SkillUnlockLevels: 01000000050000000a0000000f0000002d000000320000004b0000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000002d00000032000000460000004b0000005500000064000000
   Front: {fileID: -2690792559708188323, guid: b7a4bc08bd9af724a93617e7b307c82e, type: 3}
   Back: {fileID: -2690792559708188323, guid: b7a4bc08bd9af724a93617e7b307c82e, type: 3}
   EvolutionFront:

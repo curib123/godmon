@@ -29,6 +29,8 @@ STORM_SCORES = {
 
 # Each phase names its lead gesture and a quieter reply. Pitch and reply timing belong to the skill's score.
 SCORES = {
+    'light-zenith-crown-ray': (524, .052, ('chime glass', 'lens chime', 'glass thud', 'vault-guard glass', 'chime hush')),
+    'water-abyssal-pressure-beam': (124, .083, ('undertow drop', 'tide-lift undertow', 'wave-slam breaker', 'plate wave-slam', 'drop undertow')),
     'metal-ultimate-plate-latch': (214, 0.063, ("plate spring", "iron latch", "forge-lock plate", "iron thud", "chime grit", "plate spring", "grit iron")),
     'wood-ultimate-bough-lever': (152, 0.059, ("grain wood", "heartwood-rise fiber", "heartwood-break thud", "wood plate", "mulch grain")),
     'fire-ultimate-ember-mantle': (172, 0.075, ("heat grit", "forge-quench iron", "forge-lock spring", "plate stone", "hush iron", "plate magma", "magma hush")),

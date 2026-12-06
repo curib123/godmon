@@ -8,7 +8,7 @@ namespace Aevareth.UI
     [DisallowMultipleComponent]
     public sealed partial class SkillAuthoredSequence : MonoBehaviour
     {
-        public enum Anchor { Caster, Target, Projectile, TargetGround }
+        public enum Anchor { Caster, Target, Projectile, TargetGround, Beam }
 
         [Serializable]
         public sealed class SpriteTrack
@@ -22,6 +22,7 @@ namespace Aevareth.UI
             public Vector2 Travel;
             [Tooltip("Optional timing curve for local travel. Reduced motion samples the end of the path.")]
             public AnimationCurve TravelProgress;
+            [Tooltip("Reference pixel size. Beam width follows the live sockets and height controls its thickness.")]
             public Vector2 Size = new Vector2(240, 240);
             [Range(0, 1)] public float Start, End = 1;
             public float FramesPerSecond = 12;
@@ -201,6 +202,12 @@ namespace Aevareth.UI
                 int frame = Mathf.FloorToInt((time - track.Start) * duration * track.FramesPerSecond);
                 frame = track.Loop ? frame % track.Frames.Length : Mathf.Min(frame, track.Frames.Length - 1);
                 track.Image.sprite = track.Frames[frame];
+                if (track.Anchor == Anchor.Beam)
+                {
+                    SampleBeam(track, from, to, time, release, contact, age, reduced);
+                    track.SampleColor(age, softFlash);
+                    continue;
+                }
                 var travel = track.TravelProgress;
                 float progress = travel == null || travel.length == 0 ? age : reduced ? 1 : Mathf.Clamp01(travel.Evaluate(age));
                 Vector2 offset = track.Offset + track.Travel * progress;
@@ -339,6 +346,21 @@ namespace Aevareth.UI
             _ => projectile
         };
         private Vector2 Local(Vector2 point) => _rect.rect.min + Vector2.Scale(point / new Vector2(1080, 1920), _rect.rect.size);
+
+        private void SampleBeam(SpriteTrack track, Vector2 from, Vector2 to, float time, float release, float contact,
+            float age, bool reduced)
+        {
+            // Apply the viewport conversion before measuring the lane, so both ends stay on their sockets in portrait.
+            float progress = Mathf.Clamp01(ProjectileProgress.Evaluate(Mathf.InverseLerp(release, contact, time)));
+            Vector2 origin = Local(from);
+            Vector2 span = (Local(to) - origin) * progress;
+            var rect = track.Image.rectTransform;
+            rect.anchoredPosition = origin + span * .5f;
+            rect.sizeDelta = new Vector2(span.magnitude, track.Size.y * EffectScale * _rect.rect.height / 1920f);
+            float thickness = Mathf.Max(0, track.Scale.Evaluate(age) * (track.ScaleY?.Evaluate(reduced ? 0 : age) ?? 1));
+            rect.localScale = new Vector3(1, thickness * (span.x < 0 ? -1 : 1), 1);
+            rect.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(span.y, span.x) * Mathf.Rad2Deg);
+        }
 
         public void ResetEffect()
         {

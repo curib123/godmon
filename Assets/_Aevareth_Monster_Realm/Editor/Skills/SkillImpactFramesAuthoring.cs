@@ -48,7 +48,8 @@ namespace Aevareth.Editor
                     }
                     // An established ground formation can keep moving after the first contact.
                     bool groundFormation = track.Anchor == SkillAuthoredSequence.Anchor.TargetGround && track.Start < owner.ContactTime;
-                    if (track.End > owner.ContactTime && !casterReturn && !volleyFlight && !groundFormation)
+                    if (track.End > owner.ContactTime && !casterReturn && !volleyFlight && !groundFormation &&
+                        track.Anchor != SkillAuthoredSequence.Anchor.Beam)
                         track.EndAtContact = true;
                     retained.Add(track);
                 }

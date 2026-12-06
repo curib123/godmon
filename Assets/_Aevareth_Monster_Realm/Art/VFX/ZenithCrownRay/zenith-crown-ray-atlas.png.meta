@@ -1,0 +1,712 @@
+fileFormatVersion: 2
+guid: 5ec130383ece1d849bea5ad3d8355d1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6482593593441078232
+    second: zenith-crown-ray-atlas_0
+  - first:
+      213: 1940174311462153413
+    second: zenith-crown-ray-atlas_1
+  - first:
+      213: -7999165946508068397
+    second: zenith-crown-ray-atlas_2
+  - first:
+      213: 8779250772782450321
+    second: zenith-crown-ray-atlas_3
+  - first:
+      213: 7692961016173548279
+    second: zenith-crown-ray-atlas_4
+  - first:
+      213: -6374946196640970466
+    second: zenith-crown-ray-atlas_5
+  - first:
+      213: 5379770596622195066
+    second: zenith-crown-ray-atlas_6
+  - first:
+      213: -1498647881492490290
+    second: zenith-crown-ray-atlas_7
+  - first:
+      213: 7736218555127098566
+    second: zenith-crown-ray-atlas_8
+  - first:
+      213: 2234258535212068960
+    second: zenith-crown-ray-atlas_9
+  - first:
+      213: -1824033290486362349
+    second: zenith-crown-ray-atlas_10
+  - first:
+      213: 4448362672134788698
+    second: zenith-crown-ray-atlas_11
+  - first:
+      213: -1789786938326810231
+    second: zenith-crown-ray-atlas_12
+  - first:
+      213: -4802324783982381901
+    second: zenith-crown-ray-atlas_13
+  - first:
+      213: 5022139200939659013
+    second: zenith-crown-ray-atlas_14
+  - first:
+      213: -7245096784177838885
+    second: zenith-crown-ray-atlas_15
+  - first:
+      213: -9050726247776304757
+    second: zenith-crown-ray-atlas_16
+  - first:
+      213: 8882486407136154051
+    second: zenith-crown-ray-atlas_17
+  - first:
+      213: 3460539545896590463
+    second: zenith-crown-ray-atlas_18
+  - first:
+      213: -7480358761366198974
+    second: zenith-crown-ray-atlas_19
+  - first:
+      213: 2711297280598518832
+    second: zenith-crown-ray-atlas_20
+  - first:
+      213: 3521660285609116225
+    second: zenith-crown-ray-atlas_21
+  - first:
+      213: 6278719901259292056
+    second: zenith-crown-ray-atlas_22
+  - first:
+      213: -17839868357226992
+    second: zenith-crown-ray-atlas_23
+  - first:
+      213: -1868942715904607258
+    second: zenith-crown-ray-atlas_24
+  - first:
+      213: 4291141187857875887
+    second: zenith-crown-ray-atlas_25
+  - first:
+      213: 899023732944779328
+    second: zenith-crown-ray-atlas_26
+  - first:
+      213: -2309826344380885102
+    second: zenith-crown-ray-atlas_27
+  - first:
+      213: 1762111921730380784
+    second: zenith-crown-ray-atlas_28
+  - first:
+      213: 3786056192492041282
+    second: zenith-crown-ray-atlas_29
+  - first:
+      213: -7271586062556828547
+    second: zenith-crown-ray-atlas_30
+  - first:
+      213: -7511126720272687089
+    second: zenith-crown-ray-atlas_31
+  - first:
+      213: -2018535347991513533
+    second: zenith-crown-ray-atlas_32
+  - first:
+      213: 8082675014831728243
+    second: zenith-crown-ray-atlas_33
+  - first:
+      213: -4296027784789551187
+    second: zenith-crown-ray-atlas_34
+  - first:
+      213: -4652607025451684892
+    second: zenith-crown-ray-atlas_35
+  - first:
+      213: 4605665560879331983
+    second: zenith-crown-ray-atlas_36
+  - first:
+      213: 6083693979935949275
+    second: zenith-crown-ray-atlas_37
+  - first:
+      213: -3835152550412342062
+    second: zenith-crown-ray-atlas_38
+  - first:
+      213: -6749220850374824756
+    second: zenith-crown-ray-atlas_39
+  - first:
+      213: 6780729175908283319
+    second: zenith-crown-ray-atlas_40
+  - first:
+      213: -7884379137784203526
+    second: zenith-crown-ray-atlas_41
+  - first:
+      213: -1724767085416290535
+    second: zenith-crown-ray-atlas_42
+  - first:
+      213: -567378106582597902
+    second: zenith-crown-ray-atlas_43
+  - first:
+      213: -5157542752864535903
+    second: zenith-crown-ray-atlas_44
+  - first:
+      213: -5039397131455589049
+    second: zenith-crown-ray-atlas_45
+  - first:
+      213: -2013678391541150839
+    second: zenith-crown-ray-atlas_46
+  - first:
+      213: 2697565702841607660
+    second: zenith-crown-ray-atlas_47
+  - first:
+      213: -1456472180588115692
+    second: zenith-crown-ray-atlas_48
+  - first:
+      213: 4219678652923992592
+    second: zenith-crown-ray-atlas_49
+  - first:
+      213: -3174827269533073825
+    second: zenith-crown-ray-atlas_50
+  - first:
+      213: 1758681896046972464
+    second: zenith-crown-ray-atlas_51
+  - first:
+      213: -7060339799596806039
+    second: zenith-crown-ray-atlas_52
+  - first:
+      213: 7084998203368780025
+    second: zenith-crown-ray-atlas_53
+  - first:
+      213: 72226669269649029
+    second: zenith-crown-ray-atlas_54
+  - first:
+      213: -1551571466441062283
+    second: zenith-crown-ray-atlas_55
+  - first:
+      213: -4597475941694057763
+    second: zenith-crown-ray-atlas_56
+  - first:
+      213: 4492358634231392623
+    second: zenith-crown-ray-atlas_57
+  - first:
+      213: -3265509775386129640
+    second: zenith-crown-ray-atlas_58
+  - first:
+      213: -3056487796848943372
+    second: zenith-crown-ray-atlas_59
+  - first:
+      213: -5968771624907434976
+    second: zenith-crown-ray-atlas_60
+  - first:
+      213: -169350701586667118
+    second: zenith-crown-ray-atlas_61
+  - first:
+      213: 7431688984253199805
+    second: zenith-crown-ray-atlas_62
+  - first:
+      213: -4322470795670221645
+    second: zenith-crown-ray-atlas_63
+  - first:
+      213: 8609130259850936974
+    second: zenith-crown-ray-atlas_64
+  - first:
+      213: -299217559043230097
+    second: zenith-crown-ray-atlas_65
+  - first:
+      213: 3023019232740406826
+    second: zenith-crown-ray-atlas_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zenith-crown-ray-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd0c92b1d0855504ca1201b85f55e47b
+      internalID: -622175459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1cb156a4ac11d1428e3fb791d93571a
+      internalID: -2014109837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3b2831d1e6791248bec82673e91b9e1
+      internalID: 1509077984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eaf1cc7d02177b46b7462a938acefc2
+      internalID: -751850064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b154a1d30adc2844aa3b8ca81f0a8d06
+      internalID: -95697164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9143dfa8b08ffa5459d8faf82ee2698e
+      internalID: -1642595611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4ccbb6b0de5a54daeba31122891336
+      internalID: 1262774601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d09c257374b274484badbad0a7bb90
+      internalID: -1597776458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7d60cfa9bfc3e4c8d6cf4a622e8c02
+      internalID: -1526517316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac050ec70d148b2489ddbf4a150aeab1
+      internalID: 1376911899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b79e3b1223eaac47afd91f617586276
+      internalID: -846562464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9120efe52350c4fa08e0e1850e69b9
+      internalID: 1142503840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 865be0360174a76458cec89219e8a561
+      internalID: -1894123576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf1e7dae0829d5d4a8afba869fe5ef35
+      internalID: -1924111449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf0ea78d0841d4643bc9c2ccc34354a5
+      internalID: 926703548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zenith-crown-ray-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72599b1b53a609c43970060f10de1d27
+      internalID: -1733104224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ecde11a214ebeb4bbafd8f9ef9cf564
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      zenith-crown-ray-00: -622175459
+      zenith-crown-ray-01: -2014109837
+      zenith-crown-ray-02: 1509077984
+      zenith-crown-ray-03: -751850064
+      zenith-crown-ray-04: -95697164
+      zenith-crown-ray-05: -1642595611
+      zenith-crown-ray-06: 1262774601
+      zenith-crown-ray-07: -1597776458
+      zenith-crown-ray-08: -1526517316
+      zenith-crown-ray-09: 1376911899
+      zenith-crown-ray-10: -846562464
+      zenith-crown-ray-11: 1142503840
+      zenith-crown-ray-12: -1894123576
+      zenith-crown-ray-13: -1924111449
+      zenith-crown-ray-14: 926703548
+      zenith-crown-ray-15: -1733104224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -4,6 +4,17 @@ The playable CSV comes from the running `BattleSkills.All` registry and the save
 
 The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are absent from `BattleSkills.All`. Lab designs outside the code-ready pipeline live in the existing prototype catalog. [Unpublished CSV](skill-pipeline-unpublished.csv)
 
+## December 6 elemental beams
+
+Zenith Crown Ray and Abyssal Pressure Beam bring the native inventory to 148 playable skills and 953 cue bindings. Both are level 70 Ranged attacks with one resolved contact. The beam artwork follows the live caster and receiver sockets through the sustained part of the cast. Every field in the previous 146 published rows matches the current export.
+
+| Skill | Power and uses | Effect | Authored families |
+| --- | --- | --- | --- |
+| Zenith Crown Ray | 146% Offence, 7 uses | Pierces 28% of Defence | Dayfoal, Lumink, Aurorhart, Celestwing |
+| Abyssal Pressure Beam | 142% Offence, 8 uses | Applies Soaked for 2 turns after HP damage | Aquafin, Mantarill, Nebulawhale, Tideserpent |
+
+Unity PlayMode captured both skills from the player and enemy sides in the authored arenas. The player tests confirmed one contact, one use spent and the expected damage. Abyssal Pressure Beam applied Soaked on its player hit. The camera and mixer evidence is under `Logs/ElementalBeams/live/`.
+
 ## December 6 Ultimate release
 
 The native export contains 146 published skills and 943 cue bindings. Twenty-one Ultimate counterparts are playable across all 18 elements. The original 125 rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#production-coverage-across-all-elements)

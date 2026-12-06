@@ -222,7 +222,7 @@ namespace Aevareth.Editor
             var score = view.AuthoredSequence;
             SetFlight(score, skill.Id);
             if (skill.Kind == SkillKind.Direct) score.CasterAnimatesAfterContact = true;
-            if (spec != null && spec.motion != "falling" && !spec.UsesTargetFormation)
+            if (spec != null && spec.motion != "falling" && !spec.UsesTargetFormation && !spec.UsesBeam)
             {
                 float release = view.ReleaseTime, contact = view.ContactTime;
                 var flight = score.Sprites.First(t => t.Image != null && t.Image.name == spec.tracks[1]);

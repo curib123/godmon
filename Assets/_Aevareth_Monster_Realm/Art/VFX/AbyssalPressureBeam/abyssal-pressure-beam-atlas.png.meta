@@ -1,0 +1,889 @@
+fileFormatVersion: 2
+guid: 8e1080f38929eeb44a39568692dbabdd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3159204691674313481
+    second: abyssal-pressure-beam-atlas_0
+  - first:
+      213: -3262129397112155725
+    second: abyssal-pressure-beam-atlas_1
+  - first:
+      213: -8484605513371916557
+    second: abyssal-pressure-beam-atlas_2
+  - first:
+      213: -683723289731289829
+    second: abyssal-pressure-beam-atlas_3
+  - first:
+      213: -628677831653552513
+    second: abyssal-pressure-beam-atlas_4
+  - first:
+      213: 6751268307928678635
+    second: abyssal-pressure-beam-atlas_5
+  - first:
+      213: -2720636986057704159
+    second: abyssal-pressure-beam-atlas_6
+  - first:
+      213: 8100193166560719605
+    second: abyssal-pressure-beam-atlas_7
+  - first:
+      213: 5168776291533467784
+    second: abyssal-pressure-beam-atlas_8
+  - first:
+      213: -8827429220561417676
+    second: abyssal-pressure-beam-atlas_9
+  - first:
+      213: 4784932169299943266
+    second: abyssal-pressure-beam-atlas_10
+  - first:
+      213: -1331241498953409418
+    second: abyssal-pressure-beam-atlas_11
+  - first:
+      213: 372585640602007990
+    second: abyssal-pressure-beam-atlas_12
+  - first:
+      213: -6102302942512314165
+    second: abyssal-pressure-beam-atlas_13
+  - first:
+      213: -8701597655026224562
+    second: abyssal-pressure-beam-atlas_14
+  - first:
+      213: -6029948582452600231
+    second: abyssal-pressure-beam-atlas_15
+  - first:
+      213: -5624205290608691765
+    second: abyssal-pressure-beam-atlas_16
+  - first:
+      213: 2527668086591279717
+    second: abyssal-pressure-beam-atlas_17
+  - first:
+      213: -8692310218146327931
+    second: abyssal-pressure-beam-atlas_18
+  - first:
+      213: 7238427120058536648
+    second: abyssal-pressure-beam-atlas_19
+  - first:
+      213: -1399863805539208991
+    second: abyssal-pressure-beam-atlas_20
+  - first:
+      213: -6585218664234248898
+    second: abyssal-pressure-beam-atlas_21
+  - first:
+      213: 5930201233448219795
+    second: abyssal-pressure-beam-atlas_22
+  - first:
+      213: 7600938785348610174
+    second: abyssal-pressure-beam-atlas_23
+  - first:
+      213: 1295286943533034379
+    second: abyssal-pressure-beam-atlas_24
+  - first:
+      213: -6600410232181371565
+    second: abyssal-pressure-beam-atlas_25
+  - first:
+      213: 7167661757293253954
+    second: abyssal-pressure-beam-atlas_26
+  - first:
+      213: -1462745454138635672
+    second: abyssal-pressure-beam-atlas_27
+  - first:
+      213: 8574480486188197305
+    second: abyssal-pressure-beam-atlas_28
+  - first:
+      213: 7156913604696206792
+    second: abyssal-pressure-beam-atlas_29
+  - first:
+      213: -8620130518841491540
+    second: abyssal-pressure-beam-atlas_30
+  - first:
+      213: -7511248540239032582
+    second: abyssal-pressure-beam-atlas_31
+  - first:
+      213: -8547866435197621066
+    second: abyssal-pressure-beam-atlas_32
+  - first:
+      213: 1062712114191471979
+    second: abyssal-pressure-beam-atlas_33
+  - first:
+      213: 6083943647959564409
+    second: abyssal-pressure-beam-atlas_34
+  - first:
+      213: -2798647264251724085
+    second: abyssal-pressure-beam-atlas_35
+  - first:
+      213: -8787129753437670452
+    second: abyssal-pressure-beam-atlas_36
+  - first:
+      213: -329251795652112889
+    second: abyssal-pressure-beam-atlas_37
+  - first:
+      213: -2221545858059912425
+    second: abyssal-pressure-beam-atlas_38
+  - first:
+      213: -1306895469808138158
+    second: abyssal-pressure-beam-atlas_39
+  - first:
+      213: 359614951695565748
+    second: abyssal-pressure-beam-atlas_40
+  - first:
+      213: 8759981922768823217
+    second: abyssal-pressure-beam-atlas_41
+  - first:
+      213: 8047529600523538364
+    second: abyssal-pressure-beam-atlas_42
+  - first:
+      213: 371609216340587044
+    second: abyssal-pressure-beam-atlas_43
+  - first:
+      213: 6415169271300364725
+    second: abyssal-pressure-beam-atlas_44
+  - first:
+      213: -3014520850364709843
+    second: abyssal-pressure-beam-atlas_45
+  - first:
+      213: 4046891807804181892
+    second: abyssal-pressure-beam-atlas_46
+  - first:
+      213: 2918535926924762507
+    second: abyssal-pressure-beam-atlas_47
+  - first:
+      213: 6781532465755833988
+    second: abyssal-pressure-beam-atlas_48
+  - first:
+      213: 3980312866276074845
+    second: abyssal-pressure-beam-atlas_49
+  - first:
+      213: -6107847849815894474
+    second: abyssal-pressure-beam-atlas_50
+  - first:
+      213: 1269813976936046913
+    second: abyssal-pressure-beam-atlas_51
+  - first:
+      213: 4189005198017911811
+    second: abyssal-pressure-beam-atlas_52
+  - first:
+      213: -7319857948608416329
+    second: abyssal-pressure-beam-atlas_53
+  - first:
+      213: -1506205234787818609
+    second: abyssal-pressure-beam-atlas_54
+  - first:
+      213: 1957204427589287327
+    second: abyssal-pressure-beam-atlas_55
+  - first:
+      213: 7962054694553042137
+    second: abyssal-pressure-beam-atlas_56
+  - first:
+      213: 382984813316230676
+    second: abyssal-pressure-beam-atlas_57
+  - first:
+      213: -2120604117319390407
+    second: abyssal-pressure-beam-atlas_58
+  - first:
+      213: -7795334785183008858
+    second: abyssal-pressure-beam-atlas_59
+  - first:
+      213: -1839627977335892519
+    second: abyssal-pressure-beam-atlas_60
+  - first:
+      213: -726308254719214775
+    second: abyssal-pressure-beam-atlas_61
+  - first:
+      213: 630478242842433871
+    second: abyssal-pressure-beam-atlas_62
+  - first:
+      213: -6697408144827118158
+    second: abyssal-pressure-beam-atlas_63
+  - first:
+      213: -640697732813877799
+    second: abyssal-pressure-beam-atlas_64
+  - first:
+      213: -2989100258849744666
+    second: abyssal-pressure-beam-atlas_65
+  - first:
+      213: -5070026228921291752
+    second: abyssal-pressure-beam-atlas_66
+  - first:
+      213: -775708238601276090
+    second: abyssal-pressure-beam-atlas_67
+  - first:
+      213: 7666277292423184779
+    second: abyssal-pressure-beam-atlas_68
+  - first:
+      213: -4473507377375543466
+    second: abyssal-pressure-beam-atlas_69
+  - first:
+      213: -8010881944862506200
+    second: abyssal-pressure-beam-atlas_70
+  - first:
+      213: -3724150326288524631
+    second: abyssal-pressure-beam-atlas_71
+  - first:
+      213: -7478942285476653978
+    second: abyssal-pressure-beam-atlas_72
+  - first:
+      213: -6038391533894736944
+    second: abyssal-pressure-beam-atlas_73
+  - first:
+      213: 1068480412157424377
+    second: abyssal-pressure-beam-atlas_74
+  - first:
+      213: -2648336877041834030
+    second: abyssal-pressure-beam-atlas_75
+  - first:
+      213: -9136024472475011905
+    second: abyssal-pressure-beam-atlas_76
+  - first:
+      213: -9014865286344968528
+    second: abyssal-pressure-beam-atlas_77
+  - first:
+      213: 6575337505490866265
+    second: abyssal-pressure-beam-atlas_78
+  - first:
+      213: -156988877065545935
+    second: abyssal-pressure-beam-atlas_79
+  - first:
+      213: 7401836386220617223
+    second: abyssal-pressure-beam-atlas_80
+  - first:
+      213: -8381075478071796142
+    second: abyssal-pressure-beam-atlas_81
+  - first:
+      213: 8963146095547710709
+    second: abyssal-pressure-beam-atlas_82
+  - first:
+      213: 4021572977467431123
+    second: abyssal-pressure-beam-atlas_83
+  - first:
+      213: -3543071529824325803
+    second: abyssal-pressure-beam-atlas_84
+  - first:
+      213: -9217002402213497125
+    second: abyssal-pressure-beam-atlas_85
+  - first:
+      213: -2261988777512402855
+    second: abyssal-pressure-beam-atlas_86
+  - first:
+      213: -4453108923961581892
+    second: abyssal-pressure-beam-atlas_87
+  - first:
+      213: -6407037603464406966
+    second: abyssal-pressure-beam-atlas_88
+  - first:
+      213: 3868353281944318207
+    second: abyssal-pressure-beam-atlas_89
+  - first:
+      213: -5444925080357629554
+    second: abyssal-pressure-beam-atlas_90
+  - first:
+      213: -99680296288681970
+    second: abyssal-pressure-beam-atlas_91
+  - first:
+      213: -3623841455815181601
+    second: abyssal-pressure-beam-atlas_92
+  - first:
+      213: -556053995220961500
+    second: abyssal-pressure-beam-atlas_93
+  - first:
+      213: -6427350310961092834
+    second: abyssal-pressure-beam-atlas_94
+  - first:
+      213: -4951930761112968400
+    second: abyssal-pressure-beam-atlas_95
+  - first:
+      213: -3969326047893854522
+    second: abyssal-pressure-beam-atlas_96
+  - first:
+      213: -5278919157890919401
+    second: abyssal-pressure-beam-atlas_97
+  - first:
+      213: 233649256572992920
+    second: abyssal-pressure-beam-atlas_98
+  - first:
+      213: 3576859549098060460
+    second: abyssal-pressure-beam-atlas_99
+  - first:
+      213: 1736514261435778207
+    second: abyssal-pressure-beam-atlas_100
+  - first:
+      213: -94907643003746483
+    second: abyssal-pressure-beam-atlas_101
+  - first:
+      213: -1916905661736969305
+    second: abyssal-pressure-beam-atlas_102
+  - first:
+      213: 8609539536760263705
+    second: abyssal-pressure-beam-atlas_103
+  - first:
+      213: -642348688502191886
+    second: abyssal-pressure-beam-atlas_104
+  - first:
+      213: 4340164343168249095
+    second: abyssal-pressure-beam-atlas_105
+  - first:
+      213: -1692371125569811768
+    second: abyssal-pressure-beam-atlas_106
+  - first:
+      213: -3821955199596816260
+    second: abyssal-pressure-beam-atlas_107
+  - first:
+      213: 2586808188349803151
+    second: abyssal-pressure-beam-atlas_108
+  - first:
+      213: 823353825069449666
+    second: abyssal-pressure-beam-atlas_109
+  - first:
+      213: -3724503046217602400
+    second: abyssal-pressure-beam-atlas_110
+  - first:
+      213: 5301436480350177875
+    second: abyssal-pressure-beam-atlas_111
+  - first:
+      213: 4682766619107031125
+    second: abyssal-pressure-beam-atlas_112
+  - first:
+      213: -7050963488422955099
+    second: abyssal-pressure-beam-atlas_113
+  - first:
+      213: 2999803253206137561
+    second: abyssal-pressure-beam-atlas_114
+  - first:
+      213: -325966221735899989
+    second: abyssal-pressure-beam-atlas_115
+  - first:
+      213: 6362638721852140612
+    second: abyssal-pressure-beam-atlas_116
+  - first:
+      213: 3182076003729182407
+    second: abyssal-pressure-beam-atlas_117
+  - first:
+      213: -6394297360001221976
+    second: abyssal-pressure-beam-atlas_118
+  - first:
+      213: -4642466142232236601
+    second: abyssal-pressure-beam-atlas_119
+  - first:
+      213: -4601766793570204568
+    second: abyssal-pressure-beam-atlas_120
+  - first:
+      213: -759147330327908015
+    second: abyssal-pressure-beam-atlas_121
+  - first:
+      213: -6089124117103619765
+    second: abyssal-pressure-beam-atlas_122
+  - first:
+      213: -7011768587284370520
+    second: abyssal-pressure-beam-atlas_123
+  - first:
+      213: -1498171488241871588
+    second: abyssal-pressure-beam-atlas_124
+  - first:
+      213: -3170833542310746601
+    second: abyssal-pressure-beam-atlas_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6294151fdc64e4a911de4ebde659e9
+      internalID: 571420445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247583f3409081d4585ece9ba38e6766
+      internalID: -2023715875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b4c6651b0edc64cab740a123d6c4f0
+      internalID: 6649662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389de8622c72ed344a1b41e42dde9226
+      internalID: 1981795475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dabb4894eb65ff4ba65790ac68d5e5b
+      internalID: 1843462741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8709f0da81c824ea30f1ce97694e6b
+      internalID: -348187080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c8e2f159c4cd742945abb96cc8a118
+      internalID: 12035016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35bec3f5deb02d74a97e35a760319beb
+      internalID: 1607645038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1c3da858a025b408fb0c162f1e7a3b
+      internalID: -593540583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9fbad7d8a16164abbf97c04709a6df
+      internalID: 1825462639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e43898bb845c34b9ccba6029b6721e
+      internalID: 570320104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c1c7ca96f85fef4dbc99e8258238bee
+      internalID: 753623934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1a05cbdfcfb4241a105e9c712ce4ac
+      internalID: 455055239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6df7f0ab94f83834dae5ac616bfc6781
+      internalID: 878377848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65d014d95fc7b64ea77d7f0fb6d10ef
+      internalID: -889131495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: abyssal-pressure-beam-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ed5d0664217754d8c8db9e48347b36
+      internalID: 392066971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b04fad82ea9c61746b03b1cfc50cf709
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      abyssal-pressure-beam-00: 571420445
+      abyssal-pressure-beam-01: -2023715875
+      abyssal-pressure-beam-02: 6649662
+      abyssal-pressure-beam-03: 1981795475
+      abyssal-pressure-beam-04: 1843462741
+      abyssal-pressure-beam-05: -348187080
+      abyssal-pressure-beam-06: 12035016
+      abyssal-pressure-beam-07: 1607645038
+      abyssal-pressure-beam-08: -593540583
+      abyssal-pressure-beam-09: 1825462639
+      abyssal-pressure-beam-10: 570320104
+      abyssal-pressure-beam-11: 753623934
+      abyssal-pressure-beam-12: 455055239
+      abyssal-pressure-beam-13: 878377848
+      abyssal-pressure-beam-14: -889131495
+      abyssal-pressure-beam-15: 392066971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -26,7 +26,7 @@ namespace Aevareth.Tests.EditMode
         {
             Assert.That(BattleSkills.All.Select(skill => skill.Id),
                 Is.EqualTo(HandAuthored.Concat(BattleSkillPipeline.Promoted)));
-            Assert.That(BattleSkills.All.Count(skill => skill.UltimateOf == null), Is.EqualTo(125));
+            Assert.That(BattleSkills.All.Count(skill => skill.UltimateOf == null), Is.EqualTo(127));
             Assert.That(BattleSkills.All.All(skill => skill.EnergyCost == 0 && skill.MaxUses > 0), Is.True);
             foreach (MapElement element in Elements.All)
             {
@@ -96,6 +96,49 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(master.format, Is.EqualTo(TextureImporterFormat.ASTC_6x6));
                 Assert.That(master.maxTextureSize, Is.EqualTo(512));
             }
+        }
+
+        [TestCase("light-zenith-crown-ray", "lumink", 7, 28, ElementalCondition.None)]
+        [TestCase("water-abyssal-pressure-beam", "aquafin", 8, 0, ElementalCondition.Soaked)]
+        public void ContinuousBeamsFollowBothSocketsThroughOneContact(string id, string family, int uses, int pierce,
+            ElementalCondition condition)
+        {
+            var skill = BattleSkills.Find(id);
+            Assert.That((skill.Kind, skill.DeliveryMethod, skill.HitCount, skill.MaxUses),
+                Is.EqualTo((SkillKind.Ranged, SkillDeliveryMethod.ContinuousBeam, 1, uses)));
+            Assert.That((skill.Effects.PiercePercent, skill.Effects.Applies, skill.Effects.ConditionTurns),
+                Is.EqualTo((pierce, condition, condition == ElementalCondition.Soaked ? 2 : 0)));
+            var monster = AssetDatabase.LoadAssetAtPath<MonsterDefinition>(Root + "Data/Adventure/Monsters/" + family + ".asset");
+            Assert.That(SkillLearning.UnlockLevel(monster, skill), Is.EqualTo(70));
+
+            var prefab = LoadPresentationCatalog().Find(id);
+            Assert.That(PipelineSkillProduction.Validate(PipelineSkillProduction.FindSpec(id), prefab), Is.Empty);
+            var score = Object.Instantiate(prefab.AuthoredSequence);
+            try
+            {
+                var stage = (RectTransform)score.transform;
+                stage.sizeDelta = new Vector2(540, 1200);
+                var beam = score.Sprites.Single(track => track.Anchor == SkillAuthoredSequence.Anchor.Beam);
+                Assert.That(beam.Image.preserveAspect || beam.EndAtContact, Is.False);
+                Vector2 near = new Vector2(265, 710), far = new Vector2(820, 1210);
+                foreach (bool enemy in new[] { false, true })
+                {
+                    Vector2 from = enemy ? far : near, to = enemy ? near : far;
+                    score.ConfigureCasterMotion(Vector2.zero, Vector2.zero, enemy);
+                    float time = (prefab.ContactTime + prefab.RecoveryTime) * .5f;
+                    score.Sample(from, to, time, prefab.Duration, prefab.ReleaseTime, prefab.ContactTime, true, true);
+                    Assert.That(beam.Image.enabled, Is.True);
+                    var rect = beam.Image.rectTransform;
+                    Vector2 half = (Vector2)(rect.localRotation * Vector3.right) * rect.sizeDelta.x * .5f;
+                    Vector2 expectedOrigin = from + new Vector2(score.EmissionOffset.x * (enemy ? -1 : 1), score.EmissionOffset.y);
+                    Vector2 viewport = stage.rect.size / new Vector2(1080, 1920);
+                    Assert.That(Vector2.Distance(rect.anchoredPosition - half, stage.rect.min + Vector2.Scale(expectedOrigin, viewport)), Is.LessThan(.01f));
+                    Assert.That(Vector2.Distance(rect.anchoredPosition + half, stage.rect.min + Vector2.Scale(to, viewport)), Is.LessThan(.01f));
+                }
+                score.ResetEffect();
+                Assert.That(beam.Image.enabled, Is.False);
+            }
+            finally { Object.DestroyImmediate(score.gameObject); }
         }
 
         [Test]

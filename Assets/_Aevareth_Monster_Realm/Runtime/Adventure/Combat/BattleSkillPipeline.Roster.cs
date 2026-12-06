@@ -141,6 +141,8 @@ namespace Aevareth.Adventure
             "wood-ultimate-bough-lever",
             "glass-ultimate-razor-refract",
             "tech-ultimate-grid-shear",
+            "light-zenith-crown-ray",
+            "water-abyssal-pressure-beam",
         };
     }
 }

@@ -191,6 +191,8 @@ MonoBehaviour:
   - wood-ultimate-bough-lever
   - glass-ultimate-razor-refract
   - tech-ultimate-grid-shear
+  - light-zenith-crown-ray
+  - water-abyssal-pressure-beam
   _sprites:
   - {fileID: 21300000, guid: 591973c603b35b609d42e1119d2d2212, type: 3}
   - {fileID: 21300000, guid: 44f9bfcd5f60568581114846d87687ed, type: 3}
@@ -370,3 +372,5 @@ MonoBehaviour:
   - {fileID: 21300000, guid: aa7eaf213d0bed6489dc4d5174df42d0, type: 3}
   - {fileID: 21300000, guid: 0ea84dbdf9692174098baf32b740c8dd, type: 3}
   - {fileID: 21300000, guid: f0427a1b4caf184439d72465255f3f50, type: 3}
+  - {fileID: 21300000, guid: 933fba8ac0fc6ce4c8c5c2edb0fc6757, type: 3}
+  - {fileID: 21300000, guid: 775a9037bfd77934e9493772edd23e3c, type: 3}

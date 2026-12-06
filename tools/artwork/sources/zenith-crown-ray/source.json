@@ -1,0 +1,18 @@
+{
+  "skill": "Zenith Crown Ray",
+  "source_prototype": "proto-light-zenith-crown-ray",
+  "production_id": "light-zenith-crown-ray",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Sun crown calibrates\": caster-side charge around an open centre for the still-visible caster.",
+    "Row 2 frames 4-7 \"Zenith beam\": a single left-to-right horizontal beam in four frames, covering the same width.",
+    "Row 3 frames 8-11 \"Prism contact\": a receiver lens forms before the beam arrives; native particles own the hit feedback.",
+    "Row 4 frames 12-15 \"Gold filament collapses\": the last threads or foam fall away at the caster."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, RANGED Light skill ZENITH CROWN RAY. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: warm gold, ivory radiance and soft rose edges; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: The caster stays at its anchor. A gold crown locks around its focus while a smaller lens forms at the receiver. An ivory ray joins the two, holds through one contact, and contracts to a fine thread. Row 1 frames 0-3 \"Sun crown calibrates\": caster-side charge around an open centre for the still-visible caster. Row 2 frames 4-7 \"Zenith beam\": a single left-to-right horizontal beam in four frames, covering the same width. Row 3 frames 8-11 \"Prism contact\": a receiver lens forms before the beam arrives; native particles own the hit feedback. Row 4 frames 12-15 \"Gold filament collapses\": the last threads or foam fall away at the caster. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, ZENITH CROWN RAY, a Light Ranged skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in warm gold, ivory radiance and soft rose edges. Centre motif: the skill's signature, \"Prism contact\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py light-zenith-crown-ray",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/ZenithCrownRay/zenith-crown-ray-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-zenith-crown-ray.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-zenith-crown-ray-small.png"
+}

@@ -583,6 +583,10 @@ MonoBehaviour:
     Sprite: {fileID: 21300000, guid: 0ea84dbdf9692174098baf32b740c8dd, type: 3}
   - Id: rune_tech-ultimate-grid-shear
     Sprite: {fileID: 21300000, guid: f0427a1b4caf184439d72465255f3f50, type: 3}
+  - Id: rune_light-zenith-crown-ray
+    Sprite: {fileID: 21300000, guid: 933fba8ac0fc6ce4c8c5c2edb0fc6757, type: 3}
+  - Id: rune_water-abyssal-pressure-beam
+    Sprite: {fileID: 21300000, guid: 775a9037bfd77934e9493772edd23e3c, type: 3}
   _cues:
   - Id: ui_cancel
     Clip: {fileID: 8300000, guid: 8e1ec39c72035249b1da5fb23f9528be, type: 3}

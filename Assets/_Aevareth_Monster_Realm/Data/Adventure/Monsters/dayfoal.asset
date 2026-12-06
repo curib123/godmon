@@ -29,9 +29,10 @@ MonoBehaviour:
   - light-dawnbreak-halo
   - poison-miasma-bloom
   - air-emberwake-gale
+  - light-zenith-crown-ray
   - light-prism-lance-salvo
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f0000002d0000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000002d000000460000004b00000064000000
   Front: {fileID: -2690792559708188323, guid: 15e003ea32fb7bc4a9ceac0f177b597c, type: 3}
   Back: {fileID: -2690792559708188323, guid: 15e003ea32fb7bc4a9ceac0f177b597c, type: 3}
   EvolutionFront:

@@ -10828,6 +10828,136 @@
      ]
     }
    ]
+  },
+  {
+   "skill": "light-zenith-crown-ray",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-charge.wav",
+     "beats": [
+      {
+       "name": "Sun crown calibrates begins",
+       "normalized": 0.041284,
+       "seconds": 0.09
+      },
+      {
+       "name": "Sun crown calibrates peaks",
+       "normalized": 0.292431,
+       "seconds": 0.6375
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-release.wav",
+     "beats": [
+      {
+       "name": "Zenith beam",
+       "normalized": 0.376147,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-impact.wav",
+     "beats": [
+      {
+       "name": "Prism contact",
+       "normalized": 0.458716,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-block.wav",
+     "beats": [
+      {
+       "name": "shield catches zenith crown ray",
+       "normalized": 0.458716,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-zenith-crown-ray-recovery.wav",
+     "beats": [
+      {
+       "name": "Gold filament collapses",
+       "normalized": 0.756881,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "water-abyssal-pressure-beam",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-charge.wav",
+     "beats": [
+      {
+       "name": "Undertow compresses begins",
+       "normalized": 0.04661,
+       "seconds": 0.11
+      },
+      {
+       "name": "Undertow compresses peaks",
+       "normalized": 0.291314,
+       "seconds": 0.6875
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-release.wav",
+     "beats": [
+      {
+       "name": "Abyssal water jet",
+       "normalized": 0.372881,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-impact.wav",
+     "beats": [
+      {
+       "name": "Hydraulic contact",
+       "normalized": 0.466102,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-block.wav",
+     "beats": [
+      {
+       "name": "shield catches abyssal pressure beam",
+       "normalized": 0.466102,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-recovery.wav",
+     "beats": [
+      {
+       "name": "Broken foam drains",
+       "normalized": 0.792373,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
   }
  ]
 }
