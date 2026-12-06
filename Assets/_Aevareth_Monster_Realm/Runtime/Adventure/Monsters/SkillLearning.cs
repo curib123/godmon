@@ -22,17 +22,21 @@ namespace Aevareth.Adventure
         public const int MaximumAutomaticSkills = 21;
         public const int MaximumSavedProgressionSkills = MaximumAutomaticSkills + ElementalLearnsets.MaximumInstanceSkills;
 
+        internal static readonly bool FullCatalogUnlocked =
+#if AEVARETH_ANDROID_CHEAT_TEST
+            true;
+#elif UNITY_EDITOR
+            Core.JourneySavePaths.IsTestSession && UnityEngine.Application.isBatchMode &&
+            Environment.GetEnvironmentVariable("AEVARETH_PROFILE_CHEAT_SAVE") == "1";
+#else
+            false;
+#endif
+
         public static IReadOnlyList<BattleSkill> Progression(MonsterDefinition monster,
             IReadOnlyList<InstanceSkillUnlock> instanceSkills = null)
         {
+            if (FullCatalogUnlocked) return monster == null ? Array.Empty<BattleSkill>() : BattleSkills.All;
             var skills = new List<BattleSkill>();
-#if AEVARETH_ANDROID_CHEAT_TEST
-            // Test APK only: every monster can learn every implemented skill
-            // without modifying any production asset.
-            if (monster == null) return skills.AsReadOnly();
-            skills.AddRange(BattleSkills.All);
-            return skills.AsReadOnly();
-#endif
             if (monster?.SkillProgression == null) return skills.AsReadOnly();
             for (int i = 0; i < Math.Min(monster.SkillProgression.Length, MaximumAutomaticSkills); i++)
             {
@@ -54,10 +58,8 @@ namespace Aevareth.Adventure
         public static int UnlockLevel(MonsterDefinition monster, BattleSkill skill,
             IReadOnlyList<InstanceSkillUnlock> instanceSkills = null)
         {
-#if AEVARETH_ANDROID_CHEAT_TEST
-            if (monster != null && skill != null && BattleSkills.Find(skill.Id) == skill)
-                return 1; // All moves unlocked in the test-only APK.
-#endif
+            if (FullCatalogUnlocked)
+                return monster != null && skill != null && BattleSkills.Find(skill.Id) == skill ? 1 : 0;
             if (monster?.SkillProgression == null || skill == null || BattleSkills.Find(skill.Id) != skill) return 0;
             int index = Array.FindIndex(monster.SkillProgression, id => BattleSkills.MigrateRetiredId(id) == skill.Id);
             int authored = index >= 0 ? AuthoredUnlockLevel(monster, index) : 0;
@@ -114,6 +116,7 @@ namespace Aevareth.Adventure
             IReadOnlyList<InstanceSkillUnlock> instanceSkills = null)
         {
             if (monster == null) throw new ArgumentNullException(nameof(monster));
+            if (FullCatalogUnlocked) return BattleSkills.All;
             var skills = new List<BattleSkill>();
             foreach (BattleSkill skill in Progression(monster, instanceSkills))
                 if (Eligible(skill, monster, level, stats, instanceSkills: instanceSkills)) skills.Add(skill);

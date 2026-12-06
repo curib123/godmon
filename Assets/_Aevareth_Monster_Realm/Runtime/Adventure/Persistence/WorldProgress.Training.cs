@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 
 namespace Aevareth.Adventure
 {
@@ -98,15 +99,20 @@ namespace Aevareth.Adventure
             return Math.Max(0, MonsterGrowth.PointBudget(level, stages) - GetAllocation(monster.Id).Total);
         }
 
+        private static IReadOnlyList<string> _fullCatalogIds;
+
+        internal IReadOnlyList<BattleSkill> GetKnownSkills(MonsterDefinition monster) =>
+            monster == null ? Array.Empty<BattleSkill>() : SkillLearning.FullCatalogUnlocked ? BattleSkills.All :
+            SkillLearning.Generate(monster, GetMonsterLevel(monster.Id), GetMonsterStats(monster), 0, GetInstanceSkillUnlocks(monster.Id));
+
         /// <summary>Previously unlocked skills stay in the library after any loadout change.</summary>
         public IReadOnlyList<string> GetKnownSkillIds(MonsterDefinition monster)
         {
             if (monster == null) return Array.Empty<string>();
+            if (SkillLearning.FullCatalogUnlocked)
+                return _fullCatalogIds ??= Array.AsReadOnly(BattleSkills.All.Select(skill => skill.Id).ToArray());
             var skills = new List<string>();
-            int level = GetMonsterLevel(monster.Id);
-            MonsterStats stats = GetMonsterStats(monster);
-            foreach (BattleSkill skill in SkillLearning.Generate(monster, level, stats, 0, GetInstanceSkillUnlocks(monster.Id)))
-                skills.Add(skill.Id);
+            foreach (BattleSkill skill in GetKnownSkills(monster)) skills.Add(skill.Id);
             return skills.AsReadOnly();
         }
 
@@ -168,6 +174,7 @@ namespace Aevareth.Adventure
                 changed = true;
             }
             changed |= InitializeInstanceSkills(monster);
+            if (SkillLearning.FullCatalogUnlocked) return changed;
             foreach (string id in GetKnownSkillIds(monster))
                 changed |= RecordUnlockedSkill(monster.Id, id);
             return changed;
@@ -184,6 +191,7 @@ namespace Aevareth.Adventure
 
         private bool RecordUnlockedSkill(string monsterId, string skillId)
         {
+            if (SkillLearning.FullCatalogUnlocked) return false;
             if (!_learnedSkills.TryGetValue(monsterId, out var unlocked))
                 _learnedSkills.Add(monsterId, unlocked = new List<string>());
             if (unlocked.Contains(skillId)) return false;

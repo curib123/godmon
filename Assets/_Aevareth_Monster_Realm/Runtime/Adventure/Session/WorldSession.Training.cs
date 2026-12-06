@@ -138,9 +138,10 @@ namespace Aevareth.Adventure
         }
         private static IEnumerable<KeyValuePair<string, List<string>>> ReadLearnedSkills(SkillData[] records)
         {
-            if (records != null)
-                foreach (SkillData record in records)
-                    yield return new KeyValuePair<string, List<string>>(record.monsterId, new List<string>(record.skillIds));
+            // The test player's catalog already grants every move, including for older full-roster backups.
+            if (SkillLearning.FullCatalogUnlocked || records == null) yield break;
+            foreach (SkillData record in records)
+                yield return new KeyValuePair<string, List<string>>(record.monsterId, new List<string>(record.skillIds));
         }
         private static IEnumerable<KeyValuePair<string, string[]>> ReadEquippedSkills(SkillData[] records)
         {

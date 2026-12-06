@@ -36,6 +36,17 @@ namespace Aevareth.Tests.EditMode
             public string profile, world, digest;
         }
 
+        [Serializable] private sealed class CheatSkills
+        {
+            public SkillSlots[] learnedSkills, equippedSkills;
+        }
+
+        [Serializable] private sealed class SkillSlots
+        {
+            public string monsterId;
+            public string[] skillIds;
+        }
+
         private string _root;
         private int _reloads;
 
@@ -59,6 +70,48 @@ namespace Aevareth.Tests.EditMode
         {
             File.WriteAllText(where.ProfilePath, profile);
             if (world != null) File.WriteAllText(where.WorldPath, world);
+        }
+
+        [Test]
+        public void FullCheatSaveKeepsUnlocksWithoutRepeatingTheSkillCatalog()
+        {
+            string fixture = Environment.GetEnvironmentVariable("AEVARETH_CHEAT_SAVE_FIXTURE");
+            if (string.IsNullOrEmpty(fixture) || Environment.GetEnvironmentVariable("AEVARETH_PROFILE_CHEAT_SAVE") != "1")
+                Assert.Ignore("Run the scoped full-cheat save profile to exercise the Android test library.");
+            Assert.That(JourneySavePaths.IsTestSession, Is.True);
+            var location = Loc("full-cheat", test: true);
+            Assert.That(PortableJourneySaves.Import(location, fixture).Success, Is.True);
+            string original = File.ReadAllText(location.WorldPath);
+            var originalSlots = JsonUtility.FromJson<CheatSkills>(original).equippedSkills
+                .ToDictionary(record => record.monsterId, record => record.skillIds);
+            var session = new WorldSession(location.WorldPath);
+            var catalog = AssetDatabase.FindAssets("t:MonsterDefinition",
+                    new[] { "Assets/_Aevareth_Monster_Realm/Data/Adventure/Monsters" })
+                .Select(AssetDatabase.GUIDToAssetPath).Select(AssetDatabase.LoadAssetAtPath<MonsterDefinition>).ToArray();
+            Assert.That(session.GetOwnedMonsters("leafkit", catalog).Count, Is.EqualTo(174));
+            Assert.That(session.TryUpdateRecovery("leafkit", catalog), Is.True, session.LastError);
+
+            const int ticks = 20;
+            var timer = System.Diagnostics.Stopwatch.StartNew();
+            for (int i = 0; i < ticks; i++)
+                if (!session.TryUpdateRecovery()) Assert.Fail(session.LastError);
+            timer.Stop();
+            Assert.That(session.Save(), Is.True, session.LastError);
+            string refreshed = File.ReadAllText(location.WorldPath);
+            Assert.That(JsonUtility.FromJson<CheatSkills>(refreshed).learnedSkills, Is.Empty);
+            var reopened = new WorldSession(location.WorldPath);
+            foreach (var monster in reopened.GetOwnedMonsters("leafkit", catalog))
+            {
+                Assert.That(reopened.Progress.GetKnownSkillIds(monster), Is.EqualTo(BattleSkills.All.Select(skill => skill.Id)), monster.Id);
+                Assert.That(reopened.Progress.GetEquippedSkills(monster).Select(skill => skill?.Id),
+                    Is.EqualTo(originalSlots[monster.Id]), monster.Id);
+            }
+            var worlds = RealmAdventureCatalog.Load().Worlds;
+            Assert.That(worlds, Has.Length.EqualTo(25));
+            Assert.That(worlds.All(reopened.IsWorldUnlocked), Is.True);
+            Assert.That(worlds.All(world => reopened.Progress.GetCurrentNodeId(world.Id) == session.Progress.GetCurrentNodeId(world.Id)), Is.True);
+            TestContext.WriteLine($"CHEAT_RECOVERY ticks={ticks} milliseconds={timer.Elapsed.TotalMilliseconds:F1} " +
+                $"worldBytes={new FileInfo(location.WorldPath).Length}");
         }
 
         private string Export(SaveLocation from, string name = "out.aevsave")

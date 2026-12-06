@@ -26,7 +26,7 @@ namespace Aevareth.Editor
 
         [Serializable] private sealed class MapPosition { public string mapId, nodeId; public int facing; }
         [Serializable] private sealed class MonsterExperience { public string monsterId; public int experience; }
-        [Serializable] private sealed class SkillRecord { public string monsterId; public string[] skillIds; }
+        [Serializable] private sealed class SkillRecord { public string monsterId; public string[] skillIds; public bool fixedSlots = true; }
         [Serializable] private sealed class InventoryRecord { public string itemId; public int count; }
         [Serializable] private sealed class ProgressFixture
         {
@@ -38,7 +38,7 @@ namespace Aevareth.Editor
             public string[] capturedMonsterIds, seenMonsterIds, equippedMonsterIds, storyFlags;
             public MapPosition[] currentNodes;
             public MonsterExperience[] monsterExperience;
-            public SkillRecord[] learnedSkills, equippedSkills;
+            public SkillRecord[] equippedSkills;
             public InventoryRecord[] inventory;
         }
 
@@ -127,10 +127,6 @@ namespace Aevareth.Editor
                 monsterExperience = monsters.Select(m => new MonsterExperience
                 {
                     monsterId = m.Id, experience = MonsterGrowth.MaxExperience
-                }).ToArray(),
-                learnedSkills = monsters.Select(m => new SkillRecord
-                {
-                    monsterId = m.Id, skillIds = skills
                 }).ToArray(),
                 equippedSkills = monsters.Select((m, i) => new SkillRecord
                 {
