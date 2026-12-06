@@ -19,3 +19,4 @@ MonoBehaviour:
   ExpireSeconds: 0.45
   Recoil: 0.68
   SpinDirection: 1
+  OrbitFaces: 4

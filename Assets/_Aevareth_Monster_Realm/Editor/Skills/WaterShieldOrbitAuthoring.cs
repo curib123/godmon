@@ -150,6 +150,7 @@ namespace Aevareth.Editor
                 style.GatherSeconds = .43f;
                 style.ExpireSeconds = .45f;
                 style.Recoil = .68f;
+                style.OrbitFaces = 4;
                 AssetDatabase.CreateAsset(style, stylePath);
             }
             var status = root.GetComponentInChildren<SkillStatusPresentation>(true);

@@ -51,8 +51,8 @@ namespace Aevareth.UI
 
         private void DrawShields(VertexHelper mesh, float phase, float opacity)
         {
-            const int shieldCount = 3;
-            float halfSize = Mathf.Min(_radius.x, _radius.y) * .54f;
+            int shieldCount = Style.FaceCount;
+            float halfSize = Mathf.Min(_radius.x, _radius.y) * (shieldCount == 4 ? .43f : .54f);
             Color artwork = color;
             artwork.a *= opacity;
             for (int shield = 0; shield < shieldCount; shield++)

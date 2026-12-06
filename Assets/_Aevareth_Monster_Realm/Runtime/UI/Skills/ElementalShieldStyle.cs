@@ -13,5 +13,7 @@ namespace Aevareth.UI
         [Range(.2f, .65f)] public float ExpireSeconds = .38f;
         [Range(0f, 1f)] public float Recoil = .55f;
         [Range(-1, 1)] public int SpinDirection = 1;
+        [Range(3, 4)] public int OrbitFaces = 3;
+        public int FaceCount => Mathf.Clamp(OrbitFaces, 3, 4);
     }
 }

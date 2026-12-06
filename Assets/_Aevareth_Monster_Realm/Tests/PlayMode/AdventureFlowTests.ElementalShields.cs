@@ -318,8 +318,9 @@ namespace Aevareth.Tests.PlayMode
                 peakVertices = Mathf.Max(peakVertices, front.vertexCount + rear.vertexCount);
                 peakTriangles = Mathf.Max(peakTriangles, (int)(front.GetIndexCount(0) + rear.GetIndexCount(0)) / 3);
             }
-            Assert.That(peakVertices, Is.EqualTo(12), "The two layers share three four-vertex shield faces.");
-            Assert.That(peakTriangles, Is.EqualTo(6));
+            int faces = BattleSkills.Find(id).UltimateOf == null ? 3 : 4;
+            Assert.That(peakVertices, Is.EqualTo(faces * 4), "The two depth layers partition the shield faces.");
+            Assert.That(peakTriangles, Is.EqualTo(faces * 2));
             TestContext.WriteLine($"ELEMENTAL_SHIELD_GEOMETRY {id} {side} samples={samples} " +
                 $"peakCombinedVertices={peakVertices} peakCombinedTriangles={peakTriangles} depthCanvases=2 sharedTextures=1");
         }

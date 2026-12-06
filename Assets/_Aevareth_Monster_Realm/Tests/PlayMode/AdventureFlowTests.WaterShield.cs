@@ -224,7 +224,7 @@ namespace Aevareth.Tests.PlayMode
             statuses.Sample(now, reduced, reduced);
             var front = CaptureRenderedGraphic(aura.FrontRibbon);
             var rear = CaptureRenderedGraphic(aura.RearRibbon);
-            AssertShieldOrbitMesh(front, rear);
+            AssertShieldOrbitMesh(front, rear, aura.FrontRibbon.Style.FaceCount);
             bool frontChanged = false, rearChanged = false;
             int samples = reduced ? 1 : 8;
             for (int sample = 1; sample <= samples; sample++)
@@ -232,7 +232,7 @@ namespace Aevareth.Tests.PlayMode
                 statuses.Sample(now + sample * .21f, reduced, reduced);
                 var nextFront = CaptureRenderedGraphic(aura.FrontRibbon);
                 var nextRear = CaptureRenderedGraphic(aura.RearRibbon);
-                AssertShieldOrbitMesh(nextFront, nextRear);
+                AssertShieldOrbitMesh(nextFront, nextRear, aura.FrontRibbon.Style.FaceCount);
                 frontChanged |= ShieldOrbitChanged(front, nextFront);
                 rearChanged |= ShieldOrbitChanged(rear, nextRear);
             }
@@ -241,10 +241,10 @@ namespace Aevareth.Tests.PlayMode
             statuses.Sample(now, reduced, reduced);
         }
 
-        private static void AssertShieldOrbitMesh(RenderedGraphicSnapshot front, RenderedGraphicSnapshot rear)
+        private static void AssertShieldOrbitMesh(RenderedGraphicSnapshot front, RenderedGraphicSnapshot rear, int faces = 3)
         {
-            Assert.That(front.Vertices.Length + rear.Vertices.Length, Is.EqualTo(12), "Three complete shield quads.");
-            var centers = new List<(Vector3 position, float radius)>(3);
+            Assert.That(front.Vertices.Length + rear.Vertices.Length, Is.EqualTo(faces * 4));
+            var centers = new List<(Vector3 position, float radius)>(faces);
             foreach (var layer in new[] { front, rear })
             {
                 Assert.That(layer.Vertices.Length, Is.EqualTo(4).Or.EqualTo(8));
