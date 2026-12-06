@@ -30,8 +30,9 @@ MonoBehaviour:
   - psychic-mindquake-dome
   - psychic-echo-palm-series
   - psychic-orbitfall-breaker
+  - psychic-ultimate-orbitfall-breaker
   - dragonic-regal-piledive
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005f00000064000000
   Front: {fileID: 21300000, guid: f4aee20f40a906f4a9ee5d0f2faa4ac4, type: 3}
   Back: {fileID: 21300000, guid: f4aee20f40a906f4a9ee5d0f2faa4ac4, type: 3}
   EvolutionFront:

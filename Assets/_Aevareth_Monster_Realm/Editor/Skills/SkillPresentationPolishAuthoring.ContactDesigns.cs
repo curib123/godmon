@@ -23,6 +23,13 @@ namespace Aevareth.Editor
         // Individually composed from the attack drawings: heading, sweep in degrees and footprint in reference pixels.
         private static Contact ContactFor(BattleSkill skill) => skill.Id switch
         {
+            "dark-ultimate-abyssal-orb" => new Contact(Gesture.Gather, -15, 296, 176),
+            "water-ultimate-breakwater-tsunami" => new Contact(Gesture.Rake, 8, 133, 193, grounded: true),
+            "mythic-ultimate-meteor-crown" => new Contact(Gesture.Fall, -81, 90, 182, grounded: true),
+            "electric-ultimate-lightning-strike" => new Contact(Gesture.Fall, -86, 86, 162, grounded: true),
+            "air-ultimate-spirewind-tornado" => new Contact(Gesture.Orbit, 63, 216, 159),
+            "dark-ultimate-moonclaw-rend" => new Contact(Gesture.Rake, 39, 111, 171),
+            "psychic-ultimate-orbitfall-breaker" => new Contact(Gesture.Seal, -61, 257, 186),
             "grass-leaf-dart" => new Contact(Gesture.Rake, 24, 74, 124),
             "metal-ferric-salvo" => new Contact(Gesture.Fracture, -24, 79, 106),
             "crystal-geode-eruption" => new Contact(Gesture.Rise, 90, 64, 125),

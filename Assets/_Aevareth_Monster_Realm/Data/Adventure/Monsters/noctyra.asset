@@ -32,8 +32,9 @@ MonoBehaviour:
   - dark-nightraven-volley
   - dark-abyssal-orb
   - ice-hailstep-volley
+  - dark-ultimate-abyssal-orb
   - dark-moonclaw-rend
-  SkillUnlockLevels: 01000000050000000a0000000f000000230000002d00000032000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000230000002d0000003200000046000000550000005f00000064000000
   Front: {fileID: -2690792559708188323, guid: 31a9f9ecbd7a4814fb4606254906ade2, type: 3}
   Back: {fileID: -2690792559708188323, guid: 31a9f9ecbd7a4814fb4606254906ade2, type: 3}
   EvolutionFront:

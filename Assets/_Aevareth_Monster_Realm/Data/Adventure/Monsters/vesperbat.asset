@@ -32,8 +32,9 @@ MonoBehaviour:
   - dark-umbral-veil
   - dark-abyssal-orb
   - dark-nightclaw-triple
+  - dark-ultimate-abyssal-orb
   - dark-moonclaw-rend
-  SkillUnlockLevels: 01000000050000000a0000000f000000230000002d00000032000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000230000002d0000003200000046000000550000005f00000064000000
   Front: {fileID: 4333283870218021683, guid: 4e5bda926dc682c4181cfe48df6bc9a5, type: 3}
   Back: {fileID: 4333283870218021683, guid: 4e5bda926dc682c4181cfe48df6bc9a5, type: 3}
   EvolutionFront:

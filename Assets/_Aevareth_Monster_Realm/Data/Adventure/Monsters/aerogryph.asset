@@ -32,8 +32,9 @@ MonoBehaviour:
   - air-spirewind-tornado
   - air-zephyr-shell
   - air-swiftwing-rush
+  - air-ultimate-spirewind-tornado
   - air-skyfang-blitz
-  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c000000500000005a00000064000000
   Front: {fileID: -7813102268451743204, guid: 97f6259e6aaf4f742bc82a8e824d9863, type: 3}
   Back: {fileID: -7813102268451743204, guid: 97f6259e6aaf4f742bc82a8e824d9863, type: 3}
   EvolutionFront:

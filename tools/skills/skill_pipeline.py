@@ -61,6 +61,13 @@ PALETTE = {
 # Per-skill choreography: duration, motion preset and the four sprite-track names (frames 0-3, 4-7, 8-11, 12-15).
 # Track names are the beats the audio score and art contract refer to; keep them unique within a skill.
 SKILLS = {
+    'proto-electric-ultimate-lightning-strike': (2.36, 'heavenly-cataclysm', ("Distant electrodes flicker", "Two storm anvils lock", "The crown bolt hits", "The lower branches untether")),
+    'proto-air-ultimate-spirewind-tornado': (2.64, 'divine-sky-collapse', ("Loose uplifts gather", "Twin vortices tilt inwards", "Three compression fronts hit", "The last spiral unwinds")),
+    'proto-dark-ultimate-moonclaw-rend': (2.48, 'eclipse-reaper', ("Three crescents mark the route", "The caster reaps along the crescent", "The crescent scores one contact", "Lunar fragments return")),
+    'proto-psychic-ultimate-orbitfall-breaker': (2.69, 'universal-collapse', ("Three moons leave orbit", "Planetary force follows the caster", "The orbit breaks across the guard", "One ring escapes")),
+    'proto-dark-ultimate-abyssal-orb': (2.42, 'infinite-abyss', ("A starless seed turns", "The singularity draws in its halo", "Gravity fractures the dark rim", "Violet remnants retract")),
+    'proto-water-ultimate-breakwater-tsunami': (2.57, 'poseidon-breaker', ("An offshore current lifts", "The shelf curls beyond the defender", "The foam ridge breaks", "Spent foam sinks")),
+    'proto-mythic-ultimate-meteor-crown': (2.84, 'celestial-extinction', ("Bronze fragments align", "Satellites wheel around a falling core", "The core fractures at the receiver", "Ash drifts in orbit")),
     'proto-grass-ultimate-leaf-dart': (2.33, 'world-tree', ('Amber seed kindles', 'Yggdrasil shelters the spear', 'Leaf spear descends', 'Canopy sheds its leaves')),
     'proto-electric-ultimate-lightning-dash': (2.37, 'godspeed', ('Twin electrodes charge', 'Current carries the caster', 'Three lightning cuts', 'Afterimage unwinds')),
     'proto-electric-ultimate-faraday-lattice': (1.94, 'olympus-fortress', ('Pylons rise from the floor', 'Electrum gateway assembles', 'Fortress closes around the caster', 'Armour seams discharge')),
@@ -220,6 +227,8 @@ MARKERS = {'Ranged': (.06, .30, .60, .82), 'Direct': (.08, .26, .56, .82), 'Debu
 
 # A short ranged signature can tighten the shared markers without introducing a runtime timing exception.
 MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
+                    'proto-dark-ultimate-moonclaw-rend': tuple(time / 2.48 for time in (0.12, 0.55, 1.55, 1.95)),
+                    'proto-psychic-ultimate-orbitfall-breaker': tuple(time / 2.69 for time in (0.13, 0.72, 1.72, 2.19)),
                     'proto-electric-ultimate-lightning-dash': tuple(time / 2.37 for time in (.11, .57, 1.10, 1.89)),
                     'proto-electric-ultimate-faraday-lattice': tuple(time / 1.94 for time in (.10, .43, 1.15, 1.58)),
                     'proto-metal-alloy-reforge': (.06, .30, .60, .82),
@@ -228,6 +237,11 @@ MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
 
 # Authored seconds for the large, local formations. Normalize against their cast duration.
 LOCAL_FORMATION_TIMES = {
+    'proto-electric-ultimate-lightning-strike': (0.12, 0.52, 1.52, 1.81),
+    'proto-air-ultimate-spirewind-tornado': (0.13, 0.53, 1.22, 2.2),
+    'proto-dark-ultimate-abyssal-orb': (0.12, 0.58, 1.47, 1.98),
+    'proto-water-ultimate-breakwater-tsunami': (0.13, 0.62, 1.78, 2.10),
+    'proto-mythic-ultimate-meteor-crown': (0.15, 0.69, 1.92, 2.32),
     'proto-grass-ultimate-leaf-dart': (0.14, 0.54, 1.61, 1.87),
     'proto-electric-thunderhead-verdict': (0.11, 0.51, 1.17, 1.65),
     'proto-air-hurricane-eye': (0.13, 0.52, 1.31, 1.85),

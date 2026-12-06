@@ -35,6 +35,15 @@ namespace Aevareth.Editor
             string output = OutputDirectory();
             SceneSetup[] previous = EditorSceneManager.GetSceneManagerSetup();
             var manifest = new CaptureManifest();
+            string requestedSize = Environment.GetEnvironmentVariable("AEVARETH_PREVIEW_SIZE");
+            if (!string.IsNullOrWhiteSpace(requestedSize))
+            {
+                string[] dimensions = requestedSize.Split('x');
+                if (dimensions.Length != 2 || !int.TryParse(dimensions[0], out manifest.Width) ||
+                    !int.TryParse(dimensions[1], out manifest.Height) || manifest.Width < 1 || manifest.Width > 1080 ||
+                    manifest.Height <= manifest.Width || manifest.Height > 1920)
+                    throw new ArgumentException("Set AEVARETH_PREVIEW_SIZE to a portrait size, for example 540x1200.");
+            }
             try
             {
                 Scene scene = EditorSceneManager.OpenScene(BattlePath, OpenSceneMode.Single);
@@ -101,6 +110,7 @@ namespace Aevareth.Editor
                             instance.BeginCast(1, false);
                             instance.BeginCinematicCaster(casterArt, enemyCast);
                             var samples = PhaseNames.Select((name, index) => (Name: name, Time: instance.LocalTime(Phases[index]))).ToList();
+                            if (requested.Length > 0) samples.Add(("arrival", instance.ContactTime - .017f));
                             if (requested.Length > 0 && skill.HitCount > 1)
                                 for (int hit = 0; hit < skill.HitCount; hit++)
                                     samples.Add(("strike-" + (hit + 1), instance.StrikeTime(hit, skill.HitCount) - .012f));
@@ -112,7 +122,7 @@ namespace Aevareth.Editor
                                     skill.Kind + "  ·  " + phaseName.ToUpperInvariant();
                                 Vector2 from = Vector2.zero;
                                 Vector2 to = Vector2.zero;
-                                RenderPreview(canvas, canvas.worldCamera, Width, Height, path, () =>
+                                RenderPreview(canvas, canvas.worldCamera, manifest.Width, manifest.Height, path, () =>
                                 {
                                     bool self = skill.Kind == SkillKind.Buff || skill.Kind == SkillKind.Shield;
                                     from = self ? layout.HitPoint(casterArt) : layout.CastPoint(casterArt);
@@ -133,13 +143,13 @@ namespace Aevareth.Editor
                                     From = from, To = to, ContactParticles = instance.AuthoredSequence.ImpactParticles.Sum(track => track.System.particleCount)
                                 });
                                 if (phaseName == "impact") impacts.Add(path);
-                                if (index == 0) phases.Add(path);
+                                if (index == 0 && PhaseNames.Contains(phaseName)) phases.Add(path);
                             }
                         }
                         finally { UnityEngine.Object.DestroyImmediate(created); }
                     }
-                    WriteContactSheet(impacts, 3, Path.Combine(output, elementName + "-skill-impacts.png"));
-                    WriteContactSheet(phases, 2, Path.Combine(output, elementName + "-four-cast-phases.png"));
+                    WriteContactSheet(impacts, 3, Path.Combine(output, elementName + "-skill-impacts.png"), manifest.Width, manifest.Height);
+                    WriteContactSheet(phases, 2, Path.Combine(output, elementName + "-four-cast-phases.png"), manifest.Width, manifest.Height);
                 }
                 File.WriteAllText(Path.Combine(output, "actual-prefab-capture-manifest.json"), JsonUtility.ToJson(manifest, true));
                 if (requested.Length == 0) WriteProvenance(output, catalog);
@@ -163,26 +173,26 @@ namespace Aevareth.Editor
             return output;
         }
 
-        private static void WriteContactSheet(IReadOnlyList<string> paths, int columns, string output)
+        private static void WriteContactSheet(IReadOnlyList<string> paths, int columns, string output, int frameWidth, int frameHeight)
         {
             int rows = (paths.Count + columns - 1) / columns;
-            int width = Width * columns;
-            var sheet = new Texture2D(width, Height * rows, TextureFormat.RGBA32, false);
+            int width = frameWidth * columns;
+            var sheet = new Texture2D(width, frameHeight * rows, TextureFormat.RGBA32, false);
             try
             {
-                var pixels = new Color32[width * Height * rows];
+                var pixels = new Color32[width * frameHeight * rows];
                 for (int i = 0; i < paths.Count; i++)
                 {
                     var frame = new Texture2D(2, 2, TextureFormat.RGBA32, false);
                     try
                     {
-                        if (!frame.LoadImage(File.ReadAllBytes(paths[i]), false) || frame.width != Width || frame.height != Height)
+                        if (!frame.LoadImage(File.ReadAllBytes(paths[i]), false) || frame.width != frameWidth || frame.height != frameHeight)
                             throw new InvalidOperationException("Invalid native skill capture: " + paths[i]);
                         Color32[] source = frame.GetPixels32();
-                        int x = i % columns * Width;
-                        int y = (rows - 1 - i / columns) * Height;
-                        for (int row = 0; row < Height; row++)
-                            Array.Copy(source, row * Width, pixels, (y + row) * width + x, Width);
+                        int x = i % columns * frameWidth;
+                        int y = (rows - 1 - i / columns) * frameHeight;
+                        for (int row = 0; row < frameHeight; row++)
+                            Array.Copy(source, row * frameWidth, pixels, (y + row) * width + x, frameWidth);
                     }
                     finally { UnityEngine.Object.DestroyImmediate(frame); }
                 }

@@ -31,8 +31,9 @@ MonoBehaviour:
   - psychic-mindquake-dome
   - psychic-echo-palm-series
   - psychic-orbitfall-breaker
+  - psychic-ultimate-orbitfall-breaker
   - fire-pyreclaw-swipe
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005f00000064000000
   Front: {fileID: -2690792559708188323, guid: a8ba57e9ac41cde42b6b2b2d527aff4f, type: 3}
   Back: {fileID: -2690792559708188323, guid: a8ba57e9ac41cde42b6b2b2d527aff4f, type: 3}
   EvolutionFront:

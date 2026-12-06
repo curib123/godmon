@@ -1,0 +1,802 @@
+fileFormatVersion: 2
+guid: 21843ab1762249d4496b02bdd714c306
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 677871035155517277
+    second: ultimate-orbitfall-breaker-atlas_0
+  - first:
+      213: -7846229016401130199
+    second: ultimate-orbitfall-breaker-atlas_1
+  - first:
+      213: -3867048706812171648
+    second: ultimate-orbitfall-breaker-atlas_2
+  - first:
+      213: 6000374810185664021
+    second: ultimate-orbitfall-breaker-atlas_3
+  - first:
+      213: -3731112267211152283
+    second: ultimate-orbitfall-breaker-atlas_4
+  - first:
+      213: 8148975685460016571
+    second: ultimate-orbitfall-breaker-atlas_5
+  - first:
+      213: 2980604740465444637
+    second: ultimate-orbitfall-breaker-atlas_6
+  - first:
+      213: 898280329340287951
+    second: ultimate-orbitfall-breaker-atlas_7
+  - first:
+      213: 324690671661435039
+    second: ultimate-orbitfall-breaker-atlas_8
+  - first:
+      213: 5112563473156740775
+    second: ultimate-orbitfall-breaker-atlas_9
+  - first:
+      213: -3289547447178543896
+    second: ultimate-orbitfall-breaker-atlas_10
+  - first:
+      213: -3862069868192203670
+    second: ultimate-orbitfall-breaker-atlas_11
+  - first:
+      213: -3623806826497395609
+    second: ultimate-orbitfall-breaker-atlas_12
+  - first:
+      213: -4451975251733038965
+    second: ultimate-orbitfall-breaker-atlas_13
+  - first:
+      213: 581181368117208412
+    second: ultimate-orbitfall-breaker-atlas_14
+  - first:
+      213: -3222884541811285809
+    second: ultimate-orbitfall-breaker-atlas_15
+  - first:
+      213: 5971261211079711473
+    second: ultimate-orbitfall-breaker-atlas_16
+  - first:
+      213: -6834177687877697307
+    second: ultimate-orbitfall-breaker-atlas_17
+  - first:
+      213: -1178083053992706677
+    second: ultimate-orbitfall-breaker-atlas_18
+  - first:
+      213: 5210278317283513437
+    second: ultimate-orbitfall-breaker-atlas_19
+  - first:
+      213: 7182950042880240025
+    second: ultimate-orbitfall-breaker-atlas_20
+  - first:
+      213: -2826907373886692141
+    second: ultimate-orbitfall-breaker-atlas_21
+  - first:
+      213: 5465882854825402927
+    second: ultimate-orbitfall-breaker-atlas_22
+  - first:
+      213: 8125407468968768417
+    second: ultimate-orbitfall-breaker-atlas_23
+  - first:
+      213: 5630337408571974810
+    second: ultimate-orbitfall-breaker-atlas_24
+  - first:
+      213: 6877526355590655411
+    second: ultimate-orbitfall-breaker-atlas_25
+  - first:
+      213: 7571608351950230430
+    second: ultimate-orbitfall-breaker-atlas_26
+  - first:
+      213: 8958584094084959597
+    second: ultimate-orbitfall-breaker-atlas_27
+  - first:
+      213: 3532986458362633928
+    second: ultimate-orbitfall-breaker-atlas_28
+  - first:
+      213: 3274513312861321618
+    second: ultimate-orbitfall-breaker-atlas_29
+  - first:
+      213: 4007952558843162527
+    second: ultimate-orbitfall-breaker-atlas_30
+  - first:
+      213: -2787113085860569519
+    second: ultimate-orbitfall-breaker-atlas_31
+  - first:
+      213: -61589673207654122
+    second: ultimate-orbitfall-breaker-atlas_32
+  - first:
+      213: 8924757292315415617
+    second: ultimate-orbitfall-breaker-atlas_33
+  - first:
+      213: 3120035792179358095
+    second: ultimate-orbitfall-breaker-atlas_34
+  - first:
+      213: 9136112189651825057
+    second: ultimate-orbitfall-breaker-atlas_35
+  - first:
+      213: 827568414507424740
+    second: ultimate-orbitfall-breaker-atlas_36
+  - first:
+      213: -6271277140639317905
+    second: ultimate-orbitfall-breaker-atlas_37
+  - first:
+      213: 4977282231166427110
+    second: ultimate-orbitfall-breaker-atlas_38
+  - first:
+      213: -5846821113774113708
+    second: ultimate-orbitfall-breaker-atlas_39
+  - first:
+      213: -2495128360135537600
+    second: ultimate-orbitfall-breaker-atlas_40
+  - first:
+      213: 4643986376230649780
+    second: ultimate-orbitfall-breaker-atlas_41
+  - first:
+      213: -8093805578845586620
+    second: ultimate-orbitfall-breaker-atlas_42
+  - first:
+      213: -1626995311444345515
+    second: ultimate-orbitfall-breaker-atlas_43
+  - first:
+      213: -38739162409280104
+    second: ultimate-orbitfall-breaker-atlas_44
+  - first:
+      213: 3667385511023268868
+    second: ultimate-orbitfall-breaker-atlas_45
+  - first:
+      213: 1303676910979903199
+    second: ultimate-orbitfall-breaker-atlas_46
+  - first:
+      213: 2825733987284273725
+    second: ultimate-orbitfall-breaker-atlas_47
+  - first:
+      213: 6346004664469398714
+    second: ultimate-orbitfall-breaker-atlas_48
+  - first:
+      213: -8861947604377509867
+    second: ultimate-orbitfall-breaker-atlas_49
+  - first:
+      213: 2675197045858199734
+    second: ultimate-orbitfall-breaker-atlas_50
+  - first:
+      213: -8202616228814622083
+    second: ultimate-orbitfall-breaker-atlas_51
+  - first:
+      213: -8466983532426108880
+    second: ultimate-orbitfall-breaker-atlas_52
+  - first:
+      213: 598651753232629942
+    second: ultimate-orbitfall-breaker-atlas_53
+  - first:
+      213: 7667335935498032741
+    second: ultimate-orbitfall-breaker-atlas_54
+  - first:
+      213: 4631378360156833305
+    second: ultimate-orbitfall-breaker-atlas_55
+  - first:
+      213: 6716309074747615703
+    second: ultimate-orbitfall-breaker-atlas_56
+  - first:
+      213: -4466226596346847256
+    second: ultimate-orbitfall-breaker-atlas_57
+  - first:
+      213: -1737124113398019880
+    second: ultimate-orbitfall-breaker-atlas_58
+  - first:
+      213: -8589104044504165039
+    second: ultimate-orbitfall-breaker-atlas_59
+  - first:
+      213: -5355473027765851120
+    second: ultimate-orbitfall-breaker-atlas_60
+  - first:
+      213: -1623440415074099454
+    second: ultimate-orbitfall-breaker-atlas_61
+  - first:
+      213: 2568185573764424279
+    second: ultimate-orbitfall-breaker-atlas_62
+  - first:
+      213: 1182607180960007898
+    second: ultimate-orbitfall-breaker-atlas_63
+  - first:
+      213: 8800693056668220291
+    second: ultimate-orbitfall-breaker-atlas_64
+  - first:
+      213: 993873955643740983
+    second: ultimate-orbitfall-breaker-atlas_65
+  - first:
+      213: -4727262172034048645
+    second: ultimate-orbitfall-breaker-atlas_66
+  - first:
+      213: 2925226103569995507
+    second: ultimate-orbitfall-breaker-atlas_67
+  - first:
+      213: -8650209804238315115
+    second: ultimate-orbitfall-breaker-atlas_68
+  - first:
+      213: -5788920212662926529
+    second: ultimate-orbitfall-breaker-atlas_69
+  - first:
+      213: -2096617647405423594
+    second: ultimate-orbitfall-breaker-atlas_70
+  - first:
+      213: -9073691413431861424
+    second: ultimate-orbitfall-breaker-atlas_71
+  - first:
+      213: 6466095460244410124
+    second: ultimate-orbitfall-breaker-atlas_72
+  - first:
+      213: 6467729439382938018
+    second: ultimate-orbitfall-breaker-atlas_73
+  - first:
+      213: -2899533185404812307
+    second: ultimate-orbitfall-breaker-atlas_74
+  - first:
+      213: -1135342475323539351
+    second: ultimate-orbitfall-breaker-atlas_75
+  - first:
+      213: -2194281051284725308
+    second: ultimate-orbitfall-breaker-atlas_76
+  - first:
+      213: 3679436445731853538
+    second: ultimate-orbitfall-breaker-atlas_77
+  - first:
+      213: -8903495781854947102
+    second: ultimate-orbitfall-breaker-atlas_78
+  - first:
+      213: 509993099710504860
+    second: ultimate-orbitfall-breaker-atlas_79
+  - first:
+      213: 2446613187876286901
+    second: ultimate-orbitfall-breaker-atlas_80
+  - first:
+      213: -1100178443463510832
+    second: ultimate-orbitfall-breaker-atlas_81
+  - first:
+      213: -544442038084086818
+    second: ultimate-orbitfall-breaker-atlas_82
+  - first:
+      213: -1147672012968189326
+    second: ultimate-orbitfall-breaker-atlas_83
+  - first:
+      213: 466549350689947704
+    second: ultimate-orbitfall-breaker-atlas_84
+  - first:
+      213: -1139549833786442150
+    second: ultimate-orbitfall-breaker-atlas_85
+  - first:
+      213: 4338314305736276399
+    second: ultimate-orbitfall-breaker-atlas_86
+  - first:
+      213: 242374463376348624
+    second: ultimate-orbitfall-breaker-atlas_87
+  - first:
+      213: 5278574350111421180
+    second: ultimate-orbitfall-breaker-atlas_88
+  - first:
+      213: -4746144959768747391
+    second: ultimate-orbitfall-breaker-atlas_89
+  - first:
+      213: 4886819051693550839
+    second: ultimate-orbitfall-breaker-atlas_90
+  - first:
+      213: 60644081206935309
+    second: ultimate-orbitfall-breaker-atlas_91
+  - first:
+      213: -5591255747549132152
+    second: ultimate-orbitfall-breaker-atlas_92
+  - first:
+      213: -8723071744256215219
+    second: ultimate-orbitfall-breaker-atlas_93
+  - first:
+      213: -6047884816228009900
+    second: ultimate-orbitfall-breaker-atlas_94
+  - first:
+      213: 361536723221511315
+    second: ultimate-orbitfall-breaker-atlas_95
+  - first:
+      213: 877534172892605496
+    second: ultimate-orbitfall-breaker-atlas_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab95932857392674b8cb556ecd89a910
+      internalID: 235763916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4afe364f41d98f40af1749d873e0080
+      internalID: -172064114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4dd05349a2cee944b69a66dc3857dc7
+      internalID: 183200263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1035e8f8a14e5f447b06992994268b34
+      internalID: -963048027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918276ca9b5ddd04899c0b29b3124e03
+      internalID: 1531848703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c108eca9da1928a47acad8fc55caee89
+      internalID: 1925270455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a209094a5f83ac4fa3f8f5ff9f63013
+      internalID: -1711479920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88be988795f001d46ba3b49a05ae7770
+      internalID: 57028255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428c239f8f3738943941c9dc320fb79c
+      internalID: -1899338944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e53e4e4ce940e54e9abd91fdd59458e
+      internalID: -1685044461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0725347b5c366944814e072db4b617d
+      internalID: 604221488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e067b04df797e2468bbafc5de34d0c4
+      internalID: -2048209836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7730b1267702b4ab7338d784800380
+      internalID: -870154133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5b0ae199dd25c4abb1cff5cb29e8eb
+      internalID: 1314125495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0653fcc520d47674ea5a4ae4f64b32f3
+      internalID: 338754475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-orbitfall-breaker-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b670c2a020ba4458b291c5499c3413
+      internalID: -670215991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46c8746bf8c1b0146b22f52dc5770a33
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-orbitfall-breaker-00: 235763916
+      ultimate-orbitfall-breaker-01: -172064114
+      ultimate-orbitfall-breaker-02: 183200263
+      ultimate-orbitfall-breaker-03: -963048027
+      ultimate-orbitfall-breaker-04: 1531848703
+      ultimate-orbitfall-breaker-05: 1925270455
+      ultimate-orbitfall-breaker-06: -1711479920
+      ultimate-orbitfall-breaker-07: 57028255
+      ultimate-orbitfall-breaker-08: -1899338944
+      ultimate-orbitfall-breaker-09: -1685044461
+      ultimate-orbitfall-breaker-10: 604221488
+      ultimate-orbitfall-breaker-11: -2048209836
+      ultimate-orbitfall-breaker-12: -870154133
+      ultimate-orbitfall-breaker-13: 1314125495
+      ultimate-orbitfall-breaker-14: 338754475
+      ultimate-orbitfall-breaker-15: -670215991
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

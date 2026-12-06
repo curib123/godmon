@@ -32,8 +32,9 @@ MonoBehaviour:
   - electric-thunderhead-verdict
   - electric-faraday-lattice
   - electric-lightning-strike
+  - electric-ultimate-lightning-strike
   - fire-pyreclaw-swipe
-  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c000000500000005f00000064000000
   Front: {fileID: -3811724037486702110, guid: b4b2e3775057dd14ea46e477ed10fd9a, type: 3}
   Back: {fileID: -3811724037486702110, guid: b4b2e3775057dd14ea46e477ed10fd9a, type: 3}
   EvolutionFront:

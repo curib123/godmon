@@ -547,6 +547,20 @@ MonoBehaviour:
     Sprite: {fileID: 21300000, guid: 28dc60990d581b849a1cdacf3af5b23a, type: 3}
   - Id: rune_electric-ultimate-faraday-lattice
     Sprite: {fileID: 21300000, guid: a2f77107add9edf4e865e90dfe292bc4, type: 3}
+  - Id: rune_dark-ultimate-abyssal-orb
+    Sprite: {fileID: 21300000, guid: 31a195d40ceb8404e8a115a2625b624a, type: 3}
+  - Id: rune_water-ultimate-breakwater-tsunami
+    Sprite: {fileID: 21300000, guid: 441e686ee57a3c24abaaa7d180040b4b, type: 3}
+  - Id: rune_mythic-ultimate-meteor-crown
+    Sprite: {fileID: 21300000, guid: b1ff461b0796abc4da82f0c6211b00e0, type: 3}
+  - Id: rune_electric-ultimate-lightning-strike
+    Sprite: {fileID: 21300000, guid: 2745a362f1827c44181ffd5000b0ba86, type: 3}
+  - Id: rune_air-ultimate-spirewind-tornado
+    Sprite: {fileID: 21300000, guid: b99265ac4c0e6da4badc51fe89f64c49, type: 3}
+  - Id: rune_dark-ultimate-moonclaw-rend
+    Sprite: {fileID: 21300000, guid: c4b588918f6cb6c4cb482f5f849fd8ac, type: 3}
+  - Id: rune_psychic-ultimate-orbitfall-breaker
+    Sprite: {fileID: 21300000, guid: 6d4b0ea02afce844bbb254102a7ac8c3, type: 3}
   _cues:
   - Id: ui_cancel
     Clip: {fileID: 8300000, guid: 8e1ec39c72035249b1da5fb23f9528be, type: 3}

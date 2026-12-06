@@ -40,6 +40,13 @@ namespace Aevareth.Tests.EditMode
         [TestCase("grass-ultimate-leaf-dart", "barkhart", 70, 1)]
         [TestCase("electric-ultimate-lightning-dash", "sparkit", 95, 3)]
         [TestCase("electric-ultimate-faraday-lattice", "voltalet", 90, 0)]
+        [TestCase("dark-ultimate-abyssal-orb", "noctyra", 95, 1)]
+        [TestCase("water-ultimate-breakwater-tsunami", "aquafin", 85, 1)]
+        [TestCase("mythic-ultimate-meteor-crown", "halogryph", 95, 1)]
+        [TestCase("electric-ultimate-lightning-strike", "voltalet", 95, 1)]
+        [TestCase("air-ultimate-spirewind-tornado", "aerogryph", 90, 3)]
+        [TestCase("dark-ultimate-moonclaw-rend", "shadillo", 95, 1)]
+        [TestCase("psychic-ultimate-orbitfall-breaker", "lunabun", 95, 1)]
         public void UltimateCounterpartUsesTheAuthoredFamilyUnlock(string id, string familyId, int level, int hits)
         {
             var skill = BattleSkills.Find(id);
@@ -70,6 +77,23 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(orbit.HasShieldOrbit, Is.True);
                 Assert.That(AssetDatabase.GetAssetPath(orbit.FrontRibbon.Style.Master), Is.EqualTo(spec.shieldMaster));
             }
+        }
+
+        [Test]
+        public void EnemyIntentSpendsTheUltimateBeforeReturningToTheOriginalAttack()
+        {
+            var family = AssetDatabase.LoadAssetAtPath<MonsterDefinition>(Root + "Data/Adventure/Monsters/sparkit.asset");
+            var original = BattleSkills.Find("electric-lightning-dash");
+            var ultimate = BattleSkills.Find("electric-ultimate-lightning-dash");
+            var starter = BattleSkills.Find("electric-tidecall-arc");
+            var stats = new MonsterStats(2000, 100, 15, 0);
+            var battle = new BattleState(family, family, true, 51, 95, 95,
+                playerStats: stats, enemyStats: stats, equippedSkills: new[] { starter },
+                enemyEquipment: new[] { original, ultimate });
+            Assert.That(battle.EnemyIntentSkill, Is.SameAs(ultimate));
+            Assert.That(battle.TryUseSkill(0), Is.True);
+            Assert.That(battle.LastEnemySkill, Is.SameAs(ultimate));
+            Assert.That(battle.EnemyIntentSkill, Is.SameAs(original));
         }
 
         [Test]

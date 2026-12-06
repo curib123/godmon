@@ -374,6 +374,7 @@ namespace Aevareth.Editor
                 SkillPresentationPolishAuthoring.RefineSkill(view, skill, spec);
                 if (spec.motion == "godspeed") GodspeedScore(spec, score);
                 if (spec.motion == "olympus-fortress") FortressScore(score);
+                if (spec.motion is "eclipse-reaper" or "universal-collapse") DivineDirectScore(spec, root, score, frames);
                 score.ResetEffect();
                 return root;
             }
@@ -386,6 +387,36 @@ namespace Aevareth.Editor
 
         private static AudioClip Cue(Spec spec, string phase) => AssetDatabase.LoadAssetAtPath<AudioClip>(spec.audioPrefix + phase + ".wav") ??
             throw new InvalidOperationException("Missing " + spec.name + " cue: " + phase);
+
+        private static void DivineDirectScore(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
+        {
+            float r = spec.release, c = spec.contact, v = spec.recovery;
+            var edge = score.Sprites[1];
+            if (spec.motion == "eclipse-reaper")
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .35f, .36f, .45f, .26f, .55f, .79f, c, 1,
+                    c + .07f, 1, v, .52f, .96f, 0, 1, 0);
+                score.CasterLift = Curve(0, 0, r, 0, .37f, 45, .49f, 18, c, 16, c + .07f, 16, .97f, 0, 1, 0);
+                score.CasterOpacity = Curve(0, 1, r, 1, .36f, .36f, .45f, .59f, .53f, .28f, c - .036f, 1, 1, 1);
+                edge.Rotation = Curve(0, -28, .45f, 19, .75f, -14, 1, 8);
+                edge.MeleeReach = new Vector2(92, 23);
+            }
+            else
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .43f, .48f, .52f, .66f, c, 1, c + .07f, 1,
+                    v, .55f, .96f, 0, 1, 0);
+                score.CasterLift = Curve(0, 0, r, 12, .36f, 80, .52f, 102, c, 6, c + .07f, 6, v, 26, .96f, 0, 1, 0);
+                score.CasterLean = Curve(0, 0, r, -11, .44f, -17, c, 14, c + .07f, 14, v, -4, 1, 0);
+                edge.Rotation = Curve(0, 17, .47f, 35, .74f, -21, 1, -36);
+                edge.MeleeReach = new Vector2(55, 13);
+                var orbit = Track(root, "Outer moons mark the target", frames.Skip(4).Take(4).ToArray(),
+                    SkillAuthoredSequence.Anchor.TargetGround, r, c, new Vector2(520, 486), new Vector2(0, 244),
+                    Fps(spec, 4, r, c), false, false, Curve(0, .56f, .58f, .96f, 1, .65f),
+                    Curve(0, 0, .31f, .68f, .78f, .57f, 1, 0));
+                orbit.Rotation = Curve(0, -20, .53f, 22, 1, 44);
+                score.Sprites = score.Sprites.Append(orbit).ToArray();
+            }
+        }
 
         private static void FortressScore(SkillAuthoredSequence score)
         {

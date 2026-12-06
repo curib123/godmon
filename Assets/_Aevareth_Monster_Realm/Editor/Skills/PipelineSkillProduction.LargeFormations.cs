@@ -11,6 +11,11 @@ namespace Aevareth.Editor
     {
         private static readonly Dictionary<string, (float Size, float Height, float Lean)> LargeFormations = new()
         {
+            ["heavenly-cataclysm"] = (586, 268, -4),
+            ["divine-sky-collapse"] = (584, 240, -6),
+            ["infinite-abyss"] = (612, 240, -3),
+            ["poseidon-breaker"] = (626, 203, -5),
+            ["celestial-extinction"] = (587, 257, -7),
             ["thunderhead-verdict"] = (512, 228, -5),
             ["hurricane-eye"] = (544, 182, -3),
             ["spirewind-tornado"] = (526, 203, -4),
@@ -93,6 +98,36 @@ namespace Aevareth.Editor
         {
             switch (motion)
             {
+                case "heavenly-cataclysm":
+                    shape.ScaleX = Curve(0, .73f, .46f, 1.06f, .69f, 1, .81f, .72f, 1, .81f);
+                    shape.ScaleY = Curve(0, .59f, .62f, .93f, .78f, 1.09f, 1, 1.04f);
+                    shape.Opacity = Curve(0, .26f, .3f, .8f, .78f, .91f, 1, 0);
+                    break;
+                case "divine-sky-collapse":
+                    shape.ScaleX = StrikeWidths(shape, strikes, .80f, 1.07f);
+                    shape.ScaleY = Curve(0, .63f, .37f, 1, .78f, 1.09f, 1, .78f);
+                    shape.Rotation = Curve(0, -12, .36f, 7, .65f, -5, 1, 0);
+                    ApproachReceiver(shape, new Vector2(32, 34));
+                    break;
+                case "infinite-abyss":
+                    shape.Offset.y += 76;
+                    shape.ScaleX = Curve(0, .52f, .40f, .95f, .59f, 1.08f, .77f, .89f, 1, .45f);
+                    shape.ScaleY = Curve(0, .63f, .46f, 1, .68f, .86f, 1, .4f);
+                    shape.Rotation = Curve(0, -12, .50f, -4, .74f, 6, 1, 14);
+                    shape.Opacity = Curve(0, .24f, .27f, .69f, .82f, .62f, 1, 0);
+                    break;
+                case "poseidon-breaker":
+                    shape.ScaleX = Curve(0, .50f, .38f, .76f, .71f, 1, 1, 1.1f);
+                    shape.ScaleY = Curve(0, .6f, .62f, 1.08f, .79f, 1.03f, 1, .75f);
+                    shape.Opacity = Curve(0, .22f, .19f, .64f, .75f, .8f, 1, 0);
+                    ApproachReceiver(shape, new Vector2(-98, 32));
+                    break;
+                case "celestial-extinction":
+                    shape.ScaleX = Curve(0, .58f, .35f, .94f, .68f, 1.06f, 1, .6f);
+                    shape.ScaleY = Curve(0, .72f, .52f, .89f, .82f, 1.04f, 1, .75f);
+                    shape.Rotation = Curve(0, 13, .55f, -7, .80f, 5, 1, -9);
+                    ApproachReceiver(shape, new Vector2(55, 178));
+                    break;
                 case "thunderhead-verdict":
                     // The cloud remains over the receiver as the split bolt lengthens into the floor.
                     shape.ScaleX = Curve(0, .83f, .53f, 1, .84f, .94f, 1, .86f);

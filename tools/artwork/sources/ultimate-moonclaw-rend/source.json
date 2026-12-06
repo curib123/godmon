@@ -1,0 +1,18 @@
+{
+  "skill": "Eternal Eclipse Reaper",
+  "source_prototype": "proto-dark-ultimate-moonclaw-rend",
+  "production_id": "dark-ultimate-moonclaw-rend",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Three crescents mark the route\": anticipation effects around an open centre for the caster.",
+    "Row 2 frames 4-7 \"The caster reaps along the crescent\": the travel or transformation effect leading RIGHT, never a detached bullet.",
+    "Row 3 frames 8-11 \"The crescent scores one contact\": contact at the target: a centred strike and directional scatter.",
+    "Row 4 frames 12-15 \"Lunar fragments return\": recovery effects dissolving behind the returning monster."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, DIRECT Dark skill ETERNAL ECLIPSE REAPER. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: violet shadow, ink black, lilac edges and faint crimson; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: Curved crescents trace two silent feints. The caster passes through their outline, returns to visibility and lands one rising reaping cut. The caster returns and restores position with the last crescent. Row 1 frames 0-3 \"Three crescents mark the route\": anticipation effects around an open centre for the caster. Row 2 frames 4-7 \"The caster reaps along the crescent\": the travel or transformation effect leading RIGHT, never a detached bullet. Row 3 frames 8-11 \"The crescent scores one contact\": contact at the target: a centred strike and directional scatter. Row 4 frames 12-15 \"Lunar fragments return\": recovery effects dissolving behind the returning monster. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, ETERNAL ECLIPSE REAPER, a Dark Direct skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in violet shadow, ink black, lilac edges and faint crimson. Centre motif: the skill's signature, \"The crescent scores one contact\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py dark-ultimate-moonclaw-rend",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMoonclawRend/ultimate-moonclaw-rend-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-moonclaw-rend.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-moonclaw-rend-small.png"
+}

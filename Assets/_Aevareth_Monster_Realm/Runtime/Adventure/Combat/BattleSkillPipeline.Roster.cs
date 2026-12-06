@@ -123,6 +123,13 @@ namespace Aevareth.Adventure
             "grass-ultimate-leaf-dart",
             "electric-ultimate-lightning-dash",
             "electric-ultimate-faraday-lattice",
+            "dark-ultimate-abyssal-orb",
+            "water-ultimate-breakwater-tsunami",
+            "mythic-ultimate-meteor-crown",
+            "electric-ultimate-lightning-strike",
+            "air-ultimate-spirewind-tornado",
+            "dark-ultimate-moonclaw-rend",
+            "psychic-ultimate-orbitfall-breaker",
         };
     }
 }

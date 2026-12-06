@@ -6113,6 +6113,382 @@
    "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/electric-ultimate-faraday-lattice.prefab",
    "artSource": "tools/artwork/sources/ultimate-faraday-lattice",
    "shieldMaster": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFaradayLattice/ultimate-faraday-lattice-master.png"
+  },
+  {
+   "productionId": "dark-ultimate-abyssal-orb",
+   "prototypeId": "proto-dark-ultimate-abyssal-orb",
+   "name": "Infinite Abyss",
+   "element": "Dark",
+   "category": "Ranged",
+   "motion": "infinite-abyss",
+   "duration": 2.42,
+   "preparation": 0.049586776859504134,
+   "release": 0.23966942148760328,
+   "contact": 0.6074380165289256,
+   "recovery": 0.8181818181818182,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "A starless seed turns",
+    "The singularity draws in its halo",
+    "Gravity fractures the dark rim",
+    "Violet remnants retract"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.56,
+    0.36,
+    0.86
+   ],
+   "edge": [
+    0.06,
+    0.02,
+    0.12,
+    0.6
+   ],
+   "core": [
+    0.86,
+    0.76,
+    1,
+    0.55
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateAbyssalOrb/ultimate-abyssal-orb-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-abyssal-orb.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-abyssal-orb-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/dark-ultimate-abyssal-orb.prefab",
+   "artSource": "tools/artwork/sources/ultimate-abyssal-orb"
+  },
+  {
+   "productionId": "water-ultimate-breakwater-tsunami",
+   "prototypeId": "proto-water-ultimate-breakwater-tsunami",
+   "name": "Poseidon's Ocean Apocalypse",
+   "element": "Water",
+   "category": "Ranged",
+   "motion": "poseidon-breaker",
+   "duration": 2.57,
+   "preparation": 0.050583657587548646,
+   "release": 0.24124513618677043,
+   "contact": 0.6926070038910507,
+   "recovery": 0.8171206225680935,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "An offshore current lifts",
+    "The shelf curls beyond the defender",
+    "The foam ridge breaks",
+    "Spent foam sinks"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.22,
+    0.66,
+    0.96
+   ],
+   "edge": [
+    0.03,
+    0.12,
+    0.26,
+    0.5
+   ],
+   "core": [
+    0.82,
+    0.96,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateBreakwaterTsunami/ultimate-breakwater-tsunami-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-breakwater-tsunami.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-breakwater-tsunami-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/water-ultimate-breakwater-tsunami.prefab",
+   "artSource": "tools/artwork/sources/ultimate-breakwater-tsunami"
+  },
+  {
+   "productionId": "mythic-ultimate-meteor-crown",
+   "prototypeId": "proto-mythic-ultimate-meteor-crown",
+   "name": "Celestial Extinction",
+   "element": "Mythic",
+   "category": "Ranged",
+   "motion": "celestial-extinction",
+   "duration": 2.84,
+   "preparation": 0.0528169014084507,
+   "release": 0.24295774647887322,
+   "contact": 0.676056338028169,
+   "recovery": 0.8169014084507042,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Bronze fragments align",
+    "Satellites wheel around a falling core",
+    "The core fractures at the receiver",
+    "Ash drifts in orbit"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.92,
+    0.69,
+    0.78
+   ],
+   "edge": [
+    0.17,
+    0.25,
+    0.28,
+    0.45
+   ],
+   "core": [
+    0.36,
+    0.8,
+    0.76,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMeteorCrown/ultimate-meteor-crown-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_mythic-ultimate-meteor-crown.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_mythic-ultimate-meteor-crown-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/mythic-ultimate-meteor-crown.prefab",
+   "artSource": "tools/artwork/sources/ultimate-meteor-crown"
+  },
+  {
+   "productionId": "electric-ultimate-lightning-strike",
+   "prototypeId": "proto-electric-ultimate-lightning-strike",
+   "name": "Zeus' Heavenly Cataclysm",
+   "element": "Electric",
+   "category": "Ranged",
+   "motion": "heavenly-cataclysm",
+   "duration": 2.36,
+   "preparation": 0.05084745762711865,
+   "release": 0.22033898305084748,
+   "contact": 0.6440677966101696,
+   "recovery": 0.766949152542373,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Distant electrodes flicker",
+    "Two storm anvils lock",
+    "The crown bolt hits",
+    "The lower branches untether"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    1,
+    0.86,
+    0.22
+   ],
+   "edge": [
+    0.2,
+    0.12,
+    0.02,
+    0.5
+   ],
+   "core": [
+    1,
+    1,
+    0.75,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateLightningStrike/ultimate-lightning-strike-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-lightning-strike.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-lightning-strike-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/electric-ultimate-lightning-strike.prefab",
+   "artSource": "tools/artwork/sources/ultimate-lightning-strike"
+  },
+  {
+   "productionId": "air-ultimate-spirewind-tornado",
+   "prototypeId": "proto-air-ultimate-spirewind-tornado",
+   "name": "Divine Sky Collapse",
+   "element": "Air",
+   "category": "Ranged",
+   "motion": "divine-sky-collapse",
+   "duration": 2.64,
+   "preparation": 0.04924242424242424,
+   "release": 0.20075757575757575,
+   "contact": 0.4621212121212121,
+   "recovery": 0.8333333333333334,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Loose uplifts gather",
+    "Twin vortices tilt inwards",
+    "Three compression fronts hit",
+    "The last spiral unwinds"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.62,
+    0.9,
+    0.96
+   ],
+   "edge": [
+    0.1,
+    0.2,
+    0.3,
+    0.45
+   ],
+   "core": [
+    0.94,
+    1,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateSpirewindTornado/ultimate-spirewind-tornado-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_air-ultimate-spirewind-tornado.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_air-ultimate-spirewind-tornado-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/air-ultimate-spirewind-tornado.prefab",
+   "artSource": "tools/artwork/sources/ultimate-spirewind-tornado",
+   "strikeMarkers": [
+    0.4621212121212121,
+    0.5833333333333334,
+    0.731060606060606
+   ]
+  },
+  {
+   "productionId": "dark-ultimate-moonclaw-rend",
+   "prototypeId": "proto-dark-ultimate-moonclaw-rend",
+   "name": "Eternal Eclipse Reaper",
+   "element": "Dark",
+   "category": "Direct",
+   "motion": "eclipse-reaper",
+   "duration": 2.48,
+   "preparation": 0.04838709677419355,
+   "release": 0.22177419354838712,
+   "contact": 0.625,
+   "recovery": 0.7862903225806451,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Three crescents mark the route",
+    "The caster reaps along the crescent",
+    "The crescent scores one contact",
+    "Lunar fragments return"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.56,
+    0.36,
+    0.86
+   ],
+   "edge": [
+    0.06,
+    0.02,
+    0.12,
+    0.6
+   ],
+   "core": [
+    0.86,
+    0.76,
+    1,
+    0.55
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMoonclawRend/ultimate-moonclaw-rend-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-moonclaw-rend.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-moonclaw-rend-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/dark-ultimate-moonclaw-rend.prefab",
+   "artSource": "tools/artwork/sources/ultimate-moonclaw-rend"
+  },
+  {
+   "productionId": "psychic-ultimate-orbitfall-breaker",
+   "prototypeId": "proto-psychic-ultimate-orbitfall-breaker",
+   "name": "Universal Collapse",
+   "element": "Psychic",
+   "category": "Direct",
+   "motion": "universal-collapse",
+   "duration": 2.69,
+   "preparation": 0.048327137546468404,
+   "release": 0.26765799256505574,
+   "contact": 0.6394052044609665,
+   "recovery": 0.8141263940520446,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Three moons leave orbit",
+    "Planetary force follows the caster",
+    "The orbit breaks across the guard",
+    "One ring escapes"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.86,
+    0.48,
+    0.98
+   ],
+   "edge": [
+    0.14,
+    0.04,
+    0.24,
+    0.5
+   ],
+   "core": [
+    0.98,
+    0.86,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateOrbitfallBreaker/ultimate-orbitfall-breaker-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_psychic-ultimate-orbitfall-breaker.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_psychic-ultimate-orbitfall-breaker-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/psychic-ultimate-orbitfall-breaker.prefab",
+   "artSource": "tools/artwork/sources/ultimate-orbitfall-breaker"
   }
  ]
 }

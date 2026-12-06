@@ -6,6 +6,11 @@ from . import dsp, foley
 
 
 STORM_SCORES = {
+    'electric-ultimate-lightning-strike': (131, 0.079, ("grit static", "thunder-roll spring", "thunder-snap chime", "stone static", "drop static")),
+    'air-ultimate-spirewind-tornado': (178, 0.042, ("air fiber", "spire-wind gale-swells", "thud wind-lash", "plate gale-breath", "gale-breath fiber")),
+    'dark-ultimate-abyssal-orb': (123, 0.069, ("spectral-breath hush", "spectral-rise grain", "spectral-grip thud", "stone spectral-breath", "hush grain")),
+    'water-ultimate-breakwater-tsunami': (151, 0.091, ("undertow drop", "tide-lift wave-slam", "wave-slam thud", "plate undertow", "drop hush")),
+    'mythic-ultimate-meteor-crown': (169, 0.071, ("mineral spring", "reentry chime", "meteor-quake iron", "stone chime", "grit mineral")),
     'electric-thunderhead-verdict': (158, .072, ('static grit', 'thunder-roll static', 'thunder-snap thunder-roll', 'plate static', 'static hush')),
     'air-hurricane-eye': (193, .087, ('hush grit', 'gale-swells gale-breath', 'gale-front thud', 'plate gale-breath', 'gale-breath hush')),
     'air-spirewind-tornado': (324, .034, ('fiber air', 'spire-wind grit', 'wind-lash grit', 'plate wind-lash', 'hush fiber')),
@@ -20,6 +25,8 @@ STORM_SCORES = {
 
 # Each phase names its lead gesture and a quieter reply. Pitch and reply timing belong to the skill's score.
 SCORES = {
+    'dark-ultimate-moonclaw-rend': (205, 0.087, ("spectral-breath chime", "spectral-grip fiber", "spectral-grip wood", "plate fiber", "hush chime")),
+    'psychic-ultimate-orbitfall-breaker': (147, 0.095, ("chime gravity", "mineral grit", "meteor-quake chime", "vault-guard thud", "grit spectral-breath")),
     'grass-ultimate-leaf-dart': (175, .082, ('grain seed', 'heartwood-rise leaf', 'heartwood-break seed', 'wood plate', 'leaf mulch')),
     'electric-ultimate-lightning-dash': (312, .026, ('static grit', 'static spring', 'thunder-snap iron', 'plate static', 'static hush')),
     'electric-ultimate-faraday-lattice': (207, .065, ('spring plate', 'vault-unfold static', 'forge-lock chime', 'vault-guard plate', 'static spring', 'plate static', 'chime hush')),

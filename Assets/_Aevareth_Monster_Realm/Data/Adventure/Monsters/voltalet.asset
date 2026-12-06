@@ -34,8 +34,9 @@ MonoBehaviour:
   - fire-cinderstorm-nova
   - electric-lightning-strike
   - electric-ultimate-faraday-lattice
+  - electric-ultimate-lightning-strike
   - electric-lightning-dash
-  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000550000005a00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000550000005a0000005f00000064000000
   Front: {fileID: -2690792559708188323, guid: f7e629dabcf2ed045b8bd250caf5909a, type: 3}
   Back: {fileID: -2690792559708188323, guid: f7e629dabcf2ed045b8bd250caf5909a, type: 3}
   EvolutionFront:

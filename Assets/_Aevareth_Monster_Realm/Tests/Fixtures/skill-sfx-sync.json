@@ -9572,6 +9572,481 @@
      ]
     }
    ]
+  },
+  {
+   "skill": "dark-ultimate-abyssal-orb",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-charge.wav",
+     "beats": [
+      {
+       "name": "A starless seed turns begins",
+       "normalized": 0.049587,
+       "seconds": 0.12
+      },
+      {
+       "name": "A starless seed turns peaks",
+       "normalized": 0.192149,
+       "seconds": 0.465
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-release.wav",
+     "beats": [
+      {
+       "name": "The singularity draws in its halo",
+       "normalized": 0.239669,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-impact.wav",
+     "beats": [
+      {
+       "name": "Gravity fractures the dark rim",
+       "normalized": 0.607438,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-block.wav",
+     "beats": [
+      {
+       "name": "shield catches infinite abyss",
+       "normalized": 0.607438,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-abyssal-orb-recovery.wav",
+     "beats": [
+      {
+       "name": "Violet remnants retract",
+       "normalized": 0.818182,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "water-ultimate-breakwater-tsunami",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-charge.wav",
+     "beats": [
+      {
+       "name": "An offshore current lifts begins",
+       "normalized": 0.050584,
+       "seconds": 0.13
+      },
+      {
+       "name": "An offshore current lifts peaks",
+       "normalized": 0.19358,
+       "seconds": 0.4975
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-release.wav",
+     "beats": [
+      {
+       "name": "The shelf curls beyond the defender",
+       "normalized": 0.241245,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-impact.wav",
+     "beats": [
+      {
+       "name": "The foam ridge breaks",
+       "normalized": 0.692607,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-block.wav",
+     "beats": [
+      {
+       "name": "shield catches poseidon's ocean apocalypse",
+       "normalized": 0.692607,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-breakwater-tsunami-recovery.wav",
+     "beats": [
+      {
+       "name": "Spent foam sinks",
+       "normalized": 0.817121,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "mythic-ultimate-meteor-crown",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-charge.wav",
+     "beats": [
+      {
+       "name": "Bronze fragments align begins",
+       "normalized": 0.052817,
+       "seconds": 0.15
+      },
+      {
+       "name": "Bronze fragments align peaks",
+       "normalized": 0.195423,
+       "seconds": 0.555
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-release.wav",
+     "beats": [
+      {
+       "name": "Satellites wheel around a falling core",
+       "normalized": 0.242958,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-impact.wav",
+     "beats": [
+      {
+       "name": "The core fractures at the receiver",
+       "normalized": 0.676056,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-block.wav",
+     "beats": [
+      {
+       "name": "shield catches celestial extinction",
+       "normalized": 0.676056,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-meteor-crown-recovery.wav",
+     "beats": [
+      {
+       "name": "Ash drifts in orbit",
+       "normalized": 0.816901,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "electric-ultimate-lightning-strike",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-charge.wav",
+     "beats": [
+      {
+       "name": "Distant electrodes flicker begins",
+       "normalized": 0.050847,
+       "seconds": 0.12
+      },
+      {
+       "name": "Distant electrodes flicker peaks",
+       "normalized": 0.177966,
+       "seconds": 0.42
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-release.wav",
+     "beats": [
+      {
+       "name": "Two storm anvils lock",
+       "normalized": 0.220339,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-impact.wav",
+     "beats": [
+      {
+       "name": "The crown bolt hits",
+       "normalized": 0.644068,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-block.wav",
+     "beats": [
+      {
+       "name": "shield catches zeus' heavenly cataclysm",
+       "normalized": 0.644068,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-strike-recovery.wav",
+     "beats": [
+      {
+       "name": "The lower branches untether",
+       "normalized": 0.766949,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "air-ultimate-spirewind-tornado",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-charge.wav",
+     "beats": [
+      {
+       "name": "Loose uplifts gather begins",
+       "normalized": 0.049242,
+       "seconds": 0.13
+      },
+      {
+       "name": "Loose uplifts gather peaks",
+       "normalized": 0.162879,
+       "seconds": 0.43
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-release.wav",
+     "beats": [
+      {
+       "name": "Twin vortices tilt inwards",
+       "normalized": 0.200758,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-impact.wav",
+     "beats": [
+      {
+       "name": "Three compression fronts hit",
+       "normalized": 0.462121,
+       "seconds": 0.0
+      },
+      {
+       "name": "Three compression fronts hit hit 2",
+       "normalized": 0.583333,
+       "seconds": 0.385
+      },
+      {
+       "name": "Three compression fronts hit hit 3",
+       "normalized": 0.731061,
+       "seconds": 0.775
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-block.wav",
+     "beats": [
+      {
+       "name": "shield catches divine sky collapse",
+       "normalized": 0.462121,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches divine sky collapse hit 2",
+       "normalized": 0.583333,
+       "seconds": 0.385
+      },
+      {
+       "name": "shield catches divine sky collapse hit 3",
+       "normalized": 0.731061,
+       "seconds": 0.775
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-spirewind-tornado-recovery.wav",
+     "beats": [
+      {
+       "name": "The last spiral unwinds",
+       "normalized": 0.833333,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "dark-ultimate-moonclaw-rend",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-charge.wav",
+     "beats": [
+      {
+       "name": "Three crescents mark the route begins",
+       "normalized": 0.03,
+       "seconds": 0.0744
+      },
+      {
+       "name": "Three crescents mark the route peaks",
+       "normalized": 0.173831,
+       "seconds": 0.4311
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-release.wav",
+     "beats": [
+      {
+       "name": "The caster reaps along the crescent",
+       "normalized": 0.221774,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-impact.wav",
+     "beats": [
+      {
+       "name": "The crescent scores one contact",
+       "normalized": 0.625,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-block.wav",
+     "beats": [
+      {
+       "name": "shield catches eternal eclipse reaper",
+       "normalized": 0.625,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-moonclaw-rend-recovery.wav",
+     "beats": [
+      {
+       "name": "Lunar fragments return",
+       "normalized": 0.78629,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "psychic-ultimate-orbitfall-breaker",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-charge.wav",
+     "beats": [
+      {
+       "name": "Three moons leave orbit begins",
+       "normalized": 0.03,
+       "seconds": 0.0807
+      },
+      {
+       "name": "Three moons leave orbit peaks",
+       "normalized": 0.208244,
+       "seconds": 0.5602
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-release.wav",
+     "beats": [
+      {
+       "name": "Planetary force follows the caster",
+       "normalized": 0.267658,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-impact.wav",
+     "beats": [
+      {
+       "name": "The orbit breaks across the guard",
+       "normalized": 0.639405,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-block.wav",
+     "beats": [
+      {
+       "name": "shield catches universal collapse",
+       "normalized": 0.639405,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-orbitfall-breaker-recovery.wav",
+     "beats": [
+      {
+       "name": "One ring escapes",
+       "normalized": 0.814126,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
   }
  ]
 }

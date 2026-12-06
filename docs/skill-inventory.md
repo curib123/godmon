@@ -6,7 +6,7 @@ The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are ab
 
 ## December 6 Ultimate release
 
-The native export contains 128 published skills and 841 cue bindings. Yggdrasil's Divine Judgment, Godspeed Oblivion and Olympus Divine Fortress are the first three Ultimate counterparts. The 125 original rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#first-production-wave)
+The native export contains 135 published skills and 882 cue bindings. Ten Ultimate counterparts are playable alongside the original 125. The original rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#second-production-wave)
 
 ## December 5 roster
 

@@ -1,0 +1,874 @@
+fileFormatVersion: 2
+guid: b7185e805618f7049aec2d4de5780b80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5009092265561104646
+    second: ultimate-abyssal-orb-atlas_0
+  - first:
+      213: -139267826092144835
+    second: ultimate-abyssal-orb-atlas_1
+  - first:
+      213: 1598529453058558569
+    second: ultimate-abyssal-orb-atlas_2
+  - first:
+      213: 8025258069998954237
+    second: ultimate-abyssal-orb-atlas_3
+  - first:
+      213: 3524800580984678993
+    second: ultimate-abyssal-orb-atlas_4
+  - first:
+      213: 76939974273849561
+    second: ultimate-abyssal-orb-atlas_5
+  - first:
+      213: 150608440291163653
+    second: ultimate-abyssal-orb-atlas_6
+  - first:
+      213: -8283440955291844417
+    second: ultimate-abyssal-orb-atlas_7
+  - first:
+      213: -2362896408517318794
+    second: ultimate-abyssal-orb-atlas_8
+  - first:
+      213: -435847249232636900
+    second: ultimate-abyssal-orb-atlas_9
+  - first:
+      213: 5865016978805527976
+    second: ultimate-abyssal-orb-atlas_10
+  - first:
+      213: -5785038035820080897
+    second: ultimate-abyssal-orb-atlas_11
+  - first:
+      213: -7255542428948524199
+    second: ultimate-abyssal-orb-atlas_12
+  - first:
+      213: -6232038269872395456
+    second: ultimate-abyssal-orb-atlas_13
+  - first:
+      213: 4995128466296426424
+    second: ultimate-abyssal-orb-atlas_14
+  - first:
+      213: 737025718920702704
+    second: ultimate-abyssal-orb-atlas_15
+  - first:
+      213: -4004472947314649776
+    second: ultimate-abyssal-orb-atlas_16
+  - first:
+      213: 5476871994316572011
+    second: ultimate-abyssal-orb-atlas_17
+  - first:
+      213: -497408392069100630
+    second: ultimate-abyssal-orb-atlas_18
+  - first:
+      213: -2011408513282286797
+    second: ultimate-abyssal-orb-atlas_19
+  - first:
+      213: -2425550613354135708
+    second: ultimate-abyssal-orb-atlas_20
+  - first:
+      213: 5897125471635341515
+    second: ultimate-abyssal-orb-atlas_21
+  - first:
+      213: -1450787167903243004
+    second: ultimate-abyssal-orb-atlas_22
+  - first:
+      213: -7848625178240711205
+    second: ultimate-abyssal-orb-atlas_23
+  - first:
+      213: -6105996111174586627
+    second: ultimate-abyssal-orb-atlas_24
+  - first:
+      213: -2112930707039160423
+    second: ultimate-abyssal-orb-atlas_25
+  - first:
+      213: -7802394376457957924
+    second: ultimate-abyssal-orb-atlas_26
+  - first:
+      213: -4649009979148686616
+    second: ultimate-abyssal-orb-atlas_27
+  - first:
+      213: -724835744556740420
+    second: ultimate-abyssal-orb-atlas_28
+  - first:
+      213: 8498014127164162498
+    second: ultimate-abyssal-orb-atlas_29
+  - first:
+      213: -577652281315509788
+    second: ultimate-abyssal-orb-atlas_30
+  - first:
+      213: -1972260334856629825
+    second: ultimate-abyssal-orb-atlas_31
+  - first:
+      213: 2960108581256362545
+    second: ultimate-abyssal-orb-atlas_32
+  - first:
+      213: 1676344442057730646
+    second: ultimate-abyssal-orb-atlas_33
+  - first:
+      213: -1648228611859473981
+    second: ultimate-abyssal-orb-atlas_34
+  - first:
+      213: 5467878128377262512
+    second: ultimate-abyssal-orb-atlas_35
+  - first:
+      213: 3899679767852807806
+    second: ultimate-abyssal-orb-atlas_36
+  - first:
+      213: -1650705501674343048
+    second: ultimate-abyssal-orb-atlas_37
+  - first:
+      213: 3584136359952280952
+    second: ultimate-abyssal-orb-atlas_38
+  - first:
+      213: 7107139876872856915
+    second: ultimate-abyssal-orb-atlas_39
+  - first:
+      213: -7417359487362582615
+    second: ultimate-abyssal-orb-atlas_40
+  - first:
+      213: 3091153723823881970
+    second: ultimate-abyssal-orb-atlas_41
+  - first:
+      213: -5653880778760239132
+    second: ultimate-abyssal-orb-atlas_42
+  - first:
+      213: -4399421256221931044
+    second: ultimate-abyssal-orb-atlas_43
+  - first:
+      213: 1260685803234485638
+    second: ultimate-abyssal-orb-atlas_44
+  - first:
+      213: 3013343436766524978
+    second: ultimate-abyssal-orb-atlas_45
+  - first:
+      213: -7953682779680507740
+    second: ultimate-abyssal-orb-atlas_46
+  - first:
+      213: -1669633107289233855
+    second: ultimate-abyssal-orb-atlas_47
+  - first:
+      213: 6741002001268003655
+    second: ultimate-abyssal-orb-atlas_48
+  - first:
+      213: -173361468507742499
+    second: ultimate-abyssal-orb-atlas_49
+  - first:
+      213: -8635335686078528012
+    second: ultimate-abyssal-orb-atlas_50
+  - first:
+      213: 3237258816349749444
+    second: ultimate-abyssal-orb-atlas_51
+  - first:
+      213: 6966623277929595747
+    second: ultimate-abyssal-orb-atlas_52
+  - first:
+      213: 1739226056098652884
+    second: ultimate-abyssal-orb-atlas_53
+  - first:
+      213: 3219749933855029416
+    second: ultimate-abyssal-orb-atlas_54
+  - first:
+      213: -8627443831664265578
+    second: ultimate-abyssal-orb-atlas_55
+  - first:
+      213: 8057084370136076212
+    second: ultimate-abyssal-orb-atlas_56
+  - first:
+      213: 4886853576437886242
+    second: ultimate-abyssal-orb-atlas_57
+  - first:
+      213: -1214488391484955279
+    second: ultimate-abyssal-orb-atlas_58
+  - first:
+      213: -6800736783365314355
+    second: ultimate-abyssal-orb-atlas_59
+  - first:
+      213: -7206541821732446387
+    second: ultimate-abyssal-orb-atlas_60
+  - first:
+      213: -7464041376907500447
+    second: ultimate-abyssal-orb-atlas_61
+  - first:
+      213: 9209790335787327096
+    second: ultimate-abyssal-orb-atlas_62
+  - first:
+      213: -3442453430812849704
+    second: ultimate-abyssal-orb-atlas_63
+  - first:
+      213: -1794477642836932053
+    second: ultimate-abyssal-orb-atlas_64
+  - first:
+      213: -4225871531362125018
+    second: ultimate-abyssal-orb-atlas_65
+  - first:
+      213: -632144027006669307
+    second: ultimate-abyssal-orb-atlas_66
+  - first:
+      213: -8464797115325609102
+    second: ultimate-abyssal-orb-atlas_67
+  - first:
+      213: -6980649495856604305
+    second: ultimate-abyssal-orb-atlas_68
+  - first:
+      213: -2519497043956048
+    second: ultimate-abyssal-orb-atlas_69
+  - first:
+      213: 7322080427875345240
+    second: ultimate-abyssal-orb-atlas_70
+  - first:
+      213: 5978192329976154118
+    second: ultimate-abyssal-orb-atlas_71
+  - first:
+      213: -3623561210203078902
+    second: ultimate-abyssal-orb-atlas_72
+  - first:
+      213: 1766243069285364204
+    second: ultimate-abyssal-orb-atlas_73
+  - first:
+      213: -8508978425447258920
+    second: ultimate-abyssal-orb-atlas_74
+  - first:
+      213: -8181007978862153077
+    second: ultimate-abyssal-orb-atlas_75
+  - first:
+      213: -4223946452607772015
+    second: ultimate-abyssal-orb-atlas_76
+  - first:
+      213: 653393399567129057
+    second: ultimate-abyssal-orb-atlas_77
+  - first:
+      213: 5665589725988041932
+    second: ultimate-abyssal-orb-atlas_78
+  - first:
+      213: -1148285046536707731
+    second: ultimate-abyssal-orb-atlas_79
+  - first:
+      213: -1196881906925895697
+    second: ultimate-abyssal-orb-atlas_80
+  - first:
+      213: -3025866166675096576
+    second: ultimate-abyssal-orb-atlas_81
+  - first:
+      213: 3333482636184823392
+    second: ultimate-abyssal-orb-atlas_82
+  - first:
+      213: -3600100656759499040
+    second: ultimate-abyssal-orb-atlas_83
+  - first:
+      213: -6713326872537629663
+    second: ultimate-abyssal-orb-atlas_84
+  - first:
+      213: -4064769336874086601
+    second: ultimate-abyssal-orb-atlas_85
+  - first:
+      213: 3724903527326084120
+    second: ultimate-abyssal-orb-atlas_86
+  - first:
+      213: 7480227455205891371
+    second: ultimate-abyssal-orb-atlas_87
+  - first:
+      213: 1339762530840823185
+    second: ultimate-abyssal-orb-atlas_88
+  - first:
+      213: -8411462674940373269
+    second: ultimate-abyssal-orb-atlas_89
+  - first:
+      213: 7250428300940220573
+    second: ultimate-abyssal-orb-atlas_90
+  - first:
+      213: 3707022739513280928
+    second: ultimate-abyssal-orb-atlas_91
+  - first:
+      213: 4546141667636038269
+    second: ultimate-abyssal-orb-atlas_92
+  - first:
+      213: -7252810291220845647
+    second: ultimate-abyssal-orb-atlas_93
+  - first:
+      213: -7765447070900588741
+    second: ultimate-abyssal-orb-atlas_94
+  - first:
+      213: -6640505924138421395
+    second: ultimate-abyssal-orb-atlas_95
+  - first:
+      213: -5312772599731861149
+    second: ultimate-abyssal-orb-atlas_96
+  - first:
+      213: -5409430088182830904
+    second: ultimate-abyssal-orb-atlas_97
+  - first:
+      213: -1262567732384807223
+    second: ultimate-abyssal-orb-atlas_98
+  - first:
+      213: -5562538624606767715
+    second: ultimate-abyssal-orb-atlas_99
+  - first:
+      213: -5713228004010155766
+    second: ultimate-abyssal-orb-atlas_100
+  - first:
+      213: -434456124680689051
+    second: ultimate-abyssal-orb-atlas_101
+  - first:
+      213: -8705199751773835214
+    second: ultimate-abyssal-orb-atlas_102
+  - first:
+      213: 5225044757414770127
+    second: ultimate-abyssal-orb-atlas_103
+  - first:
+      213: 7165469493012171008
+    second: ultimate-abyssal-orb-atlas_104
+  - first:
+      213: -6390370000802780303
+    second: ultimate-abyssal-orb-atlas_105
+  - first:
+      213: 2793443968388199023
+    second: ultimate-abyssal-orb-atlas_106
+  - first:
+      213: -7428141432648956294
+    second: ultimate-abyssal-orb-atlas_107
+  - first:
+      213: -4247430213943767806
+    second: ultimate-abyssal-orb-atlas_108
+  - first:
+      213: 1433693841906967145
+    second: ultimate-abyssal-orb-atlas_109
+  - first:
+      213: -383666275081435557
+    second: ultimate-abyssal-orb-atlas_110
+  - first:
+      213: -3320289813855264858
+    second: ultimate-abyssal-orb-atlas_111
+  - first:
+      213: -3485652496699178205
+    second: ultimate-abyssal-orb-atlas_112
+  - first:
+      213: 1276234274213178079
+    second: ultimate-abyssal-orb-atlas_113
+  - first:
+      213: 1306222070818278389
+    second: ultimate-abyssal-orb-atlas_114
+  - first:
+      213: -4486341711293190336
+    second: ultimate-abyssal-orb-atlas_115
+  - first:
+      213: -9206870686953356020
+    second: ultimate-abyssal-orb-atlas_116
+  - first:
+      213: -5562554600500506122
+    second: ultimate-abyssal-orb-atlas_117
+  - first:
+      213: -5296619537682666926
+    second: ultimate-abyssal-orb-atlas_118
+  - first:
+      213: 7034278271540040417
+    second: ultimate-abyssal-orb-atlas_119
+  - first:
+      213: 2630973431934694404
+    second: ultimate-abyssal-orb-atlas_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93567505da2ff67429918a75f946bfaa
+      internalID: 2074257645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d3999a35feea7428c31394fbce8f66
+      internalID: 202048196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c541ee8170e42419d5775112f83c37
+      internalID: 672881355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2030c6b7115a88547803fb0a6cd519fc
+      internalID: -825574610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea3dee9d38acc647b625a75afca5d19
+      internalID: 1561237755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe83c81073df8b4a860f4e780287e9b
+      internalID: -595251877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d47a0a62fcf856499c6056355baf0eb
+      internalID: 1370422893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df37d6ac425acd3409497ffddafd96c9
+      internalID: -479464552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a74c814c16a65604681690084f19639b
+      internalID: -1768873975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d1a163edfefc54f8edbda18d4165a0
+      internalID: -725198948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19643ae32ffd421488c98a980811da8f
+      internalID: -1109279889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70f32070bd12ba45a6ab46c8dd71a34
+      internalID: 258918925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c98a49269ad9b40bbb82460033991f
+      internalID: 1895443131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5a954501e93a4743915718aa70d002c
+      internalID: -1598835957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dddbd403f8099364888a08873b437101
+      internalID: -154608371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-abyssal-orb-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8397c3c04e58784fa9a55f006ae3cb4
+      internalID: 2024877778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6e9de911faa4c74ca7389043ba74a9d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-abyssal-orb-00: 2074257645
+      ultimate-abyssal-orb-01: 202048196
+      ultimate-abyssal-orb-02: 672881355
+      ultimate-abyssal-orb-03: -825574610
+      ultimate-abyssal-orb-04: 1561237755
+      ultimate-abyssal-orb-05: -595251877
+      ultimate-abyssal-orb-06: 1370422893
+      ultimate-abyssal-orb-07: -479464552
+      ultimate-abyssal-orb-08: -1768873975
+      ultimate-abyssal-orb-09: -725198948
+      ultimate-abyssal-orb-10: -1109279889
+      ultimate-abyssal-orb-11: 258918925
+      ultimate-abyssal-orb-12: 1895443131
+      ultimate-abyssal-orb-13: -1598835957
+      ultimate-abyssal-orb-14: -154608371
+      ultimate-abyssal-orb-15: 2024877778
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -116,7 +116,7 @@ namespace Aevareth.Tests.EditMode
                     spec.release < spec.contact && spec.contact >= .45f && spec.contact <= .88f && spec.contact < spec.recovery && spec.recovery <= .95f,
                     Is.True, spec.productionId + " markers must satisfy BattleSkillPresentation.ConfigureSequence.");
                 var duration = spec.productionId == "wood-bark-palisade" || skill.Category == SkillCategory.Recovery
-                    ? Is.InRange(1f, 1.4f) : Is.InRange(1.5f, 2.6f);
+                    ? Is.InRange(1f, 1.4f) : Is.InRange(1.5f, skill.UltimateOf == null ? 2.6f : 3f);
                 Assert.That(spec.duration, duration, spec.productionId);
                 Assert.That(spec.tracks, Has.Length.EqualTo(4)); Assert.That(spec.tracks.Distinct().Count(), Is.EqualTo(4), spec.productionId);
                 bool persistent = skill.Kind == SkillKind.Shield;

@@ -1,0 +1,622 @@
+fileFormatVersion: 2
+guid: 395fc83bbb4a487439cac334db47aa8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7356089308801915200
+    second: ultimate-spirewind-tornado-atlas_0
+  - first:
+      213: 2690921368600956894
+    second: ultimate-spirewind-tornado-atlas_1
+  - first:
+      213: -8229193439272283116
+    second: ultimate-spirewind-tornado-atlas_2
+  - first:
+      213: 8370789219589480283
+    second: ultimate-spirewind-tornado-atlas_3
+  - first:
+      213: -922967111393038878
+    second: ultimate-spirewind-tornado-atlas_4
+  - first:
+      213: 3229024572763181710
+    second: ultimate-spirewind-tornado-atlas_5
+  - first:
+      213: 3509620014129438655
+    second: ultimate-spirewind-tornado-atlas_6
+  - first:
+      213: -7511883263509185977
+    second: ultimate-spirewind-tornado-atlas_7
+  - first:
+      213: -1982314284456987154
+    second: ultimate-spirewind-tornado-atlas_8
+  - first:
+      213: -4895110385490979505
+    second: ultimate-spirewind-tornado-atlas_9
+  - first:
+      213: -750366933041628298
+    second: ultimate-spirewind-tornado-atlas_10
+  - first:
+      213: 2516895215389229555
+    second: ultimate-spirewind-tornado-atlas_11
+  - first:
+      213: 9166562613781805751
+    second: ultimate-spirewind-tornado-atlas_12
+  - first:
+      213: 5550850568692032769
+    second: ultimate-spirewind-tornado-atlas_13
+  - first:
+      213: -4997665325987202495
+    second: ultimate-spirewind-tornado-atlas_14
+  - first:
+      213: 168080965547650108
+    second: ultimate-spirewind-tornado-atlas_15
+  - first:
+      213: 4951706993819525142
+    second: ultimate-spirewind-tornado-atlas_16
+  - first:
+      213: -2106142088343118207
+    second: ultimate-spirewind-tornado-atlas_17
+  - first:
+      213: -7853786645241348832
+    second: ultimate-spirewind-tornado-atlas_18
+  - first:
+      213: 3251040782238105311
+    second: ultimate-spirewind-tornado-atlas_19
+  - first:
+      213: -776860130801318358
+    second: ultimate-spirewind-tornado-atlas_20
+  - first:
+      213: -6339362769956206226
+    second: ultimate-spirewind-tornado-atlas_21
+  - first:
+      213: -4118375321370647596
+    second: ultimate-spirewind-tornado-atlas_22
+  - first:
+      213: -1001658517230791641
+    second: ultimate-spirewind-tornado-atlas_23
+  - first:
+      213: 7240985342518156768
+    second: ultimate-spirewind-tornado-atlas_24
+  - first:
+      213: 6696214691786470042
+    second: ultimate-spirewind-tornado-atlas_25
+  - first:
+      213: -434792080823803117
+    second: ultimate-spirewind-tornado-atlas_26
+  - first:
+      213: 2830245174048666310
+    second: ultimate-spirewind-tornado-atlas_27
+  - first:
+      213: 6192957790664765209
+    second: ultimate-spirewind-tornado-atlas_28
+  - first:
+      213: 2956000811551372776
+    second: ultimate-spirewind-tornado-atlas_29
+  - first:
+      213: -1611488944314845068
+    second: ultimate-spirewind-tornado-atlas_30
+  - first:
+      213: -267971839939203994
+    second: ultimate-spirewind-tornado-atlas_31
+  - first:
+      213: 4069744428554303599
+    second: ultimate-spirewind-tornado-atlas_32
+  - first:
+      213: -3371506603088022738
+    second: ultimate-spirewind-tornado-atlas_33
+  - first:
+      213: -703450842200704349
+    second: ultimate-spirewind-tornado-atlas_34
+  - first:
+      213: -5883539908617503923
+    second: ultimate-spirewind-tornado-atlas_35
+  - first:
+      213: -6266427909548465142
+    second: ultimate-spirewind-tornado-atlas_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea65b42beb8e0414ba46a157b0f2de0a
+      internalID: 2012689164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259aedd70617cb44b8c6167c090de141
+      internalID: -1999948635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 666d98aef70e87846adeb15d7a9368de
+      internalID: -1246808360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d9e0d9bc741f24bb72fedb3a678561
+      internalID: 630012908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c8d03bcc2546a4bb1633299fde52a8
+      internalID: 1482683183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0848233ec3c6e634fae19af809f363ec
+      internalID: -1762216233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6dc30e5340f97d43bb4433fc3303d9a
+      internalID: -2111229114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb496653bb5cc004d8230dfc7dc285c5
+      internalID: -542211722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1d29e2aa36f1e4ea55b3dca7d7f5f0
+      internalID: -1092240649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85b62dcba90df4449ba7c23659fa9e1
+      internalID: -1714155259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f33b2f28fb2f74882ad57503497df7
+      internalID: 1326554364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7baab711bfb892849843ee4f8477c524
+      internalID: -665912979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab11dcb3df5f7f439598decd59c0029
+      internalID: 112832886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d6a9ea9859bf3c409b2db1b9255ec00
+      internalID: -1025758988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8365c00fccfcd4982a13218fb0db52
+      internalID: -937489797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-spirewind-tornado-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3089ca39995fbfe439bf2858e95da34c
+      internalID: -922453201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 77518bb0ede726742a4c2383fd4683c4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-spirewind-tornado-00: 2012689164
+      ultimate-spirewind-tornado-01: -1999948635
+      ultimate-spirewind-tornado-02: -1246808360
+      ultimate-spirewind-tornado-03: 630012908
+      ultimate-spirewind-tornado-04: 1482683183
+      ultimate-spirewind-tornado-05: -1762216233
+      ultimate-spirewind-tornado-06: -2111229114
+      ultimate-spirewind-tornado-07: -542211722
+      ultimate-spirewind-tornado-08: -1092240649
+      ultimate-spirewind-tornado-09: -1714155259
+      ultimate-spirewind-tornado-10: 1326554364
+      ultimate-spirewind-tornado-11: -665912979
+      ultimate-spirewind-tornado-12: 112832886
+      ultimate-spirewind-tornado-13: -1025758988
+      ultimate-spirewind-tornado-14: -937489797
+      ultimate-spirewind-tornado-15: -922453201
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

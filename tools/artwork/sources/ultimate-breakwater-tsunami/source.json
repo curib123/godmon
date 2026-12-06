@@ -1,0 +1,18 @@
+{
+  "skill": "Poseidon's Ocean Apocalypse",
+  "source_prototype": "proto-water-ultimate-breakwater-tsunami",
+  "production_id": "water-ultimate-breakwater-tsunami",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"An offshore current lifts\": caster-side charge around an open centre for the still-visible caster.",
+    "Row 2 frames 4-7 \"The shelf curls beyond the defender\": the large formation develops in place at or directly above the opponent.",
+    "Row 3 frames 8-11 \"The foam ridge breaks\": the formation reaches its marked contacts; native particles own the hit feedback.",
+    "Row 4 frames 12-15 \"Spent foam sinks\": the remaining formation falls or dissipates beside the receiver."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, RANGED Water skill POSEIDON'S OCEAN APOCALYPSE. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: ocean blue, foam white, teal currents and deep navy outlines; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: The caster stays at its anchor. An offshore shelf rolls up beyond the target. A narrow foam ridge bends and closes diagonally while the main mass folds into its own wake. Ripples drain outward. Row 1 frames 0-3 \"An offshore current lifts\": caster-side charge around an open centre for the still-visible caster. Row 2 frames 4-7 \"The shelf curls beyond the defender\": the large formation develops in place at or directly above the opponent. Row 3 frames 8-11 \"The foam ridge breaks\": the formation reaches its marked contacts; native particles own the hit feedback. Row 4 frames 12-15 \"Spent foam sinks\": the remaining formation falls or dissipates beside the receiver. AREA delivery: the effect must visibly expand, surround or converge on the target in rows 2 and 3, with one closing contact beat. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, POSEIDON'S OCEAN APOCALYPSE, a Water Ranged skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in ocean blue, foam white, teal currents and deep navy outlines. Centre motif: the skill's signature, \"The foam ridge breaks\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py water-ultimate-breakwater-tsunami",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateBreakwaterTsunami/ultimate-breakwater-tsunami-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-breakwater-tsunami.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-breakwater-tsunami-small.png"
+}
