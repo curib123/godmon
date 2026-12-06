@@ -5,9 +5,9 @@ using Aevareth.Adventure;
 using Aevareth.Core;
 using Aevareth.UI;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEngine;
-using UnityEngine.UI;
-using static Aevareth.Editor.CinematicAssetAuthoring;
+using UnityEngine.SceneManagement;
 
 namespace Aevareth.Editor
 {
@@ -22,8 +22,7 @@ namespace Aevareth.Editor
         private const string Root = "Assets/_Aevareth_Monster_Realm/";
         private const string ResourcesFolder = Root + "Resources/AevarethTestData";
         private const string MonsterFolder = Root + "Data/Adventure/Monsters";
-        private const string MapFolder = Root + "Data/Adventure/Maps";
-        private const string StrikeId = "electric-lightning-strike";
+        private const string WorldMapScene = Root + "Scenes/World Map/World Map.unity";
 
         [Serializable] private sealed class MapPosition { public string mapId, nodeId; public int facing; }
         [Serializable] private sealed class MonsterExperience { public string monsterId; public int experience; }
@@ -32,10 +31,11 @@ namespace Aevareth.Editor
         [Serializable] private sealed class ProgressFixture
         {
             public int version = WorldSession.CurrentSaveVersion;
+            public ExperienceCurveProfile experienceCurve = GameBalance.Current.ExperienceCurve;
             public string currentMapId = "verdant-reach";
             public string activeMonsterId = "leafkit";
-            public int coins = 9999999;
-            public string[] capturedMonsterIds, seenMonsterIds, equippedMonsterIds;
+            public int coins = 9999999, crystals = 9999999;
+            public string[] capturedMonsterIds, seenMonsterIds, equippedMonsterIds, storyFlags;
             public MapPosition[] currentNodes;
             public MonsterExperience[] monsterExperience;
             public SkillRecord[] learnedSkills, equippedSkills;
@@ -45,15 +45,19 @@ namespace Aevareth.Editor
         [MenuItem("Tools/Aevareth/Testing/Build Full-Cheat Android Test APK (Batch Only)")]
         public static void Build()
         {
-            if (!Application.isBatchMode ||
-                Environment.GetEnvironmentVariable("AEVARETH_TEST_SESSION") != "skill_showcase")
-                throw new InvalidOperationException(
-                    "Run in batch mode with AEVARETH_TEST_SESSION=skill_showcase.");
+            if (!Application.isBatchMode || !JourneySavePaths.IsTestSession)
+                throw new InvalidOperationException("Run in a batch Editor with AEVARETH_TEST_SESSION.");
+            PlatformerWorldSceneAuthoring.RequireIdleCleanScenes();
             if (EditorUserBuildSettings.activeBuildTarget != BuildTarget.Android)
                 throw new InvalidOperationException("Launch Unity with -buildTarget Android.");
             if (Directory.Exists(ResourcesFolder))
                 throw new InvalidOperationException(
                     "Leftover AevarethTestData Resources folder found. Inspect and remove it before building.");
+
+            string apk = AndroidPlaytestBuild.NewPath("AEVARETH_PLAYTEST_APK", ".apk");
+            string save = Path.ChangeExtension(apk, ".aevsave");
+            if (File.Exists(save) || Directory.Exists(save))
+                throw new InvalidOperationException("Choose a new output name for the full-cheat APK and save.");
 
             string oldFlag = Environment.GetEnvironmentVariable("AEVARETH_ANDROID_CHEAT_BUILD");
             try
@@ -61,6 +65,15 @@ namespace Aevareth.Editor
                 Directory.CreateDirectory(ResourcesFolder);
                 AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
                 CreateTestSave();
+                Directory.CreateDirectory(Path.GetDirectoryName(save));
+                var location = new SaveLocation(ResourcesFolder, isTestSession: true);
+                var exported = PortableJourneySaves.Export(location, save);
+                if (!exported.Success)
+                    throw new InvalidOperationException("Failed to export the portable test save: " + exported.Message);
+                var preview = PortableJourneySaves.ReadPreview(location, save);
+                if (!preview.Success)
+                    throw new InvalidOperationException("Failed to read the exported test save: " + preview.Message);
+                Debug.Log("AEVARETH_FULL_CHEAT_TEST_SAVE " + save);
                 AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
                 Environment.SetEnvironmentVariable("AEVARETH_ANDROID_CHEAT_BUILD", "1");
                 AndroidPlaytestBuild.BuildIsolated(PackageId, "Aevareth FULL CHEAT TEST");
@@ -79,35 +92,33 @@ namespace Aevareth.Editor
 
         private static void CreateTestSave()
         {
-            var monsters = AssetDatabase.FindAssets("t:MonsterDefinition", new[] { MonsterFolder })
-                .Select(guid => AssetDatabase.LoadAssetAtPath<MonsterDefinition>(
-                    AssetDatabase.GUIDToAssetPath(guid)))
-                .OrderBy(monster => monster.Id, StringComparer.Ordinal).ToArray();
-            if (monsters.Length != 80 || monsters.Any(monster =>
-                monster == null || string.IsNullOrEmpty(monster.Id)) ||
-                monsters.Select(monster => monster.Id).Distinct().Count() != 80)
-                throw new InvalidOperationException("Expected 80 unique monster families.");
             string[] firstFour = { "leafkit", "barkskip", "aquafin", "bramblekin" };
-            if (firstFour.Any(id => !monsters.Any(m => m.Id == id)))
+            var monsters = ElementalWorldContent.ReadProductionMonsters().Where(family => !family.retired)
+                .OrderBy(family => firstFour.Contains(family.id) ? Array.IndexOf(firstFour, family.id) : firstFour.Length)
+                .ThenBy(family => family.id, StringComparer.Ordinal)
+                .Select(family => AssetDatabase.LoadAssetAtPath<MonsterDefinition>(MonsterFolder + "/" + family.id + ".asset"))
+                .ToArray();
+            if (monsters.Any(monster => monster == null || monster.IsRetired || string.IsNullOrEmpty(monster.Id)) ||
+                monsters.Select(monster => monster.Id).Distinct(StringComparer.Ordinal).Count() != monsters.Length)
+                throw new InvalidOperationException("Every active family must have a unique monster definition.");
+            if (!monsters.Take(firstFour.Length).Select(monster => monster.Id).SequenceEqual(firstFour))
                 throw new InvalidOperationException("A test starter monster is missing.");
 
-            var maps = AssetDatabase.FindAssets("t:MapDefinition", new[] { MapFolder })
-                .Select(guid => AssetDatabase.LoadAssetAtPath<MapDefinition>(
-                    AssetDatabase.GUIDToAssetPath(guid)))
-                .OrderBy(map => map.Id, StringComparer.Ordinal).ToArray();
-            if (maps.Length != 10 || maps.Any(map => map == null || map.Nodes == null ||
-                !map.Nodes.Any(node => node != null && !string.IsNullOrEmpty(node.Id))))
-                throw new InvalidOperationException("Expected ten worlds with valid starting nodes.");
+            var maps = LoadPlayableMaps();
 
-            var skills = BattleSkills.All.Select(skill => skill.Id).ToArray();
-            if (BattleSkills.Find(StrikeId) == null)
-                throw new InvalidOperationException("Lightning Strike must be in the production skill catalog.");
+            string[] openingSkills = { "light-zenith-crown-ray", "water-abyssal-pressure-beam",
+                "electric-lightning-strike", "grass-root-aegis" };
+            if (openingSkills.Any(id => BattleSkills.Find(id) == null))
+                throw new InvalidOperationException("A featured test skill is missing from the published catalog.");
+            var skills = openingSkills.Concat(BattleSkills.All.Select(skill => skill.Id))
+                .Distinct(StringComparer.Ordinal).ToArray();
             var fixture = new ProgressFixture
             {
                 inventory = new[] { new InventoryRecord { itemId = ItemIds.LearnSkillItem, count = GameBalance.Current.MaxItemStack } },
                 capturedMonsterIds = monsters.Select(m => m.Id).ToArray(),
                 seenMonsterIds = monsters.Select(m => m.Id).ToArray(),
                 equippedMonsterIds = firstFour,
+                storyFlags = maps.Select(map => "campaign-legacy-access:" + map.Id).ToArray(),
                 currentNodes = maps.Select(map => new MapPosition
                 {
                     mapId = map.Id,
@@ -115,7 +126,7 @@ namespace Aevareth.Editor
                 }).ToArray(),
                 monsterExperience = monsters.Select(m => new MonsterExperience
                 {
-                    monsterId = m.Id, experience = MonsterGrowth.ExperienceForLevel(100)
+                    monsterId = m.Id, experience = MonsterGrowth.MaxExperience
                 }).ToArray(),
                 learnedSkills = monsters.Select(m => new SkillRecord
                 {
@@ -124,22 +135,46 @@ namespace Aevareth.Editor
                 equippedSkills = monsters.Select((m, i) => new SkillRecord
                 {
                     monsterId = m.Id,
-                    skillIds = firstFour.Take(3).Contains(m.Id)
-                        ? new[] { StrikeId, "electric-lightning-dash", "grass-leaf-dart", "grass-root-aegis" }
-                        : Enumerable.Range(0, 4).Select(offset => skills[(i + offset) % skills.Length]).ToArray()
+                    skillIds = Enumerable.Range(0, 4).Select(offset => skills[(i * 4 + offset) % skills.Length]).ToArray()
                 }).ToArray()
             };
 
+            if (fixture.equippedSkills.SelectMany(record => record.skillIds).Distinct(StringComparer.Ordinal).Count() != skills.Length)
+                throw new InvalidOperationException("Every playable skill needs a pre-equipped test companion.");
             File.WriteAllText(ResourcesFolder + "/world-progress.json", JsonUtility.ToJson(fixture, true));
             new JourneyProfileStore(ResourcesFolder + "/journey-profile.json").Save(
-                new JourneyProfile("wanderer", "leafkit", "Full Cheat Tester", 20,
+                new JourneyProfile("wanderer", fixture.activeMonsterId, "Full Cheat Tester", 20,
                     JourneyOnboardingStage.Complete));
             var validation = new WorldSession(ResourcesFolder + "/world-progress.json");
-            if (validation.LoadedSaveVersion != 14 ||
-                validation.Progress.CapturedMonsterIds.Count != 80 ||
-                validation.Progress.EquippedMonsterIds.Count != 4 ||
+            if (validation.LoadedSaveVersion != WorldSession.CurrentSaveVersion ||
+                validation.GetOwnedMonsters(fixture.activeMonsterId, monsters).Count != monsters.Length ||
+                monsters.Any(monster => validation.Progress.GetMonsterLevel(monster.Id) != MonsterGrowth.MaxLevel) ||
+                !validation.Progress.EquippedMonsterIds.SequenceEqual(firstFour) ||
+                maps.Any(map => !validation.IsWorldUnlocked(map) || !map.Nodes.Any(node =>
+                    node != null && node.Id == validation.Progress.GetCurrentNodeId(map.Id))) ||
                 validation.Progress.GetItemCount(ItemIds.LearnSkillItem) != GameBalance.Current.MaxItemStack)
                 throw new InvalidOperationException("Full cheat test save validation failed: " + validation.LastError);
+            Debug.Log($"AEVARETH_FULL_CHEAT_ROSTER monsters={monsters.Length} maps={maps.Length} skills={skills.Length}");
+        }
+
+        private static MapDefinition[] LoadPlayableMaps()
+        {
+            var scene = SceneManager.GetSceneByPath(WorldMapScene);
+            bool opened = !scene.isLoaded;
+            if (opened) scene = EditorSceneManager.OpenScene(WorldMapScene, OpenSceneMode.Additive);
+            try
+            {
+                var screen = scene.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<WorldMapScreen>(true)).Single();
+                var catalog = RealmAdventureCatalog.Load();
+                var maps = catalog.Worlds.Where(screen.CanEnterPlatformerWorld).ToArray();
+                if (!maps.Any(map => map.Id == "verdant-reach"))
+                    throw new InvalidOperationException("The saved Verdant Reach course must be playable in this build.");
+                return maps;
+            }
+            finally
+            {
+                if (opened) EditorSceneManager.CloseScene(scene, true);
+            }
         }
     }
 }

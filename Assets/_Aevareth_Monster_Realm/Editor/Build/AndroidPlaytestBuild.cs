@@ -381,7 +381,7 @@ namespace Aevareth.Editor
             return path;
         }
 
-        private static string NewPath(string variable, string extension)
+        internal static string NewPath(string variable, string extension)
         {
             string value = Environment.GetEnvironmentVariable(variable);
             if (string.IsNullOrWhiteSpace(value)) throw new InvalidOperationException("Missing build environment variable: " + variable);

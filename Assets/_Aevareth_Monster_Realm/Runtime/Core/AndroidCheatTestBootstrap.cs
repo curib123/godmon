@@ -13,11 +13,12 @@ namespace Aevareth.Core
     {
         private const string TestPackage = "com.aevareth.monster.fullcheat.test";
         private const string ResourceRoot = "AevarethTestData/";
+        internal static bool IsTestPackage => string.Equals(Application.identifier, TestPackage, StringComparison.Ordinal);
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
         private static void InitializeTestSave()
         {
-            if (!string.Equals(Application.identifier, TestPackage, StringComparison.Ordinal))
+            if (!IsTestPackage)
             {
                 Debug.LogError("Aevareth cheat build has the wrong application ID; refusing to seed data.");
                 return;

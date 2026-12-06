@@ -217,7 +217,10 @@ Versions 1-3 load unchanged: already-complete journeys become `NotOffered` (Repl
 * Packages carry `testSession`; production refuses test packages and vice
   versa. Test exports are named `Aevareth_TestSave_*`.
 * `AndroidCheatTestBootstrap` is compiled only with `AEVARETH_ANDROID_CHEAT_TEST`
-  and a separate application id, so production APKs never receive that data.
+  and seeds the isolated full-cheat APK on its first launch. The batch
+  workflow at `Aevareth.Editor.AndroidFullCheatTestBuild.Build` also exports
+  a matching test-scoped `.aevsave` next to the APK. In the test app, use
+  **Load Game → Load Save File** to restore that fixture after testing.
 * EditMode tests use `SaveLocation` objects on OS temp folders and never touch the
   player's saves.
 

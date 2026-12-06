@@ -102,7 +102,7 @@ namespace Aevareth.Core
         internal SaveLocation(string directory, bool isTestSession, Func<string> reload, Action<string> beforeFileOperation)
             : this(directory, isTestSession, reload) => BeforeFileOperation = beforeFileOperation;
 
-        /// <summary>The player's real storage (or the explicit Editor test-session storage).</summary>
+        /// <summary>The current player's storage and portable-save environment.</summary>
         public static SaveLocation Default
         {
             get
@@ -110,6 +110,8 @@ namespace Aevareth.Core
                 bool test = false;
 #if UNITY_EDITOR
                 test = JourneySavePaths.IsTestSession;
+#elif UNITY_ANDROID && AEVARETH_ANDROID_CHEAT_TEST
+                test = AndroidCheatTestBootstrap.IsTestPackage;
 #endif
                 return new SaveLocation(JourneySavePaths.DirectoryPath, test, ReloadRunningSession);
             }
