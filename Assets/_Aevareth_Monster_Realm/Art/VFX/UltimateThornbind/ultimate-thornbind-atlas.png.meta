@@ -1,0 +1,688 @@
+fileFormatVersion: 2
+guid: eebde25b54a94714ea59a02bb799a28a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3691350810400359830
+    second: ultimate-thornbind-atlas_0
+  - first:
+      213: -769989195122497137
+    second: ultimate-thornbind-atlas_1
+  - first:
+      213: 5339413778417538235
+    second: ultimate-thornbind-atlas_2
+  - first:
+      213: -2126731509320846520
+    second: ultimate-thornbind-atlas_3
+  - first:
+      213: -4382824549096892961
+    second: ultimate-thornbind-atlas_4
+  - first:
+      213: 823275039586650075
+    second: ultimate-thornbind-atlas_5
+  - first:
+      213: -5334699669336340907
+    second: ultimate-thornbind-atlas_6
+  - first:
+      213: 5033323796030005504
+    second: ultimate-thornbind-atlas_7
+  - first:
+      213: 4432794639898386295
+    second: ultimate-thornbind-atlas_8
+  - first:
+      213: -5055952642006673725
+    second: ultimate-thornbind-atlas_9
+  - first:
+      213: -1155992603278223953
+    second: ultimate-thornbind-atlas_10
+  - first:
+      213: 7145506795101418886
+    second: ultimate-thornbind-atlas_11
+  - first:
+      213: -5295964478562355134
+    second: ultimate-thornbind-atlas_12
+  - first:
+      213: -4666331006013684267
+    second: ultimate-thornbind-atlas_13
+  - first:
+      213: 7379451279632698822
+    second: ultimate-thornbind-atlas_14
+  - first:
+      213: 3271103698867747879
+    second: ultimate-thornbind-atlas_15
+  - first:
+      213: -7040447545366653395
+    second: ultimate-thornbind-atlas_16
+  - first:
+      213: 5454848701249658284
+    second: ultimate-thornbind-atlas_17
+  - first:
+      213: 7249313834561227754
+    second: ultimate-thornbind-atlas_18
+  - first:
+      213: 1200691293646124243
+    second: ultimate-thornbind-atlas_19
+  - first:
+      213: 120067261824124649
+    second: ultimate-thornbind-atlas_20
+  - first:
+      213: 1957911632461496702
+    second: ultimate-thornbind-atlas_21
+  - first:
+      213: 974121251348043859
+    second: ultimate-thornbind-atlas_22
+  - first:
+      213: 5303836168603896678
+    second: ultimate-thornbind-atlas_23
+  - first:
+      213: -1676321498013745708
+    second: ultimate-thornbind-atlas_24
+  - first:
+      213: -2279120347752617490
+    second: ultimate-thornbind-atlas_25
+  - first:
+      213: 3020789466113670765
+    second: ultimate-thornbind-atlas_26
+  - first:
+      213: -6098670235077658985
+    second: ultimate-thornbind-atlas_27
+  - first:
+      213: 397631776432562815
+    second: ultimate-thornbind-atlas_28
+  - first:
+      213: -6025101033668741729
+    second: ultimate-thornbind-atlas_29
+  - first:
+      213: -7476644910458930193
+    second: ultimate-thornbind-atlas_30
+  - first:
+      213: 3771866522992970215
+    second: ultimate-thornbind-atlas_31
+  - first:
+      213: -5870407015754355977
+    second: ultimate-thornbind-atlas_32
+  - first:
+      213: 6095110416115835500
+    second: ultimate-thornbind-atlas_33
+  - first:
+      213: 1240627260587368786
+    second: ultimate-thornbind-atlas_34
+  - first:
+      213: 669703792912361112
+    second: ultimate-thornbind-atlas_35
+  - first:
+      213: 7217354827056402352
+    second: ultimate-thornbind-atlas_36
+  - first:
+      213: 3775227863220505812
+    second: ultimate-thornbind-atlas_37
+  - first:
+      213: -2141245710002087065
+    second: ultimate-thornbind-atlas_38
+  - first:
+      213: 3612920240554528978
+    second: ultimate-thornbind-atlas_39
+  - first:
+      213: -8776509800281818947
+    second: ultimate-thornbind-atlas_40
+  - first:
+      213: -8382210080543634950
+    second: ultimate-thornbind-atlas_41
+  - first:
+      213: 7041077138221552027
+    second: ultimate-thornbind-atlas_42
+  - first:
+      213: -8842973470754007965
+    second: ultimate-thornbind-atlas_43
+  - first:
+      213: -2183231447738454213
+    second: ultimate-thornbind-atlas_44
+  - first:
+      213: 5808710378632334414
+    second: ultimate-thornbind-atlas_45
+  - first:
+      213: -863097980332852197
+    second: ultimate-thornbind-atlas_46
+  - first:
+      213: 3796936375945335184
+    second: ultimate-thornbind-atlas_47
+  - first:
+      213: 3891753138197305694
+    second: ultimate-thornbind-atlas_48
+  - first:
+      213: -5801726797629339587
+    second: ultimate-thornbind-atlas_49
+  - first:
+      213: -7617371372078611350
+    second: ultimate-thornbind-atlas_50
+  - first:
+      213: -7399588993606628709
+    second: ultimate-thornbind-atlas_51
+  - first:
+      213: -7028759113791785146
+    second: ultimate-thornbind-atlas_52
+  - first:
+      213: -150786463406355221
+    second: ultimate-thornbind-atlas_53
+  - first:
+      213: 324859563581923030
+    second: ultimate-thornbind-atlas_54
+  - first:
+      213: 1083914981124107156
+    second: ultimate-thornbind-atlas_55
+  - first:
+      213: 6180679382120066570
+    second: ultimate-thornbind-atlas_56
+  - first:
+      213: 2899425282172397931
+    second: ultimate-thornbind-atlas_57
+  - first:
+      213: 6510086196299543700
+    second: ultimate-thornbind-atlas_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-thornbind-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf8f20e63549de41993dbca1103a99d
+      internalID: -2015165148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6018025000302b3428cdd3765ed09412
+      internalID: 1497893121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977db56152e38de48910864601067837
+      internalID: -709429208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3508ce1dc7f4ef1479dd89641114856c
+      internalID: -756471447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d991bb5dd1df4b4890331e4734f3e17
+      internalID: 1329662553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eea85dd6cc266c43844833c96428b3c
+      internalID: 448035964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e038774b81a37149821f4e33b8ed0d3
+      internalID: 651844424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46204967063c01549b44b4cb77526c11
+      internalID: -1973967794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: facaf6376f2e2f047b27155a8bbf5284
+      internalID: -1836430122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb8141dcf045a9a46970908d275bfa7f
+      internalID: 1562666524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad31a6d1308dd64a837667e69be3845
+      internalID: -2118969385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c031783c8bd18149963fe9e083e4de8
+      internalID: 1171337499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0431a38e1e839ce47b120c0e7ef3bc24
+      internalID: 1577282997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e847b947029af5a4c9894034d778f2c7
+      internalID: 66153447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e329667de3a2dc4199835d8d68de033
+      internalID: -1296808673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-thornbind-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c77111ddd65b9e0468a706309f4cd206
+      internalID: -1679264554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 51f9d2bbd1f859c42ae06e77b5616c89
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-thornbind-00: -2015165148
+      ultimate-thornbind-01: 1497893121
+      ultimate-thornbind-02: -709429208
+      ultimate-thornbind-03: -756471447
+      ultimate-thornbind-04: 1329662553
+      ultimate-thornbind-05: 448035964
+      ultimate-thornbind-06: 651844424
+      ultimate-thornbind-07: -1973967794
+      ultimate-thornbind-08: -1836430122
+      ultimate-thornbind-09: 1562666524
+      ultimate-thornbind-10: -2118969385
+      ultimate-thornbind-11: 1171337499
+      ultimate-thornbind-12: 1577282997
+      ultimate-thornbind-13: 66153447
+      ultimate-thornbind-14: -1296808673
+      ultimate-thornbind-15: -1679264554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

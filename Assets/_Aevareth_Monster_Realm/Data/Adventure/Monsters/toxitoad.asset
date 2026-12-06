@@ -30,9 +30,10 @@ MonoBehaviour:
   - dark-nightraven-volley
   - psychic-mindquake-dome
   - poison-thornshell-ward
+  - poison-ultimate-toxic-spore-rain
   - poison-venomthorn-spray
   - poison-venom-rupture
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000004b0000005000000064000000
   Front: {fileID: -2690792559708188323, guid: 0971af18eafd0934ca42ff54618a322e, type: 3}
   Back: {fileID: -2690792559708188323, guid: 0971af18eafd0934ca42ff54618a322e, type: 3}
   EvolutionFront:

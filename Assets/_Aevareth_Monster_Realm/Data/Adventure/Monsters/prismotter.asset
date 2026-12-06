@@ -37,8 +37,9 @@ MonoBehaviour:
   - glass-shatter-bloom
   - glass-clearvault-ward
   - terra-closing-escarpment
+  - glass-ultimate-sliver-step
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d00000032000000370000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d00000032000000370000004b0000005a00000064000000
   Front: {fileID: 21300000, guid: fbb960e9f7f9c9146a94cea1aa218464, type: 3}
   Back: {fileID: 21300000, guid: fbb960e9f7f9c9146a94cea1aa218464, type: 3}
   EvolutionFront:

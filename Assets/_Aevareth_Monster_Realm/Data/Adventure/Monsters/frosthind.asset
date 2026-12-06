@@ -31,9 +31,10 @@ MonoBehaviour:
   - grass-leafsplit-volley
   - ice-iceberg-rise
   - ice-needlestorm-rain
+  - ice-ultimate-iceberg-rise
   - ice-hailstep-volley
   - ice-frostbite-fang
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d0000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d0000003c0000004b0000005000000064000000
   Front: {fileID: -7813102268451743204, guid: d5b5e563a6ee8aa499dd4f5f19a536fd, type: 3}
   Back: {fileID: -7813102268451743204, guid: d5b5e563a6ee8aa499dd4f5f19a536fd, type: 3}
   EvolutionFront:

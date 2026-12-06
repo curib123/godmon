@@ -186,4 +186,33 @@ The scoped EditMode run passed 131 cases, including authored bindings, learnset 
 
 The final graphics-enabled run passed 50 PlayMode cases. It covered both battle directions for every published Ultimate, six dedicated Shield cases and two reduced-motion checks. Desktop captures at 360 × 640 and 540 × 1200 cover all 18 elements. Player-side sampling measured a peak of 20 particles among the authored cast emitters. The four Ultimate Shield orbits each use 16 vertices and eight triangles across two depth canvases and one shared texture per orbit. These are Editor measurements. Android frame time, texture residency and device audio remain open.
 
-The other 104 designs still need production assets, integration and verification. The progression audit found a later free milestone for 122 designs overall. Rootbind Crush and Venom Rupture still require a separate family or milestone decision.
+At that release, 104 designs remained. The progression audit found a later free milestone for 122 designs overall. Rootbind Crush and Venom Rupture still require a separate family or milestone decision.
+
+## Twenty more playable counterparts
+
+The next 20 published Ultimates add one counterpart per element and a second Shield for Grass and Water. Each has two authored family grants at free milestones after the family learns its original skill. The inventory now contains 168 playable skills, including 41 Ultimates.
+
+| Ultimate | Family unlocks | Uses | Contacts |
+| --- | --- | ---: | ---: |
+| Briar Labyrinth | Vinelo, Fenna at level 65 | 2 | 1 |
+| Grave of the Tides | Raybi, Brinelo at level 75 | 2 | 1 |
+| Nine Furnace Gates | Flaro, Emberpip at level 80 | 2 | 3 |
+| Seraph's Split Wing | Coppa, Ambi at level 95 | 2 | 2 |
+| Chain of the Stormsmith | Joltip, Zapgoat at level 80 | 2 | 3 |
+| Breach of the Blue Shelf | Snowfawn, Chillpip at level 75 | 2 | 1 |
+| Heliograph Ascendant | Goldlamb, Sollet at level 70 | 2 | 1 |
+| The Long Night's Bite | Noxi, Duskini at level 90 | 2 | 1 |
+| Garden of Falling Venom | Jadehop, Sloki at level 75 | 2 | 3 |
+| The Unspoken Sentence | Piporb, Sero at level 70 | 2 | 1 |
+| Continental Shoulder | Sunlo, Rocklet at level 85 | 2 | 1 |
+| Regalia of the Four Fangs | Wivvi, Skyfoal at level 90 | 2 | 1 |
+| The Fable Eats Its Ending | Aurali, Rosafawn at level 90 | 2 | 1 |
+| Magnetic Siege Engines | Coggo, Rivilo at level 85 | 2 | 3 |
+| The Geode Below the World | Islet, Pebgem at level 90 | 2 | 1 |
+| Crown of Falling Acorns | Buddo, Mossalo at level 70 | 2 | 1 |
+| Spectral Sliver Waltz | Shimil, Glasskit at level 90 | 2 | 1 |
+| The Silent Frequency | Bunbit, Pulso at level 70 | 2 | 1 |
+| Athena's Living Citadel | Budbuck, Roslet at level 75 | 1 | 0 |
+| Thetis' Drowned Palace | Rillip, Crabli at level 80 | 1 | 0 |
+
+The two shield casts activate their own four-face orbits. Continental Shoulder drives two dark basalt plates together along a turquoise mineral seam. The four new Direct effects use measured fractions of the remaining combat lane to keep their art in view on both sides. Twenty original cast atlases, twenty runes and two shield masters are stored with their generation briefs under `tools/artwork/sources/`.

@@ -28,9 +28,10 @@ MonoBehaviour:
   - psychic-foresight-palm
   - psychic-mindquake-dome
   - dark-nightclaw-triple
+  - psychic-ultimate-psyshard-sigil
   - psychic-echo-palm-series
   - psychic-orbitfall-breaker
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000460000005000000064000000
   Front: {fileID: 21300000, guid: a6b0d752425c1734fbca61e7507e1d53, type: 3}
   Back: {fileID: 21300000, guid: a6b0d752425c1734fbca61e7507e1d53, type: 3}
   EvolutionFront:

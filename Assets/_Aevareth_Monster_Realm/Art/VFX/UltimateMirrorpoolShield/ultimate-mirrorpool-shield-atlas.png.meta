@@ -1,0 +1,745 @@
+fileFormatVersion: 2
+guid: 53d76c20e7a1fa6418229e5c605d110f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5524333209058083229
+    second: ultimate-mirrorpool-shield-atlas_0
+  - first:
+      213: 3362506780802768242
+    second: ultimate-mirrorpool-shield-atlas_1
+  - first:
+      213: 2840062322315400997
+    second: ultimate-mirrorpool-shield-atlas_2
+  - first:
+      213: -1824116678778055173
+    second: ultimate-mirrorpool-shield-atlas_3
+  - first:
+      213: -2777421660046195803
+    second: ultimate-mirrorpool-shield-atlas_4
+  - first:
+      213: 381483025439400410
+    second: ultimate-mirrorpool-shield-atlas_5
+  - first:
+      213: -5666061704965211916
+    second: ultimate-mirrorpool-shield-atlas_6
+  - first:
+      213: -6574814418274811063
+    second: ultimate-mirrorpool-shield-atlas_7
+  - first:
+      213: 2271001885102753608
+    second: ultimate-mirrorpool-shield-atlas_8
+  - first:
+      213: 2510652136497059303
+    second: ultimate-mirrorpool-shield-atlas_9
+  - first:
+      213: -5963356654203124327
+    second: ultimate-mirrorpool-shield-atlas_10
+  - first:
+      213: 7697577962319439871
+    second: ultimate-mirrorpool-shield-atlas_11
+  - first:
+      213: 471450017403710441
+    second: ultimate-mirrorpool-shield-atlas_12
+  - first:
+      213: 5085834993809239445
+    second: ultimate-mirrorpool-shield-atlas_13
+  - first:
+      213: -8459741087189284452
+    second: ultimate-mirrorpool-shield-atlas_14
+  - first:
+      213: 2185917017859201388
+    second: ultimate-mirrorpool-shield-atlas_15
+  - first:
+      213: 6207410067551223614
+    second: ultimate-mirrorpool-shield-atlas_16
+  - first:
+      213: 7707848339814134702
+    second: ultimate-mirrorpool-shield-atlas_17
+  - first:
+      213: -4385648666030929633
+    second: ultimate-mirrorpool-shield-atlas_18
+  - first:
+      213: 6584595574324283564
+    second: ultimate-mirrorpool-shield-atlas_19
+  - first:
+      213: -7040137284294241535
+    second: ultimate-mirrorpool-shield-atlas_20
+  - first:
+      213: 6840571161494761936
+    second: ultimate-mirrorpool-shield-atlas_21
+  - first:
+      213: 4398669665187315490
+    second: ultimate-mirrorpool-shield-atlas_22
+  - first:
+      213: -6656566988359598048
+    second: ultimate-mirrorpool-shield-atlas_23
+  - first:
+      213: -1326111478152025445
+    second: ultimate-mirrorpool-shield-atlas_24
+  - first:
+      213: 7340597325819156565
+    second: ultimate-mirrorpool-shield-atlas_25
+  - first:
+      213: 4580325635112619593
+    second: ultimate-mirrorpool-shield-atlas_26
+  - first:
+      213: -1163520013061204722
+    second: ultimate-mirrorpool-shield-atlas_27
+  - first:
+      213: -2909287652464708006
+    second: ultimate-mirrorpool-shield-atlas_28
+  - first:
+      213: -7638827999627289278
+    second: ultimate-mirrorpool-shield-atlas_29
+  - first:
+      213: -3944148684654228202
+    second: ultimate-mirrorpool-shield-atlas_30
+  - first:
+      213: 3995144295956224804
+    second: ultimate-mirrorpool-shield-atlas_31
+  - first:
+      213: -4293052320818066224
+    second: ultimate-mirrorpool-shield-atlas_32
+  - first:
+      213: 6453011330081044524
+    second: ultimate-mirrorpool-shield-atlas_33
+  - first:
+      213: -6014227297921193046
+    second: ultimate-mirrorpool-shield-atlas_34
+  - first:
+      213: -8192543660563983632
+    second: ultimate-mirrorpool-shield-atlas_35
+  - first:
+      213: 2658135184719991777
+    second: ultimate-mirrorpool-shield-atlas_36
+  - first:
+      213: 6893747454398443380
+    second: ultimate-mirrorpool-shield-atlas_37
+  - first:
+      213: -4921862878895651821
+    second: ultimate-mirrorpool-shield-atlas_38
+  - first:
+      213: -7219425469573728885
+    second: ultimate-mirrorpool-shield-atlas_39
+  - first:
+      213: -6691692460785752962
+    second: ultimate-mirrorpool-shield-atlas_40
+  - first:
+      213: -1621197865965995667
+    second: ultimate-mirrorpool-shield-atlas_41
+  - first:
+      213: -3531427046827826305
+    second: ultimate-mirrorpool-shield-atlas_42
+  - first:
+      213: -2867651507550787713
+    second: ultimate-mirrorpool-shield-atlas_43
+  - first:
+      213: 6614632227170962150
+    second: ultimate-mirrorpool-shield-atlas_44
+  - first:
+      213: 3357897928382474566
+    second: ultimate-mirrorpool-shield-atlas_45
+  - first:
+      213: -2918817930995477394
+    second: ultimate-mirrorpool-shield-atlas_46
+  - first:
+      213: -3618724119404415585
+    second: ultimate-mirrorpool-shield-atlas_47
+  - first:
+      213: -2591439513659474083
+    second: ultimate-mirrorpool-shield-atlas_48
+  - first:
+      213: -8630593487836135911
+    second: ultimate-mirrorpool-shield-atlas_49
+  - first:
+      213: 4848159011021062395
+    second: ultimate-mirrorpool-shield-atlas_50
+  - first:
+      213: -2218682830065991066
+    second: ultimate-mirrorpool-shield-atlas_51
+  - first:
+      213: 8118775297992475673
+    second: ultimate-mirrorpool-shield-atlas_52
+  - first:
+      213: 3492848991286286371
+    second: ultimate-mirrorpool-shield-atlas_53
+  - first:
+      213: 6119385356249182266
+    second: ultimate-mirrorpool-shield-atlas_54
+  - first:
+      213: -6658161251651298715
+    second: ultimate-mirrorpool-shield-atlas_55
+  - first:
+      213: 6615447858306561318
+    second: ultimate-mirrorpool-shield-atlas_56
+  - first:
+      213: -3484528443977630222
+    second: ultimate-mirrorpool-shield-atlas_57
+  - first:
+      213: -4163624299154676819
+    second: ultimate-mirrorpool-shield-atlas_58
+  - first:
+      213: -773130731765410270
+    second: ultimate-mirrorpool-shield-atlas_59
+  - first:
+      213: 5508575989705078136
+    second: ultimate-mirrorpool-shield-atlas_60
+  - first:
+      213: 6144157059327015109
+    second: ultimate-mirrorpool-shield-atlas_61
+  - first:
+      213: -6551988079033250473
+    second: ultimate-mirrorpool-shield-atlas_62
+  - first:
+      213: -2634646209543169320
+    second: ultimate-mirrorpool-shield-atlas_63
+  - first:
+      213: -718979015379316253
+    second: ultimate-mirrorpool-shield-atlas_64
+  - first:
+      213: 6859354731215690205
+    second: ultimate-mirrorpool-shield-atlas_65
+  - first:
+      213: 272549859202013185
+    second: ultimate-mirrorpool-shield-atlas_66
+  - first:
+      213: -675317536444835467
+    second: ultimate-mirrorpool-shield-atlas_67
+  - first:
+      213: 1305569917009020156
+    second: ultimate-mirrorpool-shield-atlas_68
+  - first:
+      213: -8577298103225358735
+    second: ultimate-mirrorpool-shield-atlas_69
+  - first:
+      213: -4427340641002278916
+    second: ultimate-mirrorpool-shield-atlas_70
+  - first:
+      213: 2582113029668299350
+    second: ultimate-mirrorpool-shield-atlas_71
+  - first:
+      213: 5334812560005927198
+    second: ultimate-mirrorpool-shield-atlas_72
+  - first:
+      213: -5715792277053609700
+    second: ultimate-mirrorpool-shield-atlas_73
+  - first:
+      213: -4854298510988480598
+    second: ultimate-mirrorpool-shield-atlas_74
+  - first:
+      213: -8943294876139226184
+    second: ultimate-mirrorpool-shield-atlas_75
+  - first:
+      213: -347040143109254409
+    second: ultimate-mirrorpool-shield-atlas_76
+  - first:
+      213: -7832111476241096890
+    second: ultimate-mirrorpool-shield-atlas_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0e3032ee868fb0469acf73ca9a56344
+      internalID: -713799789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e15ece99c400da41bb6be25d391411c
+      internalID: -307059151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be6343207f39b3d4b9b479a0051cfe0b
+      internalID: 1432966167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5217be6a18a22a44aaee7b780e342015
+      internalID: 731631010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eaeca49ffaef314cbcd2799ace77fce
+      internalID: -883391202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94bba79e1b34904994e6998e165f860
+      internalID: -2143942802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eab8d1bb8107c54084e613fc591eeb5
+      internalID: -1331226742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83755ea3220667408f416283a819bb5
+      internalID: 222108473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671b14526cb518247adef4e1c33261df
+      internalID: -879347505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd464562c8b32c48a5d4eb7b9ae65c9
+      internalID: -1066063333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d4f09aae30f09a4a89f03105b36acc7
+      internalID: 1111020289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ded64767d5478844b9968c6311db4c2
+      internalID: 1760120436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43056875685cd194187365675e1c712a
+      internalID: -2108042086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e1e4db8ecb36c418943e43ade0619e
+      internalID: -774794497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1435b7e35c4c8e246916af45e42a5e15
+      internalID: 1055034792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mirrorpool-shield-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe3e4d912e25024f8a6b7235e0676f2
+      internalID: 848024521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5a0d57df18b174147a6f2494e89f5977
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-mirrorpool-shield-00: -713799789
+      ultimate-mirrorpool-shield-01: -307059151
+      ultimate-mirrorpool-shield-02: 1432966167
+      ultimate-mirrorpool-shield-03: 731631010
+      ultimate-mirrorpool-shield-04: -883391202
+      ultimate-mirrorpool-shield-05: -2143942802
+      ultimate-mirrorpool-shield-06: -1331226742
+      ultimate-mirrorpool-shield-07: 222108473
+      ultimate-mirrorpool-shield-08: -879347505
+      ultimate-mirrorpool-shield-09: -1066063333
+      ultimate-mirrorpool-shield-10: 1111020289
+      ultimate-mirrorpool-shield-11: 1760120436
+      ultimate-mirrorpool-shield-12: -2108042086
+      ultimate-mirrorpool-shield-13: -774794497
+      ultimate-mirrorpool-shield-14: 1055034792
+      ultimate-mirrorpool-shield-15: 848024521
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

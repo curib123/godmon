@@ -86,10 +86,16 @@ namespace Aevareth.Tests.EditMode
                             Assert.That(track.Frames, Has.Length.EqualTo(expected), spec.productionId + " / " + track.Image.name);
                         }
                     Assert.That(score.Sprites.All(track => track.Start < track.End && track.Start >= 0 && track.End <= 1), Is.True, spec.productionId);
-                    if (spec.productionId == "metal-ferric-salvo")
+                    if (spec.motion is "split-wing" or "long-night-bite" or "continental-shoulder" or "sliver-waltz")
+                        foreach (var track in score.Sprites)
+                        {
+                            Assert.That(track.MeleeReach.x, Is.InRange(0f, 1f), spec.productionId);
+                            Assert.That(track.MeleeReach.y, Is.InRange(0f, 1f), spec.productionId);
+                        }
+                    if (spec.productionId == "metal-ferric-salvo" || spec.UsesVolley)
                     {
                         var wedges = score.Sprites.Where(track => track.IndependentFlight).ToArray();
-                        Assert.That(wedges, Has.Length.EqualTo(3));
+                        Assert.That(wedges, Has.Length.EqualTo(spec.hits));
                         Assert.That(wedges.Select(track => track.End), Is.EqualTo(score.StrikeMarkers));
                         Assert.That(wedges.All(track => !track.EndAtContact), Is.True);
                         Assert.That(score.Sprites.Any(track => track.Anchor == SkillAuthoredSequence.Anchor.Caster &&

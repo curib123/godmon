@@ -5,6 +5,7 @@
 Supply, in tools/artwork/sources/<slug>/ (the folder whose source.json holds the prompts and the 16-frame contract):
   atlas-source.png   4 x 4 transparent frames, read left to right, top to bottom, following source.json
   rune-source.png    a round rune on a transparent square
+  master-source.png optional separate transparent master for an individual Shield orbit
 The script writes the 2048 x 2048 atlas and both rune sizes at the spec's paths (the same cleanup, edge-colour bleed
 and premultiplied resampling every produced skill uses), then validates the 16 cells. See docs/skill-production-pipeline.md.
 For an elemental Shield, --legacy-atlas exports the archived atlas to Builds without changing the game assets.
@@ -62,8 +63,15 @@ def main(skill_id, legacy_atlas=False):
         assert max(cell[0].max(), cell[-1].max(), cell[:, 0].max(), cell[:, -1].max()) <= 8, f'frame {frame} touches its cell edge'
         assert (cell > 100).sum() > 100, f'frame {frame} is empty'
     if s.get('shieldMaster'):
-        # The settled third row contains the clear, fully formed orbit silhouette.
-        atlas.crop((1024, 1024, 1536, 1536)).save(REPO / s['shieldMaster'], optimize=True)
+        master_source = sources / 'master-source.png'
+        if master_source.is_file():
+            rgb, coverage = art.clean(str(master_source))
+            rgb, coverage = art.resize_premultiplied(rgb, coverage, 512)
+            master = Image.fromarray((np.dstack([art.bleed(rgb, coverage), coverage]) * 255 + .5).astype("uint8"), "RGBA")
+        else:
+            # The settled third row contains the clear, fully formed orbit silhouette.
+            master = atlas.crop((1024, 1024, 1536, 1536))
+        master.save(REPO / s['shieldMaster'], optimize=True)
     print('Validated sixteen transparent ' + s['name'] + ' frames'
           + (f' at {art.ATLAS}.' if legacy_atlas else ' and two rune sizes.'))
 

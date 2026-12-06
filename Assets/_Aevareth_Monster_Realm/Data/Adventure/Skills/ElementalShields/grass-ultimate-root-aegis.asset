@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8496929548e463380ad525564e7f5a1, type: 3}
+  m_Name: grass-ultimate-root-aegis
+  m_EditorClassIdentifier: Aevareth.Runtime::Aevareth.UI.ElementalShieldStyle
+  Element: 0
+  Master: {fileID: 2800000, guid: c104c821f25f88243b7e8065aa53a819, type: 3}
+  Period: 4.35
+  GatherSeconds: 0.43
+  ExpireSeconds: 0.45
+  Recoil: 0.68
+  SpinDirection: 1
+  OrbitFaces: 4

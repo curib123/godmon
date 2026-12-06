@@ -40,7 +40,8 @@ namespace Aevareth.Editor
             public float[] accent, edge, core;
             public string atlas, icon, smallIcon, audioPrefix, prefab, artSource, shieldMaster;
             public bool UsesLargeFormation => motion != null && LargeFormations.ContainsKey(motion);
-            public bool UsesBeam => motion is "zenith-ray" or "pressure-beam";
+            public bool UsesBeam => motion is "zenith-ray" or "pressure-beam" or "heliograph";
+            public bool UsesVolley => motion is "furnace-gates" or "stormsmith-chain" or "venom-garden" or "magnetic-siege";
             public bool UsesTargetFormation => UsesLargeFormation || motion is "ground-crown" or "mirror-bloom" or "grid-shear"
                 or "undertow-collapse" or "wyrmcoil" or "alloy-reforge" or "heartwood-cadence" or "clearvault-ward";
             public Color Accent => Rgba(accent);
@@ -343,7 +344,7 @@ namespace Aevareth.Editor
                     case "Direct": DirectScore(spec, root, score, frames); break;
                     case "Ranged":
                         if (spec.motion == "leafsplit") LeafsplitScore(spec, root, score, frames);
-                        else if (spec.productionId == "metal-ferric-salvo") FerricSalvoScore(spec, root, score, frames);
+                        else if (spec.productionId == "metal-ferric-salvo" || spec.UsesVolley) VolleyScore(spec, root, score, frames);
                         else if (spec.motion == "falling") FallingScore(spec, root, score, frames);
                         else if (spec.motion == "grid-shear") GridShearScore(spec, root, score, frames);
                         else if (spec.motion == "undertow-collapse") UndertowScore(spec, root, score, frames);
@@ -364,6 +365,7 @@ namespace Aevareth.Editor
                 bool attack = skill.DealsDamage;
                 view.ConfigureSequence(null, spec.preparation, spec.release, spec.contact, spec.recovery, attack ? .65f : 1f, attack ? .035f : .02f);
                 view.ConfigureAuthoredSequence(score);
+                if (spec.motion == "split-wing") score.StrikeMarkers = spec.strikeMarkers;
                 if (attack)
                 {
                     SkillPresentationPolishAuthoring.AddContactParticles(root, view, spec.Accent, spec.Edge, spec.Core,
@@ -378,6 +380,8 @@ namespace Aevareth.Editor
                 if (!string.IsNullOrEmpty(spec.shieldMaster)) DivineShieldScore(spec, score);
                 if (spec.motion is "eclipse-reaper" or "universal-collapse" or "high-noon" or "atlas-overturn" or "jade-descent" or "worldbough-lever")
                     DivineDirectScore(spec, root, score, frames);
+                if (spec.motion is "split-wing" or "long-night-bite" or "continental-shoulder" or "sliver-waltz")
+                    RefineUltimateDirect(spec, root, score, frames);
                 score.ResetEffect();
                 return root;
             }
@@ -499,6 +503,21 @@ namespace Aevareth.Editor
                 gate.ScaleY = Curve(0, .73f, .48f, .98f, 1, 1);
                 gate.Rotation = Curve(0, 14, .4f, -8, .75f, 0, 1, 0);
             }
+            else if (spec.motion == "living-citadel")
+            {
+                gather.Offset = new Vector2(0, -164);
+                gather.Travel = new Vector2(0, 99);
+                gate.ScaleY = Curve(0, .42f, .33f, .58f, .78f, 1.04f, 1, 1);
+                gate.Rotation = Curve(0, -11, .43f, 8, 1, 0);
+            }
+            else if (spec.motion == "drowned-palace")
+            {
+                gather.Offset = new Vector2(0, -92);
+                gather.Rotation = Curve(0, -27, .64f, 18, 1, 5);
+                gate.Offset = new Vector2(0, -25);
+                gate.Travel = new Vector2(0, 72);
+                gate.ScaleX = Curve(0, .57f, .42f, 1.07f, 1, .94f);
+            }
         }
 
         private static SkillAuthoredSequence.SpriteTrack Row(Spec s, GameObject root, Sprite[] frames, int row, int count,
@@ -515,6 +534,7 @@ namespace Aevareth.Editor
         private static void BeamScore(Spec s, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
         {
             bool water = s.motion == "pressure-beam";
+            bool heliograph = s.motion == "heliograph";
             float r = s.release, c = s.contact, v = s.recovery;
             score.EmissionOffset = new Vector2(water ? 59 : 51, water ? 41 : 55);
             score.CasterAnimatesAfterContact = true;
@@ -527,16 +547,18 @@ namespace Aevareth.Editor
             charge.Rotation = water ? Curve(0, -48, .66f, 12, 1, 38) : Curve(0, -26, .82f, 4, 1, 0);
 
             var beam = Row(s, root, frames, 1, 4, SkillAuthoredSequence.Anchor.Beam, r, v,
-                water ? 1400 : 1280, Vector2.zero, false,
+                water ? 1400 : heliograph ? 1090 : 1280, Vector2.zero, false,
                 water ? Curve(0, .42f, .24f, 1.06f, .46f, .98f, .64f, 1.03f, .83f, .77f, 1, .21f)
+                    : heliograph ? Curve(0, .16f, .24f, .83f, .37f, 1.04f, .75f, .94f, 1, .07f)
                     : Curve(0, .25f, .26f, 1.02f, .65f, .99f, .84f, .67f, 1, .055f),
                 Curve(0, .36f, .21f, .95f, .67f, .93f, .85f, .72f, 1, 0));
             beam.Image.preserveAspect = false;
 
             var lens = Row(s, root, frames, 2, 4, SkillAuthoredSequence.Anchor.Target, (s.preparation + r) * .5f, c,
-                water ? 230 : 268, new Vector2(0, 10), false, Curve(0, .66f, .57f, 1, 1, .78f),
+                water ? 230 : heliograph ? 340 : 268, new Vector2(0, 10), false, Curve(0, .66f, .57f, 1, 1, .78f),
                 Curve(0, 0, .31f, .6f, .81f, .8f, 1, .27f));
             lens.Rotation = water ? Curve(0, -31, .72f, 21, 1, 48) : Curve(0, -42, .62f, -8, 1, 0);
+            if (heliograph) lens.Rotation = Curve(0, 46, .36f, 22, .66f, -12, 1, 0);
 
             var recovery = Row(s, root, frames, 3, 4, SkillAuthoredSequence.Anchor.Caster, v, .98f,
                 water ? 186 : 172, Vector2.zero, false, Curve(0, .93f, 1, .73f),
@@ -741,9 +763,20 @@ namespace Aevareth.Editor
             fall.Travel = new Vector2(0, -287);
             fall.TravelProgress = Curve(0, 0, .28f, .061f, .69f, .46f, 1, 1);
             score.Sprites = new[] { charge, fall };
+            if (s.productionId == "wood-ultimate-acorn-knock")
+            {
+                score.CasterAnimatesAfterContact = true;
+                fall.Size = new Vector2(455, 490);
+                fall.Offset = new Vector2(-86, 332);
+                fall.Travel = new Vector2(86, -326);
+                fall.Rotation = Curve(0, -35, .54f, -18, 1, 9);
+                var caps = Row(s, root, frames, 3, 4, SkillAuthoredSequence.Anchor.Caster, s.recovery, .98f, 208,
+                    new Vector2(44, 24), false, Curve(0, 1, 1, .71f), Curve(0, .63f, .4f, .37f, 1, 0));
+                score.Sprites = new[] { charge, fall, caps };
+            }
         }
 
-        private static void FerricSalvoScore(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
+        private static void VolleyScore(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
         {
             float release = spec.release, contact = spec.contact, recovery = spec.recovery;
             score.CasterAnimatesAfterContact = true;
@@ -751,6 +784,16 @@ namespace Aevareth.Editor
             score.ProjectileProgress = new AnimationCurve(new Keyframe(0, 0, 0, .55f), new Keyframe(1, 1, 1.5f, 0));
             score.StrikeMarkers = Enumerable.Range(0, spec.hits)
                 .Select(index => Mathf.Lerp(contact, recovery, index / (float)spec.hits)).ToArray();
+            if (spec.UsesVolley) score.StrikeMarkers = spec.strikeMarkers;
+            var (arc, lane, width, height, stagger, aim) = spec.motion switch
+            {
+                "furnace-gates" => (32f, 75f, 390f, 220f, .097f, true),
+                "stormsmith-chain" => (118f, 47f, 456f, 236f, .105f, true),
+                "venom-garden" => (304f, 70f, 280f, 330f, .112f, false),
+                "magnetic-siege" => (19f, 98f, 365f, 226f, .102f, true),
+                _ => (0f, 33f, 225f, 225f, .065f, true)
+            };
+            if (spec.UsesVolley) score.ProjectileArc = arc;
             var tracks = new List<SkillAuthoredSequence.SpriteTrack>
             {
                 Row(spec, root, frames, 0, 4, SkillAuthoredSequence.Anchor.Caster, .02f, release, 310, new Vector2(42, 25), false,
@@ -758,12 +801,13 @@ namespace Aevareth.Editor
             };
             for (int i = 0; i < spec.hits; i++)
             {
-                float start = release + i * .065f, end = score.StrikeMarkers[i];
+                float start = release + i * stagger, end = score.StrikeMarkers[i];
                 var flight = Track(root, i == 0 ? spec.tracks[1] : spec.tracks[1] + " " + (i + 1), frames.Skip(4).Take(4).ToArray(),
-                    SkillAuthoredSequence.Anchor.Projectile, start, end, new Vector2(225, 225), Vector2.zero,
-                    Fps(spec, 4, start, end), false, true, Curve(0, .72f, .42f, 1, 1, .84f), Curve(0, 1, 1, 1));
+                    SkillAuthoredSequence.Anchor.Projectile, start, end, new Vector2(width, height), Vector2.zero,
+                    Fps(spec, 4, start, end), false, aim, Curve(0, .72f, .42f, 1, 1, .84f), Curve(0, 1, 1, 1));
                 flight.IndependentFlight = true;
-                flight.FlightLaneHeight = (i - 1) * 33f;
+                flight.FlightLaneHeight = (i - 1) * lane;
+                if (spec.UsesVolley) flight.Image.preserveAspect = !aim;
                 flight.Rotation = Curve(0, (i - 1) * 10f, 1, 0);
                 tracks.Add(flight);
             }

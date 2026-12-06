@@ -123,7 +123,8 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(battle.LastPlayerHits, Is.EqualTo(skill.Effects.Hits), skill.Id + " resolves every strike.");
                 Assert.That(battle.GetSkillUses(0), Is.EqualTo(skill.MaxUses - 1), skill.Id);
                 Assert.That(battle.LastPlayerDamage, Is.GreaterThan(0), skill.Id);
-                Assert.That(enemyBefore - battle.EnemyHp, Is.EqualTo(battle.LastPlayerDamage), skill.Id + " damage equals the enemy's HP loss.");
+                Assert.That(enemyBefore - battle.EnemyHpAfterPlayerAction, Is.EqualTo(battle.LastPlayerDamage),
+                    skill.Id + " strike damage equals the HP lost before round-end condition ticks.");
                 Assert.That(battle.LastPlayerReflected, Is.Zero, skill.Id);
                 Assert.That(battle.PlayerHp, Is.GreaterThanOrEqualTo(playerBefore - battle.LastEnemyDamage), skill.Id + ": the caster only loses what the opponent's reply deals.");
             }

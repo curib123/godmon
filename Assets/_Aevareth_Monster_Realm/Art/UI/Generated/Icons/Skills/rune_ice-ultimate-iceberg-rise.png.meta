@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 78c1d68def62df24c8ca502bf7ac1d8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2991013859126113751
+    second: rune_ice-ultimate-iceberg-rise_0
+  - first:
+      213: 6471753527788205962
+    second: rune_ice-ultimate-iceberg-rise_1
+  - first:
+      213: -8697271668491841178
+    second: rune_ice-ultimate-iceberg-rise_2
+  - first:
+      213: 3119867649869318213
+    second: rune_ice-ultimate-iceberg-rise_3
+  - first:
+      213: -2468973637323568852
+    second: rune_ice-ultimate-iceberg-rise_4
+  - first:
+      213: 3327652204479189273
+    second: rune_ice-ultimate-iceberg-rise_5
+  - first:
+      213: 6074101615300261173
+    second: rune_ice-ultimate-iceberg-rise_6
+  - first:
+      213: 2435386776387272428
+    second: rune_ice-ultimate-iceberg-rise_7
+  - first:
+      213: 4860875693456332155
+    second: rune_ice-ultimate-iceberg-rise_8
+  - first:
+      213: 1627950208506716665
+    second: rune_ice-ultimate-iceberg-rise_9
+  - first:
+      213: 4754713102637021550
+    second: rune_ice-ultimate-iceberg-rise_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_0
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 506
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d57b7ff147328920800000000000000
+      internalID: 2991013859126113751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7
+        width: 509
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8772b17b8940d950800000000000000
+      internalID: 6471753527788205962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 473
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66199746f751d4780800000000000000
+      internalID: -8697271668491841178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 375
+        width: 20
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54881b8091ffb4b20800000000000000
+      internalID: 3119867649869318213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_4
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 415
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29468bde817cbdd0800000000000000
+      internalID: -2468973637323568852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 357
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9111700ac023e2e20800000000000000
+      internalID: 3327652204479189273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_6
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5353995bc3b8b4450800000000000000
+      internalID: 6074101615300261173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_7
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 12
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee3f31be5b3cc120800000000000000
+      internalID: 2435386776387272428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_8
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 19
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b759bcd60bc457340800000000000000
+      internalID: 4860875693456332155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_9
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 28
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1e012e614a79610800000000000000
+      internalID: 1627950208506716665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-iceberg-rise_10
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69339310622cf140800000000000000
+      internalID: 4754713102637021550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rune_ice-ultimate-iceberg-rise_0: 2991013859126113751
+      rune_ice-ultimate-iceberg-rise_1: 6471753527788205962
+      rune_ice-ultimate-iceberg-rise_10: 4754713102637021550
+      rune_ice-ultimate-iceberg-rise_2: -8697271668491841178
+      rune_ice-ultimate-iceberg-rise_3: 3119867649869318213
+      rune_ice-ultimate-iceberg-rise_4: -2468973637323568852
+      rune_ice-ultimate-iceberg-rise_5: 3327652204479189273
+      rune_ice-ultimate-iceberg-rise_6: 6074101615300261173
+      rune_ice-ultimate-iceberg-rise_7: 2435386776387272428
+      rune_ice-ultimate-iceberg-rise_8: 4860875693456332155
+      rune_ice-ultimate-iceberg-rise_9: 1627950208506716665
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

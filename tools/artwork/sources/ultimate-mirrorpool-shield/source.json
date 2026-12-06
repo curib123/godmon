@@ -1,0 +1,18 @@
+{
+  "skill": "Thetis' Drowned Palace",
+  "source_prototype": "proto-water-ultimate-mirrorpool-shield",
+  "production_id": "water-ultimate-mirrorpool-shield",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Coral columns bubble\": the first half of the shield formation in front of an open centre.",
+    "Row 2 frames 4-7 \"Nacre sides surface\": the shield completing its formation.",
+    "Row 3 frames 8-11 \"Surf locks the roofline\": the formed shield, four seamless loop frames, never hiding the monster.",
+    "Row 4 frames 12-15 \"Pillars subside\": the shield absorbing a hit, then breaking or fading."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, SHIELD Water skill THETIS' DROWNED PALACE. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: ocean blue, foam white, teal currents and deep navy outlines; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: Four colonnades surface out of sequence and join along a flowing roofline. A hit travels around the edges as surf. The pillars subside separately. Row 1 frames 0-3 \"Coral columns bubble\": the first half of the shield formation in front of an open centre. Row 2 frames 4-7 \"Nacre sides surface\": the shield completing its formation. Row 3 frames 8-11 \"Surf locks the roofline\": the formed shield, four seamless loop frames, never hiding the monster. Row 4 frames 12-15 \"Pillars subside\": the shield absorbing a hit, then breaking or fading. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, THETIS' DROWNED PALACE, a Water Shield skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in ocean blue, foam white, teal currents and deep navy outlines. Centre motif: the skill's signature, \"Surf locks the roofline\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py water-ultimate-mirrorpool-shield",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMirrorpoolShield/ultimate-mirrorpool-shield-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-mirrorpool-shield.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-mirrorpool-shield-small.png"
+}

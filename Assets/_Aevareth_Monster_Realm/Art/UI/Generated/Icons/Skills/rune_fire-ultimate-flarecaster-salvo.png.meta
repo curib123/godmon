@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: b492ee9d930cc06419a8ac484186942d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7364301764492600527
+    second: rune_fire-ultimate-flarecaster-salvo_0
+  - first:
+      213: -6172771261304705916
+    second: rune_fire-ultimate-flarecaster-salvo_1
+  - first:
+      213: -3969111049813562677
+    second: rune_fire-ultimate-flarecaster-salvo_2
+  - first:
+      213: -494621389877581568
+    second: rune_fire-ultimate-flarecaster-salvo_3
+  - first:
+      213: -7761102803215483461
+    second: rune_fire-ultimate-flarecaster-salvo_4
+  - first:
+      213: -1538053405025850895
+    second: rune_fire-ultimate-flarecaster-salvo_5
+  - first:
+      213: -4446170422514007668
+    second: rune_fire-ultimate-flarecaster-salvo_6
+  - first:
+      213: 2548776782853195471
+    second: rune_fire-ultimate-flarecaster-salvo_7
+  - first:
+      213: 2023824795991007111
+    second: rune_fire-ultimate-flarecaster-salvo_8
+  - first:
+      213: -1724119125395726450
+    second: rune_fire-ultimate-flarecaster-salvo_9
+  - first:
+      213: -7698746577810526515
+    second: rune_fire-ultimate-flarecaster-salvo_10
+  - first:
+      213: 2335153689164080697
+    second: rune_fire-ultimate-flarecaster-salvo_11
+  - first:
+      213: -4756761551434837426
+    second: rune_fire-ultimate-flarecaster-salvo_12
+  - first:
+      213: -714488287198786165
+    second: rune_fire-ultimate-flarecaster-salvo_13
+  - first:
+      213: -6260649736463980022
+    second: rune_fire-ultimate-flarecaster-salvo_14
+  - first:
+      213: 2968980499936300560
+    second: rune_fire-ultimate-flarecaster-salvo_15
+  - first:
+      213: -4240551582630369213
+    second: rune_fire-ultimate-flarecaster-salvo_16
+  - first:
+      213: 1882533231146492488
+    second: rune_fire-ultimate-flarecaster-salvo_17
+  - first:
+      213: 5645008119955245061
+    second: rune_fire-ultimate-flarecaster-salvo_18
+  - first:
+      213: 5998218922453076682
+    second: rune_fire-ultimate-flarecaster-salvo_19
+  - first:
+      213: 2240562598447867874
+    second: rune_fire-ultimate-flarecaster-salvo_20
+  - first:
+      213: -9033398971029217719
+    second: rune_fire-ultimate-flarecaster-salvo_21
+  - first:
+      213: 5638641737904359765
+    second: rune_fire-ultimate-flarecaster-salvo_22
+  - first:
+      213: 3204360346433075192
+    second: rune_fire-ultimate-flarecaster-salvo_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 508
+        height: 503
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bd2ac109ebcc990800000000000000
+      internalID: -7364301764492600527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 472
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c613a1e39e55aa0800000000000000
+      internalID: -6172771261304705916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 493
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcae8c98782eae8c0800000000000000
+      internalID: -3969111049813562677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 492
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009690e6770c229f0800000000000000
+      internalID: -494621389877581568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd7d0dde160b4490800000000000000
+      internalID: -7761102803215483461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_5
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 380
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9aadbb39cb7aae0800000000000000
+      internalID: -1538053405025850895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 35
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81443bbe870c42c0800000000000000
+      internalID: -4446170422514007668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_7
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 37
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc64ab1eaf21f5320800000000000000
+      internalID: 2548776782853195471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_8
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 34
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fdba4ede1161c10800000000000000
+      internalID: 2023824795991007111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_9
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 38
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f945c4ac2b218e0800000000000000
+      internalID: -1724119125395726450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_10
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce69d5f6ce882590800000000000000
+      internalID: -7698746577810526515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 11
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936619a78e1286020800000000000000
+      internalID: 2335153689164080697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_12
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 18
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e429d7542969cfdb0800000000000000
+      internalID: -4756761551434837426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 8
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc65530b0a516f0800000000000000
+      internalID: -714488287198786165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_14
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 27
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0aebea2c34bd19a0800000000000000
+      internalID: -6260649736463980022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_15
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ec3cbc800f33920800000000000000
+      internalID: 2968980499936300560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_16
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 15
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348a8919dc88625c0800000000000000
+      internalID: -4240551582630369213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_17
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 9
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842ea58eff9102a10800000000000000
+      internalID: 1882533231146492488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_18
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 9
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508c0200af8175e40800000000000000
+      internalID: 5645008119955245061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_19
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 7
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca87dd7454fd3350800000000000000
+      internalID: 5998218922453076682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_20
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 11
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7e281ffc3181f10800000000000000
+      internalID: 2240562598447867874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_21
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e9c613f7be2a280800000000000000
+      internalID: -9033398971029217719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_22
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 15
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5590b7b29ca704e40800000000000000
+      internalID: 5638641737904359765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_fire-ultimate-flarecaster-salvo_23
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7bd75f1cc287c20800000000000000
+      internalID: 3204360346433075192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rune_fire-ultimate-flarecaster-salvo_0: -7364301764492600527
+      rune_fire-ultimate-flarecaster-salvo_1: -6172771261304705916
+      rune_fire-ultimate-flarecaster-salvo_10: -7698746577810526515
+      rune_fire-ultimate-flarecaster-salvo_11: 2335153689164080697
+      rune_fire-ultimate-flarecaster-salvo_12: -4756761551434837426
+      rune_fire-ultimate-flarecaster-salvo_13: -714488287198786165
+      rune_fire-ultimate-flarecaster-salvo_14: -6260649736463980022
+      rune_fire-ultimate-flarecaster-salvo_15: 2968980499936300560
+      rune_fire-ultimate-flarecaster-salvo_16: -4240551582630369213
+      rune_fire-ultimate-flarecaster-salvo_17: 1882533231146492488
+      rune_fire-ultimate-flarecaster-salvo_18: 5645008119955245061
+      rune_fire-ultimate-flarecaster-salvo_19: 5998218922453076682
+      rune_fire-ultimate-flarecaster-salvo_2: -3969111049813562677
+      rune_fire-ultimate-flarecaster-salvo_20: 2240562598447867874
+      rune_fire-ultimate-flarecaster-salvo_21: -9033398971029217719
+      rune_fire-ultimate-flarecaster-salvo_22: 5638641737904359765
+      rune_fire-ultimate-flarecaster-salvo_23: 3204360346433075192
+      rune_fire-ultimate-flarecaster-salvo_3: -494621389877581568
+      rune_fire-ultimate-flarecaster-salvo_4: -7761102803215483461
+      rune_fire-ultimate-flarecaster-salvo_5: -1538053405025850895
+      rune_fire-ultimate-flarecaster-salvo_6: -4446170422514007668
+      rune_fire-ultimate-flarecaster-salvo_7: 2548776782853195471
+      rune_fire-ultimate-flarecaster-salvo_8: 2023824795991007111
+      rune_fire-ultimate-flarecaster-salvo_9: -1724119125395726450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

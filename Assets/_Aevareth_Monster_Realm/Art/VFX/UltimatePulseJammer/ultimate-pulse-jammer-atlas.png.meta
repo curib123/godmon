@@ -1,0 +1,667 @@
+fileFormatVersion: 2
+guid: 5e0b98dc86ce9304fa57e80b311d5fd6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4687245968703193874
+    second: ultimate-pulse-jammer-atlas_0
+  - first:
+      213: 2385285968884627203
+    second: ultimate-pulse-jammer-atlas_1
+  - first:
+      213: 8876998819619692976
+    second: ultimate-pulse-jammer-atlas_2
+  - first:
+      213: -3923536384293014998
+    second: ultimate-pulse-jammer-atlas_3
+  - first:
+      213: 7434740682120521234
+    second: ultimate-pulse-jammer-atlas_4
+  - first:
+      213: 150448867981476637
+    second: ultimate-pulse-jammer-atlas_5
+  - first:
+      213: 2045478997026720127
+    second: ultimate-pulse-jammer-atlas_6
+  - first:
+      213: -8561120477060970481
+    second: ultimate-pulse-jammer-atlas_7
+  - first:
+      213: 4017109414581107364
+    second: ultimate-pulse-jammer-atlas_8
+  - first:
+      213: -3479383178739498454
+    second: ultimate-pulse-jammer-atlas_9
+  - first:
+      213: -38411067572272479
+    second: ultimate-pulse-jammer-atlas_10
+  - first:
+      213: -6588443945865980168
+    second: ultimate-pulse-jammer-atlas_11
+  - first:
+      213: -3730103030193573711
+    second: ultimate-pulse-jammer-atlas_12
+  - first:
+      213: -1557538960450891975
+    second: ultimate-pulse-jammer-atlas_13
+  - first:
+      213: 4653877152680817758
+    second: ultimate-pulse-jammer-atlas_14
+  - first:
+      213: -6752540329487967374
+    second: ultimate-pulse-jammer-atlas_15
+  - first:
+      213: -106164037539908214
+    second: ultimate-pulse-jammer-atlas_16
+  - first:
+      213: -2318568608955735389
+    second: ultimate-pulse-jammer-atlas_17
+  - first:
+      213: -5930727569443205554
+    second: ultimate-pulse-jammer-atlas_18
+  - first:
+      213: -5125278833858943111
+    second: ultimate-pulse-jammer-atlas_19
+  - first:
+      213: 2749816778081537344
+    second: ultimate-pulse-jammer-atlas_20
+  - first:
+      213: -2561930773089682708
+    second: ultimate-pulse-jammer-atlas_21
+  - first:
+      213: 7080473675882835693
+    second: ultimate-pulse-jammer-atlas_22
+  - first:
+      213: -1906827450205680570
+    second: ultimate-pulse-jammer-atlas_23
+  - first:
+      213: -6596118803520097845
+    second: ultimate-pulse-jammer-atlas_24
+  - first:
+      213: -2013203940850955584
+    second: ultimate-pulse-jammer-atlas_25
+  - first:
+      213: -5864478982304114447
+    second: ultimate-pulse-jammer-atlas_26
+  - first:
+      213: -7440625765211970348
+    second: ultimate-pulse-jammer-atlas_27
+  - first:
+      213: -5710039122276639674
+    second: ultimate-pulse-jammer-atlas_28
+  - first:
+      213: -48598796216377022
+    second: ultimate-pulse-jammer-atlas_29
+  - first:
+      213: -4667681662718933802
+    second: ultimate-pulse-jammer-atlas_30
+  - first:
+      213: 6633467175073338676
+    second: ultimate-pulse-jammer-atlas_31
+  - first:
+      213: -3813970496153606881
+    second: ultimate-pulse-jammer-atlas_32
+  - first:
+      213: 1849992897574094636
+    second: ultimate-pulse-jammer-atlas_33
+  - first:
+      213: 540326255847386900
+    second: ultimate-pulse-jammer-atlas_34
+  - first:
+      213: -9039387428979630019
+    second: ultimate-pulse-jammer-atlas_35
+  - first:
+      213: 6973910543216148432
+    second: ultimate-pulse-jammer-atlas_36
+  - first:
+      213: 6247860354391747513
+    second: ultimate-pulse-jammer-atlas_37
+  - first:
+      213: -8850500862020328570
+    second: ultimate-pulse-jammer-atlas_38
+  - first:
+      213: 7007613329593401153
+    second: ultimate-pulse-jammer-atlas_39
+  - first:
+      213: -6636425553998022026
+    second: ultimate-pulse-jammer-atlas_40
+  - first:
+      213: 3153126054186737443
+    second: ultimate-pulse-jammer-atlas_41
+  - first:
+      213: -3859302032009103401
+    second: ultimate-pulse-jammer-atlas_42
+  - first:
+      213: 6827689347366349461
+    second: ultimate-pulse-jammer-atlas_43
+  - first:
+      213: 4519240768484594488
+    second: ultimate-pulse-jammer-atlas_44
+  - first:
+      213: -582802967543886835
+    second: ultimate-pulse-jammer-atlas_45
+  - first:
+      213: 4678603819128241003
+    second: ultimate-pulse-jammer-atlas_46
+  - first:
+      213: -1459732932347828012
+    second: ultimate-pulse-jammer-atlas_47
+  - first:
+      213: -4180144191729201068
+    second: ultimate-pulse-jammer-atlas_48
+  - first:
+      213: 859619750166714677
+    second: ultimate-pulse-jammer-atlas_49
+  - first:
+      213: -6639638330473019384
+    second: ultimate-pulse-jammer-atlas_50
+  - first:
+      213: -7595300809215416086
+    second: ultimate-pulse-jammer-atlas_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1f1a7d38da0d1d4c8f667530082c199
+      internalID: -1318082069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a9a57bbcd199b4aac6d223114afff4
+      internalID: -145593402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 732ccc203dd02144083b3452b0f77789
+      internalID: 1073351635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d29e433b14fcd874dbeff19e022ab658
+      internalID: -1962664207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468d47821c26b9b4e8ca3cc936cbf528
+      internalID: -213306192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff0de240b7f08604db0415e2426de143
+      internalID: -1806988171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f03336a35cfc12409d3e1380aa24698
+      internalID: 326918975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1def45cfd8ab1f409e81e6816d4fa57
+      internalID: 480056176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9f40f7cc1be0347b19d07393d2ffe3
+      internalID: 334670767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a585d56de1be344aa7ad4f3efc2334f
+      internalID: 136427351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f43259606b10b459eecb63ffc71815
+      internalID: -1495011552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b77e726b259b2f04db0e3b748d418e26
+      internalID: 573228924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fff9bc886a8584d835ec19b1063226
+      internalID: -1151007738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eea415e32cc31a49bf3d90afd82c8c6
+      internalID: 931741953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef65dd056fe167042ba455230273d61c
+      internalID: -211937830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-pulse-jammer-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4a5858368034346b4ffec634083f3a
+      internalID: 1077489791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 369af1b703fb4b84db57b99aafd64775
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-pulse-jammer-00: -1318082069
+      ultimate-pulse-jammer-01: -145593402
+      ultimate-pulse-jammer-02: 1073351635
+      ultimate-pulse-jammer-03: -1962664207
+      ultimate-pulse-jammer-04: -213306192
+      ultimate-pulse-jammer-05: -1806988171
+      ultimate-pulse-jammer-06: 326918975
+      ultimate-pulse-jammer-07: 480056176
+      ultimate-pulse-jammer-08: 334670767
+      ultimate-pulse-jammer-09: 136427351
+      ultimate-pulse-jammer-10: -1495011552
+      ultimate-pulse-jammer-11: 573228924
+      ultimate-pulse-jammer-12: -1151007738
+      ultimate-pulse-jammer-13: 931741953
+      ultimate-pulse-jammer-14: -211937830
+      ultimate-pulse-jammer-15: 1077489791
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -7187,6 +7187,1096 @@
    "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-abyssal-pressure-beam-",
    "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/water-abyssal-pressure-beam.prefab",
    "artSource": "tools/artwork/sources/abyssal-pressure-beam"
+  },
+  {
+   "productionId": "grass-ultimate-thornbind",
+   "prototypeId": "proto-grass-ultimate-thornbind",
+   "name": "Briar Labyrinth",
+   "element": "Grass",
+   "category": "Ranged",
+   "motion": "briar-labyrinth",
+   "duration": 2.42,
+   "preparation": 0.049586776859504134,
+   "release": 0.23553719008264462,
+   "contact": 0.5785123966942148,
+   "recovery": 0.7892561983471075,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Seeds rattle",
+    "Hedge corridors hinge",
+    "Briar seam closes",
+    "Thorns sink"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.55,
+    0.78,
+    0.28
+   ],
+   "edge": [
+    0.16,
+    0.1,
+    0.04,
+    0.55
+   ],
+   "core": [
+    0.92,
+    1,
+    0.62,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateThornbind/ultimate-thornbind-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-thornbind.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-thornbind-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/grass-ultimate-thornbind.prefab",
+   "artSource": "tools/artwork/sources/ultimate-thornbind"
+  },
+  {
+   "productionId": "water-ultimate-undertow-collapse",
+   "prototypeId": "proto-water-ultimate-undertow-collapse",
+   "name": "Grave of the Tides",
+   "element": "Water",
+   "category": "Ranged",
+   "motion": "tidal-grave",
+   "duration": 2.53,
+   "preparation": 0.051383399209486175,
+   "release": 0.21343873517786563,
+   "contact": 0.6086956521739131,
+   "recovery": 0.790513833992095,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Undertow gathers",
+    "Trench pulls inward",
+    "Tidal lip rebounds",
+    "Bubbles loosen"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.22,
+    0.66,
+    0.96
+   ],
+   "edge": [
+    0.03,
+    0.12,
+    0.26,
+    0.5
+   ],
+   "core": [
+    0.82,
+    0.96,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateUndertowCollapse/ultimate-undertow-collapse-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-undertow-collapse.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-undertow-collapse-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/water-ultimate-undertow-collapse.prefab",
+   "artSource": "tools/artwork/sources/ultimate-undertow-collapse"
+  },
+  {
+   "productionId": "fire-ultimate-flarecaster-salvo",
+   "prototypeId": "proto-fire-ultimate-flarecaster-salvo",
+   "name": "Nine Furnace Gates",
+   "element": "Fire",
+   "category": "Ranged",
+   "motion": "furnace-gates",
+   "duration": 2.59,
+   "preparation": 0.04633204633204633,
+   "release": 0.2277992277992278,
+   "contact": 0.46332046332046334,
+   "recovery": 0.8301158301158301,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Forge breathes",
+    "First furnace vents",
+    "Furnace gate closes",
+    "Clinker drops"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    1,
+    0.52,
+    0.14
+   ],
+   "edge": [
+    0.22,
+    0.05,
+    0.02,
+    0.55
+   ],
+   "core": [
+    1,
+    0.92,
+    0.58,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFlarecasterSalvo/ultimate-flarecaster-salvo-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ultimate-flarecaster-salvo.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ultimate-flarecaster-salvo-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/fire-ultimate-flarecaster-salvo.prefab",
+   "artSource": "tools/artwork/sources/ultimate-flarecaster-salvo",
+   "strikeMarkers": [
+    0.46332046332046334,
+    0.5830115830115831,
+    0.7065637065637066
+   ]
+  },
+  {
+   "productionId": "air-ultimate-swiftwing-rush",
+   "prototypeId": "proto-air-ultimate-swiftwing-rush",
+   "name": "Seraph's Split Wing",
+   "element": "Air",
+   "category": "Direct",
+   "motion": "split-wing",
+   "duration": 2.52,
+   "preparation": 0.04365079365079365,
+   "release": 0.22222222222222224,
+   "contact": 0.48412698412698413,
+   "recovery": 0.8174603174603174,
+   "hits": 2,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Feathers fan low",
+    "Wing carves forward",
+    "Reverse wing catches",
+    "Feathers return"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.62,
+    0.9,
+    0.96
+   ],
+   "edge": [
+    0.1,
+    0.2,
+    0.3,
+    0.45
+   ],
+   "core": [
+    0.94,
+    1,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateSwiftwingRush/ultimate-swiftwing-rush-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_air-ultimate-swiftwing-rush.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_air-ultimate-swiftwing-rush-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/air-ultimate-swiftwing-rush.prefab",
+   "artSource": "tools/artwork/sources/ultimate-swiftwing-rush",
+   "strikeMarkers": [
+    0.48412698412698413,
+    0.6507936507936507
+   ]
+  },
+  {
+   "productionId": "electric-ultimate-chainspark-lash",
+   "prototypeId": "proto-electric-ultimate-chainspark-lash",
+   "name": "Chain of the Stormsmith",
+   "element": "Electric",
+   "category": "Ranged",
+   "motion": "stormsmith-chain",
+   "duration": 2.62,
+   "preparation": 0.04961832061068702,
+   "release": 0.1984732824427481,
+   "contact": 0.47328244274809156,
+   "recovery": 0.7900763358778625,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Copper links spark",
+    "First conductor flies",
+    "Weighted arc connects",
+    "Links fall dark"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    1,
+    0.86,
+    0.22
+   ],
+   "edge": [
+    0.2,
+    0.12,
+    0.02,
+    0.5
+   ],
+   "core": [
+    1,
+    1,
+    0.75,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateChainsparkLash/ultimate-chainspark-lash-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-chainspark-lash.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-chainspark-lash-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/electric-ultimate-chainspark-lash.prefab",
+   "artSource": "tools/artwork/sources/ultimate-chainspark-lash",
+   "strikeMarkers": [
+    0.47328244274809156,
+    0.583969465648855,
+    0.683206106870229
+   ]
+  },
+  {
+   "productionId": "ice-ultimate-iceberg-rise",
+   "prototypeId": "proto-ice-ultimate-iceberg-rise",
+   "name": "Breach of the Blue Shelf",
+   "element": "Ice",
+   "category": "Ranged",
+   "motion": "blue-shelf",
+   "duration": 2.47,
+   "preparation": 0.05668016194331984,
+   "release": 0.24291497975708498,
+   "contact": 0.5870445344129555,
+   "recovery": 0.7732793522267205,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Ice shelf creaks",
+    "Fractured shelf rises",
+    "Blue shelf rolls through",
+    "Ice floes settle"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.62,
+    0.88,
+    1
+   ],
+   "edge": [
+    0.06,
+    0.14,
+    0.28,
+    0.5
+   ],
+   "core": [
+    0.92,
+    0.98,
+    1,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateIcebergRise/ultimate-iceberg-rise-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_ice-ultimate-iceberg-rise.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_ice-ultimate-iceberg-rise-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/ice-ultimate-iceberg-rise.prefab",
+   "artSource": "tools/artwork/sources/ultimate-iceberg-rise"
+  },
+  {
+   "productionId": "light-ultimate-sunpierce-ray",
+   "prototypeId": "proto-light-ultimate-sunpierce-ray",
+   "name": "Heliograph Ascendant",
+   "element": "Light",
+   "category": "Ranged",
+   "motion": "heliograph",
+   "duration": 2.3,
+   "preparation": 0.04347826086956522,
+   "release": 0.3565217391304348,
+   "contact": 0.4652173913043479,
+   "recovery": 0.7652173913043478,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Mirror facets incline",
+    "Heliograph beam",
+    "Mirrors focus",
+    "Light returns to the first facet"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    1,
+    0.9,
+    0.52
+   ],
+   "edge": [
+    0.24,
+    0.17,
+    0.04,
+    0.45
+   ],
+   "core": [
+    1,
+    1,
+    0.9,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateSunpierceRay/ultimate-sunpierce-ray-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-ultimate-sunpierce-ray.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_light-ultimate-sunpierce-ray-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/light-ultimate-sunpierce-ray.prefab",
+   "artSource": "tools/artwork/sources/ultimate-sunpierce-ray"
+  },
+  {
+   "productionId": "dark-ultimate-hexfang-bite",
+   "prototypeId": "proto-dark-ultimate-hexfang-bite",
+   "name": "The Long Night's Bite",
+   "element": "Dark",
+   "category": "Direct",
+   "motion": "long-night-bite",
+   "duration": 2.44,
+   "preparation": 0.04918032786885246,
+   "release": 0.2213114754098361,
+   "contact": 0.5737704918032787,
+   "recovery": 0.7745901639344263,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Fangs rattle",
+    "Fang shadow descends",
+    "Lower jaw closes",
+    "Shadow filament retracts"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.56,
+    0.36,
+    0.86
+   ],
+   "edge": [
+    0.06,
+    0.02,
+    0.12,
+    0.6
+   ],
+   "core": [
+    0.86,
+    0.76,
+    1,
+    0.55
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateHexfangBite/ultimate-hexfang-bite-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-hexfang-bite.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dark-ultimate-hexfang-bite-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/dark-ultimate-hexfang-bite.prefab",
+   "artSource": "tools/artwork/sources/ultimate-hexfang-bite"
+  },
+  {
+   "productionId": "poison-ultimate-toxic-spore-rain",
+   "prototypeId": "proto-poison-ultimate-toxic-spore-rain",
+   "name": "Garden of Falling Venom",
+   "element": "Poison",
+   "category": "Ranged",
+   "motion": "venom-garden",
+   "duration": 2.66,
+   "preparation": 0.041353383458646614,
+   "release": 0.2105263157894737,
+   "contact": 0.4699248120300752,
+   "recovery": 0.8233082706766917,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Venom lanterns ripen",
+    "First spore falls",
+    "Green spore opens",
+    "Stems fold"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.6,
+    0.86,
+    0.16
+   ],
+   "edge": [
+    0.12,
+    0.02,
+    0.16,
+    0.55
+   ],
+   "core": [
+    0.86,
+    1,
+    0.56,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateToxicSporeRain/ultimate-toxic-spore-rain-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_poison-ultimate-toxic-spore-rain.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_poison-ultimate-toxic-spore-rain-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/poison-ultimate-toxic-spore-rain.prefab",
+   "artSource": "tools/artwork/sources/ultimate-toxic-spore-rain",
+   "strikeMarkers": [
+    0.4699248120300752,
+    0.612781954887218,
+    0.7142857142857142
+   ]
+  },
+  {
+   "productionId": "psychic-ultimate-psyshard-sigil",
+   "prototypeId": "proto-psychic-ultimate-psyshard-sigil",
+   "name": "The Unspoken Sentence",
+   "element": "Psychic",
+   "category": "Ranged",
+   "motion": "unspoken-sentence",
+   "duration": 2.31,
+   "preparation": 0.04329004329004329,
+   "release": 0.22077922077922077,
+   "contact": 0.5714285714285714,
+   "recovery": 0.7662337662337663,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Stone sigil turns",
+    "Pieces trade position",
+    "Final mark inverts",
+    "Glyph edges erase"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.86,
+    0.48,
+    0.98
+   ],
+   "edge": [
+    0.14,
+    0.04,
+    0.24,
+    0.5
+   ],
+   "core": [
+    0.98,
+    0.86,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimatePsyshardSigil/ultimate-psyshard-sigil-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_psychic-ultimate-psyshard-sigil.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_psychic-ultimate-psyshard-sigil-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/psychic-ultimate-psyshard-sigil.prefab",
+   "artSource": "tools/artwork/sources/ultimate-psyshard-sigil"
+  },
+  {
+   "productionId": "terra-ultimate-fault-shoulder",
+   "prototypeId": "proto-terra-ultimate-fault-shoulder",
+   "name": "Continental Shoulder",
+   "element": "Land",
+   "category": "Direct",
+   "motion": "continental-shoulder",
+   "duration": 2.47,
+   "preparation": 0.05263157894736842,
+   "release": 0.23481781376518215,
+   "contact": 0.5789473684210525,
+   "recovery": 0.7975708502024291,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Basalt beds slide",
+    "Continental slab drives",
+    "Ridge seats",
+    "Grit runs out"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.76,
+    0.53,
+    0.27
+   ],
+   "edge": [
+    0.25,
+    0.14,
+    0.05,
+    0.55
+   ],
+   "core": [
+    0.94,
+    0.88,
+    0.69,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFaultShoulder/ultimate-fault-shoulder-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_terra-ultimate-fault-shoulder.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_terra-ultimate-fault-shoulder-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/terra-ultimate-fault-shoulder.prefab",
+   "artSource": "tools/artwork/sources/ultimate-fault-shoulder"
+  },
+  {
+   "productionId": "dragonic-ultimate-crown-vise",
+   "prototypeId": "proto-dragonic-ultimate-crown-vise",
+   "name": "Regalia of the Four Fangs",
+   "element": "Dragonic",
+   "category": "Ranged",
+   "motion": "four-fangs",
+   "duration": 2.63,
+   "preparation": 0.04942965779467681,
+   "release": 0.22053231939163498,
+   "contact": 0.5893536121673004,
+   "recovery": 0.7718631178707224,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Bronze fangs align",
+    "Fang crown hinges",
+    "Fourth tooth clamps",
+    "Fine teeth fall"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.24,
+    0.67,
+    0.49
+   ],
+   "edge": [
+    0.09,
+    0.21,
+    0.16,
+    0.55
+   ],
+   "core": [
+    0.73,
+    0.38,
+    0.25,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateCrownVise/ultimate-crown-vise-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dragonic-ultimate-crown-vise.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_dragonic-ultimate-crown-vise-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/dragonic-ultimate-crown-vise.prefab",
+   "artSource": "tools/artwork/sources/ultimate-crown-vise"
+  },
+  {
+   "productionId": "mythic-ultimate-fable-accordion",
+   "prototypeId": "proto-mythic-ultimate-fable-accordion",
+   "name": "The Fable Eats Its Ending",
+   "element": "Mythic",
+   "category": "Ranged",
+   "motion": "fable-concertina",
+   "duration": 2.41,
+   "preparation": 0.04979253112033195,
+   "release": 0.21576763485477177,
+   "contact": 0.5850622406639003,
+   "recovery": 0.8049792531120331,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Paper breathes",
+    "Fable opens in folds",
+    "Last page clasps",
+    "Two fibers unwind"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.92,
+    0.69,
+    0.78
+   ],
+   "edge": [
+    0.17,
+    0.25,
+    0.28,
+    0.45
+   ],
+   "core": [
+    0.36,
+    0.8,
+    0.76,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFableAccordion/ultimate-fable-accordion-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_mythic-ultimate-fable-accordion.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_mythic-ultimate-fable-accordion-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/mythic-ultimate-fable-accordion.prefab",
+   "artSource": "tools/artwork/sources/ultimate-fable-accordion"
+  },
+  {
+   "productionId": "metal-ultimate-ferric-salvo",
+   "prototypeId": "proto-metal-ultimate-ferric-salvo",
+   "name": "Magnetic Siege Engines",
+   "element": "Metal",
+   "category": "Ranged",
+   "motion": "magnetic-siege",
+   "duration": 2.55,
+   "preparation": 0.047058823529411764,
+   "release": 0.23529411764705882,
+   "contact": 0.5019607843137255,
+   "recovery": 0.8274509803921569,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Wedges magnetize",
+    "Leading wedge flies",
+    "Magnetic wedge seats",
+    "Field loses charge"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.65,
+    0.73,
+    0.83
+   ],
+   "edge": [
+    0.13,
+    0.19,
+    0.23,
+    0.58
+   ],
+   "core": [
+    0.98,
+    0.83,
+    0.53,
+    0.66
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFerricSalvo/ultimate-ferric-salvo-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_metal-ultimate-ferric-salvo.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_metal-ultimate-ferric-salvo-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/metal-ultimate-ferric-salvo.prefab",
+   "artSource": "tools/artwork/sources/ultimate-ferric-salvo",
+   "strikeMarkers": [
+    0.5019607843137255,
+    0.6392156862745098,
+    0.7411764705882353
+   ]
+  },
+  {
+   "productionId": "crystal-ultimate-geode-eruption",
+   "prototypeId": "proto-crystal-ultimate-geode-eruption",
+   "name": "The Geode Below the World",
+   "element": "Crystal",
+   "category": "Ranged",
+   "motion": "world-geode",
+   "duration": 2.57,
+   "preparation": 0.050583657587548646,
+   "release": 0.24513618677042803,
+   "contact": 0.556420233463035,
+   "recovery": 0.77431906614786,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Mica trembles",
+    "Amethyst pillars tip",
+    "Geode fracture",
+    "Crystal chips fall"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.65,
+    0.52,
+    0.92
+   ],
+   "edge": [
+    0.17,
+    0.09,
+    0.3,
+    0.59
+   ],
+   "core": [
+    0.85,
+    0.96,
+    1,
+    0.69
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateGeodeEruption/ultimate-geode-eruption-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_crystal-ultimate-geode-eruption.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_crystal-ultimate-geode-eruption-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/crystal-ultimate-geode-eruption.prefab",
+   "artSource": "tools/artwork/sources/ultimate-geode-eruption"
+  },
+  {
+   "productionId": "wood-ultimate-acorn-knock",
+   "prototypeId": "proto-wood-ultimate-acorn-knock",
+   "name": "Crown of Falling Acorns",
+   "element": "Wood",
+   "category": "Ranged",
+   "motion": "falling",
+   "duration": 2.46,
+   "preparation": 0.044715447154471545,
+   "release": 0.21544715447154472,
+   "contact": 0.5609756097560975,
+   "recovery": 0.7601626016260163,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Amber cup turns",
+    "Oak acorn drops",
+    "Acorn cap splits",
+    "Oak leaves drift"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": true,
+   "accent": [
+    0.61,
+    0.75,
+    0.28
+   ],
+   "edge": [
+    0.2,
+    0.12,
+    0.05,
+    0.57
+   ],
+   "core": [
+    0.96,
+    0.81,
+    0.37,
+    0.67
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateAcornKnock/ultimate-acorn-knock-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_wood-ultimate-acorn-knock.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_wood-ultimate-acorn-knock-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/wood-ultimate-acorn-knock.prefab",
+   "artSource": "tools/artwork/sources/ultimate-acorn-knock"
+  },
+  {
+   "productionId": "glass-ultimate-sliver-step",
+   "prototypeId": "proto-glass-ultimate-sliver-step",
+   "name": "Spectral Sliver Waltz",
+   "element": "Glass",
+   "category": "Direct",
+   "motion": "sliver-waltz",
+   "duration": 2.46,
+   "preparation": 0.04065040650406505,
+   "release": 0.21544715447154472,
+   "contact": 0.5528455284552846,
+   "recovery": 0.8008130081300813,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Mirror heels ring",
+    "Glass pane cuts",
+    "True pane shears",
+    "Glass returns"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.53,
+    0.83,
+    0.75
+   ],
+   "edge": [
+    0.18,
+    0.12,
+    0.24,
+    0.55
+   ],
+   "core": [
+    0.95,
+    0.98,
+    0.89,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateSliverStep/ultimate-sliver-step-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_glass-ultimate-sliver-step.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_glass-ultimate-sliver-step-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/glass-ultimate-sliver-step.prefab",
+   "artSource": "tools/artwork/sources/ultimate-sliver-step"
+  },
+  {
+   "productionId": "tech-ultimate-pulse-jammer",
+   "prototypeId": "proto-tech-ultimate-pulse-jammer",
+   "name": "The Silent Frequency",
+   "element": "Tech",
+   "category": "Ranged",
+   "motion": "silent-frequency",
+   "duration": 2.34,
+   "preparation": 0.04273504273504274,
+   "release": 0.20512820512820512,
+   "contact": 0.5384615384615385,
+   "recovery": 0.7564102564102565,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Relay interrupts",
+    "Antenna fins slot in",
+    "Null line snaps",
+    "Dead pixels fall"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.22,
+    0.78,
+    0.9
+   ],
+   "edge": [
+    0.06,
+    0.15,
+    0.29,
+    0.55
+   ],
+   "core": [
+    0.68,
+    1,
+    0.85,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimatePulseJammer/ultimate-pulse-jammer-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_tech-ultimate-pulse-jammer.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_tech-ultimate-pulse-jammer-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/tech-ultimate-pulse-jammer.prefab",
+   "artSource": "tools/artwork/sources/ultimate-pulse-jammer"
+  },
+  {
+   "productionId": "grass-ultimate-root-aegis",
+   "prototypeId": "proto-grass-ultimate-root-aegis",
+   "name": "Athena's Living Citadel",
+   "element": "Grass",
+   "category": "Shield",
+   "motion": "living-citadel",
+   "duration": 1.97,
+   "preparation": 0.05583756345177665,
+   "release": 0.2639593908629442,
+   "contact": 0.5228426395939086,
+   "recovery": 0.8477157360406091,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Olive pegs rise",
+    "Four root buttresses knit",
+    "Branching lintel closes",
+    "Leaves separate"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery",
+    "status-hit",
+    "status-exit"
+   ],
+   "persistent": true,
+   "conditionIndicator": false,
+   "accent": [
+    0.55,
+    0.78,
+    0.28
+   ],
+   "edge": [
+    0.16,
+    0.1,
+    0.04,
+    0.55
+   ],
+   "core": [
+    0.92,
+    1,
+    0.62,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateRootAegis/ultimate-root-aegis-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-root-aegis.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-root-aegis-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/grass-ultimate-root-aegis.prefab",
+   "artSource": "tools/artwork/sources/ultimate-root-aegis",
+   "shieldMaster": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateRootAegis/ultimate-root-aegis-master.png"
+  },
+  {
+   "productionId": "water-ultimate-mirrorpool-shield",
+   "prototypeId": "proto-water-ultimate-mirrorpool-shield",
+   "name": "Thetis' Drowned Palace",
+   "element": "Water",
+   "category": "Shield",
+   "motion": "drowned-palace",
+   "duration": 2.09,
+   "preparation": 0.06220095693779905,
+   "release": 0.27751196172248804,
+   "contact": 0.5406698564593301,
+   "recovery": 0.8325358851674641,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Coral columns bubble",
+    "Nacre sides surface",
+    "Surf locks the roofline",
+    "Pillars subside"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery",
+    "status-hit",
+    "status-exit"
+   ],
+   "persistent": true,
+   "conditionIndicator": false,
+   "accent": [
+    0.22,
+    0.66,
+    0.96
+   ],
+   "edge": [
+    0.03,
+    0.12,
+    0.26,
+    0.5
+   ],
+   "core": [
+    0.82,
+    0.96,
+    1,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMirrorpoolShield/ultimate-mirrorpool-shield-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-mirrorpool-shield.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_water-ultimate-mirrorpool-shield-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/water-ultimate-mirrorpool-shield.prefab",
+   "artSource": "tools/artwork/sources/ultimate-mirrorpool-shield",
+   "shieldMaster": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateMirrorpoolShield/ultimate-mirrorpool-shield-master.png"
   }
  ]
 }

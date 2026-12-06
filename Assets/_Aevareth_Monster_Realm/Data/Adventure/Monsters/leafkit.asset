@@ -30,10 +30,11 @@ MonoBehaviour:
   - grass-leafsplit-volley
   - fire-flarecaster-salvo
   - electric-stormveil-surge
+  - grass-ultimate-thornbind
   - grass-bramblequake-stomp
   - grass-quakeroot-ring
   - grass-rootbind-crush
-  SkillUnlockLevels: 01000000050000000a0000000f000000190000002300000032000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000019000000230000003200000041000000460000005500000064000000
   Front: {fileID: -2690792559708188323, guid: 4dc916320fe8c4942bd59fa1f75fe01b, type: 3}
   Back: {fileID: -2690792559708188323, guid: 4dc916320fe8c4942bd59fa1f75fe01b, type: 3}
   EvolutionFront:

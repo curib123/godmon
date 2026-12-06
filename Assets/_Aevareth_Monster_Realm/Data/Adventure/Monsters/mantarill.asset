@@ -33,9 +33,10 @@ MonoBehaviour:
   - water-breakwater-tsunami
   - water-torrent-combo
   - water-abyssal-pressure-beam
+  - water-ultimate-undertow-collapse
   - water-tidal-hammerfin
   - water-tidebloom-surge
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d000000320000003c000000460000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d000000320000003c000000460000004b0000005000000064000000
   Front: {fileID: 135179344375432367, guid: 32e8da6101342fa419b5e92b837c4d80, type: 3}
   Back: {fileID: 135179344375432367, guid: 32e8da6101342fa419b5e92b837c4d80, type: 3}
   EvolutionFront:

@@ -1,0 +1,658 @@
+fileFormatVersion: 2
+guid: ff130a3c90b479b4ab9cbd299f205875
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6013398371223432708
+    second: ultimate-swiftwing-rush-atlas_0
+  - first:
+      213: 6952441247304171387
+    second: ultimate-swiftwing-rush-atlas_1
+  - first:
+      213: 3590145027822860544
+    second: ultimate-swiftwing-rush-atlas_2
+  - first:
+      213: -5837735850798508474
+    second: ultimate-swiftwing-rush-atlas_3
+  - first:
+      213: -6215497064129564244
+    second: ultimate-swiftwing-rush-atlas_4
+  - first:
+      213: 1705959571372797989
+    second: ultimate-swiftwing-rush-atlas_5
+  - first:
+      213: -7002067852298904735
+    second: ultimate-swiftwing-rush-atlas_6
+  - first:
+      213: -6737120068439787303
+    second: ultimate-swiftwing-rush-atlas_7
+  - first:
+      213: -3237211380727420776
+    second: ultimate-swiftwing-rush-atlas_8
+  - first:
+      213: 1034499548354403723
+    second: ultimate-swiftwing-rush-atlas_9
+  - first:
+      213: -3913103225915196294
+    second: ultimate-swiftwing-rush-atlas_10
+  - first:
+      213: 11750186498321855
+    second: ultimate-swiftwing-rush-atlas_11
+  - first:
+      213: -770353043870744370
+    second: ultimate-swiftwing-rush-atlas_12
+  - first:
+      213: -8850775464263810236
+    second: ultimate-swiftwing-rush-atlas_13
+  - first:
+      213: -8090485861506372358
+    second: ultimate-swiftwing-rush-atlas_14
+  - first:
+      213: 8048214948959431195
+    second: ultimate-swiftwing-rush-atlas_15
+  - first:
+      213: 5609061910205671223
+    second: ultimate-swiftwing-rush-atlas_16
+  - first:
+      213: -6903152382325209793
+    second: ultimate-swiftwing-rush-atlas_17
+  - first:
+      213: -7246686136019608290
+    second: ultimate-swiftwing-rush-atlas_18
+  - first:
+      213: 8210330730604545813
+    second: ultimate-swiftwing-rush-atlas_19
+  - first:
+      213: -4094438558715167430
+    second: ultimate-swiftwing-rush-atlas_20
+  - first:
+      213: 7840219908416986000
+    second: ultimate-swiftwing-rush-atlas_21
+  - first:
+      213: 7311182231764846948
+    second: ultimate-swiftwing-rush-atlas_22
+  - first:
+      213: -2304968605369614730
+    second: ultimate-swiftwing-rush-atlas_23
+  - first:
+      213: -897797657778767458
+    second: ultimate-swiftwing-rush-atlas_24
+  - first:
+      213: -7422328637976785965
+    second: ultimate-swiftwing-rush-atlas_25
+  - first:
+      213: -3871450610068913817
+    second: ultimate-swiftwing-rush-atlas_26
+  - first:
+      213: 5099800804265783031
+    second: ultimate-swiftwing-rush-atlas_27
+  - first:
+      213: -5806224680652355053
+    second: ultimate-swiftwing-rush-atlas_28
+  - first:
+      213: -6404722126173041401
+    second: ultimate-swiftwing-rush-atlas_29
+  - first:
+      213: -7092012368851581886
+    second: ultimate-swiftwing-rush-atlas_30
+  - first:
+      213: -3953331468293913021
+    second: ultimate-swiftwing-rush-atlas_31
+  - first:
+      213: 3956522024016506381
+    second: ultimate-swiftwing-rush-atlas_32
+  - first:
+      213: -4911738741833840755
+    second: ultimate-swiftwing-rush-atlas_33
+  - first:
+      213: -1012328359356629486
+    second: ultimate-swiftwing-rush-atlas_34
+  - first:
+      213: 1298555480924037903
+    second: ultimate-swiftwing-rush-atlas_35
+  - first:
+      213: -5637409803049746876
+    second: ultimate-swiftwing-rush-atlas_36
+  - first:
+      213: -1996297415591029816
+    second: ultimate-swiftwing-rush-atlas_37
+  - first:
+      213: 2970465614042292628
+    second: ultimate-swiftwing-rush-atlas_38
+  - first:
+      213: 4471243766365685388
+    second: ultimate-swiftwing-rush-atlas_39
+  - first:
+      213: -1150314017596617819
+    second: ultimate-swiftwing-rush-atlas_40
+  - first:
+      213: 966566204685193814
+    second: ultimate-swiftwing-rush-atlas_41
+  - first:
+      213: -3565688089394902081
+    second: ultimate-swiftwing-rush-atlas_42
+  - first:
+      213: 7525436257587290929
+    second: ultimate-swiftwing-rush-atlas_43
+  - first:
+      213: -8162685120992001657
+    second: ultimate-swiftwing-rush-atlas_44
+  - first:
+      213: -5193006290190659938
+    second: ultimate-swiftwing-rush-atlas_45
+  - first:
+      213: -2146414118789446349
+    second: ultimate-swiftwing-rush-atlas_46
+  - first:
+      213: 6763275584013075663
+    second: ultimate-swiftwing-rush-atlas_47
+  - first:
+      213: -5838804529961208417
+    second: ultimate-swiftwing-rush-atlas_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5dcac403fe97f4497ce6fca3a0228d
+      internalID: 287946081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a587c5cca8a635e4e8828e0a69b66851
+      internalID: 1585319848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22fa831fe7dcceb429a4be4414c73d35
+      internalID: 492523887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3389936779275b44f9a77a773a222fcb
+      internalID: -84755536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5786692b9b382e04086baa0c0334c787
+      internalID: -607033928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbd1d04712cc96409bb8a183bf5fbc6
+      internalID: 2109582432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e24abf4b7440b43b7c234c1fc9b071
+      internalID: 2020020938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf440f0feb139f4cbbb055bb3597f6d
+      internalID: -1402802187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e7d8fcc7777434ca1059cc37625ff2
+      internalID: 602774517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c3a221895081b4bb3cae4423e41790
+      internalID: 267303273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f791db027ace8843b0eebca5f1991e9
+      internalID: 227779725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27ce87dd5621cd4593185086bd1f847
+      internalID: -888854683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a484f1558a90bd4abff091e3ee5ec81
+      internalID: 1151843860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80873da317c16ed4f9b6b75b7bcc3a1f
+      internalID: 649744421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b7b71b52c69d7b46bd571da4d0f86a8
+      internalID: 1346585554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-swiftwing-rush-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c215a14e853d80b4fb6c200f40a15ca9
+      internalID: -367719893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cda0b45e536d5fa459bd13f3c0ceef84
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-swiftwing-rush-00: 287946081
+      ultimate-swiftwing-rush-01: 1585319848
+      ultimate-swiftwing-rush-02: 492523887
+      ultimate-swiftwing-rush-03: -84755536
+      ultimate-swiftwing-rush-04: -607033928
+      ultimate-swiftwing-rush-05: 2109582432
+      ultimate-swiftwing-rush-06: 2020020938
+      ultimate-swiftwing-rush-07: -1402802187
+      ultimate-swiftwing-rush-08: 602774517
+      ultimate-swiftwing-rush-09: 267303273
+      ultimate-swiftwing-rush-10: 227779725
+      ultimate-swiftwing-rush-11: -888854683
+      ultimate-swiftwing-rush-12: 1151843860
+      ultimate-swiftwing-rush-13: 649744421
+      ultimate-swiftwing-rush-14: 1346585554
+      ultimate-swiftwing-rush-15: -367719893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -61,6 +61,26 @@ PALETTE = {
 # Per-skill choreography: duration, motion preset and the four sprite-track names (frames 0-3, 4-7, 8-11, 12-15).
 # Track names are the beats the audio score and art contract refer to; keep them unique within a skill.
 SKILLS = {
+    'proto-grass-ultimate-thornbind': (2.42, 'briar-labyrinth', ('Seeds rattle', 'Hedge corridors hinge', 'Briar seam closes', 'Thorns sink')),
+    'proto-water-ultimate-undertow-collapse': (2.53, 'tidal-grave', ('Undertow gathers', 'Trench pulls inward', 'Tidal lip rebounds', 'Bubbles loosen')),
+    'proto-fire-ultimate-flarecaster-salvo': (2.59, 'furnace-gates', ('Forge breathes', 'First furnace vents', 'Furnace gate closes', 'Clinker drops')),
+    'proto-air-ultimate-swiftwing-rush': (2.52, 'split-wing', ('Feathers fan low', 'Wing carves forward', 'Reverse wing catches', 'Feathers return')),
+    'proto-electric-ultimate-chainspark-lash': (2.62, 'stormsmith-chain', ('Copper links spark', 'First conductor flies', 'Weighted arc connects', 'Links fall dark')),
+    'proto-ice-ultimate-iceberg-rise': (2.47, 'blue-shelf', ('Ice shelf creaks', 'Fractured shelf rises', 'Blue shelf rolls through', 'Ice floes settle')),
+    'proto-light-ultimate-sunpierce-ray': (2.3, 'heliograph', ('Mirror facets incline', 'Heliograph beam', 'Mirrors focus', 'Light returns to the first facet')),
+    'proto-dark-ultimate-hexfang-bite': (2.44, 'long-night-bite', ('Fangs rattle', 'Fang shadow descends', 'Lower jaw closes', 'Shadow filament retracts')),
+    'proto-poison-ultimate-toxic-spore-rain': (2.66, 'venom-garden', ('Venom lanterns ripen', 'First spore falls', 'Green spore opens', 'Stems fold')),
+    'proto-psychic-ultimate-psyshard-sigil': (2.31, 'unspoken-sentence', ('Stone sigil turns', 'Pieces trade position', 'Final mark inverts', 'Glyph edges erase')),
+    'proto-terra-ultimate-fault-shoulder': (2.47, 'continental-shoulder', ('Basalt beds slide', 'Continental slab drives', 'Ridge seats', 'Grit runs out')),
+    'proto-dragonic-ultimate-crown-vise': (2.63, 'four-fangs', ('Bronze fangs align', 'Fang crown hinges', 'Fourth tooth clamps', 'Fine teeth fall')),
+    'proto-mythic-ultimate-fable-accordion': (2.41, 'fable-concertina', ('Paper breathes', 'Fable opens in folds', 'Last page clasps', 'Two fibers unwind')),
+    'proto-metal-ultimate-ferric-salvo': (2.55, 'magnetic-siege', ('Wedges magnetize', 'Leading wedge flies', 'Magnetic wedge seats', 'Field loses charge')),
+    'proto-crystal-ultimate-geode-eruption': (2.57, 'world-geode', ('Mica trembles', 'Amethyst pillars tip', 'Geode fracture', 'Crystal chips fall')),
+    'proto-wood-ultimate-acorn-knock': (2.46, 'falling', ('Amber cup turns', 'Oak acorn drops', 'Acorn cap splits', 'Oak leaves drift')),
+    'proto-glass-ultimate-sliver-step': (2.46, 'sliver-waltz', ('Mirror heels ring', 'Glass pane cuts', 'True pane shears', 'Glass returns')),
+    'proto-tech-ultimate-pulse-jammer': (2.34, 'silent-frequency', ('Relay interrupts', 'Antenna fins slot in', 'Null line snaps', 'Dead pixels fall')),
+    'proto-grass-ultimate-root-aegis': (1.97, 'living-citadel', ('Olive pegs rise', 'Four root buttresses knit', 'Branching lintel closes', 'Leaves separate')),
+    'proto-water-ultimate-mirrorpool-shield': (2.09, 'drowned-palace', ('Coral columns bubble', 'Nacre sides surface', 'Surf locks the roofline', 'Pillars subside')),
     'proto-light-zenith-crown-ray': (2.18, 'zenith-ray', ('Sun crown calibrates', 'Zenith beam', 'Prism contact', 'Gold filament collapses')),
     'proto-water-abyssal-pressure-beam': (2.36, 'pressure-beam', ('Undertow compresses', 'Abyssal water jet', 'Hydraulic contact', 'Broken foam drains')),
     'proto-metal-ultimate-plate-latch': (2.12, 'four-gate-ancile', ("Bronze pins unlock in a spiral", "Gates interlock around the caster", "The ancile seats securely", "The latch pins retract")),
@@ -240,6 +260,26 @@ MARKERS = {'Ranged': (.06, .30, .60, .82), 'Direct': (.08, .26, .56, .82), 'Debu
 
 # A short ranged signature can tighten the shared markers without introducing a runtime timing exception.
 MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
+                    'proto-grass-ultimate-thornbind': tuple(time / 2.42 for time in (0.12, 0.57, 1.4, 1.91)),
+                    'proto-water-ultimate-undertow-collapse': tuple(time / 2.53 for time in (0.13, 0.54, 1.54, 2)),
+                    'proto-fire-ultimate-flarecaster-salvo': tuple(time / 2.59 for time in (0.12, 0.59, 1.2, 2.15)),
+                    'proto-air-ultimate-swiftwing-rush': tuple(time / 2.52 for time in (0.11, 0.56, 1.22, 2.06)),
+                    'proto-electric-ultimate-chainspark-lash': tuple(time / 2.62 for time in (0.13, 0.52, 1.24, 2.07)),
+                    'proto-ice-ultimate-iceberg-rise': tuple(time / 2.47 for time in (0.14, 0.6, 1.45, 1.91)),
+                    'proto-light-ultimate-sunpierce-ray': tuple(time / 2.3 for time in (0.1, 0.82, 1.07, 1.76)),
+                    'proto-dark-ultimate-hexfang-bite': tuple(time / 2.44 for time in (0.12, 0.54, 1.4, 1.89)),
+                    'proto-poison-ultimate-toxic-spore-rain': tuple(time / 2.66 for time in (0.11, 0.56, 1.25, 2.19)),
+                    'proto-psychic-ultimate-psyshard-sigil': tuple(time / 2.31 for time in (0.10, 0.51, 1.32, 1.77)),
+                    'proto-terra-ultimate-fault-shoulder': tuple(time / 2.47 for time in (0.13, 0.58, 1.43, 1.97)),
+                    'proto-dragonic-ultimate-crown-vise': tuple(time / 2.63 for time in (0.13, 0.58, 1.55, 2.03)),
+                    'proto-mythic-ultimate-fable-accordion': tuple(time / 2.41 for time in (0.12, 0.52, 1.41, 1.94)),
+                    'proto-metal-ultimate-ferric-salvo': tuple(time / 2.55 for time in (0.12, 0.6, 1.28, 2.11)),
+                    'proto-crystal-ultimate-geode-eruption': tuple(time / 2.57 for time in (0.13, 0.63, 1.43, 1.99)),
+                    'proto-wood-ultimate-acorn-knock': tuple(time / 2.46 for time in (0.11, 0.53, 1.38, 1.87)),
+                    'proto-glass-ultimate-sliver-step': tuple(time / 2.46 for time in (0.1, 0.53, 1.36, 1.97)),
+                    'proto-tech-ultimate-pulse-jammer': tuple(time / 2.34 for time in (0.10, 0.48, 1.26, 1.77)),
+                    'proto-grass-ultimate-root-aegis': tuple(time / 1.97 for time in (0.11, 0.52, 1.03, 1.67)),
+                    'proto-water-ultimate-mirrorpool-shield': tuple(time / 2.09 for time in (0.13, 0.58, 1.13, 1.74)),
                     'proto-light-zenith-crown-ray': tuple(time / 2.18 for time in (.09, .82, 1.00, 1.65)),
                     'proto-water-abyssal-pressure-beam': tuple(time / 2.36 for time in (.11, .88, 1.10, 1.87)),
                     'proto-metal-ultimate-plate-latch': tuple(time / 2.12 for time in (0.13, 0.51, 1.19, 1.72)),
@@ -406,7 +446,7 @@ def spec(record):
 
 def art_source(record, s):
     rows = ROWS[s['category']]
-    if s['motion'] in ('zenith-ray', 'pressure-beam'):
+    if s['motion'] in ('zenith-ray', 'pressure-beam', 'heliograph'):
         rows = (rows[0], 'a single left-to-right horizontal beam in four frames, covering the same width',
                 'a receiver lens forms before the beam arrives; native particles own the hit feedback',
                 'the last threads or foam fall away at the caster')

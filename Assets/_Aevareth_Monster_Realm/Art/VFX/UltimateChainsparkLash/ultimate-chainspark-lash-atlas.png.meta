@@ -1,0 +1,697 @@
+fileFormatVersion: 2
+guid: 22aea02d0bc99f340925cf8117e2988d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5164182046886783557
+    second: ultimate-chainspark-lash-atlas_0
+  - first:
+      213: 4613028236281426254
+    second: ultimate-chainspark-lash-atlas_1
+  - first:
+      213: -5948226539172264412
+    second: ultimate-chainspark-lash-atlas_2
+  - first:
+      213: -3700226658312812457
+    second: ultimate-chainspark-lash-atlas_3
+  - first:
+      213: 2262072275470790081
+    second: ultimate-chainspark-lash-atlas_4
+  - first:
+      213: 4466364271934821888
+    second: ultimate-chainspark-lash-atlas_5
+  - first:
+      213: 2753587670286626380
+    second: ultimate-chainspark-lash-atlas_6
+  - first:
+      213: 7713670321252123920
+    second: ultimate-chainspark-lash-atlas_7
+  - first:
+      213: 5319327401303238507
+    second: ultimate-chainspark-lash-atlas_8
+  - first:
+      213: 2041943071860462681
+    second: ultimate-chainspark-lash-atlas_9
+  - first:
+      213: 6360875295294104512
+    second: ultimate-chainspark-lash-atlas_10
+  - first:
+      213: -5171190092500583819
+    second: ultimate-chainspark-lash-atlas_11
+  - first:
+      213: -6348074615900138895
+    second: ultimate-chainspark-lash-atlas_12
+  - first:
+      213: 519695328067399280
+    second: ultimate-chainspark-lash-atlas_13
+  - first:
+      213: -1440327760036957021
+    second: ultimate-chainspark-lash-atlas_14
+  - first:
+      213: 9115317011188490318
+    second: ultimate-chainspark-lash-atlas_15
+  - first:
+      213: 8957126531767607908
+    second: ultimate-chainspark-lash-atlas_16
+  - first:
+      213: -4057960832216862013
+    second: ultimate-chainspark-lash-atlas_17
+  - first:
+      213: 7923476081197965965
+    second: ultimate-chainspark-lash-atlas_18
+  - first:
+      213: 1548539709373624350
+    second: ultimate-chainspark-lash-atlas_19
+  - first:
+      213: 2124979220275049866
+    second: ultimate-chainspark-lash-atlas_20
+  - first:
+      213: -5751585717430132235
+    second: ultimate-chainspark-lash-atlas_21
+  - first:
+      213: 9012417251680641685
+    second: ultimate-chainspark-lash-atlas_22
+  - first:
+      213: -4349333839274965435
+    second: ultimate-chainspark-lash-atlas_23
+  - first:
+      213: -7073847382791221939
+    second: ultimate-chainspark-lash-atlas_24
+  - first:
+      213: -6300154233286381585
+    second: ultimate-chainspark-lash-atlas_25
+  - first:
+      213: -8920549754926869419
+    second: ultimate-chainspark-lash-atlas_26
+  - first:
+      213: -3539393441818610679
+    second: ultimate-chainspark-lash-atlas_27
+  - first:
+      213: -4439519698591764631
+    second: ultimate-chainspark-lash-atlas_28
+  - first:
+      213: 7981157940969687493
+    second: ultimate-chainspark-lash-atlas_29
+  - first:
+      213: -4699790396109938907
+    second: ultimate-chainspark-lash-atlas_30
+  - first:
+      213: -493038377166696893
+    second: ultimate-chainspark-lash-atlas_31
+  - first:
+      213: -5344184755344800343
+    second: ultimate-chainspark-lash-atlas_32
+  - first:
+      213: -9133774887633805347
+    second: ultimate-chainspark-lash-atlas_33
+  - first:
+      213: -4351297894356246385
+    second: ultimate-chainspark-lash-atlas_34
+  - first:
+      213: 5532800963180885029
+    second: ultimate-chainspark-lash-atlas_35
+  - first:
+      213: 4050255366924714266
+    second: ultimate-chainspark-lash-atlas_36
+  - first:
+      213: -734019126561925791
+    second: ultimate-chainspark-lash-atlas_37
+  - first:
+      213: -8263078602553488116
+    second: ultimate-chainspark-lash-atlas_38
+  - first:
+      213: 2494590227958600378
+    second: ultimate-chainspark-lash-atlas_39
+  - first:
+      213: 4472625750410961067
+    second: ultimate-chainspark-lash-atlas_40
+  - first:
+      213: 3201220766676420742
+    second: ultimate-chainspark-lash-atlas_41
+  - first:
+      213: -3972340301875638654
+    second: ultimate-chainspark-lash-atlas_42
+  - first:
+      213: -8537527064782837974
+    second: ultimate-chainspark-lash-atlas_43
+  - first:
+      213: 4921196031687496094
+    second: ultimate-chainspark-lash-atlas_44
+  - first:
+      213: -2658450958551894962
+    second: ultimate-chainspark-lash-atlas_45
+  - first:
+      213: 7655244874274524524
+    second: ultimate-chainspark-lash-atlas_46
+  - first:
+      213: 3507138970313861042
+    second: ultimate-chainspark-lash-atlas_47
+  - first:
+      213: -1210602232456486929
+    second: ultimate-chainspark-lash-atlas_48
+  - first:
+      213: 5696095427337151255
+    second: ultimate-chainspark-lash-atlas_49
+  - first:
+      213: 6571102560291049811
+    second: ultimate-chainspark-lash-atlas_50
+  - first:
+      213: 5226589979751496107
+    second: ultimate-chainspark-lash-atlas_51
+  - first:
+      213: -1710713267486923975
+    second: ultimate-chainspark-lash-atlas_52
+  - first:
+      213: 5089661894987188660
+    second: ultimate-chainspark-lash-atlas_53
+  - first:
+      213: -5427591673105505348
+    second: ultimate-chainspark-lash-atlas_54
+  - first:
+      213: 1221068973704566622
+    second: ultimate-chainspark-lash-atlas_55
+  - first:
+      213: -1111997761148792634
+    second: ultimate-chainspark-lash-atlas_56
+  - first:
+      213: -3549082703205340020
+    second: ultimate-chainspark-lash-atlas_57
+  - first:
+      213: -6600846881694582344
+    second: ultimate-chainspark-lash-atlas_58
+  - first:
+      213: -1849101738270219614
+    second: ultimate-chainspark-lash-atlas_59
+  - first:
+      213: 6310627580723559371
+    second: ultimate-chainspark-lash-atlas_60
+  - first:
+      213: 354091196652653428
+    second: ultimate-chainspark-lash-atlas_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da982eb6cc68913479a144346b30f915
+      internalID: -1639915160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a89917b3213f1984492d6b36939ae848
+      internalID: 1543395917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b13374f9a3b3049a3da3c3483da877
+      internalID: 217578668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d843728bd67d34ca4b82a9d529211c
+      internalID: -708678629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a05aa1714af66f4faf8091fb38c217c
+      internalID: -2054364844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c84af5bdb8f6549ae48257b833adb1
+      internalID: 754872534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28085cb6b1417f34ab95a5aee362cb2f
+      internalID: -281823755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1799a5702e111214cadf17efec92f02d
+      internalID: 1392391741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 240f7289b8d1de94ea6aedef1a17b171
+      internalID: -1763051722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd7f589fdcaef046bc4d8d3f519e394
+      internalID: 596209953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d5caa37a332f3d488c56f07914e59f0
+      internalID: -1263184248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c50292bcf37b20a439eaf927fc6846ab
+      internalID: -2090536997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e608cd5556ad3fd4e9be391b57af1289
+      internalID: -1439194560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474be725c1e430e419c41898bd226a71
+      internalID: 1132699694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c7045a64c20067408451f01387d4ff5
+      internalID: 217081807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-chainspark-lash-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d7737f8e4ee994e9cf83798c8974f3
+      internalID: -632494557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4859fee7e5031af4486330cbc7b9d7ea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-chainspark-lash-00: -1639915160
+      ultimate-chainspark-lash-01: 1543395917
+      ultimate-chainspark-lash-02: 217578668
+      ultimate-chainspark-lash-03: -708678629
+      ultimate-chainspark-lash-04: -2054364844
+      ultimate-chainspark-lash-05: 754872534
+      ultimate-chainspark-lash-06: -281823755
+      ultimate-chainspark-lash-07: 1392391741
+      ultimate-chainspark-lash-08: -1763051722
+      ultimate-chainspark-lash-09: 596209953
+      ultimate-chainspark-lash-10: -1263184248
+      ultimate-chainspark-lash-11: -2090536997
+      ultimate-chainspark-lash-12: -1439194560
+      ultimate-chainspark-lash-13: 1132699694
+      ultimate-chainspark-lash-14: 217081807
+      ultimate-chainspark-lash-15: -632494557
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

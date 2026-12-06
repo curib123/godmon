@@ -29,8 +29,9 @@ MonoBehaviour:
   - grass-seed-lance
   - ice-whiteout-basin
   - terra-closing-escarpment
+  - terra-ultimate-fault-shoulder
   - terra-mesa-overturn
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c000000500000005500000064000000
   Front: {fileID: 21300000, guid: cd3c7c60029791a45b6f737ebe4fa2ac, type: 3}
   Back: {fileID: 21300000, guid: cd3c7c60029791a45b6f737ebe4fa2ac, type: 3}
   EvolutionFront:

@@ -32,8 +32,9 @@ MonoBehaviour:
   - air-spirewind-tornado
   - air-gale-talon-volley
   - air-swiftwing-rush
+  - air-ultimate-swiftwing-rush
   - air-skyfang-blitz
-  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c000000500000005f00000064000000
   Front: {fileID: -2690792559708188323, guid: 81096c32aeec2c04ba5f708b563a605a, type: 3}
   Back: {fileID: -2690792559708188323, guid: 81096c32aeec2c04ba5f708b563a605a, type: 3}
   EvolutionFront:

@@ -16,6 +16,7 @@ from .unity_yaml import REPO, ROOT
 
 SPECS = os.path.join(ROOT, 'Data', 'Adventure', 'Skills', 'Pipeline', 'skill-production-specs.json')
 KINDS = {'Ranged': 0, 'Direct': 1, 'Buff': 2, 'Shield': 3, 'Debuff': 4}
+VOLLEY_STAGGER = {'furnace-gates': .097, 'stormsmith-chain': .105, 'venom-garden': .112, 'magnetic-siege': .102}
 
 
 def specs():
@@ -43,8 +44,13 @@ def track_windows(s):
     if s['motion'] == 'godspeed':
         last = s['strikeMarkers'][-1]
         return [(.03, r, 4), (r, last + .035, 4), (c, v, 4), (v, .98, 4)]
-    if s['motion'] in ('zenith-ray', 'pressure-beam'):
+    if s['motion'] in ('zenith-ray', 'pressure-beam', 'heliograph'):
         return [(p, r, 4), (r, v, 4), ((p + r) * .5, c, 4), (v, .98, 4)]
+    if s['motion'] in VOLLEY_STAGGER:
+        return [(.02, r, 4), (r, c, 4), (c, v, s['hits'])]
+    if s['motion'] in ('briar-labyrinth', 'tidal-grave', 'blue-shelf', 'unspoken-sentence',
+                       'four-fangs', 'fable-concertina', 'world-geode', 'silent-frequency'):
+        return [(p, r, 4), (r, min(v, c + .12 / s['duration']), 8), (v, .985, 4)]
     if s['productionId'] in native_gaps.STORM_SCORES:
         last = (s.get('strikeMarkers') or [c])[-1]
         return [(p, r, 4), (r, min(v, last + .12 / s['duration']), 8), (v, .985, 4)]
@@ -118,9 +124,11 @@ def arrangement(s):
     if s['category'] == 'Direct':
         travel = (s['release'] + s['contact']) / 2 if s['motion'] == 'godspeed' else (t[1], 2)
         events['release'].append((t[1] + ' travel', travel, False))
-    if s['productionId'] == 'metal-ferric-salvo':
+    if s['productionId'] == 'metal-ferric-salvo' or s['motion'] in VOLLEY_STAGGER:
+        stagger = VOLLEY_STAGGER.get(s['motion'], .065)
         for index in range(1, s['hits']):
-            events['release'].append((f'Wedge {index + 1} releases', s['release'] + index * .065, True))
+            name = 'Wedge' if s['productionId'] == 'metal-ferric-salvo' else t[1]
+            events['release'].append((f'{name} {index + 1} releases', s['release'] + index * stagger, True))
     for hit in range(1, max(1, int(s['hits']))):
         events['impact'].append((t[2] + ' hit ' + str(hit + 1), ('strike', hit), True))
         events['block'].append(('shield catches ' + s['name'].lower() + ' hit ' + str(hit + 1), ('strike', hit), True))

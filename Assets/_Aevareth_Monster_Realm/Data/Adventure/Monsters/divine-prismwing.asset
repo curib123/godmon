@@ -30,8 +30,9 @@ MonoBehaviour:
   - poison-miasma-bloom
   - ice-rimeshard-volley
   - dragonic-crown-vise
+  - dragonic-ultimate-crown-vise
   - dragonic-regal-piledive
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c000000500000005a00000064000000
   Front: {fileID: 21300000, guid: eff320bf1263b574a9426d371033d494, type: 3}
   Back: {fileID: 21300000, guid: eff320bf1263b574a9426d371033d494, type: 3}
   EvolutionFront:

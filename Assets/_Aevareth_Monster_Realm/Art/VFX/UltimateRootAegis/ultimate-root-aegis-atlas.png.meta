@@ -1,0 +1,724 @@
+fileFormatVersion: 2
+guid: e689bb409e0da4b4a92a88193c95a758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7960108214495218434
+    second: ultimate-root-aegis-atlas_0
+  - first:
+      213: 9181315787231073287
+    second: ultimate-root-aegis-atlas_1
+  - first:
+      213: -2922121032655820443
+    second: ultimate-root-aegis-atlas_2
+  - first:
+      213: 6542061504919185805
+    second: ultimate-root-aegis-atlas_3
+  - first:
+      213: -8305788563276043824
+    second: ultimate-root-aegis-atlas_4
+  - first:
+      213: -1330935918059817746
+    second: ultimate-root-aegis-atlas_5
+  - first:
+      213: 8703534889015938554
+    second: ultimate-root-aegis-atlas_6
+  - first:
+      213: -6156134608147041260
+    second: ultimate-root-aegis-atlas_7
+  - first:
+      213: -7189430575619682624
+    second: ultimate-root-aegis-atlas_8
+  - first:
+      213: 1639907234211639872
+    second: ultimate-root-aegis-atlas_9
+  - first:
+      213: -4845028709652298762
+    second: ultimate-root-aegis-atlas_10
+  - first:
+      213: 7809856298669770211
+    second: ultimate-root-aegis-atlas_11
+  - first:
+      213: -8488390766491525085
+    second: ultimate-root-aegis-atlas_12
+  - first:
+      213: 2674658847072859509
+    second: ultimate-root-aegis-atlas_13
+  - first:
+      213: 7264683912660547026
+    second: ultimate-root-aegis-atlas_14
+  - first:
+      213: 763735590066019402
+    second: ultimate-root-aegis-atlas_15
+  - first:
+      213: 3642526707236153960
+    second: ultimate-root-aegis-atlas_16
+  - first:
+      213: 1025065929909268067
+    second: ultimate-root-aegis-atlas_17
+  - first:
+      213: 2734956233369513926
+    second: ultimate-root-aegis-atlas_18
+  - first:
+      213: -6494666857122087594
+    second: ultimate-root-aegis-atlas_19
+  - first:
+      213: 6645969661324176823
+    second: ultimate-root-aegis-atlas_20
+  - first:
+      213: -5113589520416674154
+    second: ultimate-root-aegis-atlas_21
+  - first:
+      213: 6558095525512606839
+    second: ultimate-root-aegis-atlas_22
+  - first:
+      213: 5505162622755565652
+    second: ultimate-root-aegis-atlas_23
+  - first:
+      213: -7687299781013628584
+    second: ultimate-root-aegis-atlas_24
+  - first:
+      213: 3150726367507096986
+    second: ultimate-root-aegis-atlas_25
+  - first:
+      213: -1799634130038810214
+    second: ultimate-root-aegis-atlas_26
+  - first:
+      213: -3074431844757324450
+    second: ultimate-root-aegis-atlas_27
+  - first:
+      213: 1709297067324226595
+    second: ultimate-root-aegis-atlas_28
+  - first:
+      213: -1473283987009864644
+    second: ultimate-root-aegis-atlas_29
+  - first:
+      213: -3115903975981432770
+    second: ultimate-root-aegis-atlas_30
+  - first:
+      213: -8763632204023350737
+    second: ultimate-root-aegis-atlas_31
+  - first:
+      213: 7212791241310582588
+    second: ultimate-root-aegis-atlas_32
+  - first:
+      213: -7241147499454571547
+    second: ultimate-root-aegis-atlas_33
+  - first:
+      213: 1643006946584215952
+    second: ultimate-root-aegis-atlas_34
+  - first:
+      213: -5563970897931778341
+    second: ultimate-root-aegis-atlas_35
+  - first:
+      213: -5976310281025644645
+    second: ultimate-root-aegis-atlas_36
+  - first:
+      213: 7118872139236944061
+    second: ultimate-root-aegis-atlas_37
+  - first:
+      213: 8939883095400084380
+    second: ultimate-root-aegis-atlas_38
+  - first:
+      213: 6679858881458555673
+    second: ultimate-root-aegis-atlas_39
+  - first:
+      213: 5869434672340416456
+    second: ultimate-root-aegis-atlas_40
+  - first:
+      213: -2035511449931284877
+    second: ultimate-root-aegis-atlas_41
+  - first:
+      213: 5813261110569196055
+    second: ultimate-root-aegis-atlas_42
+  - first:
+      213: 701056152755971498
+    second: ultimate-root-aegis-atlas_43
+  - first:
+      213: -603552487847258868
+    second: ultimate-root-aegis-atlas_44
+  - first:
+      213: -378445228963182025
+    second: ultimate-root-aegis-atlas_45
+  - first:
+      213: -2244834110531367067
+    second: ultimate-root-aegis-atlas_46
+  - first:
+      213: -6619818131141382375
+    second: ultimate-root-aegis-atlas_47
+  - first:
+      213: 7767136347887475232
+    second: ultimate-root-aegis-atlas_48
+  - first:
+      213: 758375166819607091
+    second: ultimate-root-aegis-atlas_49
+  - first:
+      213: -1886601583687204040
+    second: ultimate-root-aegis-atlas_50
+  - first:
+      213: 5643844207509227702
+    second: ultimate-root-aegis-atlas_51
+  - first:
+      213: 3380792258297785784
+    second: ultimate-root-aegis-atlas_52
+  - first:
+      213: 2198319061484920407
+    second: ultimate-root-aegis-atlas_53
+  - first:
+      213: -2724721529176132589
+    second: ultimate-root-aegis-atlas_54
+  - first:
+      213: -2974202677388702937
+    second: ultimate-root-aegis-atlas_55
+  - first:
+      213: -8994356639189378720
+    second: ultimate-root-aegis-atlas_56
+  - first:
+      213: 523294823661517707
+    second: ultimate-root-aegis-atlas_57
+  - first:
+      213: 9123169464802770716
+    second: ultimate-root-aegis-atlas_58
+  - first:
+      213: 3854316824053500869
+    second: ultimate-root-aegis-atlas_59
+  - first:
+      213: 6473859599771397418
+    second: ultimate-root-aegis-atlas_60
+  - first:
+      213: -362700669327187764
+    second: ultimate-root-aegis-atlas_61
+  - first:
+      213: 1226828384722440271
+    second: ultimate-root-aegis-atlas_62
+  - first:
+      213: 4329446940958798163
+    second: ultimate-root-aegis-atlas_63
+  - first:
+      213: 3841883077510456208
+    second: ultimate-root-aegis-atlas_64
+  - first:
+      213: -9064507609069774993
+    second: ultimate-root-aegis-atlas_65
+  - first:
+      213: 3186117472132037062
+    second: ultimate-root-aegis-atlas_66
+  - first:
+      213: 1867142945688132412
+    second: ultimate-root-aegis-atlas_67
+  - first:
+      213: 8945208892042281872
+    second: ultimate-root-aegis-atlas_68
+  - first:
+      213: -902064441260590424
+    second: ultimate-root-aegis-atlas_69
+  - first:
+      213: -7599935304572923900
+    second: ultimate-root-aegis-atlas_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-root-aegis-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42dd768866e47e84e9a3dcf249669c18
+      internalID: -1211759856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9273256a93ce472408c54b5267cfd7aa
+      internalID: 1871744378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3539b88997a174abf40f10389892dd
+      internalID: -247886846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d59ed785fd1e241b6b1aa921edc68d
+      internalID: 1107257062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc79dd352d92e6d4dbb90843889048c9
+      internalID: -1015741177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee27d375bc8560b4a938d1ebc1d47ab3
+      internalID: 363901275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72033151df1263e42ae311d777a33d82
+      internalID: -1851060469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b64e52b9c9ad74459d24c4d1475ddf1
+      internalID: 324823100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 225ac6ab47a881048a7ee9d6f06e1308
+      internalID: 1314221897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e9e28f281bf2c4cb386dcf2b2cb96e
+      internalID: 1773664946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cf7eabbf172bc43981bc1c7d4cf001
+      internalID: -30062083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58047c8b484ad9b4399d2a6d476814db
+      internalID: -814867554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57af5f07dc23c514c91cb9baf4ecb798
+      internalID: -40400993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60cb618e310bb4b46acfed125daba4a2
+      internalID: 2029823302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8168c8570ca1c24580d1169914e5570
+      internalID: -1934567250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-root-aegis-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907e7d27e3dde2e4c87178e7137580b4
+      internalID: -1833745194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 84b26e09544bbf3499e3f71fa4619db7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-root-aegis-00: -1211759856
+      ultimate-root-aegis-01: 1871744378
+      ultimate-root-aegis-02: -247886846
+      ultimate-root-aegis-03: 1107257062
+      ultimate-root-aegis-04: -1015741177
+      ultimate-root-aegis-05: 363901275
+      ultimate-root-aegis-06: -1851060469
+      ultimate-root-aegis-07: 324823100
+      ultimate-root-aegis-08: 1314221897
+      ultimate-root-aegis-09: 1773664946
+      ultimate-root-aegis-10: -30062083
+      ultimate-root-aegis-11: -814867554
+      ultimate-root-aegis-12: -40400993
+      ultimate-root-aegis-13: 2029823302
+      ultimate-root-aegis-14: -1934567250
+      ultimate-root-aegis-15: -1833745194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,709 @@
+fileFormatVersion: 2
+guid: 36d6856062917ec428a3addabafe0c74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8396178611205905499
+    second: ultimate-hexfang-bite-atlas_0
+  - first:
+      213: -3964560944294590499
+    second: ultimate-hexfang-bite-atlas_1
+  - first:
+      213: -7134457849083621672
+    second: ultimate-hexfang-bite-atlas_2
+  - first:
+      213: -6543668834387871780
+    second: ultimate-hexfang-bite-atlas_3
+  - first:
+      213: 3530540153373626056
+    second: ultimate-hexfang-bite-atlas_4
+  - first:
+      213: 7877836739318127028
+    second: ultimate-hexfang-bite-atlas_5
+  - first:
+      213: 6696157162805237483
+    second: ultimate-hexfang-bite-atlas_6
+  - first:
+      213: -5754496362123681595
+    second: ultimate-hexfang-bite-atlas_7
+  - first:
+      213: -6202560845550306215
+    second: ultimate-hexfang-bite-atlas_8
+  - first:
+      213: 7720520567204132603
+    second: ultimate-hexfang-bite-atlas_9
+  - first:
+      213: 8718596309714498464
+    second: ultimate-hexfang-bite-atlas_10
+  - first:
+      213: 5061861823251627745
+    second: ultimate-hexfang-bite-atlas_11
+  - first:
+      213: 7846268100105001549
+    second: ultimate-hexfang-bite-atlas_12
+  - first:
+      213: 98313410546883093
+    second: ultimate-hexfang-bite-atlas_13
+  - first:
+      213: 8897071196721084621
+    second: ultimate-hexfang-bite-atlas_14
+  - first:
+      213: 3631498837282961490
+    second: ultimate-hexfang-bite-atlas_15
+  - first:
+      213: -3352214426665457277
+    second: ultimate-hexfang-bite-atlas_16
+  - first:
+      213: 3977153290415086972
+    second: ultimate-hexfang-bite-atlas_17
+  - first:
+      213: 5455913608934201844
+    second: ultimate-hexfang-bite-atlas_18
+  - first:
+      213: 2293834064415502998
+    second: ultimate-hexfang-bite-atlas_19
+  - first:
+      213: 7047090031102401644
+    second: ultimate-hexfang-bite-atlas_20
+  - first:
+      213: 7661289945497248036
+    second: ultimate-hexfang-bite-atlas_21
+  - first:
+      213: 2069793076518115923
+    second: ultimate-hexfang-bite-atlas_22
+  - first:
+      213: 5087927927643050094
+    second: ultimate-hexfang-bite-atlas_23
+  - first:
+      213: 1940787700185239047
+    second: ultimate-hexfang-bite-atlas_24
+  - first:
+      213: 7311517262309340470
+    second: ultimate-hexfang-bite-atlas_25
+  - first:
+      213: 6444951637545052514
+    second: ultimate-hexfang-bite-atlas_26
+  - first:
+      213: -1767962590054025928
+    second: ultimate-hexfang-bite-atlas_27
+  - first:
+      213: 7606952430411179278
+    second: ultimate-hexfang-bite-atlas_28
+  - first:
+      213: 2719080720696588947
+    second: ultimate-hexfang-bite-atlas_29
+  - first:
+      213: -1775969776035038776
+    second: ultimate-hexfang-bite-atlas_30
+  - first:
+      213: 3645336365933720859
+    second: ultimate-hexfang-bite-atlas_31
+  - first:
+      213: 2053232481893166190
+    second: ultimate-hexfang-bite-atlas_32
+  - first:
+      213: 1243558370631038336
+    second: ultimate-hexfang-bite-atlas_33
+  - first:
+      213: 8185173832085170699
+    second: ultimate-hexfang-bite-atlas_34
+  - first:
+      213: 2600301215876781594
+    second: ultimate-hexfang-bite-atlas_35
+  - first:
+      213: -1296951418683539784
+    second: ultimate-hexfang-bite-atlas_36
+  - first:
+      213: 3773222538594125719
+    second: ultimate-hexfang-bite-atlas_37
+  - first:
+      213: 8855639570431033418
+    second: ultimate-hexfang-bite-atlas_38
+  - first:
+      213: 8183903673877685347
+    second: ultimate-hexfang-bite-atlas_39
+  - first:
+      213: 5831224985347046700
+    second: ultimate-hexfang-bite-atlas_40
+  - first:
+      213: 5528550446722558242
+    second: ultimate-hexfang-bite-atlas_41
+  - first:
+      213: -3411216918733995281
+    second: ultimate-hexfang-bite-atlas_42
+  - first:
+      213: -7382773575807545612
+    second: ultimate-hexfang-bite-atlas_43
+  - first:
+      213: 7710350589518540522
+    second: ultimate-hexfang-bite-atlas_44
+  - first:
+      213: 3218189665303948260
+    second: ultimate-hexfang-bite-atlas_45
+  - first:
+      213: -935178914440430782
+    second: ultimate-hexfang-bite-atlas_46
+  - first:
+      213: -730201305137736758
+    second: ultimate-hexfang-bite-atlas_47
+  - first:
+      213: 7613651211427269836
+    second: ultimate-hexfang-bite-atlas_48
+  - first:
+      213: -4448388298231881913
+    second: ultimate-hexfang-bite-atlas_49
+  - first:
+      213: 8246638760828182922
+    second: ultimate-hexfang-bite-atlas_50
+  - first:
+      213: -660313445779754305
+    second: ultimate-hexfang-bite-atlas_51
+  - first:
+      213: 1203998136353163189
+    second: ultimate-hexfang-bite-atlas_52
+  - first:
+      213: 9193886000146865278
+    second: ultimate-hexfang-bite-atlas_53
+  - first:
+      213: -1321857031741708784
+    second: ultimate-hexfang-bite-atlas_54
+  - first:
+      213: -1939031765766171899
+    second: ultimate-hexfang-bite-atlas_55
+  - first:
+      213: 5825033324771641687
+    second: ultimate-hexfang-bite-atlas_56
+  - first:
+      213: -1664780148633400571
+    second: ultimate-hexfang-bite-atlas_57
+  - first:
+      213: 2910653321201626409
+    second: ultimate-hexfang-bite-atlas_58
+  - first:
+      213: 8883194767955391535
+    second: ultimate-hexfang-bite-atlas_59
+  - first:
+      213: -1633091841551968824
+    second: ultimate-hexfang-bite-atlas_60
+  - first:
+      213: -5438721895327818986
+    second: ultimate-hexfang-bite-atlas_61
+  - first:
+      213: -4982128276954465768
+    second: ultimate-hexfang-bite-atlas_62
+  - first:
+      213: 2188590451685194561
+    second: ultimate-hexfang-bite-atlas_63
+  - first:
+      213: -379285243179974364
+    second: ultimate-hexfang-bite-atlas_64
+  - first:
+      213: 6642343535696238252
+    second: ultimate-hexfang-bite-atlas_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b242f28479a546c4cab89931521458c1
+      internalID: 1120590273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a37a364f4f13244b1425b3d4370a69
+      internalID: 900744391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ee833c4f4b4b3c46b8852d5bc7b60d6
+      internalID: -1506491809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05aa45581b4ee3147a3ed41c8a026dbb
+      internalID: 885036842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0655bd6a0fdf1845b0aee44fa274cb7
+      internalID: 1730129558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460e4c5c617f24e4a89eaf9c31787f8b
+      internalID: 2045991491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46fd6bd3ec7fdf4e81db7339f819b4c
+      internalID: -1735567520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858b21d0d4dcd7d419be8c4a26c309a4
+      internalID: 284496962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aac40f0f828e084a8431d3d06534cea
+      internalID: 1320913661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005904eebc0bc614abd186db1f39759d
+      internalID: -1327041408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb476140d6ee9b448908f97e058c3d9
+      internalID: 284791616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9223c39dbdd38fe4384903baba494566
+      internalID: -162543142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 125da81eab58305489f7fb1242ee57c4
+      internalID: -1953852493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc683c91c2075043b0ea74474931506
+      internalID: -2141450764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73aa041db4a88fd48a2a62458739dd3a
+      internalID: 1974751472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-hexfang-bite-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6419c0da00d31d4787060a83bc36148
+      internalID: 784890077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5a6b79dfbf7a37841a409c3d4fd06355
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-hexfang-bite-00: 1120590273
+      ultimate-hexfang-bite-01: 900744391
+      ultimate-hexfang-bite-02: -1506491809
+      ultimate-hexfang-bite-03: 885036842
+      ultimate-hexfang-bite-04: 1730129558
+      ultimate-hexfang-bite-05: 2045991491
+      ultimate-hexfang-bite-06: -1735567520
+      ultimate-hexfang-bite-07: 284496962
+      ultimate-hexfang-bite-08: 1320913661
+      ultimate-hexfang-bite-09: -1327041408
+      ultimate-hexfang-bite-10: 284791616
+      ultimate-hexfang-bite-11: -162543142
+      ultimate-hexfang-bite-12: -1953852493
+      ultimate-hexfang-bite-13: -2141450764
+      ultimate-hexfang-bite-14: 1974751472
+      ultimate-hexfang-bite-15: 784890077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

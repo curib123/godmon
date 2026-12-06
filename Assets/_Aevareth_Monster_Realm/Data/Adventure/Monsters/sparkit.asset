@@ -32,10 +32,11 @@ MonoBehaviour:
   - electric-voltpunch-chain
   - electric-thunderhead-verdict
   - light-sanctum-aegis
+  - electric-ultimate-chainspark-lash
   - electric-lightning-dash
   - electric-ultimate-lightning-dash
   - electric-voltstride-knee
-  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000550000005f00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000002300000032000000370000004600000050000000550000005f00000064000000
   Front: {fileID: -2690792559708188323, guid: ee296c677b5c6e746b31debf5c60daac, type: 3}
   Back: {fileID: -2690792559708188323, guid: ee296c677b5c6e746b31debf5c60daac, type: 3}
   EvolutionFront:

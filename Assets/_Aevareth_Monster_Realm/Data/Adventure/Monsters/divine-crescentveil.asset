@@ -29,8 +29,9 @@ MonoBehaviour:
   - dark-nightraven-volley
   - electric-stormveil-surge
   - dark-hexfang-bite
+  - dark-ultimate-hexfang-bite
   - dark-moonclaw-rend
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005a00000064000000
   Front: {fileID: 21300000, guid: 58b0ba3c92c6ef84a811451c880fdfe6, type: 3}
   Back: {fileID: 21300000, guid: 58b0ba3c92c6ef84a811451c880fdfe6, type: 3}
   EvolutionFront:

@@ -1,0 +1,682 @@
+fileFormatVersion: 2
+guid: ac7d25b9ec4ff8441a13cfe6d9b1f21c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1596170510650193039
+    second: ultimate-psyshard-sigil-atlas_0
+  - first:
+      213: -5129567407195626554
+    second: ultimate-psyshard-sigil-atlas_1
+  - first:
+      213: -7690097018857996053
+    second: ultimate-psyshard-sigil-atlas_2
+  - first:
+      213: 1094954031624257982
+    second: ultimate-psyshard-sigil-atlas_3
+  - first:
+      213: -4667163468372427389
+    second: ultimate-psyshard-sigil-atlas_4
+  - first:
+      213: -6292460072226393944
+    second: ultimate-psyshard-sigil-atlas_5
+  - first:
+      213: 783401819490594760
+    second: ultimate-psyshard-sigil-atlas_6
+  - first:
+      213: -2442946079136654268
+    second: ultimate-psyshard-sigil-atlas_7
+  - first:
+      213: -7870948404052516588
+    second: ultimate-psyshard-sigil-atlas_8
+  - first:
+      213: 8992918421843789616
+    second: ultimate-psyshard-sigil-atlas_9
+  - first:
+      213: -6863771122852821135
+    second: ultimate-psyshard-sigil-atlas_10
+  - first:
+      213: 9040265535502794989
+    second: ultimate-psyshard-sigil-atlas_11
+  - first:
+      213: 8464824338605854673
+    second: ultimate-psyshard-sigil-atlas_12
+  - first:
+      213: 3397053242463700353
+    second: ultimate-psyshard-sigil-atlas_13
+  - first:
+      213: 6644262360215332718
+    second: ultimate-psyshard-sigil-atlas_14
+  - first:
+      213: -4632499810799578882
+    second: ultimate-psyshard-sigil-atlas_15
+  - first:
+      213: 8317178289383074110
+    second: ultimate-psyshard-sigil-atlas_16
+  - first:
+      213: -2308721908379268535
+    second: ultimate-psyshard-sigil-atlas_17
+  - first:
+      213: -5049225940454518119
+    second: ultimate-psyshard-sigil-atlas_18
+  - first:
+      213: 5496717358660255976
+    second: ultimate-psyshard-sigil-atlas_19
+  - first:
+      213: -8251965016755888856
+    second: ultimate-psyshard-sigil-atlas_20
+  - first:
+      213: -5489320053417407819
+    second: ultimate-psyshard-sigil-atlas_21
+  - first:
+      213: -5524727967395579881
+    second: ultimate-psyshard-sigil-atlas_22
+  - first:
+      213: 18777337577236808
+    second: ultimate-psyshard-sigil-atlas_23
+  - first:
+      213: 2863005155618635274
+    second: ultimate-psyshard-sigil-atlas_24
+  - first:
+      213: -6278630507349128786
+    second: ultimate-psyshard-sigil-atlas_25
+  - first:
+      213: 6111348593419290017
+    second: ultimate-psyshard-sigil-atlas_26
+  - first:
+      213: -6140803375505718116
+    second: ultimate-psyshard-sigil-atlas_27
+  - first:
+      213: -5924398403497312134
+    second: ultimate-psyshard-sigil-atlas_28
+  - first:
+      213: 6189396647280991202
+    second: ultimate-psyshard-sigil-atlas_29
+  - first:
+      213: 8277823876102588142
+    second: ultimate-psyshard-sigil-atlas_30
+  - first:
+      213: -8266398490203325841
+    second: ultimate-psyshard-sigil-atlas_31
+  - first:
+      213: -8662087924115218405
+    second: ultimate-psyshard-sigil-atlas_32
+  - first:
+      213: 4303785682441252229
+    second: ultimate-psyshard-sigil-atlas_33
+  - first:
+      213: 4657996893526493113
+    second: ultimate-psyshard-sigil-atlas_34
+  - first:
+      213: -6423420416919143540
+    second: ultimate-psyshard-sigil-atlas_35
+  - first:
+      213: -8982280969759421163
+    second: ultimate-psyshard-sigil-atlas_36
+  - first:
+      213: -4197474368822370035
+    second: ultimate-psyshard-sigil-atlas_37
+  - first:
+      213: 3746401131558260309
+    second: ultimate-psyshard-sigil-atlas_38
+  - first:
+      213: 2465434823666399609
+    second: ultimate-psyshard-sigil-atlas_39
+  - first:
+      213: -2055927759741448945
+    second: ultimate-psyshard-sigil-atlas_40
+  - first:
+      213: -458111033815920433
+    second: ultimate-psyshard-sigil-atlas_41
+  - first:
+      213: 6381929812690412833
+    second: ultimate-psyshard-sigil-atlas_42
+  - first:
+      213: -2119789973998660987
+    second: ultimate-psyshard-sigil-atlas_43
+  - first:
+      213: 4141502562157183842
+    second: ultimate-psyshard-sigil-atlas_44
+  - first:
+      213: -1900920736217467480
+    second: ultimate-psyshard-sigil-atlas_45
+  - first:
+      213: 3840852025421623177
+    second: ultimate-psyshard-sigil-atlas_46
+  - first:
+      213: -180353162117770216
+    second: ultimate-psyshard-sigil-atlas_47
+  - first:
+      213: 8601778225288550669
+    second: ultimate-psyshard-sigil-atlas_48
+  - first:
+      213: 4913874199414931388
+    second: ultimate-psyshard-sigil-atlas_49
+  - first:
+      213: -6214496026811697167
+    second: ultimate-psyshard-sigil-atlas_50
+  - first:
+      213: -894027487964556915
+    second: ultimate-psyshard-sigil-atlas_51
+  - first:
+      213: -5006550412564336641
+    second: ultimate-psyshard-sigil-atlas_52
+  - first:
+      213: 4743157462683500379
+    second: ultimate-psyshard-sigil-atlas_53
+  - first:
+      213: -522619624540475680
+    second: ultimate-psyshard-sigil-atlas_54
+  - first:
+      213: -8673252646229268344
+    second: ultimate-psyshard-sigil-atlas_55
+  - first:
+      213: 8931704245591267181
+    second: ultimate-psyshard-sigil-atlas_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9512eb5157ddb41469b50377bae40568
+      internalID: 107294789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 642fc6ed8045f114989399b77206011e
+      internalID: -1550287300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761acfdb106517c4ea307f3c9f86d0ed
+      internalID: 391838421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7478b35f39e6094aa80f37cffcdc536
+      internalID: 802239448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1900baa9374d414095b827eaf6fc5d4
+      internalID: -544507172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803621ba3acc3ce49b7541548186cde4
+      internalID: -691101466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a67174f03472894aa0a279e32fdec76
+      internalID: -276849278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7f24cdcc4d58e43898262e21648ad0
+      internalID: -384886709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510a50bfdc4accc48874f090280f48c4
+      internalID: -45340586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 805cc139830c7a5439e5c7858a415174
+      internalID: -156836209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b1329fd2552da44a6e8e045c636a2e
+      internalID: 575645814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b14c8f6bf94ba44491df785780f16ca
+      internalID: -265178545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2ed3accbb673144a31b5ee965d4420
+      internalID: 1420195541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3285bfc7e2baa874783cc430dfe91123
+      internalID: 1333789143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27cc8759731ca434182e6274735d1bd2
+      internalID: 1719177423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-psyshard-sigil-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e49c22c5b49d64d93b95ae1d03a130
+      internalID: 1065571516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 33226e9b9526b8b409b1cf86e7fe9e3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-psyshard-sigil-00: 107294789
+      ultimate-psyshard-sigil-01: -1550287300
+      ultimate-psyshard-sigil-02: 391838421
+      ultimate-psyshard-sigil-03: 802239448
+      ultimate-psyshard-sigil-04: -544507172
+      ultimate-psyshard-sigil-05: -691101466
+      ultimate-psyshard-sigil-06: -276849278
+      ultimate-psyshard-sigil-07: -384886709
+      ultimate-psyshard-sigil-08: -45340586
+      ultimate-psyshard-sigil-09: -156836209
+      ultimate-psyshard-sigil-10: 575645814
+      ultimate-psyshard-sigil-11: -265178545
+      ultimate-psyshard-sigil-12: 1420195541
+      ultimate-psyshard-sigil-13: 1333789143
+      ultimate-psyshard-sigil-14: 1719177423
+      ultimate-psyshard-sigil-15: 1065571516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

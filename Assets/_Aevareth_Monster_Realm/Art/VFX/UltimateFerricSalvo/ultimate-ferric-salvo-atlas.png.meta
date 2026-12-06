@@ -1,0 +1,1114 @@
+fileFormatVersion: 2
+guid: ce7756e2af79e004bb64b012af8b5c91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9170619157539911748
+    second: ultimate-ferric-salvo-atlas_0
+  - first:
+      213: 137474048904667693
+    second: ultimate-ferric-salvo-atlas_1
+  - first:
+      213: -8553316696028661579
+    second: ultimate-ferric-salvo-atlas_2
+  - first:
+      213: 7970071394311345054
+    second: ultimate-ferric-salvo-atlas_3
+  - first:
+      213: 2802799499396513129
+    second: ultimate-ferric-salvo-atlas_4
+  - first:
+      213: -2833802567310198400
+    second: ultimate-ferric-salvo-atlas_5
+  - first:
+      213: 4224108448644134394
+    second: ultimate-ferric-salvo-atlas_6
+  - first:
+      213: -3712541889054494265
+    second: ultimate-ferric-salvo-atlas_7
+  - first:
+      213: -7140686712960741183
+    second: ultimate-ferric-salvo-atlas_8
+  - first:
+      213: -6857657739657577626
+    second: ultimate-ferric-salvo-atlas_9
+  - first:
+      213: -4618313421309811188
+    second: ultimate-ferric-salvo-atlas_10
+  - first:
+      213: 8511767513212395818
+    second: ultimate-ferric-salvo-atlas_11
+  - first:
+      213: -671095826692380747
+    second: ultimate-ferric-salvo-atlas_12
+  - first:
+      213: 8641497235403148745
+    second: ultimate-ferric-salvo-atlas_13
+  - first:
+      213: 1551701641444377421
+    second: ultimate-ferric-salvo-atlas_14
+  - first:
+      213: 4957713742203346266
+    second: ultimate-ferric-salvo-atlas_15
+  - first:
+      213: -6881131952851850260
+    second: ultimate-ferric-salvo-atlas_16
+  - first:
+      213: 2644485354579251994
+    second: ultimate-ferric-salvo-atlas_17
+  - first:
+      213: 8404173227832268322
+    second: ultimate-ferric-salvo-atlas_18
+  - first:
+      213: -4256977261209391880
+    second: ultimate-ferric-salvo-atlas_19
+  - first:
+      213: -1944314605747507677
+    second: ultimate-ferric-salvo-atlas_20
+  - first:
+      213: -7499124500973812919
+    second: ultimate-ferric-salvo-atlas_21
+  - first:
+      213: 3041078262190897893
+    second: ultimate-ferric-salvo-atlas_22
+  - first:
+      213: 6228356136803964905
+    second: ultimate-ferric-salvo-atlas_23
+  - first:
+      213: -8051653746700877764
+    second: ultimate-ferric-salvo-atlas_24
+  - first:
+      213: -5978035643408638404
+    second: ultimate-ferric-salvo-atlas_25
+  - first:
+      213: -2116836198583840219
+    second: ultimate-ferric-salvo-atlas_26
+  - first:
+      213: 7148073105123344951
+    second: ultimate-ferric-salvo-atlas_27
+  - first:
+      213: 2846013979034531218
+    second: ultimate-ferric-salvo-atlas_28
+  - first:
+      213: 3988488911446449261
+    second: ultimate-ferric-salvo-atlas_29
+  - first:
+      213: -7184434570501160947
+    second: ultimate-ferric-salvo-atlas_30
+  - first:
+      213: 6148246615004172889
+    second: ultimate-ferric-salvo-atlas_31
+  - first:
+      213: -4870212266754721334
+    second: ultimate-ferric-salvo-atlas_32
+  - first:
+      213: -4875391398320567952
+    second: ultimate-ferric-salvo-atlas_33
+  - first:
+      213: -2116924687348589890
+    second: ultimate-ferric-salvo-atlas_34
+  - first:
+      213: 8829960162659739239
+    second: ultimate-ferric-salvo-atlas_35
+  - first:
+      213: -6731289064522908490
+    second: ultimate-ferric-salvo-atlas_36
+  - first:
+      213: 7560244452873125564
+    second: ultimate-ferric-salvo-atlas_37
+  - first:
+      213: 8422161246587149798
+    second: ultimate-ferric-salvo-atlas_38
+  - first:
+      213: -769954627340398083
+    second: ultimate-ferric-salvo-atlas_39
+  - first:
+      213: 8021741289019566213
+    second: ultimate-ferric-salvo-atlas_40
+  - first:
+      213: 3016798723479832613
+    second: ultimate-ferric-salvo-atlas_41
+  - first:
+      213: -3732621969261400694
+    second: ultimate-ferric-salvo-atlas_42
+  - first:
+      213: -1839263322814500215
+    second: ultimate-ferric-salvo-atlas_43
+  - first:
+      213: -6143693988240225361
+    second: ultimate-ferric-salvo-atlas_44
+  - first:
+      213: 3248726159103153549
+    second: ultimate-ferric-salvo-atlas_45
+  - first:
+      213: 499804068160210246
+    second: ultimate-ferric-salvo-atlas_46
+  - first:
+      213: -6289204123225519036
+    second: ultimate-ferric-salvo-atlas_47
+  - first:
+      213: 1301140740971105723
+    second: ultimate-ferric-salvo-atlas_48
+  - first:
+      213: -7303505464902355468
+    second: ultimate-ferric-salvo-atlas_49
+  - first:
+      213: -5281026378633285518
+    second: ultimate-ferric-salvo-atlas_50
+  - first:
+      213: -5526995113622976531
+    second: ultimate-ferric-salvo-atlas_51
+  - first:
+      213: 5004076443097281499
+    second: ultimate-ferric-salvo-atlas_52
+  - first:
+      213: 3891354050196923138
+    second: ultimate-ferric-salvo-atlas_53
+  - first:
+      213: 5183404448264584373
+    second: ultimate-ferric-salvo-atlas_54
+  - first:
+      213: -8140661060764604200
+    second: ultimate-ferric-salvo-atlas_55
+  - first:
+      213: 1901286564495581806
+    second: ultimate-ferric-salvo-atlas_56
+  - first:
+      213: -4843746520498083209
+    second: ultimate-ferric-salvo-atlas_57
+  - first:
+      213: -4545497455691184897
+    second: ultimate-ferric-salvo-atlas_58
+  - first:
+      213: -6350149983859666509
+    second: ultimate-ferric-salvo-atlas_59
+  - first:
+      213: 7615955703621518439
+    second: ultimate-ferric-salvo-atlas_60
+  - first:
+      213: -3134448506871462313
+    second: ultimate-ferric-salvo-atlas_61
+  - first:
+      213: 3783266790683114730
+    second: ultimate-ferric-salvo-atlas_62
+  - first:
+      213: 4055364162322469916
+    second: ultimate-ferric-salvo-atlas_63
+  - first:
+      213: -3303535233569635557
+    second: ultimate-ferric-salvo-atlas_64
+  - first:
+      213: -5580018785649888429
+    second: ultimate-ferric-salvo-atlas_65
+  - first:
+      213: -1827542157592448119
+    second: ultimate-ferric-salvo-atlas_66
+  - first:
+      213: 2538502494447636881
+    second: ultimate-ferric-salvo-atlas_67
+  - first:
+      213: 799462770480434873
+    second: ultimate-ferric-salvo-atlas_68
+  - first:
+      213: 7627931779544008610
+    second: ultimate-ferric-salvo-atlas_69
+  - first:
+      213: -7145762309949114086
+    second: ultimate-ferric-salvo-atlas_70
+  - first:
+      213: 5266759327343975561
+    second: ultimate-ferric-salvo-atlas_71
+  - first:
+      213: 736078585332621512
+    second: ultimate-ferric-salvo-atlas_72
+  - first:
+      213: -714269551570691053
+    second: ultimate-ferric-salvo-atlas_73
+  - first:
+      213: -8732249431971412677
+    second: ultimate-ferric-salvo-atlas_74
+  - first:
+      213: -821556276119967660
+    second: ultimate-ferric-salvo-atlas_75
+  - first:
+      213: 7589433259703160081
+    second: ultimate-ferric-salvo-atlas_76
+  - first:
+      213: -4178850454768186354
+    second: ultimate-ferric-salvo-atlas_77
+  - first:
+      213: 7985961365253304218
+    second: ultimate-ferric-salvo-atlas_78
+  - first:
+      213: 7782645587761293389
+    second: ultimate-ferric-salvo-atlas_79
+  - first:
+      213: 3541575181957284002
+    second: ultimate-ferric-salvo-atlas_80
+  - first:
+      213: 2460134747445658342
+    second: ultimate-ferric-salvo-atlas_81
+  - first:
+      213: 8924894752485037152
+    second: ultimate-ferric-salvo-atlas_82
+  - first:
+      213: 2203877570385741756
+    second: ultimate-ferric-salvo-atlas_83
+  - first:
+      213: -7081547320585561612
+    second: ultimate-ferric-salvo-atlas_84
+  - first:
+      213: -1088623495603206635
+    second: ultimate-ferric-salvo-atlas_85
+  - first:
+      213: -9145215430591381632
+    second: ultimate-ferric-salvo-atlas_86
+  - first:
+      213: 7829386738736394703
+    second: ultimate-ferric-salvo-atlas_87
+  - first:
+      213: -2459258686400276285
+    second: ultimate-ferric-salvo-atlas_88
+  - first:
+      213: 5225331625387512206
+    second: ultimate-ferric-salvo-atlas_89
+  - first:
+      213: 773719189113827702
+    second: ultimate-ferric-salvo-atlas_90
+  - first:
+      213: 673397078448305321
+    second: ultimate-ferric-salvo-atlas_91
+  - first:
+      213: -2534937633894219245
+    second: ultimate-ferric-salvo-atlas_92
+  - first:
+      213: -1873668337048359285
+    second: ultimate-ferric-salvo-atlas_93
+  - first:
+      213: -1455684462587627261
+    second: ultimate-ferric-salvo-atlas_94
+  - first:
+      213: 2478171472280190743
+    second: ultimate-ferric-salvo-atlas_95
+  - first:
+      213: 8267654747093392985
+    second: ultimate-ferric-salvo-atlas_96
+  - first:
+      213: -3992172390303180661
+    second: ultimate-ferric-salvo-atlas_97
+  - first:
+      213: -5583804732078840307
+    second: ultimate-ferric-salvo-atlas_98
+  - first:
+      213: -61470492761184290
+    second: ultimate-ferric-salvo-atlas_99
+  - first:
+      213: 8940417359346068717
+    second: ultimate-ferric-salvo-atlas_100
+  - first:
+      213: 8744554490025014057
+    second: ultimate-ferric-salvo-atlas_101
+  - first:
+      213: -1449058081785678444
+    second: ultimate-ferric-salvo-atlas_102
+  - first:
+      213: 2037500047571433468
+    second: ultimate-ferric-salvo-atlas_103
+  - first:
+      213: -3554257320501791991
+    second: ultimate-ferric-salvo-atlas_104
+  - first:
+      213: 2393075908897254375
+    second: ultimate-ferric-salvo-atlas_105
+  - first:
+      213: 3013444529167797478
+    second: ultimate-ferric-salvo-atlas_106
+  - first:
+      213: -5152811396853997630
+    second: ultimate-ferric-salvo-atlas_107
+  - first:
+      213: 6418584941759737763
+    second: ultimate-ferric-salvo-atlas_108
+  - first:
+      213: 1808873643290383730
+    second: ultimate-ferric-salvo-atlas_109
+  - first:
+      213: 2020755506639490858
+    second: ultimate-ferric-salvo-atlas_110
+  - first:
+      213: -1599790887495531638
+    second: ultimate-ferric-salvo-atlas_111
+  - first:
+      213: -7832737145321860291
+    second: ultimate-ferric-salvo-atlas_112
+  - first:
+      213: -7738286802026637779
+    second: ultimate-ferric-salvo-atlas_113
+  - first:
+      213: 746412107681527037
+    second: ultimate-ferric-salvo-atlas_114
+  - first:
+      213: -6868412058987042733
+    second: ultimate-ferric-salvo-atlas_115
+  - first:
+      213: 5147619941338708677
+    second: ultimate-ferric-salvo-atlas_116
+  - first:
+      213: -6019668305760984773
+    second: ultimate-ferric-salvo-atlas_117
+  - first:
+      213: 8714207431436953264
+    second: ultimate-ferric-salvo-atlas_118
+  - first:
+      213: 563248323200761233
+    second: ultimate-ferric-salvo-atlas_119
+  - first:
+      213: 3203258671164321375
+    second: ultimate-ferric-salvo-atlas_120
+  - first:
+      213: 8079729848117342719
+    second: ultimate-ferric-salvo-atlas_121
+  - first:
+      213: 7479391921331576803
+    second: ultimate-ferric-salvo-atlas_122
+  - first:
+      213: 8483024601711574856
+    second: ultimate-ferric-salvo-atlas_123
+  - first:
+      213: 3912311386714491927
+    second: ultimate-ferric-salvo-atlas_124
+  - first:
+      213: -1225762642657051265
+    second: ultimate-ferric-salvo-atlas_125
+  - first:
+      213: 4425629525492800049
+    second: ultimate-ferric-salvo-atlas_126
+  - first:
+      213: 3709962929988083479
+    second: ultimate-ferric-salvo-atlas_127
+  - first:
+      213: -4772993541807600625
+    second: ultimate-ferric-salvo-atlas_128
+  - first:
+      213: 5151146635689577035
+    second: ultimate-ferric-salvo-atlas_129
+  - first:
+      213: 9214879902825581310
+    second: ultimate-ferric-salvo-atlas_130
+  - first:
+      213: -243778673454559566
+    second: ultimate-ferric-salvo-atlas_131
+  - first:
+      213: 5260417591237369868
+    second: ultimate-ferric-salvo-atlas_132
+  - first:
+      213: 997391899087050146
+    second: ultimate-ferric-salvo-atlas_133
+  - first:
+      213: -7855675063102466634
+    second: ultimate-ferric-salvo-atlas_134
+  - first:
+      213: -958078885898665157
+    second: ultimate-ferric-salvo-atlas_135
+  - first:
+      213: -5277360105320928670
+    second: ultimate-ferric-salvo-atlas_136
+  - first:
+      213: 315816543196684047
+    second: ultimate-ferric-salvo-atlas_137
+  - first:
+      213: 3912498317943446076
+    second: ultimate-ferric-salvo-atlas_138
+  - first:
+      213: -1297015312675650115
+    second: ultimate-ferric-salvo-atlas_139
+  - first:
+      213: -4778657681247176812
+    second: ultimate-ferric-salvo-atlas_140
+  - first:
+      213: -6543473508610970950
+    second: ultimate-ferric-salvo-atlas_141
+  - first:
+      213: -514963156998820632
+    second: ultimate-ferric-salvo-atlas_142
+  - first:
+      213: -6427798176654256075
+    second: ultimate-ferric-salvo-atlas_143
+  - first:
+      213: -8150532276222122693
+    second: ultimate-ferric-salvo-atlas_144
+  - first:
+      213: 180164417151123056
+    second: ultimate-ferric-salvo-atlas_145
+  - first:
+      213: 2597796942775864920
+    second: ultimate-ferric-salvo-atlas_146
+  - first:
+      213: -1501587613353233461
+    second: ultimate-ferric-salvo-atlas_147
+  - first:
+      213: 8043078165585529693
+    second: ultimate-ferric-salvo-atlas_148
+  - first:
+      213: -4410611622385632208
+    second: ultimate-ferric-salvo-atlas_149
+  - first:
+      213: -2302801840757291524
+    second: ultimate-ferric-salvo-atlas_150
+  - first:
+      213: -4478294906102506963
+    second: ultimate-ferric-salvo-atlas_151
+  - first:
+      213: -7871452504315043983
+    second: ultimate-ferric-salvo-atlas_152
+  - first:
+      213: -2232513425194459333
+    second: ultimate-ferric-salvo-atlas_153
+  - first:
+      213: 4531270232574183897
+    second: ultimate-ferric-salvo-atlas_154
+  - first:
+      213: -5413120620548515339
+    second: ultimate-ferric-salvo-atlas_155
+  - first:
+      213: 5035386779469183552
+    second: ultimate-ferric-salvo-atlas_156
+  - first:
+      213: -8078914741840349913
+    second: ultimate-ferric-salvo-atlas_157
+  - first:
+      213: 1113828619746870824
+    second: ultimate-ferric-salvo-atlas_158
+  - first:
+      213: 5710035346356409860
+    second: ultimate-ferric-salvo-atlas_159
+  - first:
+      213: 2103040239804194538
+    second: ultimate-ferric-salvo-atlas_160
+  - first:
+      213: -4923917864899356928
+    second: ultimate-ferric-salvo-atlas_161
+  - first:
+      213: -1679315580194126249
+    second: ultimate-ferric-salvo-atlas_162
+  - first:
+      213: -2315085686786299584
+    second: ultimate-ferric-salvo-atlas_163
+  - first:
+      213: 7251426939846140976
+    second: ultimate-ferric-salvo-atlas_164
+  - first:
+      213: -3529428523698074680
+    second: ultimate-ferric-salvo-atlas_165
+  - first:
+      213: 5174118176423588498
+    second: ultimate-ferric-salvo-atlas_166
+  - first:
+      213: 4737791272717251645
+    second: ultimate-ferric-salvo-atlas_167
+  - first:
+      213: 4313338186239045809
+    second: ultimate-ferric-salvo-atlas_168
+  - first:
+      213: -6396280598311878034
+    second: ultimate-ferric-salvo-atlas_169
+  - first:
+      213: -5133613990972470517
+    second: ultimate-ferric-salvo-atlas_170
+  - first:
+      213: -176179686642086341
+    second: ultimate-ferric-salvo-atlas_171
+  - first:
+      213: -2503709126394242696
+    second: ultimate-ferric-salvo-atlas_172
+  - first:
+      213: 6905696961560329777
+    second: ultimate-ferric-salvo-atlas_173
+  - first:
+      213: 4096234576586207559
+    second: ultimate-ferric-salvo-atlas_174
+  - first:
+      213: 5024120245892768383
+    second: ultimate-ferric-salvo-atlas_175
+  - first:
+      213: -7186866464747049251
+    second: ultimate-ferric-salvo-atlas_176
+  - first:
+      213: -3907187059963526931
+    second: ultimate-ferric-salvo-atlas_177
+  - first:
+      213: 4367800213321159343
+    second: ultimate-ferric-salvo-atlas_178
+  - first:
+      213: -5949491484150629323
+    second: ultimate-ferric-salvo-atlas_179
+  - first:
+      213: 4360863029857618948
+    second: ultimate-ferric-salvo-atlas_180
+  - first:
+      213: -8269977595461508805
+    second: ultimate-ferric-salvo-atlas_181
+  - first:
+      213: 2944454618276888576
+    second: ultimate-ferric-salvo-atlas_182
+  - first:
+      213: -2731565026815260324
+    second: ultimate-ferric-salvo-atlas_183
+  - first:
+      213: -7034696703016318693
+    second: ultimate-ferric-salvo-atlas_184
+  - first:
+      213: 3897671877543140313
+    second: ultimate-ferric-salvo-atlas_185
+  - first:
+      213: -2995573862934506343
+    second: ultimate-ferric-salvo-atlas_186
+  - first:
+      213: -1434875584900113393
+    second: ultimate-ferric-salvo-atlas_187
+  - first:
+      213: 7744067137373943878
+    second: ultimate-ferric-salvo-atlas_188
+  - first:
+      213: -3057463925637378033
+    second: ultimate-ferric-salvo-atlas_189
+  - first:
+      213: 1838296077568760407
+    second: ultimate-ferric-salvo-atlas_190
+  - first:
+      213: -1452988165371414030
+    second: ultimate-ferric-salvo-atlas_191
+  - first:
+      213: 4355067978929753513
+    second: ultimate-ferric-salvo-atlas_192
+  - first:
+      213: -4719675259963286482
+    second: ultimate-ferric-salvo-atlas_193
+  - first:
+      213: -2313171602282180385
+    second: ultimate-ferric-salvo-atlas_194
+  - first:
+      213: -4257424338034791149
+    second: ultimate-ferric-salvo-atlas_195
+  - first:
+      213: 1047767115254692722
+    second: ultimate-ferric-salvo-atlas_196
+  - first:
+      213: 2285780906807421355
+    second: ultimate-ferric-salvo-atlas_197
+  - first:
+      213: -5123720356703616020
+    second: ultimate-ferric-salvo-atlas_198
+  - first:
+      213: -1671181825704795225
+    second: ultimate-ferric-salvo-atlas_199
+  - first:
+      213: 8500297148332987962
+    second: ultimate-ferric-salvo-atlas_200
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f9915a2dd716834ebfd4eed5bcef580
+      internalID: 377440115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24ccac78fae3dd40b089f714ecb7468
+      internalID: 1104007824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac9257db8cc590b41b218c3a5f6833f0
+      internalID: 1248115042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f53087e523d4841964da235fa40188
+      internalID: -334348726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b82ae2db6d87df49b189cd14ccaba5e
+      internalID: -595507094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 376823c14b1ba1a4ab294cb328656b26
+      internalID: -1732149605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2bf64d21e68c4d4abc8a9b8a5dcdc62
+      internalID: 279779175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0917e840712d3c94c8197608352fd7ec
+      internalID: -1507022472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2104ebcbed585814ca7d99cb7b05f769
+      internalID: -1315796513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a65e169c796ac4b81cbd20e54256d8
+      internalID: 2038686978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71291d0182083a944956a8f4ad7d30ad
+      internalID: -2120211123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e50179bf489bc42b5cef8bfdd6d1b1
+      internalID: -87044416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87d9449c05c4c347a048302d0bc08db
+      internalID: 1325296473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a056e4ff255744aa7ff216d5a52c05
+      internalID: -242868489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 796f29e6c2f47f74dbd33ee41f5f6c3a
+      internalID: -534838305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ferric-salvo-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09cb3ae66cb70514e8f2f7b9039c327e
+      internalID: 1820756704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e300f260ed2435c48b02260423f84021
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-ferric-salvo-00: 377440115
+      ultimate-ferric-salvo-01: 1104007824
+      ultimate-ferric-salvo-02: 1248115042
+      ultimate-ferric-salvo-03: -334348726
+      ultimate-ferric-salvo-04: -595507094
+      ultimate-ferric-salvo-05: -1732149605
+      ultimate-ferric-salvo-06: 279779175
+      ultimate-ferric-salvo-07: -1507022472
+      ultimate-ferric-salvo-08: -1315796513
+      ultimate-ferric-salvo-09: 2038686978
+      ultimate-ferric-salvo-10: -2120211123
+      ultimate-ferric-salvo-11: -87044416
+      ultimate-ferric-salvo-12: 1325296473
+      ultimate-ferric-salvo-13: -242868489
+      ultimate-ferric-salvo-14: -534838305
+      ultimate-ferric-salvo-15: 1820756704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

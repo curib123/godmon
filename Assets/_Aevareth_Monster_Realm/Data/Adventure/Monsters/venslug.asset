@@ -30,9 +30,10 @@ MonoBehaviour:
   - poison-venomglass-dart
   - poison-miasma-bloom
   - dark-nightraven-volley
+  - poison-ultimate-toxic-spore-rain
   - poison-venomthorn-spray
   - poison-venom-rupture
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000004b0000005000000064000000
   Front: {fileID: -2690792559708188323, guid: 9514555b37f6fd64bafbf998ff4531eb, type: 3}
   Back: {fileID: -2690792559708188323, guid: 9514555b37f6fd64bafbf998ff4531eb, type: 3}
   EvolutionFront:

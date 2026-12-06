@@ -29,8 +29,9 @@ MonoBehaviour:
   - dark-nightraven-volley
   - dark-hexfang-bite
   - electric-voltstride-knee
+  - dark-ultimate-hexfang-bite
   - dark-moonclaw-rend
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005a00000064000000
   Front: {fileID: 21300000, guid: 12c090b4aa01a6b4e80c74ad584fd202, type: 3}
   Back: {fileID: 21300000, guid: 12c090b4aa01a6b4e80c74ad584fd202, type: 3}
   EvolutionFront:

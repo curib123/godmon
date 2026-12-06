@@ -29,9 +29,10 @@ MonoBehaviour:
   - air-featherfan-flurry
   - light-dawnbreak-halo
   - light-prism-lance-salvo
+  - light-ultimate-sunpierce-ray
   - water-torrent-combo
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f0000002d0000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000002d000000460000004b00000064000000
   Front: {fileID: -2690792559708188323, guid: 25bf731393e7f6343bcf274afc08105a, type: 3}
   Back: {fileID: -2690792559708188323, guid: 25bf731393e7f6343bcf274afc08105a, type: 3}
   EvolutionFront:

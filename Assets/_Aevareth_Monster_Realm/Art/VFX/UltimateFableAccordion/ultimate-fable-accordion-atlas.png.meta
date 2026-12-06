@@ -1,0 +1,721 @@
+fileFormatVersion: 2
+guid: 078088170b3fb404fa7f7b21c780531d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3853263138247376923
+    second: ultimate-fable-accordion-atlas_0
+  - first:
+      213: 6335104841384520134
+    second: ultimate-fable-accordion-atlas_1
+  - first:
+      213: -1359799753672340414
+    second: ultimate-fable-accordion-atlas_2
+  - first:
+      213: 1089180253468815108
+    second: ultimate-fable-accordion-atlas_3
+  - first:
+      213: 394299432907199361
+    second: ultimate-fable-accordion-atlas_4
+  - first:
+      213: 3177493694298150437
+    second: ultimate-fable-accordion-atlas_5
+  - first:
+      213: -8907206662718579993
+    second: ultimate-fable-accordion-atlas_6
+  - first:
+      213: -8885479812330993981
+    second: ultimate-fable-accordion-atlas_7
+  - first:
+      213: -51296984134148194
+    second: ultimate-fable-accordion-atlas_8
+  - first:
+      213: 6854884851344874276
+    second: ultimate-fable-accordion-atlas_9
+  - first:
+      213: 1552964511994711263
+    second: ultimate-fable-accordion-atlas_10
+  - first:
+      213: -8371742627946843276
+    second: ultimate-fable-accordion-atlas_11
+  - first:
+      213: 8625571942355387441
+    second: ultimate-fable-accordion-atlas_12
+  - first:
+      213: 7764271965717635466
+    second: ultimate-fable-accordion-atlas_13
+  - first:
+      213: 3747259070231290056
+    second: ultimate-fable-accordion-atlas_14
+  - first:
+      213: 3211314804660050923
+    second: ultimate-fable-accordion-atlas_15
+  - first:
+      213: -8659251645013467220
+    second: ultimate-fable-accordion-atlas_16
+  - first:
+      213: -7259715982110139576
+    second: ultimate-fable-accordion-atlas_17
+  - first:
+      213: -6039442986846250321
+    second: ultimate-fable-accordion-atlas_18
+  - first:
+      213: -5707464970742739742
+    second: ultimate-fable-accordion-atlas_19
+  - first:
+      213: 900186564978888271
+    second: ultimate-fable-accordion-atlas_20
+  - first:
+      213: -407392198624533907
+    second: ultimate-fable-accordion-atlas_21
+  - first:
+      213: 7547300574770803731
+    second: ultimate-fable-accordion-atlas_22
+  - first:
+      213: -8645841583656034461
+    second: ultimate-fable-accordion-atlas_23
+  - first:
+      213: -8270842592102471106
+    second: ultimate-fable-accordion-atlas_24
+  - first:
+      213: 2287403405804943063
+    second: ultimate-fable-accordion-atlas_25
+  - first:
+      213: 2297317186780060270
+    second: ultimate-fable-accordion-atlas_26
+  - first:
+      213: -6230338141763271514
+    second: ultimate-fable-accordion-atlas_27
+  - first:
+      213: 4127949467066754422
+    second: ultimate-fable-accordion-atlas_28
+  - first:
+      213: 937407426053148112
+    second: ultimate-fable-accordion-atlas_29
+  - first:
+      213: -3667885335333664875
+    second: ultimate-fable-accordion-atlas_30
+  - first:
+      213: -8568156346599748004
+    second: ultimate-fable-accordion-atlas_31
+  - first:
+      213: 1288588105484523674
+    second: ultimate-fable-accordion-atlas_32
+  - first:
+      213: 2499446417282077042
+    second: ultimate-fable-accordion-atlas_33
+  - first:
+      213: 4597939012877098062
+    second: ultimate-fable-accordion-atlas_34
+  - first:
+      213: -3757368412772608892
+    second: ultimate-fable-accordion-atlas_35
+  - first:
+      213: 4820123256086135746
+    second: ultimate-fable-accordion-atlas_36
+  - first:
+      213: 6079457235224876055
+    second: ultimate-fable-accordion-atlas_37
+  - first:
+      213: -7669577438389740283
+    second: ultimate-fable-accordion-atlas_38
+  - first:
+      213: 9014509077592353560
+    second: ultimate-fable-accordion-atlas_39
+  - first:
+      213: -928249864395017499
+    second: ultimate-fable-accordion-atlas_40
+  - first:
+      213: 1830348867818360199
+    second: ultimate-fable-accordion-atlas_41
+  - first:
+      213: -6606475757557056057
+    second: ultimate-fable-accordion-atlas_42
+  - first:
+      213: -2372343842682089256
+    second: ultimate-fable-accordion-atlas_43
+  - first:
+      213: 6291756121962723535
+    second: ultimate-fable-accordion-atlas_44
+  - first:
+      213: -5866984574307964291
+    second: ultimate-fable-accordion-atlas_45
+  - first:
+      213: -2523187538004684224
+    second: ultimate-fable-accordion-atlas_46
+  - first:
+      213: -7908520018517584394
+    second: ultimate-fable-accordion-atlas_47
+  - first:
+      213: -5980645166290636373
+    second: ultimate-fable-accordion-atlas_48
+  - first:
+      213: 1170996365971652803
+    second: ultimate-fable-accordion-atlas_49
+  - first:
+      213: -5725774658575043731
+    second: ultimate-fable-accordion-atlas_50
+  - first:
+      213: 3295362262270748516
+    second: ultimate-fable-accordion-atlas_51
+  - first:
+      213: 5215950464906395576
+    second: ultimate-fable-accordion-atlas_52
+  - first:
+      213: -3816572483059406871
+    second: ultimate-fable-accordion-atlas_53
+  - first:
+      213: 8239731168982394736
+    second: ultimate-fable-accordion-atlas_54
+  - first:
+      213: -5736708884280963344
+    second: ultimate-fable-accordion-atlas_55
+  - first:
+      213: 1304764301236385435
+    second: ultimate-fable-accordion-atlas_56
+  - first:
+      213: 3110224573694854360
+    second: ultimate-fable-accordion-atlas_57
+  - first:
+      213: -6275176717080306156
+    second: ultimate-fable-accordion-atlas_58
+  - first:
+      213: 7729016240064342919
+    second: ultimate-fable-accordion-atlas_59
+  - first:
+      213: 497312076415187990
+    second: ultimate-fable-accordion-atlas_60
+  - first:
+      213: 1840657740628973161
+    second: ultimate-fable-accordion-atlas_61
+  - first:
+      213: -5437413874277723296
+    second: ultimate-fable-accordion-atlas_62
+  - first:
+      213: 5262554224356813287
+    second: ultimate-fable-accordion-atlas_63
+  - first:
+      213: -5280162644341109094
+    second: ultimate-fable-accordion-atlas_64
+  - first:
+      213: -2749667235211010077
+    second: ultimate-fable-accordion-atlas_65
+  - first:
+      213: 2045754261623184594
+    second: ultimate-fable-accordion-atlas_66
+  - first:
+      213: -5244012111505612808
+    second: ultimate-fable-accordion-atlas_67
+  - first:
+      213: 9040135007455935148
+    second: ultimate-fable-accordion-atlas_68
+  - first:
+      213: 5753729254896539374
+    second: ultimate-fable-accordion-atlas_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c69d68432453a85489aecdd83674fb08
+      internalID: -194416955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb070f1c9ecfe641bc098390f90fd4e
+      internalID: 1743525587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06dbed52ff6b14b49a302890deefd68b
+      internalID: -219921761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4228bc68218a2645af075103c28cf57
+      internalID: 423417157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64266c56157ad524a8275d640cc440d9
+      internalID: -1125449019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59551f1974136ed49b17e5cc65dd5b04
+      internalID: -1577047955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910b1eb31be2e584082fc9769324da97
+      internalID: 897974829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b659861c216527d4db0703efb0756cc2
+      internalID: 487083679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdacbeda9f6890b4da1714b2aa6ee4d2
+      internalID: -583957914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5070ad74750764f8baa1115a4371e2
+      internalID: 2088739301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 448dced1ead7f0c498f8cb7579c88346
+      internalID: -377462328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724967883fbb62b4dafd6743efd17428
+      internalID: -1401914113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afaee62f8bccab543a57ad1978b4b3b8
+      internalID: 705338282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a933d23fdac23144daa8e2607be5b1be
+      internalID: -1302817167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f2c7fc2586dd34c896250fd0647f82
+      internalID: 720934836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fable-accordion-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a319ccfaaf8c4e4697ef58bc0653b7a
+      internalID: 1405325244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5edbea870be091b41876cd251496cd43
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-fable-accordion-00: -194416955
+      ultimate-fable-accordion-01: 1743525587
+      ultimate-fable-accordion-02: -219921761
+      ultimate-fable-accordion-03: 423417157
+      ultimate-fable-accordion-04: -1125449019
+      ultimate-fable-accordion-05: -1577047955
+      ultimate-fable-accordion-06: 897974829
+      ultimate-fable-accordion-07: 487083679
+      ultimate-fable-accordion-08: -583957914
+      ultimate-fable-accordion-09: 2088739301
+      ultimate-fable-accordion-10: -377462328
+      ultimate-fable-accordion-11: -1401914113
+      ultimate-fable-accordion-12: 705338282
+      ultimate-fable-accordion-13: -1302817167
+      ultimate-fable-accordion-14: 720934836
+      ultimate-fable-accordion-15: 1405325244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

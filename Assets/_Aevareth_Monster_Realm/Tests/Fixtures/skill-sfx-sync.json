@@ -10958,6 +10958,1480 @@
      ]
     }
    ]
+  },
+  {
+   "skill": "grass-ultimate-thornbind",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-charge.wav",
+     "beats": [
+      {
+       "name": "Seeds rattle begins",
+       "normalized": 0.049587,
+       "seconds": 0.12
+      },
+      {
+       "name": "Seeds rattle peaks",
+       "normalized": 0.18905,
+       "seconds": 0.4575
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-release.wav",
+     "beats": [
+      {
+       "name": "Hedge corridors hinge",
+       "normalized": 0.235537,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-impact.wav",
+     "beats": [
+      {
+       "name": "Briar seam closes",
+       "normalized": 0.578512,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-block.wav",
+     "beats": [
+      {
+       "name": "shield catches briar labyrinth",
+       "normalized": 0.578512,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-thornbind-recovery.wav",
+     "beats": [
+      {
+       "name": "Thorns sink",
+       "normalized": 0.789256,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "water-ultimate-undertow-collapse",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-charge.wav",
+     "beats": [
+      {
+       "name": "Undertow gathers begins",
+       "normalized": 0.051383,
+       "seconds": 0.13
+      },
+      {
+       "name": "Undertow gathers peaks",
+       "normalized": 0.172925,
+       "seconds": 0.4375
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-release.wav",
+     "beats": [
+      {
+       "name": "Trench pulls inward",
+       "normalized": 0.213439,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-impact.wav",
+     "beats": [
+      {
+       "name": "Tidal lip rebounds",
+       "normalized": 0.608696,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-block.wav",
+     "beats": [
+      {
+       "name": "shield catches grave of the tides",
+       "normalized": 0.608696,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-undertow-collapse-recovery.wav",
+     "beats": [
+      {
+       "name": "Bubbles loosen",
+       "normalized": 0.790514,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "fire-ultimate-flarecaster-salvo",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-charge.wav",
+     "beats": [
+      {
+       "name": "Forge breathes begins",
+       "normalized": 0.02,
+       "seconds": 0.0518
+      },
+      {
+       "name": "Forge breathes peaks",
+       "normalized": 0.175849,
+       "seconds": 0.4554
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-release.wav",
+     "beats": [
+      {
+       "name": "First furnace vents",
+       "normalized": 0.227799,
+       "seconds": 0.0
+      },
+      {
+       "name": "First furnace vents 2 releases",
+       "normalized": 0.324799,
+       "seconds": 0.2512
+      },
+      {
+       "name": "First furnace vents 3 releases",
+       "normalized": 0.421799,
+       "seconds": 0.5025
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-impact.wav",
+     "beats": [
+      {
+       "name": "Furnace gate closes",
+       "normalized": 0.46332,
+       "seconds": 0.0
+      },
+      {
+       "name": "Furnace gate closes hit 2",
+       "normalized": 0.583012,
+       "seconds": 0.375
+      },
+      {
+       "name": "Furnace gate closes hit 3",
+       "normalized": 0.706564,
+       "seconds": 0.695
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-block.wav",
+     "beats": [
+      {
+       "name": "shield catches nine furnace gates",
+       "normalized": 0.46332,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches nine furnace gates hit 2",
+       "normalized": 0.583012,
+       "seconds": 0.375
+      },
+      {
+       "name": "shield catches nine furnace gates hit 3",
+       "normalized": 0.706564,
+       "seconds": 0.695
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-flarecaster-salvo-recovery.wav",
+     "beats": [
+      {
+       "name": "Clinker drops",
+       "normalized": 0.830116,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "air-ultimate-swiftwing-rush",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-charge.wav",
+     "beats": [
+      {
+       "name": "Feathers fan low begins",
+       "normalized": 0.03,
+       "seconds": 0.0756
+      },
+      {
+       "name": "Feathers fan low peaks",
+       "normalized": 0.174167,
+       "seconds": 0.4389
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-release.wav",
+     "beats": [
+      {
+       "name": "Wing carves forward",
+       "normalized": 0.222222,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-impact.wav",
+     "beats": [
+      {
+       "name": "Reverse wing catches",
+       "normalized": 0.484127,
+       "seconds": 0.0
+      },
+      {
+       "name": "Reverse wing catches hit 2",
+       "normalized": 0.650794,
+       "seconds": 0.485
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-block.wav",
+     "beats": [
+      {
+       "name": "shield catches seraph's split wing",
+       "normalized": 0.484127,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches seraph's split wing hit 2",
+       "normalized": 0.650794,
+       "seconds": 0.485
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-ultimate-swiftwing-rush-recovery.wav",
+     "beats": [
+      {
+       "name": "Feathers return",
+       "normalized": 0.81746,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "electric-ultimate-chainspark-lash",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-charge.wav",
+     "beats": [
+      {
+       "name": "Copper links spark begins",
+       "normalized": 0.02,
+       "seconds": 0.0524
+      },
+      {
+       "name": "Copper links spark peaks",
+       "normalized": 0.153855,
+       "seconds": 0.4031
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-release.wav",
+     "beats": [
+      {
+       "name": "First conductor flies",
+       "normalized": 0.198473,
+       "seconds": 0.0
+      },
+      {
+       "name": "First conductor flies 2 releases",
+       "normalized": 0.303473,
+       "seconds": 0.2751
+      },
+      {
+       "name": "First conductor flies 3 releases",
+       "normalized": 0.408473,
+       "seconds": 0.5502
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-impact.wav",
+     "beats": [
+      {
+       "name": "Weighted arc connects",
+       "normalized": 0.473282,
+       "seconds": 0.0
+      },
+      {
+       "name": "Weighted arc connects hit 2",
+       "normalized": 0.58397,
+       "seconds": 0.355
+      },
+      {
+       "name": "Weighted arc connects hit 3",
+       "normalized": 0.683206,
+       "seconds": 0.615
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-block.wav",
+     "beats": [
+      {
+       "name": "shield catches chain of the stormsmith",
+       "normalized": 0.473282,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches chain of the stormsmith hit 2",
+       "normalized": 0.58397,
+       "seconds": 0.355
+      },
+      {
+       "name": "shield catches chain of the stormsmith hit 3",
+       "normalized": 0.683206,
+       "seconds": 0.615
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-chainspark-lash-recovery.wav",
+     "beats": [
+      {
+       "name": "Links fall dark",
+       "normalized": 0.790076,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "ice-ultimate-iceberg-rise",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-charge.wav",
+     "beats": [
+      {
+       "name": "Ice shelf creaks begins",
+       "normalized": 0.05668,
+       "seconds": 0.14
+      },
+      {
+       "name": "Ice shelf creaks peaks",
+       "normalized": 0.196356,
+       "seconds": 0.485
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-release.wav",
+     "beats": [
+      {
+       "name": "Fractured shelf rises",
+       "normalized": 0.242915,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-impact.wav",
+     "beats": [
+      {
+       "name": "Blue shelf rolls through",
+       "normalized": 0.587045,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-block.wav",
+     "beats": [
+      {
+       "name": "shield catches breach of the blue shelf",
+       "normalized": 0.587045,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-iceberg-rise-recovery.wav",
+     "beats": [
+      {
+       "name": "Ice floes settle",
+       "normalized": 0.773279,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "light-ultimate-sunpierce-ray",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-charge.wav",
+     "beats": [
+      {
+       "name": "Mirror facets incline begins",
+       "normalized": 0.043478,
+       "seconds": 0.1
+      },
+      {
+       "name": "Mirror facets incline peaks",
+       "normalized": 0.278261,
+       "seconds": 0.64
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-release.wav",
+     "beats": [
+      {
+       "name": "Heliograph beam",
+       "normalized": 0.356522,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-impact.wav",
+     "beats": [
+      {
+       "name": "Mirrors focus",
+       "normalized": 0.465217,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-block.wav",
+     "beats": [
+      {
+       "name": "shield catches heliograph ascendant",
+       "normalized": 0.465217,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-sunpierce-ray-recovery.wav",
+     "beats": [
+      {
+       "name": "Light returns to the first facet",
+       "normalized": 0.765217,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "dark-ultimate-hexfang-bite",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-charge.wav",
+     "beats": [
+      {
+       "name": "Fangs rattle begins",
+       "normalized": 0.03,
+       "seconds": 0.0732
+      },
+      {
+       "name": "Fangs rattle peaks",
+       "normalized": 0.173484,
+       "seconds": 0.4233
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-release.wav",
+     "beats": [
+      {
+       "name": "Fang shadow descends",
+       "normalized": 0.221311,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-impact.wav",
+     "beats": [
+      {
+       "name": "Lower jaw closes",
+       "normalized": 0.57377,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the long night's bite",
+       "normalized": 0.57377,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-ultimate-hexfang-bite-recovery.wav",
+     "beats": [
+      {
+       "name": "Shadow filament retracts",
+       "normalized": 0.77459,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "poison-ultimate-toxic-spore-rain",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-charge.wav",
+     "beats": [
+      {
+       "name": "Venom lanterns ripen begins",
+       "normalized": 0.02,
+       "seconds": 0.0532
+      },
+      {
+       "name": "Venom lanterns ripen peaks",
+       "normalized": 0.162895,
+       "seconds": 0.4333
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-release.wav",
+     "beats": [
+      {
+       "name": "First spore falls",
+       "normalized": 0.210526,
+       "seconds": 0.0
+      },
+      {
+       "name": "First spore falls 2 releases",
+       "normalized": 0.322526,
+       "seconds": 0.2979
+      },
+      {
+       "name": "First spore falls 3 releases",
+       "normalized": 0.434526,
+       "seconds": 0.5958
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-impact.wav",
+     "beats": [
+      {
+       "name": "Green spore opens",
+       "normalized": 0.469925,
+       "seconds": 0.0
+      },
+      {
+       "name": "Green spore opens hit 2",
+       "normalized": 0.612782,
+       "seconds": 0.445
+      },
+      {
+       "name": "Green spore opens hit 3",
+       "normalized": 0.714286,
+       "seconds": 0.715
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-block.wav",
+     "beats": [
+      {
+       "name": "shield catches garden of falling venom",
+       "normalized": 0.469925,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches garden of falling venom hit 2",
+       "normalized": 0.612782,
+       "seconds": 0.445
+      },
+      {
+       "name": "shield catches garden of falling venom hit 3",
+       "normalized": 0.714286,
+       "seconds": 0.715
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-toxic-spore-rain-recovery.wav",
+     "beats": [
+      {
+       "name": "Stems fold",
+       "normalized": 0.823308,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "psychic-ultimate-psyshard-sigil",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-charge.wav",
+     "beats": [
+      {
+       "name": "Stone sigil turns begins",
+       "normalized": 0.04329,
+       "seconds": 0.1
+      },
+      {
+       "name": "Stone sigil turns peaks",
+       "normalized": 0.176407,
+       "seconds": 0.4075
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-release.wav",
+     "beats": [
+      {
+       "name": "Pieces trade position",
+       "normalized": 0.220779,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-impact.wav",
+     "beats": [
+      {
+       "name": "Final mark inverts",
+       "normalized": 0.571429,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the unspoken sentence",
+       "normalized": 0.571429,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-ultimate-psyshard-sigil-recovery.wav",
+     "beats": [
+      {
+       "name": "Glyph edges erase",
+       "normalized": 0.766234,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "terra-ultimate-fault-shoulder",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-charge.wav",
+     "beats": [
+      {
+       "name": "Basalt beds slide begins",
+       "normalized": 0.03,
+       "seconds": 0.0741
+      },
+      {
+       "name": "Basalt beds slide peaks",
+       "normalized": 0.183613,
+       "seconds": 0.4535
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-release.wav",
+     "beats": [
+      {
+       "name": "Continental slab drives",
+       "normalized": 0.234818,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-impact.wav",
+     "beats": [
+      {
+       "name": "Ridge seats",
+       "normalized": 0.578947,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-block.wav",
+     "beats": [
+      {
+       "name": "shield catches continental shoulder",
+       "normalized": 0.578947,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-fault-shoulder-recovery.wav",
+     "beats": [
+      {
+       "name": "Grit runs out",
+       "normalized": 0.797571,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "dragonic-ultimate-crown-vise",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-charge.wav",
+     "beats": [
+      {
+       "name": "Bronze fangs align begins",
+       "normalized": 0.04943,
+       "seconds": 0.13
+      },
+      {
+       "name": "Bronze fangs align peaks",
+       "normalized": 0.177757,
+       "seconds": 0.4675
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-release.wav",
+     "beats": [
+      {
+       "name": "Fang crown hinges",
+       "normalized": 0.220532,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-impact.wav",
+     "beats": [
+      {
+       "name": "Fourth tooth clamps",
+       "normalized": 0.589354,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-block.wav",
+     "beats": [
+      {
+       "name": "shield catches regalia of the four fangs",
+       "normalized": 0.589354,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-crown-vise-recovery.wav",
+     "beats": [
+      {
+       "name": "Fine teeth fall",
+       "normalized": 0.771863,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "mythic-ultimate-fable-accordion",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-charge.wav",
+     "beats": [
+      {
+       "name": "Paper breathes begins",
+       "normalized": 0.049793,
+       "seconds": 0.12
+      },
+      {
+       "name": "Paper breathes peaks",
+       "normalized": 0.174274,
+       "seconds": 0.42
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-release.wav",
+     "beats": [
+      {
+       "name": "Fable opens in folds",
+       "normalized": 0.215768,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-impact.wav",
+     "beats": [
+      {
+       "name": "Last page clasps",
+       "normalized": 0.585062,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the fable eats its ending",
+       "normalized": 0.585062,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-ultimate-fable-accordion-recovery.wav",
+     "beats": [
+      {
+       "name": "Two fibers unwind",
+       "normalized": 0.804979,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "metal-ultimate-ferric-salvo",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-charge.wav",
+     "beats": [
+      {
+       "name": "Wedges magnetize begins",
+       "normalized": 0.02,
+       "seconds": 0.051
+      },
+      {
+       "name": "Wedges magnetize peaks",
+       "normalized": 0.181471,
+       "seconds": 0.4627
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-release.wav",
+     "beats": [
+      {
+       "name": "Leading wedge flies",
+       "normalized": 0.235294,
+       "seconds": 0.0
+      },
+      {
+       "name": "Leading wedge flies 2 releases",
+       "normalized": 0.337294,
+       "seconds": 0.2601
+      },
+      {
+       "name": "Leading wedge flies 3 releases",
+       "normalized": 0.439294,
+       "seconds": 0.5202
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-impact.wav",
+     "beats": [
+      {
+       "name": "Magnetic wedge seats",
+       "normalized": 0.501961,
+       "seconds": 0.0
+      },
+      {
+       "name": "Magnetic wedge seats hit 2",
+       "normalized": 0.639216,
+       "seconds": 0.415
+      },
+      {
+       "name": "Magnetic wedge seats hit 3",
+       "normalized": 0.741177,
+       "seconds": 0.675
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-block.wav",
+     "beats": [
+      {
+       "name": "shield catches magnetic siege engines",
+       "normalized": 0.501961,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches magnetic siege engines hit 2",
+       "normalized": 0.639216,
+       "seconds": 0.415
+      },
+      {
+       "name": "shield catches magnetic siege engines hit 3",
+       "normalized": 0.741177,
+       "seconds": 0.675
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-ferric-salvo-recovery.wav",
+     "beats": [
+      {
+       "name": "Field loses charge",
+       "normalized": 0.827451,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "crystal-ultimate-geode-eruption",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-charge.wav",
+     "beats": [
+      {
+       "name": "Mica trembles begins",
+       "normalized": 0.050584,
+       "seconds": 0.13
+      },
+      {
+       "name": "Mica trembles peaks",
+       "normalized": 0.196498,
+       "seconds": 0.505
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-release.wav",
+     "beats": [
+      {
+       "name": "Amethyst pillars tip",
+       "normalized": 0.245136,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-impact.wav",
+     "beats": [
+      {
+       "name": "Geode fracture",
+       "normalized": 0.55642,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the geode below the world",
+       "normalized": 0.55642,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-geode-eruption-recovery.wav",
+     "beats": [
+      {
+       "name": "Crystal chips fall",
+       "normalized": 0.774319,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "wood-ultimate-acorn-knock",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-charge.wav",
+     "beats": [
+      {
+       "name": "Amber cup turns begins",
+       "normalized": 0.04,
+       "seconds": 0.0984
+      },
+      {
+       "name": "Amber cup turns peaks",
+       "normalized": 0.171585,
+       "seconds": 0.4221
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-release.wav",
+     "beats": [
+      {
+       "name": "Oak acorn drops",
+       "normalized": 0.215447,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-impact.wav",
+     "beats": [
+      {
+       "name": "Acorn cap splits",
+       "normalized": 0.560976,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-block.wav",
+     "beats": [
+      {
+       "name": "shield catches crown of falling acorns",
+       "normalized": 0.560976,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-acorn-knock-recovery.wav",
+     "beats": [
+      {
+       "name": "Oak leaves drift",
+       "normalized": 0.760163,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "glass-ultimate-sliver-step",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-charge.wav",
+     "beats": [
+      {
+       "name": "Mirror heels ring begins",
+       "normalized": 0.03,
+       "seconds": 0.0738
+      },
+      {
+       "name": "Mirror heels ring peaks",
+       "normalized": 0.169085,
+       "seconds": 0.4159
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-release.wav",
+     "beats": [
+      {
+       "name": "Glass pane cuts",
+       "normalized": 0.215447,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-impact.wav",
+     "beats": [
+      {
+       "name": "True pane shears",
+       "normalized": 0.552846,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-block.wav",
+     "beats": [
+      {
+       "name": "shield catches spectral sliver waltz",
+       "normalized": 0.552846,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-sliver-step-recovery.wav",
+     "beats": [
+      {
+       "name": "Glass returns",
+       "normalized": 0.800813,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "tech-ultimate-pulse-jammer",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-charge.wav",
+     "beats": [
+      {
+       "name": "Relay interrupts begins",
+       "normalized": 0.042735,
+       "seconds": 0.1
+      },
+      {
+       "name": "Relay interrupts peaks",
+       "normalized": 0.16453,
+       "seconds": 0.385
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-release.wav",
+     "beats": [
+      {
+       "name": "Antenna fins slot in",
+       "normalized": 0.205128,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-impact.wav",
+     "beats": [
+      {
+       "name": "Null line snaps",
+       "normalized": 0.538462,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the silent frequency",
+       "normalized": 0.538462,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-pulse-jammer-recovery.wav",
+     "beats": [
+      {
+       "name": "Dead pixels fall",
+       "normalized": 0.75641,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "grass-ultimate-root-aegis",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-charge.wav",
+     "beats": [
+      {
+       "name": "Olive pegs rise begins",
+       "normalized": 0.055838,
+       "seconds": 0.11
+      },
+      {
+       "name": "Olive pegs rise peaks",
+       "normalized": 0.211929,
+       "seconds": 0.4175
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-release.wav",
+     "beats": [
+      {
+       "name": "Four root buttresses knit",
+       "normalized": 0.263959,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-impact.wav",
+     "beats": [
+      {
+       "name": "Branching lintel closes",
+       "normalized": 0.522843,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-block.wav",
+     "beats": [
+      {
+       "name": "shield catches athena's living citadel",
+       "normalized": 0.522843,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-recovery.wav",
+     "beats": [
+      {
+       "name": "Branching lintel closes settles",
+       "normalized": 0.847716,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-status-hit.wav",
+     "beats": [
+      {
+       "name": "Leaves separate reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-root-aegis-status-exit.wav",
+     "beats": [
+      {
+       "name": "Leaves separate fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "water-ultimate-mirrorpool-shield",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-charge.wav",
+     "beats": [
+      {
+       "name": "Coral columns bubble begins",
+       "normalized": 0.062201,
+       "seconds": 0.13
+      },
+      {
+       "name": "Coral columns bubble peaks",
+       "normalized": 0.223684,
+       "seconds": 0.4675
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-release.wav",
+     "beats": [
+      {
+       "name": "Nacre sides surface",
+       "normalized": 0.277512,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-impact.wav",
+     "beats": [
+      {
+       "name": "Surf locks the roofline",
+       "normalized": 0.54067,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-block.wav",
+     "beats": [
+      {
+       "name": "shield catches thetis' drowned palace",
+       "normalized": 0.54067,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-recovery.wav",
+     "beats": [
+      {
+       "name": "Surf locks the roofline settles",
+       "normalized": 0.832536,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-status-hit.wav",
+     "beats": [
+      {
+       "name": "Pillars subside reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-ultimate-mirrorpool-shield-status-exit.wav",
+     "beats": [
+      {
+       "name": "Pillars subside fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
   }
  ]
 }

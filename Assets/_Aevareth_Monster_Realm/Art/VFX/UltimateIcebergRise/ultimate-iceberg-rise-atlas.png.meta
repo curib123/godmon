@@ -1,0 +1,673 @@
+fileFormatVersion: 2
+guid: b8ae96fea5410f04f8338fa65866b9ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3213227463480643489
+    second: ultimate-iceberg-rise-atlas_0
+  - first:
+      213: -4440612453602019312
+    second: ultimate-iceberg-rise-atlas_1
+  - first:
+      213: 2312093372699382052
+    second: ultimate-iceberg-rise-atlas_2
+  - first:
+      213: 140133365262391188
+    second: ultimate-iceberg-rise-atlas_3
+  - first:
+      213: -7307462338317036874
+    second: ultimate-iceberg-rise-atlas_4
+  - first:
+      213: -7524463102885020099
+    second: ultimate-iceberg-rise-atlas_5
+  - first:
+      213: -7947367040563002583
+    second: ultimate-iceberg-rise-atlas_6
+  - first:
+      213: 7475445574353585744
+    second: ultimate-iceberg-rise-atlas_7
+  - first:
+      213: -5865379254687867196
+    second: ultimate-iceberg-rise-atlas_8
+  - first:
+      213: -1665607940520201849
+    second: ultimate-iceberg-rise-atlas_9
+  - first:
+      213: 5297072124460210171
+    second: ultimate-iceberg-rise-atlas_10
+  - first:
+      213: -5529419037726061350
+    second: ultimate-iceberg-rise-atlas_11
+  - first:
+      213: -2124031622388187935
+    second: ultimate-iceberg-rise-atlas_12
+  - first:
+      213: -4953406703775153048
+    second: ultimate-iceberg-rise-atlas_13
+  - first:
+      213: -2532965070488490905
+    second: ultimate-iceberg-rise-atlas_14
+  - first:
+      213: -6427713672454719048
+    second: ultimate-iceberg-rise-atlas_15
+  - first:
+      213: 5068123280534414481
+    second: ultimate-iceberg-rise-atlas_16
+  - first:
+      213: -4115890245214804416
+    second: ultimate-iceberg-rise-atlas_17
+  - first:
+      213: 5143208934166222000
+    second: ultimate-iceberg-rise-atlas_18
+  - first:
+      213: 7863460396305670339
+    second: ultimate-iceberg-rise-atlas_19
+  - first:
+      213: -4162187027199577451
+    second: ultimate-iceberg-rise-atlas_20
+  - first:
+      213: 9179409004126620951
+    second: ultimate-iceberg-rise-atlas_21
+  - first:
+      213: 5322198102714864116
+    second: ultimate-iceberg-rise-atlas_22
+  - first:
+      213: 8806823351034094153
+    second: ultimate-iceberg-rise-atlas_23
+  - first:
+      213: -1172711072097524278
+    second: ultimate-iceberg-rise-atlas_24
+  - first:
+      213: 4999846797159973167
+    second: ultimate-iceberg-rise-atlas_25
+  - first:
+      213: -3157515510545677230
+    second: ultimate-iceberg-rise-atlas_26
+  - first:
+      213: -4595827455968253340
+    second: ultimate-iceberg-rise-atlas_27
+  - first:
+      213: 4212822668757304484
+    second: ultimate-iceberg-rise-atlas_28
+  - first:
+      213: -4396568379322548379
+    second: ultimate-iceberg-rise-atlas_29
+  - first:
+      213: 800123328919756171
+    second: ultimate-iceberg-rise-atlas_30
+  - first:
+      213: 298083317796184337
+    second: ultimate-iceberg-rise-atlas_31
+  - first:
+      213: -3127446994268823388
+    second: ultimate-iceberg-rise-atlas_32
+  - first:
+      213: 6122920588141664416
+    second: ultimate-iceberg-rise-atlas_33
+  - first:
+      213: 7866260221660817537
+    second: ultimate-iceberg-rise-atlas_34
+  - first:
+      213: 2068742937684812869
+    second: ultimate-iceberg-rise-atlas_35
+  - first:
+      213: -7429039119466678492
+    second: ultimate-iceberg-rise-atlas_36
+  - first:
+      213: -3536880078412928314
+    second: ultimate-iceberg-rise-atlas_37
+  - first:
+      213: -5241961297721844872
+    second: ultimate-iceberg-rise-atlas_38
+  - first:
+      213: 5740352717014870813
+    second: ultimate-iceberg-rise-atlas_39
+  - first:
+      213: -56669933299071378
+    second: ultimate-iceberg-rise-atlas_40
+  - first:
+      213: 6628556988655003772
+    second: ultimate-iceberg-rise-atlas_41
+  - first:
+      213: 2260923465969391866
+    second: ultimate-iceberg-rise-atlas_42
+  - first:
+      213: 7215630870044871248
+    second: ultimate-iceberg-rise-atlas_43
+  - first:
+      213: -6237847210119386576
+    second: ultimate-iceberg-rise-atlas_44
+  - first:
+      213: 3732024127096567508
+    second: ultimate-iceberg-rise-atlas_45
+  - first:
+      213: 3988135642679360812
+    second: ultimate-iceberg-rise-atlas_46
+  - first:
+      213: 7050173167331231385
+    second: ultimate-iceberg-rise-atlas_47
+  - first:
+      213: 8452017383933703811
+    second: ultimate-iceberg-rise-atlas_48
+  - first:
+      213: 8578242673080928127
+    second: ultimate-iceberg-rise-atlas_49
+  - first:
+      213: -252492584125423849
+    second: ultimate-iceberg-rise-atlas_50
+  - first:
+      213: 4214597820722833000
+    second: ultimate-iceberg-rise-atlas_51
+  - first:
+      213: 2708662906463150190
+    second: ultimate-iceberg-rise-atlas_52
+  - first:
+      213: 8833887028517900264
+    second: ultimate-iceberg-rise-atlas_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971b914da32acef44b919890100e0c6a
+      internalID: 1129757050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a94ca3f58849e42a61f4d9b895f5c1
+      internalID: -1018617666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91331074f61dada4c8efaf07b8a0c051
+      internalID: -1297110307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06dba97afe124d544922b3a75a9eeff1
+      internalID: -1778105394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1c085dccc18aa940a72d0172f23076d
+      internalID: 1024799279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8faf96797f607fb4c9a86a1d9838ffee
+      internalID: 1436596666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bb9ee4d2ed068342a081ba60fa1cbcc
+      internalID: 81114965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26dc5aaaa4f9ddd49a7da599d6749314
+      internalID: -802248344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3e9150909b950b489d45e6d646b6545
+      internalID: 1646429753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 509558d76ab22764e872f89bcf095fc3
+      internalID: -2125300787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88455e70db3a8994aab28a5d227c43cb
+      internalID: 1525487261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17111eb745073045a5b1290db82f621
+      internalID: -1783489200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35378ae9d232db749a6b4cd248cc1c87
+      internalID: 1015914043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6a7b3df4224c4c47a6acc96864eef0d
+      internalID: -948405215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910ef503b59e512439e9cae651fb5acb
+      internalID: -92993020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-iceberg-rise-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 725270041bbbe3d48ae5efb0bbf492bf
+      internalID: 1475625049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aad95e89169c0a144b58378550cece37
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-iceberg-rise-00: 1129757050
+      ultimate-iceberg-rise-01: -1018617666
+      ultimate-iceberg-rise-02: -1297110307
+      ultimate-iceberg-rise-03: -1778105394
+      ultimate-iceberg-rise-04: 1024799279
+      ultimate-iceberg-rise-05: 1436596666
+      ultimate-iceberg-rise-06: 81114965
+      ultimate-iceberg-rise-07: -802248344
+      ultimate-iceberg-rise-08: 1646429753
+      ultimate-iceberg-rise-09: -2125300787
+      ultimate-iceberg-rise-10: 1525487261
+      ultimate-iceberg-rise-11: -1783489200
+      ultimate-iceberg-rise-12: 1015914043
+      ultimate-iceberg-rise-13: -948405215
+      ultimate-iceberg-rise-14: -92993020
+      ultimate-iceberg-rise-15: 1475625049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

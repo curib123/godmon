@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: d9f628a82fd694c458eed60204ad9bfb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5707656395720848235
+    second: ultimate-crown-vise-atlas_0
+  - first:
+      213: 8051455960108679828
+    second: ultimate-crown-vise-atlas_1
+  - first:
+      213: 4268451544241846518
+    second: ultimate-crown-vise-atlas_2
+  - first:
+      213: -1692831336108501495
+    second: ultimate-crown-vise-atlas_3
+  - first:
+      213: -3382340415824262975
+    second: ultimate-crown-vise-atlas_4
+  - first:
+      213: -3036767052512803617
+    second: ultimate-crown-vise-atlas_5
+  - first:
+      213: 7504861650514997196
+    second: ultimate-crown-vise-atlas_6
+  - first:
+      213: 803217587084779153
+    second: ultimate-crown-vise-atlas_7
+  - first:
+      213: 2246568052575758852
+    second: ultimate-crown-vise-atlas_8
+  - first:
+      213: -4336088585842166252
+    second: ultimate-crown-vise-atlas_9
+  - first:
+      213: 1709457878437648540
+    second: ultimate-crown-vise-atlas_10
+  - first:
+      213: -2132789620990679450
+    second: ultimate-crown-vise-atlas_11
+  - first:
+      213: -3306414227470565273
+    second: ultimate-crown-vise-atlas_12
+  - first:
+      213: -3767547848877314409
+    second: ultimate-crown-vise-atlas_13
+  - first:
+      213: 2822894615427430453
+    second: ultimate-crown-vise-atlas_14
+  - first:
+      213: -8598613843382642700
+    second: ultimate-crown-vise-atlas_15
+  - first:
+      213: -8230490579318768365
+    second: ultimate-crown-vise-atlas_16
+  - first:
+      213: -22764661131231066
+    second: ultimate-crown-vise-atlas_17
+  - first:
+      213: -6947216516150350437
+    second: ultimate-crown-vise-atlas_18
+  - first:
+      213: 3807543675338500232
+    second: ultimate-crown-vise-atlas_19
+  - first:
+      213: 7802987922922425461
+    second: ultimate-crown-vise-atlas_20
+  - first:
+      213: 1436934449056710582
+    second: ultimate-crown-vise-atlas_21
+  - first:
+      213: -8016183297399686158
+    second: ultimate-crown-vise-atlas_22
+  - first:
+      213: 2181910384967761779
+    second: ultimate-crown-vise-atlas_23
+  - first:
+      213: -6447439890842876527
+    second: ultimate-crown-vise-atlas_24
+  - first:
+      213: -310763196694378562
+    second: ultimate-crown-vise-atlas_25
+  - first:
+      213: -268548004646163302
+    second: ultimate-crown-vise-atlas_26
+  - first:
+      213: -999852312008044934
+    second: ultimate-crown-vise-atlas_27
+  - first:
+      213: 3174190349497475987
+    second: ultimate-crown-vise-atlas_28
+  - first:
+      213: 9072964847925132120
+    second: ultimate-crown-vise-atlas_29
+  - first:
+      213: -7454779793014447452
+    second: ultimate-crown-vise-atlas_30
+  - first:
+      213: 3383077007041185649
+    second: ultimate-crown-vise-atlas_31
+  - first:
+      213: -5300981439692532366
+    second: ultimate-crown-vise-atlas_32
+  - first:
+      213: -4056008986144673659
+    second: ultimate-crown-vise-atlas_33
+  - first:
+      213: -1741140566160644906
+    second: ultimate-crown-vise-atlas_34
+  - first:
+      213: 916509947148075759
+    second: ultimate-crown-vise-atlas_35
+  - first:
+      213: -2890401663189463260
+    second: ultimate-crown-vise-atlas_36
+  - first:
+      213: -800335859709099643
+    second: ultimate-crown-vise-atlas_37
+  - first:
+      213: -2308863261558169741
+    second: ultimate-crown-vise-atlas_38
+  - first:
+      213: -6006919123670472420
+    second: ultimate-crown-vise-atlas_39
+  - first:
+      213: -7713303867120308373
+    second: ultimate-crown-vise-atlas_40
+  - first:
+      213: -6932419138752211852
+    second: ultimate-crown-vise-atlas_41
+  - first:
+      213: -469049679934239016
+    second: ultimate-crown-vise-atlas_42
+  - first:
+      213: 1932762444411390249
+    second: ultimate-crown-vise-atlas_43
+  - first:
+      213: 2416441594974722297
+    second: ultimate-crown-vise-atlas_44
+  - first:
+      213: -8447692486428390034
+    second: ultimate-crown-vise-atlas_45
+  - first:
+      213: -7866083782775260099
+    second: ultimate-crown-vise-atlas_46
+  - first:
+      213: -4662033006610668137
+    second: ultimate-crown-vise-atlas_47
+  - first:
+      213: -8723911334995913159
+    second: ultimate-crown-vise-atlas_48
+  - first:
+      213: 7364535851223092224
+    second: ultimate-crown-vise-atlas_49
+  - first:
+      213: -4638739013636420328
+    second: ultimate-crown-vise-atlas_50
+  - first:
+      213: 7099503828863303517
+    second: ultimate-crown-vise-atlas_51
+  - first:
+      213: 118514265209215625
+    second: ultimate-crown-vise-atlas_52
+  - first:
+      213: -8549159895639948939
+    second: ultimate-crown-vise-atlas_53
+  - first:
+      213: 2083310946682730369
+    second: ultimate-crown-vise-atlas_54
+  - first:
+      213: 8579481433690914243
+    second: ultimate-crown-vise-atlas_55
+  - first:
+      213: 6563122181017635314
+    second: ultimate-crown-vise-atlas_56
+  - first:
+      213: -5451348057411879956
+    second: ultimate-crown-vise-atlas_57
+  - first:
+      213: -4255567133766117181
+    second: ultimate-crown-vise-atlas_58
+  - first:
+      213: 6652706305119474018
+    second: ultimate-crown-vise-atlas_59
+  - first:
+      213: 6323787251230346730
+    second: ultimate-crown-vise-atlas_60
+  - first:
+      213: 2166558344450947247
+    second: ultimate-crown-vise-atlas_61
+  - first:
+      213: -140535724470663069
+    second: ultimate-crown-vise-atlas_62
+  - first:
+      213: 5757794487960133435
+    second: ultimate-crown-vise-atlas_63
+  - first:
+      213: -2373724730114511379
+    second: ultimate-crown-vise-atlas_64
+  - first:
+      213: -8300043680242105725
+    second: ultimate-crown-vise-atlas_65
+  - first:
+      213: -534515291765772163
+    second: ultimate-crown-vise-atlas_66
+  - first:
+      213: 814505534854281811
+    second: ultimate-crown-vise-atlas_67
+  - first:
+      213: 1326309421344514304
+    second: ultimate-crown-vise-atlas_68
+  - first:
+      213: -7748580872222403107
+    second: ultimate-crown-vise-atlas_69
+  - first:
+      213: 3768894451877323807
+    second: ultimate-crown-vise-atlas_70
+  - first:
+      213: -8167366354960610224
+    second: ultimate-crown-vise-atlas_71
+  - first:
+      213: 545377635879467395
+    second: ultimate-crown-vise-atlas_72
+  - first:
+      213: -150785409516335722
+    second: ultimate-crown-vise-atlas_73
+  - first:
+      213: 1320798470280693676
+    second: ultimate-crown-vise-atlas_74
+  - first:
+      213: 955925679953956619
+    second: ultimate-crown-vise-atlas_75
+  - first:
+      213: 798788316070070766
+    second: ultimate-crown-vise-atlas_76
+  - first:
+      213: 5852253052270866010
+    second: ultimate-crown-vise-atlas_77
+  - first:
+      213: -8569060512432143239
+    second: ultimate-crown-vise-atlas_78
+  - first:
+      213: 2786842669405490654
+    second: ultimate-crown-vise-atlas_79
+  - first:
+      213: -2496595716136802711
+    second: ultimate-crown-vise-atlas_80
+  - first:
+      213: -2851493459401926163
+    second: ultimate-crown-vise-atlas_81
+  - first:
+      213: 270912871291417020
+    second: ultimate-crown-vise-atlas_82
+  - first:
+      213: 2176040945361690700
+    second: ultimate-crown-vise-atlas_83
+  - first:
+      213: -1702582539871310599
+    second: ultimate-crown-vise-atlas_84
+  - first:
+      213: 1766328430949175725
+    second: ultimate-crown-vise-atlas_85
+  - first:
+      213: 2070524483268700464
+    second: ultimate-crown-vise-atlas_86
+  - first:
+      213: -8757425011649773927
+    second: ultimate-crown-vise-atlas_87
+  - first:
+      213: 6425524606524582309
+    second: ultimate-crown-vise-atlas_88
+  - first:
+      213: 1061106702060076661
+    second: ultimate-crown-vise-atlas_89
+  - first:
+      213: 6203558442450404477
+    second: ultimate-crown-vise-atlas_90
+  - first:
+      213: -8564263878296897454
+    second: ultimate-crown-vise-atlas_91
+  - first:
+      213: -5813138280960960989
+    second: ultimate-crown-vise-atlas_92
+  - first:
+      213: -906357745346664265
+    second: ultimate-crown-vise-atlas_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-crown-vise-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ff8c442f49a4b43834703a9543fe00
+      internalID: -1743286033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f91e8fda2349e484aabf0cf81a28e0dc
+      internalID: 483557242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20cf96cbec1eb63419c7c076cf533541
+      internalID: 852609069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407a214e6838fdd4788ba970aef549da
+      internalID: -234051773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d0aa53ab90eb644dafcd6935e4c3f34
+      internalID: -740045857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b078070c4d7ce40ac8959977eddefe
+      internalID: -1373725144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c662309555b9f847b75b1916ea59e76
+      internalID: 894559624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c853326f169d0846a18f15adee0b962
+      internalID: -103210858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aac20919318113246ad90abea3c2e9cb
+      internalID: 385360805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1615c41dcda1764193c9033868dfda1
+      internalID: 1649977714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ff868d4a69e7e48b2529686dc92125
+      internalID: -814223470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4695867cc1056f745b961d88f096cab4
+      internalID: -697938250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fda221250cfd81b4a8a955dbc4a3a71e
+      internalID: -100479723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59ac4233b8ecbb4c97aeaa593d5beaf
+      internalID: 322600345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b94a2721e63404eae1830961cb099b
+      internalID: 1165326793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-crown-vise-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4549421207b68f46a2f56c992e8371e
+      internalID: 198627079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f644c001a2f474749a2122b4ceb8a62a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-crown-vise-00: -1743286033
+      ultimate-crown-vise-01: 483557242
+      ultimate-crown-vise-02: 852609069
+      ultimate-crown-vise-03: -234051773
+      ultimate-crown-vise-04: -740045857
+      ultimate-crown-vise-05: -1373725144
+      ultimate-crown-vise-06: 894559624
+      ultimate-crown-vise-07: -103210858
+      ultimate-crown-vise-08: 385360805
+      ultimate-crown-vise-09: 1649977714
+      ultimate-crown-vise-10: -814223470
+      ultimate-crown-vise-11: -697938250
+      ultimate-crown-vise-12: -100479723
+      ultimate-crown-vise-13: 322600345
+      ultimate-crown-vise-14: 1165326793
+      ultimate-crown-vise-15: 198627079
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

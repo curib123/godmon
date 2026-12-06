@@ -31,8 +31,9 @@ MonoBehaviour:
   - mythic-meteor-crown
   - mythic-fable-accordion
   - mythic-lastfold-descent
+  - mythic-ultimate-fable-accordion
   - air-swiftwing-rush
-  SkillUnlockLevels: 01000000050000000a0000000f0000001400000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000001400000028000000320000003c000000500000005a00000064000000
   Front: {fileID: 21300000, guid: 0820ff79b9764107bb2b5bec684d726a, type: 3}
   Back: {fileID: 21300000, guid: 0820ff79b9764107bb2b5bec684d726a, type: 3}
   EvolutionFront:

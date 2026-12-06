@@ -1,0 +1,706 @@
+fileFormatVersion: 2
+guid: 39111bec5c029724f9d4e6587d24d9b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4463702266250970802
+    second: ultimate-undertow-collapse-atlas_0
+  - first:
+      213: -1574868185577622652
+    second: ultimate-undertow-collapse-atlas_1
+  - first:
+      213: -6866749407566931818
+    second: ultimate-undertow-collapse-atlas_2
+  - first:
+      213: -1833453494589054819
+    second: ultimate-undertow-collapse-atlas_3
+  - first:
+      213: 8993669680494558590
+    second: ultimate-undertow-collapse-atlas_4
+  - first:
+      213: 2538097393405551994
+    second: ultimate-undertow-collapse-atlas_5
+  - first:
+      213: 2980620675848257712
+    second: ultimate-undertow-collapse-atlas_6
+  - first:
+      213: 1316014210132453671
+    second: ultimate-undertow-collapse-atlas_7
+  - first:
+      213: 3117452602675316766
+    second: ultimate-undertow-collapse-atlas_8
+  - first:
+      213: 2240098951471142024
+    second: ultimate-undertow-collapse-atlas_9
+  - first:
+      213: 3155679780871969956
+    second: ultimate-undertow-collapse-atlas_10
+  - first:
+      213: 2461196142382610346
+    second: ultimate-undertow-collapse-atlas_11
+  - first:
+      213: -1365365875865044644
+    second: ultimate-undertow-collapse-atlas_12
+  - first:
+      213: 8112872610265968390
+    second: ultimate-undertow-collapse-atlas_13
+  - first:
+      213: -3940932834568133762
+    second: ultimate-undertow-collapse-atlas_14
+  - first:
+      213: -3092455093553703395
+    second: ultimate-undertow-collapse-atlas_15
+  - first:
+      213: 2205408466888815323
+    second: ultimate-undertow-collapse-atlas_16
+  - first:
+      213: 4119134453761655907
+    second: ultimate-undertow-collapse-atlas_17
+  - first:
+      213: 4615112324820860745
+    second: ultimate-undertow-collapse-atlas_18
+  - first:
+      213: 3046950166653740970
+    second: ultimate-undertow-collapse-atlas_19
+  - first:
+      213: 779797462434639121
+    second: ultimate-undertow-collapse-atlas_20
+  - first:
+      213: -4079358635331377967
+    second: ultimate-undertow-collapse-atlas_21
+  - first:
+      213: 3602513546569551502
+    second: ultimate-undertow-collapse-atlas_22
+  - first:
+      213: -6363862727067138511
+    second: ultimate-undertow-collapse-atlas_23
+  - first:
+      213: 6213499071915519450
+    second: ultimate-undertow-collapse-atlas_24
+  - first:
+      213: -5930217068132346212
+    second: ultimate-undertow-collapse-atlas_25
+  - first:
+      213: -5020325093940180049
+    second: ultimate-undertow-collapse-atlas_26
+  - first:
+      213: 4584460941574377538
+    second: ultimate-undertow-collapse-atlas_27
+  - first:
+      213: -7597891490665873529
+    second: ultimate-undertow-collapse-atlas_28
+  - first:
+      213: 1119413810265226525
+    second: ultimate-undertow-collapse-atlas_29
+  - first:
+      213: -3933197602432262289
+    second: ultimate-undertow-collapse-atlas_30
+  - first:
+      213: 714912214021758086
+    second: ultimate-undertow-collapse-atlas_31
+  - first:
+      213: -6410693848117379399
+    second: ultimate-undertow-collapse-atlas_32
+  - first:
+      213: 2294356905465085480
+    second: ultimate-undertow-collapse-atlas_33
+  - first:
+      213: -1434970980072328381
+    second: ultimate-undertow-collapse-atlas_34
+  - first:
+      213: 5383534431720794629
+    second: ultimate-undertow-collapse-atlas_35
+  - first:
+      213: -1474352225930659035
+    second: ultimate-undertow-collapse-atlas_36
+  - first:
+      213: -6722014592345374158
+    second: ultimate-undertow-collapse-atlas_37
+  - first:
+      213: 661541535253571932
+    second: ultimate-undertow-collapse-atlas_38
+  - first:
+      213: -9010038092287098508
+    second: ultimate-undertow-collapse-atlas_39
+  - first:
+      213: -3627074998479022947
+    second: ultimate-undertow-collapse-atlas_40
+  - first:
+      213: -2444937135591282585
+    second: ultimate-undertow-collapse-atlas_41
+  - first:
+      213: 2476548461449666402
+    second: ultimate-undertow-collapse-atlas_42
+  - first:
+      213: 2429167201613810930
+    second: ultimate-undertow-collapse-atlas_43
+  - first:
+      213: 8479018923934297269
+    second: ultimate-undertow-collapse-atlas_44
+  - first:
+      213: 4627690621757194130
+    second: ultimate-undertow-collapse-atlas_45
+  - first:
+      213: 9069421706503810529
+    second: ultimate-undertow-collapse-atlas_46
+  - first:
+      213: 2065611852061389493
+    second: ultimate-undertow-collapse-atlas_47
+  - first:
+      213: 948790947865979767
+    second: ultimate-undertow-collapse-atlas_48
+  - first:
+      213: 2006128514404170560
+    second: ultimate-undertow-collapse-atlas_49
+  - first:
+      213: -8816919085599524003
+    second: ultimate-undertow-collapse-atlas_50
+  - first:
+      213: 5799849352096634490
+    second: ultimate-undertow-collapse-atlas_51
+  - first:
+      213: -2283085302664556276
+    second: ultimate-undertow-collapse-atlas_52
+  - first:
+      213: 2937479834113241827
+    second: ultimate-undertow-collapse-atlas_53
+  - first:
+      213: -8343652405443403505
+    second: ultimate-undertow-collapse-atlas_54
+  - first:
+      213: 4844160249138439469
+    second: ultimate-undertow-collapse-atlas_55
+  - first:
+      213: 1934422874067632338
+    second: ultimate-undertow-collapse-atlas_56
+  - first:
+      213: 9156052743446331018
+    second: ultimate-undertow-collapse-atlas_57
+  - first:
+      213: -3718675200304146393
+    second: ultimate-undertow-collapse-atlas_58
+  - first:
+      213: 7920110628849940467
+    second: ultimate-undertow-collapse-atlas_59
+  - first:
+      213: -1901360402965936846
+    second: ultimate-undertow-collapse-atlas_60
+  - first:
+      213: -5665593577112595410
+    second: ultimate-undertow-collapse-atlas_61
+  - first:
+      213: 8528059169525546027
+    second: ultimate-undertow-collapse-atlas_62
+  - first:
+      213: 1080898985464727448
+    second: ultimate-undertow-collapse-atlas_63
+  - first:
+      213: -7064867184905789185
+    second: ultimate-undertow-collapse-atlas_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b5104f5a2f52c4c92053f585a53fba
+      internalID: -224179677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13250ca520dfbe4baff2d51ce8fa55f
+      internalID: 1784925516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47724eed19d2e747a1665115fc59bdd
+      internalID: 1540563474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4b91a72b88b8f48993a792f7a09c3d
+      internalID: -660281872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1887db44e9e2efc428f79211c9b95e5d
+      internalID: 1933457645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aaf91cbccbd198418516327adb1378c
+      internalID: 314196159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c81cf69d81f90641bad1e3cefe32c0c
+      internalID: -391103136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46597fe5b613a2641a6ad2680617bb4a
+      internalID: 2022092618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 751c6b879a0ada64aad7ef83ec8f2eb6
+      internalID: -1522414338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89923f3ab396f554e84172b1e577c3e5
+      internalID: -1178673845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27cd790c665edd148bba109264510e0a
+      internalID: -1530466446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fb8af1579a24f46a2e9d6a7fdf1e5b
+      internalID: 1252107240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d1c42c750f17a458c487c0a2a0df3f
+      internalID: -444373863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 148af720610527946bc7fdd9a06f7b1b
+      internalID: -522653537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20a85d029b3f174db76f31869df4895
+      internalID: 352650751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-undertow-collapse-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 466673eeb883e0442ba3a2247df54da1
+      internalID: 1139275770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d6159e0a4941cca4ca6c03d55a234bec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-undertow-collapse-00: -224179677
+      ultimate-undertow-collapse-01: 1784925516
+      ultimate-undertow-collapse-02: 1540563474
+      ultimate-undertow-collapse-03: -660281872
+      ultimate-undertow-collapse-04: 1933457645
+      ultimate-undertow-collapse-05: 314196159
+      ultimate-undertow-collapse-06: -391103136
+      ultimate-undertow-collapse-07: 2022092618
+      ultimate-undertow-collapse-08: -1522414338
+      ultimate-undertow-collapse-09: -1178673845
+      ultimate-undertow-collapse-10: -1530466446
+      ultimate-undertow-collapse-11: 1252107240
+      ultimate-undertow-collapse-12: -444373863
+      ultimate-undertow-collapse-13: -522653537
+      ultimate-undertow-collapse-14: 352650751
+      ultimate-undertow-collapse-15: 1139275770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

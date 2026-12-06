@@ -28,9 +28,10 @@ MonoBehaviour:
   - water-riptide-lance
   - psychic-mindquake-dome
   - psychic-echo-palm-series
+  - psychic-ultimate-psyshard-sigil
   - grass-rootfist-barrage
   - psychic-orbitfall-breaker
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000460000005000000064000000
   Front: {fileID: 21300000, guid: b06b6a012a5cdb0479b6d2c53e64fe97, type: 3}
   Back: {fileID: 21300000, guid: b06b6a012a5cdb0479b6d2c53e64fe97, type: 3}
   EvolutionFront:

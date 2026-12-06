@@ -30,9 +30,10 @@ MonoBehaviour:
   - grass-leafsplit-volley
   - grass-thornspire-barrage
   - grass-bramblequake-stomp
+  - grass-ultimate-thornbind
   - grass-rootfist-barrage
   - grass-rootbind-crush
-  SkillUnlockLevels: 01000000050000000a0000000f00000019000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000019000000280000003c000000410000005000000064000000
   Front: {fileID: -2690792559708188323, guid: 30c75695186e1f94cb958f8372d03d6c, type: 3}
   Back: {fileID: -2690792559708188323, guid: 30c75695186e1f94cb958f8372d03d6c, type: 3}
   EvolutionFront:

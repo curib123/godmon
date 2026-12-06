@@ -587,6 +587,46 @@ MonoBehaviour:
     Sprite: {fileID: 21300000, guid: 933fba8ac0fc6ce4c8c5c2edb0fc6757, type: 3}
   - Id: rune_water-abyssal-pressure-beam
     Sprite: {fileID: 21300000, guid: 775a9037bfd77934e9493772edd23e3c, type: 3}
+  - Id: rune_grass-ultimate-thornbind
+    Sprite: {fileID: 21300000, guid: 9773ce360cfb22a43a3c2971e334e457, type: 3}
+  - Id: rune_water-ultimate-undertow-collapse
+    Sprite: {fileID: 21300000, guid: 8844a200fcf285d459bff30a62cd847b, type: 3}
+  - Id: rune_fire-ultimate-flarecaster-salvo
+    Sprite: {fileID: 21300000, guid: b492ee9d930cc06419a8ac484186942d, type: 3}
+  - Id: rune_air-ultimate-swiftwing-rush
+    Sprite: {fileID: 21300000, guid: 7dc892d01320e8642985e37d8f218fdd, type: 3}
+  - Id: rune_electric-ultimate-chainspark-lash
+    Sprite: {fileID: 21300000, guid: df7394fa42750874d8780fd37591eda4, type: 3}
+  - Id: rune_ice-ultimate-iceberg-rise
+    Sprite: {fileID: 21300000, guid: 78c1d68def62df24c8ca502bf7ac1d8a, type: 3}
+  - Id: rune_light-ultimate-sunpierce-ray
+    Sprite: {fileID: 21300000, guid: f12c2c8770f2f2f41b4b7af5d338ed1c, type: 3}
+  - Id: rune_dark-ultimate-hexfang-bite
+    Sprite: {fileID: 21300000, guid: 6f4a4cad3e6cdc84fa0666ef32c8c528, type: 3}
+  - Id: rune_poison-ultimate-toxic-spore-rain
+    Sprite: {fileID: 21300000, guid: a28c4bbfcf6a6d546ac3950b6c193e27, type: 3}
+  - Id: rune_psychic-ultimate-psyshard-sigil
+    Sprite: {fileID: 21300000, guid: 33a0046ce4710534fa95b08cd9af7a0e, type: 3}
+  - Id: rune_terra-ultimate-fault-shoulder
+    Sprite: {fileID: 21300000, guid: 97aa12ec34c32ae4a9538868ccb0cafc, type: 3}
+  - Id: rune_dragonic-ultimate-crown-vise
+    Sprite: {fileID: 21300000, guid: 27b69c55773604549be16284946d44e2, type: 3}
+  - Id: rune_mythic-ultimate-fable-accordion
+    Sprite: {fileID: 21300000, guid: 5335e6e02820fb44890c5c14a441896e, type: 3}
+  - Id: rune_metal-ultimate-ferric-salvo
+    Sprite: {fileID: 21300000, guid: 56550a57d70fa724198d63ef37d6a0b1, type: 3}
+  - Id: rune_crystal-ultimate-geode-eruption
+    Sprite: {fileID: 21300000, guid: 36f639e6662500e45b9cfc53f0472726, type: 3}
+  - Id: rune_wood-ultimate-acorn-knock
+    Sprite: {fileID: 21300000, guid: 4f10df392e0b1864786b0d470dd90981, type: 3}
+  - Id: rune_glass-ultimate-sliver-step
+    Sprite: {fileID: 21300000, guid: 165319edc99062648894f77828077ec3, type: 3}
+  - Id: rune_tech-ultimate-pulse-jammer
+    Sprite: {fileID: 21300000, guid: e22f5103af98f8a41a0a482ff70d4bae, type: 3}
+  - Id: rune_grass-ultimate-root-aegis
+    Sprite: {fileID: 21300000, guid: e57628247afc25846ae4d367b4aa2647, type: 3}
+  - Id: rune_water-ultimate-mirrorpool-shield
+    Sprite: {fileID: 21300000, guid: 232b286a17507f746a093a0a7a5a06b4, type: 3}
   _cues:
   - Id: ui_cancel
     Clip: {fileID: 8300000, guid: 8e1ec39c72035249b1da5fb23f9528be, type: 3}

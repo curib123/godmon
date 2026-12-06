@@ -193,6 +193,26 @@ MonoBehaviour:
   - tech-ultimate-grid-shear
   - light-zenith-crown-ray
   - water-abyssal-pressure-beam
+  - grass-ultimate-thornbind
+  - water-ultimate-undertow-collapse
+  - fire-ultimate-flarecaster-salvo
+  - air-ultimate-swiftwing-rush
+  - electric-ultimate-chainspark-lash
+  - ice-ultimate-iceberg-rise
+  - light-ultimate-sunpierce-ray
+  - dark-ultimate-hexfang-bite
+  - poison-ultimate-toxic-spore-rain
+  - psychic-ultimate-psyshard-sigil
+  - terra-ultimate-fault-shoulder
+  - dragonic-ultimate-crown-vise
+  - mythic-ultimate-fable-accordion
+  - metal-ultimate-ferric-salvo
+  - crystal-ultimate-geode-eruption
+  - wood-ultimate-acorn-knock
+  - glass-ultimate-sliver-step
+  - tech-ultimate-pulse-jammer
+  - grass-ultimate-root-aegis
+  - water-ultimate-mirrorpool-shield
   _sprites:
   - {fileID: 21300000, guid: 591973c603b35b609d42e1119d2d2212, type: 3}
   - {fileID: 21300000, guid: 44f9bfcd5f60568581114846d87687ed, type: 3}
@@ -374,3 +394,23 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f0427a1b4caf184439d72465255f3f50, type: 3}
   - {fileID: 21300000, guid: 933fba8ac0fc6ce4c8c5c2edb0fc6757, type: 3}
   - {fileID: 21300000, guid: 775a9037bfd77934e9493772edd23e3c, type: 3}
+  - {fileID: 21300000, guid: 9773ce360cfb22a43a3c2971e334e457, type: 3}
+  - {fileID: 21300000, guid: 8844a200fcf285d459bff30a62cd847b, type: 3}
+  - {fileID: 21300000, guid: b492ee9d930cc06419a8ac484186942d, type: 3}
+  - {fileID: 21300000, guid: 7dc892d01320e8642985e37d8f218fdd, type: 3}
+  - {fileID: 21300000, guid: df7394fa42750874d8780fd37591eda4, type: 3}
+  - {fileID: 21300000, guid: 78c1d68def62df24c8ca502bf7ac1d8a, type: 3}
+  - {fileID: 21300000, guid: f12c2c8770f2f2f41b4b7af5d338ed1c, type: 3}
+  - {fileID: 21300000, guid: 6f4a4cad3e6cdc84fa0666ef32c8c528, type: 3}
+  - {fileID: 21300000, guid: a28c4bbfcf6a6d546ac3950b6c193e27, type: 3}
+  - {fileID: 21300000, guid: 33a0046ce4710534fa95b08cd9af7a0e, type: 3}
+  - {fileID: 21300000, guid: 97aa12ec34c32ae4a9538868ccb0cafc, type: 3}
+  - {fileID: 21300000, guid: 27b69c55773604549be16284946d44e2, type: 3}
+  - {fileID: 21300000, guid: 5335e6e02820fb44890c5c14a441896e, type: 3}
+  - {fileID: 21300000, guid: 56550a57d70fa724198d63ef37d6a0b1, type: 3}
+  - {fileID: 21300000, guid: 36f639e6662500e45b9cfc53f0472726, type: 3}
+  - {fileID: 21300000, guid: 4f10df392e0b1864786b0d470dd90981, type: 3}
+  - {fileID: 21300000, guid: 165319edc99062648894f77828077ec3, type: 3}
+  - {fileID: 21300000, guid: e22f5103af98f8a41a0a482ff70d4bae, type: 3}
+  - {fileID: 21300000, guid: e57628247afc25846ae4d367b4aa2647, type: 3}
+  - {fileID: 21300000, guid: 232b286a17507f746a093a0a7a5a06b4, type: 3}

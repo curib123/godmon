@@ -1,0 +1,18 @@
+{
+  "skill": "Crown of Falling Acorns",
+  "source_prototype": "proto-wood-ultimate-acorn-knock",
+  "production_id": "wood-ultimate-acorn-knock",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Amber cup turns\": caster-side charge around an open centre for the still-visible caster.",
+    "Row 2 frames 4-7 \"Oak acorn drops\": the projectile or effect in flight, leading RIGHT.",
+    "Row 3 frames 8-11 \"Acorn cap splits\": contact at the target: a centred hit and directional scatter.",
+    "Row 4 frames 12-15 \"Oak leaves drift\": the remnants dissipating with large transparent gaps."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, RANGED Wood skill CROWN OF FALLING ACORNS. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: elm bark, fern greens and honey sap; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: The caster stays at its anchor. An amber cup hangs above a turned oak crown. A massive split acorn falls along the sling of the crown and cracks sideways into the receiver. Caps spin off. Row 1 frames 0-3 \"Amber cup turns\": caster-side charge around an open centre for the still-visible caster. Row 2 frames 4-7 \"Oak acorn drops\": the projectile or effect in flight, leading RIGHT. Row 3 frames 8-11 \"Acorn cap splits\": contact at the target: a centred hit and directional scatter. Row 4 frames 12-15 \"Oak leaves drift\": the remnants dissipating with large transparent gaps. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, CROWN OF FALLING ACORNS, a Wood Ranged skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in elm bark, fern greens and honey sap. Centre motif: the skill's signature, \"Acorn cap splits\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py wood-ultimate-acorn-knock",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateAcornKnock/ultimate-acorn-knock-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_wood-ultimate-acorn-knock.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_wood-ultimate-acorn-knock-small.png"
+}

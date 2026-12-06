@@ -32,9 +32,10 @@ MonoBehaviour:
   - fire-emberfist-flurry
   - fire-molten-fault
   - ice-hailstep-volley
+  - fire-ultimate-flarecaster-salvo
   - fire-pyreclaw-swipe
   - air-featherfan-flurry
-  SkillUnlockLevels: 01000000050000000a0000000f000000230000003200000037000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000500000005500000064000000
   Front: {fileID: -204359854808501785, guid: 0dacfb0539cee504e8a0844a6e861429, type: 3}
   Back: {fileID: -204359854808501785, guid: 0dacfb0539cee504e8a0844a6e861429, type: 3}
   EvolutionFront:

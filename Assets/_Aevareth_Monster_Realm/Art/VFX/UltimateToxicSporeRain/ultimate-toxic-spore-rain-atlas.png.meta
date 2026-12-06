@@ -1,0 +1,859 @@
+fileFormatVersion: 2
+guid: ce1af3cc666702c47b5eb07c42bfae5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4518646522133125701
+    second: ultimate-toxic-spore-rain-atlas_0
+  - first:
+      213: -7996790156281921124
+    second: ultimate-toxic-spore-rain-atlas_1
+  - first:
+      213: 3006415577879063323
+    second: ultimate-toxic-spore-rain-atlas_2
+  - first:
+      213: -581394267022632806
+    second: ultimate-toxic-spore-rain-atlas_3
+  - first:
+      213: -8892857495184564091
+    second: ultimate-toxic-spore-rain-atlas_4
+  - first:
+      213: 237044893170441358
+    second: ultimate-toxic-spore-rain-atlas_5
+  - first:
+      213: 2935522298353865348
+    second: ultimate-toxic-spore-rain-atlas_6
+  - first:
+      213: -9028829032231522031
+    second: ultimate-toxic-spore-rain-atlas_7
+  - first:
+      213: 6191426184420977393
+    second: ultimate-toxic-spore-rain-atlas_8
+  - first:
+      213: -2244031584082729392
+    second: ultimate-toxic-spore-rain-atlas_9
+  - first:
+      213: 3466727477095121919
+    second: ultimate-toxic-spore-rain-atlas_10
+  - first:
+      213: -3556520193953586733
+    second: ultimate-toxic-spore-rain-atlas_11
+  - first:
+      213: -1880858180139046594
+    second: ultimate-toxic-spore-rain-atlas_12
+  - first:
+      213: -4779267165455000284
+    second: ultimate-toxic-spore-rain-atlas_13
+  - first:
+      213: -6058980279995789076
+    second: ultimate-toxic-spore-rain-atlas_14
+  - first:
+      213: 7691004708353304964
+    second: ultimate-toxic-spore-rain-atlas_15
+  - first:
+      213: 1457930200914905263
+    second: ultimate-toxic-spore-rain-atlas_16
+  - first:
+      213: 5695063563189626003
+    second: ultimate-toxic-spore-rain-atlas_17
+  - first:
+      213: -6070680851692484505
+    second: ultimate-toxic-spore-rain-atlas_18
+  - first:
+      213: 2142820360876841869
+    second: ultimate-toxic-spore-rain-atlas_19
+  - first:
+      213: -7504977039551227430
+    second: ultimate-toxic-spore-rain-atlas_20
+  - first:
+      213: 628225814368830196
+    second: ultimate-toxic-spore-rain-atlas_21
+  - first:
+      213: -1356771917403003011
+    second: ultimate-toxic-spore-rain-atlas_22
+  - first:
+      213: -5130718249240813668
+    second: ultimate-toxic-spore-rain-atlas_23
+  - first:
+      213: 455927898847556780
+    second: ultimate-toxic-spore-rain-atlas_24
+  - first:
+      213: 5825358371471003805
+    second: ultimate-toxic-spore-rain-atlas_25
+  - first:
+      213: -700071849604253601
+    second: ultimate-toxic-spore-rain-atlas_26
+  - first:
+      213: -1142689897839987544
+    second: ultimate-toxic-spore-rain-atlas_27
+  - first:
+      213: -3651737248071723181
+    second: ultimate-toxic-spore-rain-atlas_28
+  - first:
+      213: 1617264033090918889
+    second: ultimate-toxic-spore-rain-atlas_29
+  - first:
+      213: 1289729641918211033
+    second: ultimate-toxic-spore-rain-atlas_30
+  - first:
+      213: 4465770060244497703
+    second: ultimate-toxic-spore-rain-atlas_31
+  - first:
+      213: 4465327493298232775
+    second: ultimate-toxic-spore-rain-atlas_32
+  - first:
+      213: 949976008547288464
+    second: ultimate-toxic-spore-rain-atlas_33
+  - first:
+      213: 6485503794084249638
+    second: ultimate-toxic-spore-rain-atlas_34
+  - first:
+      213: 6467905436309753829
+    second: ultimate-toxic-spore-rain-atlas_35
+  - first:
+      213: 8079983888823806059
+    second: ultimate-toxic-spore-rain-atlas_36
+  - first:
+      213: -2201703094155035089
+    second: ultimate-toxic-spore-rain-atlas_37
+  - first:
+      213: 7945896187312294912
+    second: ultimate-toxic-spore-rain-atlas_38
+  - first:
+      213: -4577047864307503155
+    second: ultimate-toxic-spore-rain-atlas_39
+  - first:
+      213: -8192109031782230081
+    second: ultimate-toxic-spore-rain-atlas_40
+  - first:
+      213: -322484580687413632
+    second: ultimate-toxic-spore-rain-atlas_41
+  - first:
+      213: -2296737648027903375
+    second: ultimate-toxic-spore-rain-atlas_42
+  - first:
+      213: 414336932939977876
+    second: ultimate-toxic-spore-rain-atlas_43
+  - first:
+      213: -1717787993979836854
+    second: ultimate-toxic-spore-rain-atlas_44
+  - first:
+      213: -8082985833054497414
+    second: ultimate-toxic-spore-rain-atlas_45
+  - first:
+      213: 5791327881393974022
+    second: ultimate-toxic-spore-rain-atlas_46
+  - first:
+      213: 1568812417591787862
+    second: ultimate-toxic-spore-rain-atlas_47
+  - first:
+      213: -6306836697524359929
+    second: ultimate-toxic-spore-rain-atlas_48
+  - first:
+      213: 7105659286548972936
+    second: ultimate-toxic-spore-rain-atlas_49
+  - first:
+      213: 1478801620858449140
+    second: ultimate-toxic-spore-rain-atlas_50
+  - first:
+      213: -4712924077081244014
+    second: ultimate-toxic-spore-rain-atlas_51
+  - first:
+      213: 2576070047449732874
+    second: ultimate-toxic-spore-rain-atlas_52
+  - first:
+      213: 7527974616375632442
+    second: ultimate-toxic-spore-rain-atlas_53
+  - first:
+      213: 5210879430867291206
+    second: ultimate-toxic-spore-rain-atlas_54
+  - first:
+      213: -5838351045069098011
+    second: ultimate-toxic-spore-rain-atlas_55
+  - first:
+      213: 1619347864069952034
+    second: ultimate-toxic-spore-rain-atlas_56
+  - first:
+      213: 8305078973131130734
+    second: ultimate-toxic-spore-rain-atlas_57
+  - first:
+      213: -9110212837206697247
+    second: ultimate-toxic-spore-rain-atlas_58
+  - first:
+      213: 2304840423876411064
+    second: ultimate-toxic-spore-rain-atlas_59
+  - first:
+      213: -6307987915175936972
+    second: ultimate-toxic-spore-rain-atlas_60
+  - first:
+      213: -2465580886795922652
+    second: ultimate-toxic-spore-rain-atlas_61
+  - first:
+      213: -4304304177588968486
+    second: ultimate-toxic-spore-rain-atlas_62
+  - first:
+      213: -3725932566110261840
+    second: ultimate-toxic-spore-rain-atlas_63
+  - first:
+      213: 7677031968593994283
+    second: ultimate-toxic-spore-rain-atlas_64
+  - first:
+      213: 6960670413908960848
+    second: ultimate-toxic-spore-rain-atlas_65
+  - first:
+      213: 7587256754630629938
+    second: ultimate-toxic-spore-rain-atlas_66
+  - first:
+      213: -1780194300057370180
+    second: ultimate-toxic-spore-rain-atlas_67
+  - first:
+      213: 6758427770717081236
+    second: ultimate-toxic-spore-rain-atlas_68
+  - first:
+      213: -6721706223425123818
+    second: ultimate-toxic-spore-rain-atlas_69
+  - first:
+      213: -6961502083434586690
+    second: ultimate-toxic-spore-rain-atlas_70
+  - first:
+      213: 2009235306543016806
+    second: ultimate-toxic-spore-rain-atlas_71
+  - first:
+      213: -5780137089034380297
+    second: ultimate-toxic-spore-rain-atlas_72
+  - first:
+      213: 3102781816116192510
+    second: ultimate-toxic-spore-rain-atlas_73
+  - first:
+      213: 2596187724370869694
+    second: ultimate-toxic-spore-rain-atlas_74
+  - first:
+      213: 8016124438929259518
+    second: ultimate-toxic-spore-rain-atlas_75
+  - first:
+      213: 5872083767789761187
+    second: ultimate-toxic-spore-rain-atlas_76
+  - first:
+      213: -4062102714526236421
+    second: ultimate-toxic-spore-rain-atlas_77
+  - first:
+      213: -347368526894281955
+    second: ultimate-toxic-spore-rain-atlas_78
+  - first:
+      213: 3329251249216779108
+    second: ultimate-toxic-spore-rain-atlas_79
+  - first:
+      213: -2552831160194127287
+    second: ultimate-toxic-spore-rain-atlas_80
+  - first:
+      213: -6734508979113004429
+    second: ultimate-toxic-spore-rain-atlas_81
+  - first:
+      213: 5448295870435547776
+    second: ultimate-toxic-spore-rain-atlas_82
+  - first:
+      213: -2373177124494607254
+    second: ultimate-toxic-spore-rain-atlas_83
+  - first:
+      213: -1442891400356482513
+    second: ultimate-toxic-spore-rain-atlas_84
+  - first:
+      213: 259063044850430931
+    second: ultimate-toxic-spore-rain-atlas_85
+  - first:
+      213: -1857912017036426401
+    second: ultimate-toxic-spore-rain-atlas_86
+  - first:
+      213: 4328927011330102562
+    second: ultimate-toxic-spore-rain-atlas_87
+  - first:
+      213: -9138809393409941462
+    second: ultimate-toxic-spore-rain-atlas_88
+  - first:
+      213: 268405482201044769
+    second: ultimate-toxic-spore-rain-atlas_89
+  - first:
+      213: -5940324918033426510
+    second: ultimate-toxic-spore-rain-atlas_90
+  - first:
+      213: 6235492814482950526
+    second: ultimate-toxic-spore-rain-atlas_91
+  - first:
+      213: -3161450940938103309
+    second: ultimate-toxic-spore-rain-atlas_92
+  - first:
+      213: 5710035298566962117
+    second: ultimate-toxic-spore-rain-atlas_93
+  - first:
+      213: -2736010591840470782
+    second: ultimate-toxic-spore-rain-atlas_94
+  - first:
+      213: -8800391200650015046
+    second: ultimate-toxic-spore-rain-atlas_95
+  - first:
+      213: 583457124403944139
+    second: ultimate-toxic-spore-rain-atlas_96
+  - first:
+      213: 8718835746741377160
+    second: ultimate-toxic-spore-rain-atlas_97
+  - first:
+      213: 6064925378698286793
+    second: ultimate-toxic-spore-rain-atlas_98
+  - first:
+      213: -8965690221338690194
+    second: ultimate-toxic-spore-rain-atlas_99
+  - first:
+      213: 1284825140449059674
+    second: ultimate-toxic-spore-rain-atlas_100
+  - first:
+      213: 3209497143936816164
+    second: ultimate-toxic-spore-rain-atlas_101
+  - first:
+      213: -7870149779445158685
+    second: ultimate-toxic-spore-rain-atlas_102
+  - first:
+      213: 2805328138371514395
+    second: ultimate-toxic-spore-rain-atlas_103
+  - first:
+      213: -5786650440634296587
+    second: ultimate-toxic-spore-rain-atlas_104
+  - first:
+      213: 9082023093318192031
+    second: ultimate-toxic-spore-rain-atlas_105
+  - first:
+      213: 8434276137711633322
+    second: ultimate-toxic-spore-rain-atlas_106
+  - first:
+      213: 2999693259886168435
+    second: ultimate-toxic-spore-rain-atlas_107
+  - first:
+      213: 4892770017546799760
+    second: ultimate-toxic-spore-rain-atlas_108
+  - first:
+      213: 7035411097784197738
+    second: ultimate-toxic-spore-rain-atlas_109
+  - first:
+      213: -8556213874371523987
+    second: ultimate-toxic-spore-rain-atlas_110
+  - first:
+      213: -3267413552206550166
+    second: ultimate-toxic-spore-rain-atlas_111
+  - first:
+      213: 1469897375879518969
+    second: ultimate-toxic-spore-rain-atlas_112
+  - first:
+      213: 1999682073700635503
+    second: ultimate-toxic-spore-rain-atlas_113
+  - first:
+      213: -4280393720823706383
+    second: ultimate-toxic-spore-rain-atlas_114
+  - first:
+      213: 7575216446811904120
+    second: ultimate-toxic-spore-rain-atlas_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4484977f5887d49acc064dec8162d8
+      internalID: -1325293561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92f5f8d9a836094a985cd8b0490cc0a
+      internalID: -661420699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb9aac64275265429a8cf2b4fcf1086
+      internalID: -2046876724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff95592f736f2bb4ba9581cfdbb5ea4e
+      internalID: 1418892398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94d9882e722217743a3ec11cca310147
+      internalID: 201097881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a28c54b25d8de184ba8df692c9c5275b
+      internalID: -811495236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3350d6a1359cb44ab9d923d630de27
+      internalID: 2028642384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f1c35e948585a4b801122496f802c7
+      internalID: 2027573505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655d0b6e8b9140a41a1589a99f6c54cc
+      internalID: 1439044538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c758ae7f590354bbf6db32a5d6f98e
+      internalID: -2013070759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b721eca96d93974eab5c417bba9ab65
+      internalID: 1595730097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d1bb478d45571b498987bd223a0f2ed
+      internalID: -1554264766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 534eda8fd73b0864b8c3214dfd22fe63
+      internalID: 890149428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e7f1dafc52dd44ba1f67466ab08c9f
+      internalID: -1492959374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 482218670e2723b40bd17f83ffd94af1
+      internalID: 664478875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-toxic-spore-rain-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99336c7e2b7f089449cc4433ae903d88
+      internalID: -2140094087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1e9021b85bdd0de48a12daa77a562178
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-toxic-spore-rain-00: -1325293561
+      ultimate-toxic-spore-rain-01: -661420699
+      ultimate-toxic-spore-rain-02: -2046876724
+      ultimate-toxic-spore-rain-03: 1418892398
+      ultimate-toxic-spore-rain-04: 201097881
+      ultimate-toxic-spore-rain-05: -811495236
+      ultimate-toxic-spore-rain-06: 2028642384
+      ultimate-toxic-spore-rain-07: 2027573505
+      ultimate-toxic-spore-rain-08: 1439044538
+      ultimate-toxic-spore-rain-09: -2013070759
+      ultimate-toxic-spore-rain-10: 1595730097
+      ultimate-toxic-spore-rain-11: -1554264766
+      ultimate-toxic-spore-rain-12: 890149428
+      ultimate-toxic-spore-rain-13: -1492959374
+      ultimate-toxic-spore-rain-14: 664478875
+      ultimate-toxic-spore-rain-15: -2140094087
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

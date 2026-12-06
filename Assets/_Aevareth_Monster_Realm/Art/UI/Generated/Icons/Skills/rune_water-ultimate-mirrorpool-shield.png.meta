@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 232b286a17507f746a093a0a7a5a06b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6446778237868535587
+    second: rune_water-ultimate-mirrorpool-shield_0
+  - first:
+      213: 3919636664956368915
+    second: rune_water-ultimate-mirrorpool-shield_1
+  - first:
+      213: -68597895176399527
+    second: rune_water-ultimate-mirrorpool-shield_2
+  - first:
+      213: 6328198944174396559
+    second: rune_water-ultimate-mirrorpool-shield_3
+  - first:
+      213: 6893973144609777059
+    second: rune_water-ultimate-mirrorpool-shield_4
+  - first:
+      213: -6093709113191414045
+    second: rune_water-ultimate-mirrorpool-shield_5
+  - first:
+      213: -5404743528445230765
+    second: rune_water-ultimate-mirrorpool-shield_6
+  - first:
+      213: 345773427074067351
+    second: rune_water-ultimate-mirrorpool-shield_7
+  - first:
+      213: -8910238712965246919
+    second: rune_water-ultimate-mirrorpool-shield_8
+  - first:
+      213: 2268283907738521026
+    second: rune_water-ultimate-mirrorpool-shield_9
+  - first:
+      213: 3852053694887786779
+    second: rune_water-ultimate-mirrorpool-shield_10
+  - first:
+      213: -6461799708447650306
+    second: rune_water-ultimate-mirrorpool-shield_11
+  - first:
+      213: -8594650875281156151
+    second: rune_water-ultimate-mirrorpool-shield_12
+  - first:
+      213: 980075759455460776
+    second: rune_water-ultimate-mirrorpool-shield_13
+  - first:
+      213: 3565059563260811450
+    second: rune_water-ultimate-mirrorpool-shield_14
+  - first:
+      213: 4422098973714856601
+    second: rune_water-ultimate-mirrorpool-shield_15
+  - first:
+      213: -4203988422149082631
+    second: rune_water-ultimate-mirrorpool-shield_16
+  - first:
+      213: -7320466387333222927
+    second: rune_water-ultimate-mirrorpool-shield_17
+  - first:
+      213: 7350423956752971112
+    second: rune_water-ultimate-mirrorpool-shield_18
+  - first:
+      213: -6906596725903216013
+    second: rune_water-ultimate-mirrorpool-shield_19
+  - first:
+      213: -336671611744108670
+    second: rune_water-ultimate-mirrorpool-shield_20
+  - first:
+      213: -4076343142217446152
+    second: rune_water-ultimate-mirrorpool-shield_21
+  - first:
+      213: -8681529877668905548
+    second: rune_water-ultimate-mirrorpool-shield_22
+  - first:
+      213: -1886228450895665141
+    second: rune_water-ultimate-mirrorpool-shield_23
+  - first:
+      213: -6657447767572017636
+    second: rune_water-ultimate-mirrorpool-shield_24
+  - first:
+      213: -7855345799020431093
+    second: rune_water-ultimate-mirrorpool-shield_25
+  - first:
+      213: 6514612950726712271
+    second: rune_water-ultimate-mirrorpool-shield_26
+  - first:
+      213: -5903988291824717812
+    second: rune_water-ultimate-mirrorpool-shield_27
+  - first:
+      213: 3260778060117364450
+    second: rune_water-ultimate-mirrorpool-shield_28
+  - first:
+      213: 7881915927883380146
+    second: rune_water-ultimate-mirrorpool-shield_29
+  - first:
+      213: 8952619508652892025
+    second: rune_water-ultimate-mirrorpool-shield_30
+  - first:
+      213: -8128782739716961228
+    second: rune_water-ultimate-mirrorpool-shield_31
+  - first:
+      213: -3642450341803845454
+    second: rune_water-ultimate-mirrorpool-shield_32
+  - first:
+      213: 973987427692549820
+    second: rune_water-ultimate-mirrorpool-shield_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_0
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 489
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0902269517886a0800000000000000
+      internalID: -6446778237868535587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 480
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318325797c8556630800000000000000
+      internalID: 3919636664956368915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 495
+        width: 35
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955dba9e39a4c0ff0800000000000000
+      internalID: -68597895176399527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 504
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f845487596742d750800000000000000
+      internalID: 6328198944174396559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_4
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 477
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a56c879c005caf50800000000000000
+      internalID: 6893973144609777059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_5
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 479
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e64aafe8dbce6ba0800000000000000
+      internalID: -6093709113191414045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_6
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 467
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3514eec756e7ef4b0800000000000000
+      internalID: -5404743528445230765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 465
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79be485991f6cc400800000000000000
+      internalID: 345773427074067351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_8
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 443
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930d5c95919785480800000000000000
+      internalID: -8910238712965246919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_9
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 442
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd4d7a32309a7f10800000000000000
+      internalID: 2268283907738521026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 415
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19748b2d6e357530800000000000000
+      internalID: 3852053694887786779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_11
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 409
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd4148b6631356a0800000000000000
+      internalID: -6461799708447650306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_12
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 405
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7dd5ab09aa9b880800000000000000
+      internalID: -8594650875281156151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_13
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 387
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad5057e5bde99d00800000000000000
+      internalID: 980075759455460776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_14
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 375
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab81547c8c2a97130800000000000000
+      internalID: 3565059563260811450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 144
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ab4e956937e5d30800000000000000
+      internalID: 4422098973714856601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_16
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 145
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1f2f1cdce68a5c0800000000000000
+      internalID: -4203988422149082631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_17
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 124
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fde0d03b9a786a90800000000000000
+      internalID: -7320466387333222927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 131
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86538caf4a3f10660800000000000000
+      internalID: 7350423956752971112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 98
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372b9a9ded6d620a0800000000000000
+      internalID: -6906596725903216013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_20
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 98
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fb800f3f6e35bf0800000000000000
+      internalID: -336671611744108670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 78
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc8781728bed67c0800000000000000
+      internalID: -4076343142217446152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 59
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdba9ea292058780800000000000000
+      internalID: -8681529877668905548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 46
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08e023b735c2d5e0800000000000000
+      internalID: -1886228450895665141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_24
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 41
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e072f278efb93a0800000000000000
+      internalID: -6657447767572017636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_25
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 35
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09b78d7d943cf290800000000000000
+      internalID: -7855345799020431093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_26
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 36
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb993976fd886a50800000000000000
+      internalID: 6514612950726712271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_27
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00f8b3ede1d01ea0800000000000000
+      internalID: -5903988291824717812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_28
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 11
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeceac8e5c904d20800000000000000
+      internalID: 3260778060117364450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_29
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 26
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b57bf6b6c0326d60800000000000000
+      internalID: 7881915927883380146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_30
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fdc7692081e3c70800000000000000
+      internalID: 8952619508652892025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_31
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 13
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c08d69a23c03f80800000000000000
+      internalID: -8128782739716961228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_32
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 12
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b818c076ba637dc0800000000000000
+      internalID: -3642450341803845454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_water-ultimate-mirrorpool-shield_33
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 15
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb69f43b76c448d00800000000000000
+      internalID: 973987427692549820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rune_water-ultimate-mirrorpool-shield_0: -6446778237868535587
+      rune_water-ultimate-mirrorpool-shield_1: 3919636664956368915
+      rune_water-ultimate-mirrorpool-shield_10: 3852053694887786779
+      rune_water-ultimate-mirrorpool-shield_11: -6461799708447650306
+      rune_water-ultimate-mirrorpool-shield_12: -8594650875281156151
+      rune_water-ultimate-mirrorpool-shield_13: 980075759455460776
+      rune_water-ultimate-mirrorpool-shield_14: 3565059563260811450
+      rune_water-ultimate-mirrorpool-shield_15: 4422098973714856601
+      rune_water-ultimate-mirrorpool-shield_16: -4203988422149082631
+      rune_water-ultimate-mirrorpool-shield_17: -7320466387333222927
+      rune_water-ultimate-mirrorpool-shield_18: 7350423956752971112
+      rune_water-ultimate-mirrorpool-shield_19: -6906596725903216013
+      rune_water-ultimate-mirrorpool-shield_2: -68597895176399527
+      rune_water-ultimate-mirrorpool-shield_20: -336671611744108670
+      rune_water-ultimate-mirrorpool-shield_21: -4076343142217446152
+      rune_water-ultimate-mirrorpool-shield_22: -8681529877668905548
+      rune_water-ultimate-mirrorpool-shield_23: -1886228450895665141
+      rune_water-ultimate-mirrorpool-shield_24: -6657447767572017636
+      rune_water-ultimate-mirrorpool-shield_25: -7855345799020431093
+      rune_water-ultimate-mirrorpool-shield_26: 6514612950726712271
+      rune_water-ultimate-mirrorpool-shield_27: -5903988291824717812
+      rune_water-ultimate-mirrorpool-shield_28: 3260778060117364450
+      rune_water-ultimate-mirrorpool-shield_29: 7881915927883380146
+      rune_water-ultimate-mirrorpool-shield_3: 6328198944174396559
+      rune_water-ultimate-mirrorpool-shield_30: 8952619508652892025
+      rune_water-ultimate-mirrorpool-shield_31: -8128782739716961228
+      rune_water-ultimate-mirrorpool-shield_32: -3642450341803845454
+      rune_water-ultimate-mirrorpool-shield_33: 973987427692549820
+      rune_water-ultimate-mirrorpool-shield_4: 6893973144609777059
+      rune_water-ultimate-mirrorpool-shield_5: -6093709113191414045
+      rune_water-ultimate-mirrorpool-shield_6: -5404743528445230765
+      rune_water-ultimate-mirrorpool-shield_7: 345773427074067351
+      rune_water-ultimate-mirrorpool-shield_8: -8910238712965246919
+      rune_water-ultimate-mirrorpool-shield_9: 2268283907738521026
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

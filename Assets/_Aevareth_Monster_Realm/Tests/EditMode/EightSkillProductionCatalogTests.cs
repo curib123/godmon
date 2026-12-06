@@ -58,6 +58,26 @@ namespace Aevareth.Tests.EditMode
         [TestCase("wood-ultimate-bough-lever", "boughowl", 85, 1)]
         [TestCase("glass-ultimate-razor-refract", "glasswing", 80, 1)]
         [TestCase("tech-ultimate-grid-shear", "bytebell", 85, 1)]
+        [TestCase("grass-ultimate-thornbind", "bramblekin", 65, 1)]
+        [TestCase("water-ultimate-undertow-collapse", "mantarill", 75, 1)]
+        [TestCase("fire-ultimate-flarecaster-salvo", "flampio", 80, 3)]
+        [TestCase("air-ultimate-swiftwing-rush", "bronzeling", 95, 2)]
+        [TestCase("electric-ultimate-chainspark-lash", "sparkit", 80, 3)]
+        [TestCase("ice-ultimate-iceberg-rise", "frosthind", 75, 1)]
+        [TestCase("light-ultimate-sunpierce-ray", "auram", 70, 1)]
+        [TestCase("dark-ultimate-hexfang-bite", "divine-corona-dragon", 90, 1)]
+        [TestCase("poison-ultimate-toxic-spore-rain", "toxitoad", 75, 3)]
+        [TestCase("psychic-ultimate-psyshard-sigil", "divine-astralith", 70, 1)]
+        [TestCase("terra-ultimate-fault-shoulder", "dawnfen", 85, 1)]
+        [TestCase("dragonic-ultimate-crown-vise", "divine-prismwing", 90, 1)]
+        [TestCase("mythic-ultimate-fable-accordion", "auroracorn", 90, 1)]
+        [TestCase("metal-ultimate-ferric-salvo", "cogwyrm", 85, 3)]
+        [TestCase("crystal-ultimate-geode-eruption", "divine-amethyst-isle", 90, 1)]
+        [TestCase("wood-ultimate-acorn-knock", "divine-florantler", 70, 1)]
+        [TestCase("glass-ultimate-sliver-step", "gleamgecko", 90, 1)]
+        [TestCase("tech-ultimate-pulse-jammer", "circuitbun", 70, 1)]
+        [TestCase("grass-ultimate-root-aegis", "barkskip", 75, 0)]
+        [TestCase("water-ultimate-mirrorpool-shield", "rillkit", 80, 0)]
         public void UltimateCounterpartUsesTheAuthoredFamilyUnlock(string id, string familyId, int level, int hits)
         {
             var skill = BattleSkills.Find(id);
@@ -139,6 +159,38 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(beam.Image.enabled, Is.False);
             }
             finally { Object.DestroyImmediate(score.gameObject); }
+        }
+
+        [Test]
+        public void PublishedUltimatesResolveAgainstEveryElementAndSpendOneUse()
+        {
+            var families = ElementalLearnsetTests.LoadPublishedMonsters();
+            var opponents = Elements.All.Select(element => families.First(family => family.Element == element)).ToArray();
+            var stats = new MonsterStats(4000, 130, 29, 0);
+            int casts = 0;
+            foreach (var skill in BattleSkills.All.Where(skill => skill.UltimateOf != null))
+            {
+                var caster = families.First(family => family.SkillProgression.Contains(skill.Id));
+                int level = SkillLearning.UnlockLevel(caster, skill);
+                foreach (var opponent in opponents)
+                {
+                    string matchup = skill.Id + " versus " + opponent.Element;
+                    var battle = new BattleState(caster, opponent, true, 19, level, level, playerStats: stats,
+                        enemyStats: stats, equippedSkills: new[] { skill });
+                    Assert.That(battle.TryUseSkill(0), Is.True, matchup);
+                    Assert.That(battle.LastPlayerSkill, Is.SameAs(skill), matchup);
+                    Assert.That(battle.GetSkillUses(0), Is.EqualTo(skill.MaxUses - 1), matchup);
+                    if (skill.Kind == SkillKind.Shield)
+                        Assert.That(battle.StatusAfterPlayerAction(false).Shield, Is.Positive, matchup);
+                    else
+                    {
+                        Assert.That(battle.EnemyHpAfterPlayerAction, Is.LessThan(stats.MaxHp), matchup);
+                        if (skill.HitCount > 1) Assert.That(battle.LastPlayerHits, Is.EqualTo(skill.HitCount), matchup);
+                    }
+                    casts++;
+                }
+            }
+            TestContext.WriteLine($"Resolved {casts} Ultimate casts across {opponents.Length} defending elements.");
         }
 
         [Test]

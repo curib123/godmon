@@ -1,0 +1,772 @@
+fileFormatVersion: 2
+guid: ab8c9c83a264ed64cb9a91d8b1a9a503
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6327878235447565801
+    second: ultimate-sunpierce-ray-atlas_0
+  - first:
+      213: -819866072978222434
+    second: ultimate-sunpierce-ray-atlas_1
+  - first:
+      213: 5869805496138626501
+    second: ultimate-sunpierce-ray-atlas_2
+  - first:
+      213: -6644717163168892965
+    second: ultimate-sunpierce-ray-atlas_3
+  - first:
+      213: 7783651514478590414
+    second: ultimate-sunpierce-ray-atlas_4
+  - first:
+      213: -3609823585676175155
+    second: ultimate-sunpierce-ray-atlas_5
+  - first:
+      213: -2425086984984440547
+    second: ultimate-sunpierce-ray-atlas_6
+  - first:
+      213: -5277516218954402752
+    second: ultimate-sunpierce-ray-atlas_7
+  - first:
+      213: 5631577712541873632
+    second: ultimate-sunpierce-ray-atlas_8
+  - first:
+      213: 2186189007258433457
+    second: ultimate-sunpierce-ray-atlas_9
+  - first:
+      213: 3685271799421968372
+    second: ultimate-sunpierce-ray-atlas_10
+  - first:
+      213: -1685036965724821749
+    second: ultimate-sunpierce-ray-atlas_11
+  - first:
+      213: -7276472223615971305
+    second: ultimate-sunpierce-ray-atlas_12
+  - first:
+      213: -522870048399140433
+    second: ultimate-sunpierce-ray-atlas_13
+  - first:
+      213: 1954177151592020469
+    second: ultimate-sunpierce-ray-atlas_14
+  - first:
+      213: -5081241600640109681
+    second: ultimate-sunpierce-ray-atlas_15
+  - first:
+      213: -3470429197934609268
+    second: ultimate-sunpierce-ray-atlas_16
+  - first:
+      213: 603470815946115058
+    second: ultimate-sunpierce-ray-atlas_17
+  - first:
+      213: 4537611107443108963
+    second: ultimate-sunpierce-ray-atlas_18
+  - first:
+      213: -6594336664835512413
+    second: ultimate-sunpierce-ray-atlas_19
+  - first:
+      213: -8261699584164648416
+    second: ultimate-sunpierce-ray-atlas_20
+  - first:
+      213: -3988554371774388593
+    second: ultimate-sunpierce-ray-atlas_21
+  - first:
+      213: -6337156348760219924
+    second: ultimate-sunpierce-ray-atlas_22
+  - first:
+      213: 1703946509427657576
+    second: ultimate-sunpierce-ray-atlas_23
+  - first:
+      213: 5022184440034791419
+    second: ultimate-sunpierce-ray-atlas_24
+  - first:
+      213: -3029868908176693298
+    second: ultimate-sunpierce-ray-atlas_25
+  - first:
+      213: -2182614808852693197
+    second: ultimate-sunpierce-ray-atlas_26
+  - first:
+      213: 2293286804693272223
+    second: ultimate-sunpierce-ray-atlas_27
+  - first:
+      213: 7613564946417574289
+    second: ultimate-sunpierce-ray-atlas_28
+  - first:
+      213: 4596430133761653138
+    second: ultimate-sunpierce-ray-atlas_29
+  - first:
+      213: 9117013019053859323
+    second: ultimate-sunpierce-ray-atlas_30
+  - first:
+      213: 618463956935131934
+    second: ultimate-sunpierce-ray-atlas_31
+  - first:
+      213: -9177042157151173662
+    second: ultimate-sunpierce-ray-atlas_32
+  - first:
+      213: -2542804432749932447
+    second: ultimate-sunpierce-ray-atlas_33
+  - first:
+      213: 1022888763732748927
+    second: ultimate-sunpierce-ray-atlas_34
+  - first:
+      213: 6766569360256807189
+    second: ultimate-sunpierce-ray-atlas_35
+  - first:
+      213: 3337868903501213018
+    second: ultimate-sunpierce-ray-atlas_36
+  - first:
+      213: 2442421806247715720
+    second: ultimate-sunpierce-ray-atlas_37
+  - first:
+      213: 4637889679974298701
+    second: ultimate-sunpierce-ray-atlas_38
+  - first:
+      213: -9077445224319672224
+    second: ultimate-sunpierce-ray-atlas_39
+  - first:
+      213: -1752614005205910049
+    second: ultimate-sunpierce-ray-atlas_40
+  - first:
+      213: -344924050180409842
+    second: ultimate-sunpierce-ray-atlas_41
+  - first:
+      213: -650967709855392453
+    second: ultimate-sunpierce-ray-atlas_42
+  - first:
+      213: 1424438940883236016
+    second: ultimate-sunpierce-ray-atlas_43
+  - first:
+      213: 7475511095749346458
+    second: ultimate-sunpierce-ray-atlas_44
+  - first:
+      213: -7591925875025281475
+    second: ultimate-sunpierce-ray-atlas_45
+  - first:
+      213: -13879510725496477
+    second: ultimate-sunpierce-ray-atlas_46
+  - first:
+      213: 7630494628123063267
+    second: ultimate-sunpierce-ray-atlas_47
+  - first:
+      213: 6262309465391876789
+    second: ultimate-sunpierce-ray-atlas_48
+  - first:
+      213: 7723072867114660815
+    second: ultimate-sunpierce-ray-atlas_49
+  - first:
+      213: -8221528938297707206
+    second: ultimate-sunpierce-ray-atlas_50
+  - first:
+      213: 6580954317484107599
+    second: ultimate-sunpierce-ray-atlas_51
+  - first:
+      213: 6244267295770690996
+    second: ultimate-sunpierce-ray-atlas_52
+  - first:
+      213: -7035357935627317777
+    second: ultimate-sunpierce-ray-atlas_53
+  - first:
+      213: 1737248838788544446
+    second: ultimate-sunpierce-ray-atlas_54
+  - first:
+      213: 6062090903362972566
+    second: ultimate-sunpierce-ray-atlas_55
+  - first:
+      213: 4647006236520916342
+    second: ultimate-sunpierce-ray-atlas_56
+  - first:
+      213: -3793838188349713739
+    second: ultimate-sunpierce-ray-atlas_57
+  - first:
+      213: -2695613807094595051
+    second: ultimate-sunpierce-ray-atlas_58
+  - first:
+      213: 8919162303058836780
+    second: ultimate-sunpierce-ray-atlas_59
+  - first:
+      213: -3143685750074145808
+    second: ultimate-sunpierce-ray-atlas_60
+  - first:
+      213: 2950051202004011225
+    second: ultimate-sunpierce-ray-atlas_61
+  - first:
+      213: 5431275956881365415
+    second: ultimate-sunpierce-ray-atlas_62
+  - first:
+      213: -6612314833364536475
+    second: ultimate-sunpierce-ray-atlas_63
+  - first:
+      213: -1664368849124972247
+    second: ultimate-sunpierce-ray-atlas_64
+  - first:
+      213: -543802190280734101
+    second: ultimate-sunpierce-ray-atlas_65
+  - first:
+      213: -7914014208214884454
+    second: ultimate-sunpierce-ray-atlas_66
+  - first:
+      213: 7039757202779481600
+    second: ultimate-sunpierce-ray-atlas_67
+  - first:
+      213: -1847779980341022151
+    second: ultimate-sunpierce-ray-atlas_68
+  - first:
+      213: 3336958889946193216
+    second: ultimate-sunpierce-ray-atlas_69
+  - first:
+      213: -55112776035704546
+    second: ultimate-sunpierce-ray-atlas_70
+  - first:
+      213: 7366524996494485612
+    second: ultimate-sunpierce-ray-atlas_71
+  - first:
+      213: 3596197237597163002
+    second: ultimate-sunpierce-ray-atlas_72
+  - first:
+      213: -6794816271938719354
+    second: ultimate-sunpierce-ray-atlas_73
+  - first:
+      213: -7993570230056801631
+    second: ultimate-sunpierce-ray-atlas_74
+  - first:
+      213: -2048039462239086016
+    second: ultimate-sunpierce-ray-atlas_75
+  - first:
+      213: -1072915379964044634
+    second: ultimate-sunpierce-ray-atlas_76
+  - first:
+      213: 4727906588854850476
+    second: ultimate-sunpierce-ray-atlas_77
+  - first:
+      213: 2250483875500897975
+    second: ultimate-sunpierce-ray-atlas_78
+  - first:
+      213: -5028554050166876381
+    second: ultimate-sunpierce-ray-atlas_79
+  - first:
+      213: 7208670187109381106
+    second: ultimate-sunpierce-ray-atlas_80
+  - first:
+      213: 1343248512124411967
+    second: ultimate-sunpierce-ray-atlas_81
+  - first:
+      213: 8398323539248764725
+    second: ultimate-sunpierce-ray-atlas_82
+  - first:
+      213: 5610971161798289060
+    second: ultimate-sunpierce-ray-atlas_83
+  - first:
+      213: 5154815691182241381
+    second: ultimate-sunpierce-ray-atlas_84
+  - first:
+      213: -8038881574648249918
+    second: ultimate-sunpierce-ray-atlas_85
+  - first:
+      213: -1446541038975120651
+    second: ultimate-sunpierce-ray-atlas_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31af52d657bac53409204f83feee54b6
+      internalID: 12159469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fdc79762ae2d2c43ae1d15f6daaea39
+      internalID: 1445683666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b705d25a725bf484992cb8541fcb22e8
+      internalID: -1178482724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057f63929fc630946af60a75569ecd05
+      internalID: 334015154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943e515661986af4a922d126688bd005
+      internalID: 705940287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b88fbb5b2d1ef145ab2f39a7a60fb82
+      internalID: -1036481021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9302faf033d164a4cb6417299f6e5df5
+      internalID: 360536195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31b44a3cbe917644ab00d5597698554
+      internalID: -236465347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e18ee4a96a2224aa9c923c7b6c7c14
+      internalID: 1466165226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ca741ddeeccacd45b017b79a60ebc74
+      internalID: -466275503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f262737baef33c448d57ee446fd3d9a
+      internalID: 1668609974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7b3180ee97bc14b9a2616743401f93
+      internalID: -538068046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b34c0179107da674a9644828433333b7
+      internalID: -1450103560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d3da6a84fb0d5449d1c249a3e3f2c9
+      internalID: -1393552332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a6a5d6439590748b7e6ae2d8f5b4b4
+      internalID: 484416546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-sunpierce-ray-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db15b1b01671c948abcab4d55186c66
+      internalID: 1701441885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a3781a1782815094a9c27efb863fbf33
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-sunpierce-ray-00: 12159469
+      ultimate-sunpierce-ray-01: 1445683666
+      ultimate-sunpierce-ray-02: -1178482724
+      ultimate-sunpierce-ray-03: 334015154
+      ultimate-sunpierce-ray-04: 705940287
+      ultimate-sunpierce-ray-05: -1036481021
+      ultimate-sunpierce-ray-06: 360536195
+      ultimate-sunpierce-ray-07: -236465347
+      ultimate-sunpierce-ray-08: 1466165226
+      ultimate-sunpierce-ray-09: -466275503
+      ultimate-sunpierce-ray-10: 1668609974
+      ultimate-sunpierce-ray-11: -538068046
+      ultimate-sunpierce-ray-12: -1450103560
+      ultimate-sunpierce-ray-13: -1393552332
+      ultimate-sunpierce-ray-14: 484416546
+      ultimate-sunpierce-ray-15: 1701441885
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

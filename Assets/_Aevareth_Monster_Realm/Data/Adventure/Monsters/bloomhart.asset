@@ -33,8 +33,9 @@ MonoBehaviour:
   - mythic-meteor-crown
   - mythic-fable-accordion
   - mythic-lastfold-descent
+  - mythic-ultimate-fable-accordion
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f0000001400000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000001400000028000000320000003c000000500000005a00000064000000
   Front: {fileID: 21300000, guid: 0fea2dae0bbe116468bb9652aadc2f42, type: 3}
   Back: {fileID: 21300000, guid: 0fea2dae0bbe116468bb9652aadc2f42, type: 3}
   EvolutionFront:

@@ -30,9 +30,10 @@ MonoBehaviour:
   - grass-leafsplit-volley
   - electric-faraday-lattice
   - grass-bramblequake-stomp
+  - grass-ultimate-root-aegis
   - grass-rootfist-barrage
   - grass-rootbind-crush
-  SkillUnlockLevels: 01000000050000000a0000000f00000019000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000019000000280000003c0000004b0000005000000064000000
   Front: {fileID: 21300000, guid: f00b536f2dd730549bd431a313ad7a66, type: 3}
   Back: {fileID: 21300000, guid: f00b536f2dd730549bd431a313ad7a66, type: 3}
   EvolutionFront:

@@ -1,0 +1,18 @@
+{
+  "skill": "The Silent Frequency",
+  "source_prototype": "proto-tech-ultimate-pulse-jammer",
+  "production_id": "tech-ultimate-pulse-jammer",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Relay interrupts\": caster-side charge around an open centre for the still-visible caster.",
+    "Row 2 frames 4-7 \"Antenna fins slot in\": the projectile or effect in flight, leading RIGHT.",
+    "Row 3 frames 8-11 \"Null line snaps\": contact at the target: a centred hit and directional scatter.",
+    "Row 4 frames 12-15 \"Dead pixels fall\": the remnants dissipating with large transparent gaps."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, RANGED Tech skill THE SILENT FREQUENCY. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: navy circuit ceramic, mint traces and cobalt halftones; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: The caster stays at its anchor. Interrupted antenna fins assemble at the target's edge. A broken wavefront becomes a precise null line at contact, and dead pixels fall in uneven stripes. Row 1 frames 0-3 \"Relay interrupts\": caster-side charge around an open centre for the still-visible caster. Row 2 frames 4-7 \"Antenna fins slot in\": the projectile or effect in flight, leading RIGHT. Row 3 frames 8-11 \"Null line snaps\": contact at the target: a centred hit and directional scatter. Row 4 frames 12-15 \"Dead pixels fall\": the remnants dissipating with large transparent gaps. AREA delivery: the effect must visibly expand, surround or converge on the target in rows 2 and 3, with one closing contact beat. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, THE SILENT FREQUENCY, a Tech Ranged skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in navy circuit ceramic, mint traces and cobalt halftones. Centre motif: the skill's signature, \"Null line snaps\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py tech-ultimate-pulse-jammer",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimatePulseJammer/ultimate-pulse-jammer-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_tech-ultimate-pulse-jammer.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_tech-ultimate-pulse-jammer-small.png"
+}

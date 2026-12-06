@@ -32,9 +32,10 @@ MonoBehaviour:
   - water-undertow-collapse
   - water-breakwater-tsunami
   - psychic-mindquake-dome
+  - water-ultimate-undertow-collapse
   - water-tidebloom-surge
   - water-tidal-hammerfin
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000002d000000320000003c0000004b0000005000000064000000
   Front: {fileID: -2690792559708188323, guid: 71083f1ff7e519a43b0ff783aeb835ce, type: 3}
   Back: {fileID: -2690792559708188323, guid: 71083f1ff7e519a43b0ff783aeb835ce, type: 3}
   EvolutionFront:

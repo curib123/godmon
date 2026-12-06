@@ -1,0 +1,817 @@
+fileFormatVersion: 2
+guid: 20d4b0e3a78c8a945836c0bbff39f983
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7507231246880315567
+    second: ultimate-fault-shoulder-atlas_0
+  - first:
+      213: 65172865607842528
+    second: ultimate-fault-shoulder-atlas_1
+  - first:
+      213: 228570907705132876
+    second: ultimate-fault-shoulder-atlas_2
+  - first:
+      213: 8537145547670252305
+    second: ultimate-fault-shoulder-atlas_3
+  - first:
+      213: 8711823516688715153
+    second: ultimate-fault-shoulder-atlas_4
+  - first:
+      213: -2195191059088966503
+    second: ultimate-fault-shoulder-atlas_5
+  - first:
+      213: -6422766981128380962
+    second: ultimate-fault-shoulder-atlas_6
+  - first:
+      213: -2750745514084542314
+    second: ultimate-fault-shoulder-atlas_7
+  - first:
+      213: -3719452243613939318
+    second: ultimate-fault-shoulder-atlas_8
+  - first:
+      213: 4205060543705587434
+    second: ultimate-fault-shoulder-atlas_9
+  - first:
+      213: -2750097487841799647
+    second: ultimate-fault-shoulder-atlas_10
+  - first:
+      213: 2525309731334024898
+    second: ultimate-fault-shoulder-atlas_11
+  - first:
+      213: -1016647493076905830
+    second: ultimate-fault-shoulder-atlas_12
+  - first:
+      213: 8795257688609005822
+    second: ultimate-fault-shoulder-atlas_13
+  - first:
+      213: 8228656156074577068
+    second: ultimate-fault-shoulder-atlas_14
+  - first:
+      213: -7436685671652929830
+    second: ultimate-fault-shoulder-atlas_15
+  - first:
+      213: -8990536708833013454
+    second: ultimate-fault-shoulder-atlas_16
+  - first:
+      213: -6130330732278862433
+    second: ultimate-fault-shoulder-atlas_17
+  - first:
+      213: 6739141124472217490
+    second: ultimate-fault-shoulder-atlas_18
+  - first:
+      213: 8799125605792017841
+    second: ultimate-fault-shoulder-atlas_19
+  - first:
+      213: -7789537104338430236
+    second: ultimate-fault-shoulder-atlas_20
+  - first:
+      213: 2500941090639407651
+    second: ultimate-fault-shoulder-atlas_21
+  - first:
+      213: -2682919249177458343
+    second: ultimate-fault-shoulder-atlas_22
+  - first:
+      213: -5874400180118979616
+    second: ultimate-fault-shoulder-atlas_23
+  - first:
+      213: 6482268557691387149
+    second: ultimate-fault-shoulder-atlas_24
+  - first:
+      213: -8453152132029240412
+    second: ultimate-fault-shoulder-atlas_25
+  - first:
+      213: -6394875434183126545
+    second: ultimate-fault-shoulder-atlas_26
+  - first:
+      213: 6199844731511963491
+    second: ultimate-fault-shoulder-atlas_27
+  - first:
+      213: 6181039270655791485
+    second: ultimate-fault-shoulder-atlas_28
+  - first:
+      213: -3439809109244219122
+    second: ultimate-fault-shoulder-atlas_29
+  - first:
+      213: -7767193092980108812
+    second: ultimate-fault-shoulder-atlas_30
+  - first:
+      213: 1255082220460548595
+    second: ultimate-fault-shoulder-atlas_31
+  - first:
+      213: -2552620453071100311
+    second: ultimate-fault-shoulder-atlas_32
+  - first:
+      213: -7878217227994403112
+    second: ultimate-fault-shoulder-atlas_33
+  - first:
+      213: -9165086392902148095
+    second: ultimate-fault-shoulder-atlas_34
+  - first:
+      213: -554060584395441130
+    second: ultimate-fault-shoulder-atlas_35
+  - first:
+      213: 883882807163295819
+    second: ultimate-fault-shoulder-atlas_36
+  - first:
+      213: -7800951751558015901
+    second: ultimate-fault-shoulder-atlas_37
+  - first:
+      213: -2925075734215957776
+    second: ultimate-fault-shoulder-atlas_38
+  - first:
+      213: -5937391506697750445
+    second: ultimate-fault-shoulder-atlas_39
+  - first:
+      213: -4161455659904614395
+    second: ultimate-fault-shoulder-atlas_40
+  - first:
+      213: -5797456659184241275
+    second: ultimate-fault-shoulder-atlas_41
+  - first:
+      213: -18207015823570665
+    second: ultimate-fault-shoulder-atlas_42
+  - first:
+      213: -435823359797350330
+    second: ultimate-fault-shoulder-atlas_43
+  - first:
+      213: -8369921402942519095
+    second: ultimate-fault-shoulder-atlas_44
+  - first:
+      213: -91621794310918208
+    second: ultimate-fault-shoulder-atlas_45
+  - first:
+      213: -4490887208026246581
+    second: ultimate-fault-shoulder-atlas_46
+  - first:
+      213: 2345281897150301985
+    second: ultimate-fault-shoulder-atlas_47
+  - first:
+      213: -4585496357381221586
+    second: ultimate-fault-shoulder-atlas_48
+  - first:
+      213: -3048384785568036565
+    second: ultimate-fault-shoulder-atlas_49
+  - first:
+      213: 5595897706901676300
+    second: ultimate-fault-shoulder-atlas_50
+  - first:
+      213: 4663642771045240402
+    second: ultimate-fault-shoulder-atlas_51
+  - first:
+      213: 6096480431942282698
+    second: ultimate-fault-shoulder-atlas_52
+  - first:
+      213: 5889400977771476448
+    second: ultimate-fault-shoulder-atlas_53
+  - first:
+      213: 6340158675772668371
+    second: ultimate-fault-shoulder-atlas_54
+  - first:
+      213: 3137154727929190768
+    second: ultimate-fault-shoulder-atlas_55
+  - first:
+      213: -7677646802846649425
+    second: ultimate-fault-shoulder-atlas_56
+  - first:
+      213: -2913169191667261236
+    second: ultimate-fault-shoulder-atlas_57
+  - first:
+      213: -3816406910934436196
+    second: ultimate-fault-shoulder-atlas_58
+  - first:
+      213: 5978929279885375811
+    second: ultimate-fault-shoulder-atlas_59
+  - first:
+      213: 3550124888110356290
+    second: ultimate-fault-shoulder-atlas_60
+  - first:
+      213: 4943548991250591587
+    second: ultimate-fault-shoulder-atlas_61
+  - first:
+      213: 273048542850270413
+    second: ultimate-fault-shoulder-atlas_62
+  - first:
+      213: 3134278791678906913
+    second: ultimate-fault-shoulder-atlas_63
+  - first:
+      213: 3683872120920598819
+    second: ultimate-fault-shoulder-atlas_64
+  - first:
+      213: 7773455418561798196
+    second: ultimate-fault-shoulder-atlas_65
+  - first:
+      213: -5521527012184916548
+    second: ultimate-fault-shoulder-atlas_66
+  - first:
+      213: 8068219942190572291
+    second: ultimate-fault-shoulder-atlas_67
+  - first:
+      213: 8547365866463234909
+    second: ultimate-fault-shoulder-atlas_68
+  - first:
+      213: 4819985638360024289
+    second: ultimate-fault-shoulder-atlas_69
+  - first:
+      213: -5201239211974516731
+    second: ultimate-fault-shoulder-atlas_70
+  - first:
+      213: 3259526125723687520
+    second: ultimate-fault-shoulder-atlas_71
+  - first:
+      213: -6522501865400058396
+    second: ultimate-fault-shoulder-atlas_72
+  - first:
+      213: -3365529304217634856
+    second: ultimate-fault-shoulder-atlas_73
+  - first:
+      213: 2540956046216754469
+    second: ultimate-fault-shoulder-atlas_74
+  - first:
+      213: 7826198447927962734
+    second: ultimate-fault-shoulder-atlas_75
+  - first:
+      213: 1661445335292715643
+    second: ultimate-fault-shoulder-atlas_76
+  - first:
+      213: -3674937876151759041
+    second: ultimate-fault-shoulder-atlas_77
+  - first:
+      213: 3014974919105039231
+    second: ultimate-fault-shoulder-atlas_78
+  - first:
+      213: -8783025934936910523
+    second: ultimate-fault-shoulder-atlas_79
+  - first:
+      213: 1125043529304500279
+    second: ultimate-fault-shoulder-atlas_80
+  - first:
+      213: 7625489229004188731
+    second: ultimate-fault-shoulder-atlas_81
+  - first:
+      213: -2337056176674979739
+    second: ultimate-fault-shoulder-atlas_82
+  - first:
+      213: -8466285372409134720
+    second: ultimate-fault-shoulder-atlas_83
+  - first:
+      213: -3191218115371564122
+    second: ultimate-fault-shoulder-atlas_84
+  - first:
+      213: -5073627587250180210
+    second: ultimate-fault-shoulder-atlas_85
+  - first:
+      213: 4036633956840351634
+    second: ultimate-fault-shoulder-atlas_86
+  - first:
+      213: -9052140980861071098
+    second: ultimate-fault-shoulder-atlas_87
+  - first:
+      213: 4670625078253341928
+    second: ultimate-fault-shoulder-atlas_88
+  - first:
+      213: 4725740490656215232
+    second: ultimate-fault-shoulder-atlas_89
+  - first:
+      213: -2229163780434469554
+    second: ultimate-fault-shoulder-atlas_90
+  - first:
+      213: 6902496458086059051
+    second: ultimate-fault-shoulder-atlas_91
+  - first:
+      213: 1288708644754961979
+    second: ultimate-fault-shoulder-atlas_92
+  - first:
+      213: 6224755157258425208
+    second: ultimate-fault-shoulder-atlas_93
+  - first:
+      213: -5034629683196489568
+    second: ultimate-fault-shoulder-atlas_94
+  - first:
+      213: -6385672339053830665
+    second: ultimate-fault-shoulder-atlas_95
+  - first:
+      213: -2246017906959621566
+    second: ultimate-fault-shoulder-atlas_96
+  - first:
+      213: 8932575649674384173
+    second: ultimate-fault-shoulder-atlas_97
+  - first:
+      213: 5931650986851863171
+    second: ultimate-fault-shoulder-atlas_98
+  - first:
+      213: 4624080364979548116
+    second: ultimate-fault-shoulder-atlas_99
+  - first:
+      213: -7987015874091429886
+    second: ultimate-fault-shoulder-atlas_100
+  - first:
+      213: 696282069897811970
+    second: ultimate-fault-shoulder-atlas_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 178761d36f0ef2744ba2d27ba34b8b63
+      internalID: 1595991429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad8130c6925fd84b9f5e25296f50f11
+      internalID: -1960249326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e74efe74544b44791192293c8483c8
+      internalID: 896759665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1cb9adee4a55b84faa36ae25cad4b45
+      internalID: -2097203294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8417d8fc0ced7c447aca0c4d2a5eacef
+      internalID: 941680641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604869b58f36b954987122df4d1e1941
+      internalID: 1590445855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c19de2d68e83b64b9737178b9def0e6
+      internalID: -1087719220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858c85ab3037b1748ad8489df9f083a6
+      internalID: -2111790028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2001c6abf46b444fba8446213da8300
+      internalID: -1062752433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 091ea27cdbcdfea43a1e1f4f9f7c5583
+      internalID: -270384933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f96686e70afaf4ca554bdc4896a018
+      internalID: 1342172418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64703b3986b47274982328855a49f806
+      internalID: 775377630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61ad2437ac7d6c4ca07544d8bab58a5
+      internalID: 1591166127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6e2d6f1885a0a449a3a3c0571fa63d
+      internalID: 115460250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 741563a39d03aa34ea0c7a254120b8dc
+      internalID: 39100656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-fault-shoulder-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c432e9ce339064bacaf74eb8e9da6f
+      internalID: 1497653774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f1c6d1d66800e214d872a22dd58920fb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-fault-shoulder-00: 1595991429
+      ultimate-fault-shoulder-01: -1960249326
+      ultimate-fault-shoulder-02: 896759665
+      ultimate-fault-shoulder-03: -2097203294
+      ultimate-fault-shoulder-04: 941680641
+      ultimate-fault-shoulder-05: 1590445855
+      ultimate-fault-shoulder-06: -1087719220
+      ultimate-fault-shoulder-07: -2111790028
+      ultimate-fault-shoulder-08: -1062752433
+      ultimate-fault-shoulder-09: -270384933
+      ultimate-fault-shoulder-10: 1342172418
+      ultimate-fault-shoulder-11: 775377630
+      ultimate-fault-shoulder-12: 1591166127
+      ultimate-fault-shoulder-13: 115460250
+      ultimate-fault-shoulder-14: 39100656
+      ultimate-fault-shoulder-15: 1497653774
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

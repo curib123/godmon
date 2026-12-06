@@ -30,7 +30,15 @@ namespace Aevareth.Editor
             ["whitecrag-avalanche"] = (524, 209, -5),
             ["needlestorm-rain"] = (510, 226, -2),
             ["meteor-crown"] = (540, 224, -5),
-            ["world-tree"] = (625, 282, -4)
+            ["world-tree"] = (625, 282, -4),
+            ["briar-labyrinth"] = (583, 222, -3),
+            ["tidal-grave"] = (620, 207, -5),
+            ["blue-shelf"] = (592, 215, -5),
+            ["unspoken-sentence"] = (518, 244, -3),
+            ["four-fangs"] = (567, 246, -6),
+            ["fable-concertina"] = (610, 230, -2),
+            ["world-geode"] = (574, 194, -5),
+            ["silent-frequency"] = (525, 236, -2)
         };
 
         private static void LargeFormationScore(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
@@ -98,10 +106,115 @@ namespace Aevareth.Editor
             score.Sprites[1].Opacity = Curve(0, 1, .59f, .8f, .68f, .36f, .91f, .87f, 1, 0);
         }
 
+        private static void RefineUltimateDirect(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
+        {
+            float r = spec.release, c = spec.contact, v = spec.recovery;
+            var edge = score.Sprites[1];
+            switch (spec.motion)
+            {
+                case "split-wing":
+                    float last = spec.strikeMarkers[^1];
+                    score.CasterLift = Curve(0, 0, r, 12, .45f, 62, c, 9, last - .058f, 69, last, 24, v, 13, .96f, 0, 1, 0);
+                    score.CasterLean = Curve(0, 0, r, -12, c, 14, last - .045f, -16, last, -9, v, 5, 1, 0);
+                    edge.Rotation = Curve(0, -32, .65f, -8, 1, 7);
+                    edge.MeleeReach = new Vector2(.47f, .70f);
+                    float reverseStart = Mathf.Lerp(c, last, .68f);
+                    var reverse = Row(spec, root, frames, 2, 4, SkillAuthoredSequence.Anchor.Caster,
+                        reverseStart, last + .04f, 386, new Vector2(64, 26), false,
+                        Curve(0, .57f, .52f, 1.04f, 1, .73f), Curve(0, 0, .29f, .87f, .76f, .92f, 1, 0));
+                    reverse.Rotation = Curve(0, 64, .57f, 26, 1, -22);
+                    reverse.MeleeReach = new Vector2(.39f, .66f);
+                    score.Sprites = score.Sprites.Append(reverse).ToArray();
+                    break;
+                case "long-night-bite":
+                    score.CasterAdvance = Curve(0, 0, r, 0, .37f, .48f, .47f, .54f, .53f, .82f,
+                        c, 1, c + .08f, 1, v, .45f, .96f, 0, 1, 0);
+                    score.CasterOpacity = Curve(0, 1, r, 1, .34f, .42f, .46f, .52f, c - .026f, 1, 1, 1);
+                    score.CasterLift = Curve(0, 0, r, 0, .43f, 41, .49f, 27, c, 2, v, 7, .95f, 0, 1, 0);
+                    edge.Rotation = Curve(0, -21, .59f, 25, 1, -14);
+                    edge.MeleeReach = new Vector2(.58f, .66f);
+                    break;
+                case "continental-shoulder":
+                    var fault = score.Sprites[0];
+                    fault.Offset = new Vector2(24, -57);
+                    fault.Travel = new Vector2(30, 85);
+                    fault.TravelProgress = Curve(0, 0, .40f, .19f, .76f, .82f, 1, 1);
+                    fault.Opacity = Curve(0, 0, .22f, .87f, .74f, .97f, 1, .79f);
+                    score.CasterAdvance = Curve(0, 0, r, 0, .42f, .24f, .50f, .41f, c, 1, c + .11f, 1,
+                        v, .66f, .97f, 0, 1, 0);
+                    score.CasterLift = Curve(0, 0, r, 0, .44f, -9, .53f, 8, c, 4, v, 0, 1, 0);
+                    score.CasterLean = Curve(0, 0, r, -6, .47f, -13, c, 19, c + .08f, 17, v, 1, 1, 0);
+                    edge.Size = new Vector2(612, 563);
+                    edge.Offset = new Vector2(113, 18);
+                    edge.Rotation = Curve(0, -8, .52f, -29, .82f, -11, 1, 7);
+                    edge.ScaleX = Curve(0, .69f, .58f, .94f, 1, 1.06f);
+                    edge.Opacity = Curve(0, .63f, .29f, .94f, .86f, .98f, 1, .84f);
+                    edge.MeleeReach = new Vector2(.44f, .55f);
+                    edge.EnemyMeleeReach = new Vector2(.52f, .66f);
+                    break;
+                case "sliver-waltz":
+                    score.CasterAdvance = Curve(0, 0, r, 0, .38f, .63f, .44f, .39f, .49f, .77f, c, 1,
+                        c + .065f, 1, v, .51f, .97f, 0, 1, 0);
+                    score.CasterLift = Curve(0, 0, r, 3, .37f, 27, .43f, 8, .49f, 38, c, 3, v, 22, .98f, 0, 1, 0);
+                    score.CasterLean = Curve(0, 0, r, -7, .37f, 13, .44f, -11, c, 14, c + .08f, 12, v, -5, 1, 0);
+                    edge.Rotation = Curve(0, 24, .28f, -16, .63f, 18, 1, 7);
+                    edge.MeleeReach = new Vector2(.50f, .72f);
+                    break;
+            }
+        }
+
         private static void ShapeLargeFormation(string motion, SkillAuthoredSequence.SpriteTrack shape, float[] strikes)
         {
             switch (motion)
             {
+                case "briar-labyrinth":
+                    shape.ScaleX = Curve(0, .55f, .58f, 1.04f, .81f, .76f, 1, .66f);
+                    shape.ScaleY = Curve(0, .3f, .31f, .84f, .76f, 1, 1, .7f);
+                    shape.Rotation = Curve(0, -12, .44f, 5, .75f, -4, 1, 0);
+                    ApproachReceiver(shape, new Vector2(-31, 78));
+                    break;
+                case "tidal-grave":
+                    shape.ScaleX = Curve(0, .84f, .61f, .97f, .81f, .63f, 1, 1.03f);
+                    shape.ScaleY = Curve(0, .62f, .59f, 1.01f, .85f, .93f, 1, .47f);
+                    shape.Rotation = Curve(0, -16, .61f, 26, 1, 54);
+                    ApproachReceiver(shape, new Vector2(34, 104));
+                    break;
+                case "blue-shelf":
+                    shape.ScaleX = Curve(0, .48f, .45f, .88f, .82f, 1.08f, 1, 1.02f);
+                    shape.ScaleY = Curve(0, .65f, .26f, .78f, .81f, 1.03f, 1, .72f);
+                    shape.Rotation = Curve(0, -23, .54f, -14, .82f, 7, 1, 14);
+                    ApproachReceiver(shape, new Vector2(-64, 148));
+                    break;
+                case "unspoken-sentence":
+                    shape.ScaleX = Curve(0, .79f, .43f, .96f, .76f, .74f, 1, .40f);
+                    shape.ScaleY = Curve(0, .56f, .58f, .97f, .86f, .81f, 1, .62f);
+                    shape.Rotation = Curve(0, 31, .34f, -14, .65f, -32, .86f, 0, 1, 9);
+                    ApproachReceiver(shape, new Vector2(-84, 59));
+                    break;
+                case "four-fangs":
+                    shape.ScaleX = Curve(0, .71f, .28f, 1.14f, .73f, 1, 1, .52f);
+                    shape.ScaleY = Curve(0, .42f, .39f, 1.02f, .78f, 1.01f, 1, .71f);
+                    shape.Rotation = Curve(0, -27, .58f, -8, .80f, 8, 1, 0);
+                    ApproachReceiver(shape, new Vector2(28, 130));
+                    break;
+                case "fable-concertina":
+                    shape.ScaleX = Curve(0, .33f, .39f, .94f, .58f, 1.05f, .79f, .92f, 1, .25f);
+                    shape.ScaleY = Curve(0, .79f, .58f, .95f, .83f, .94f, 1, .73f);
+                    shape.Rotation = Curve(0, -9, .43f, 13, .73f, 7, 1, -8);
+                    ApproachReceiver(shape, new Vector2(112, 61));
+                    break;
+                case "world-geode":
+                    shape.ScaleX = Curve(0, .68f, .47f, .78f, .79f, .95f, 1, 1.06f);
+                    shape.ScaleY = Curve(0, .37f, .47f, .93f, .79f, 1.12f, 1, .71f);
+                    shape.Rotation = Curve(0, 12, .48f, -15, .81f, -5, 1, 3);
+                    ApproachReceiver(shape, new Vector2(-38, 117));
+                    break;
+                case "silent-frequency":
+                    shape.ScaleX = Curve(0, .45f, .28f, .86f, .70f, 1.08f, 1, .88f);
+                    shape.ScaleY = Curve(0, .67f, .53f, 1, .78f, .94f, 1, .18f);
+                    shape.Rotation = Curve(0, -8, .35f, -7, .57f, 0, 1, 0);
+                    ApproachReceiver(shape, new Vector2(94, 22));
+                    break;
                 case "last-lattice-spear":
                     shape.ScaleX = Curve(0, .67f, .44f, 1.02f, .65f, .85f, 1, .42f);
                     shape.ScaleY = Curve(0, .52f, .56f, 1, .88f, 1.06f, 1, .97f);

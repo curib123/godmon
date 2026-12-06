@@ -4,6 +4,10 @@ The playable CSV comes from the running `BattleSkills.All` registry and the save
 
 The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are absent from `BattleSkills.All`. Lab designs outside the code-ready pipeline live in the existing prototype catalog. [Unpublished CSV](skill-pipeline-unpublished.csv)
 
+## December 6 twenty-Ultimate release
+
+Unity exported 168 playable skills and 1,085 bound sound cues. The 20 new Ultimates have 40 family unlocks. Every field in the previous 148 published rows matches this release. [Skills and family unlocks](divine-ultimate-design.md#twenty-more-playable-counterparts)
+
 ## December 6 elemental beams
 
 Zenith Crown Ray and Abyssal Pressure Beam bring the native inventory to 148 playable skills and 953 cue bindings. Both are level 70 Ranged attacks with one resolved contact. The beam artwork follows the live caster and receiver sockets through the sustained part of the cast. Every field in the previous 146 published rows matches the current export.

@@ -30,8 +30,9 @@ MonoBehaviour:
   - ice-rimeshard-volley
   - grass-quakeroot-ring
   - terra-closing-escarpment
+  - terra-ultimate-fault-shoulder
   - terra-mesa-overturn
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000280000003c000000500000005500000064000000
   Front: {fileID: 21300000, guid: d5f7758bd34a8e84eb02680d9e701b38, type: 3}
   Back: {fileID: 21300000, guid: d5f7758bd34a8e84eb02680d9e701b38, type: 3}
   EvolutionFront:

@@ -32,9 +32,10 @@ MonoBehaviour:
   - water-mirrorpool-shield
   - water-breakwater-tsunami
   - water-torrent-combo
+  - water-ultimate-mirrorpool-shield
   - water-tidal-hammerfin
   - water-undertow-collapse
-  SkillUnlockLevels: 01000000050000000a0000000f000000230000003200000037000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000500000005500000064000000
   Front: {fileID: -2690792559708188323, guid: 5aa38412ad0a84b47bc61d36c644e2a0, type: 3}
   Back: {fileID: -2690792559708188323, guid: 5aa38412ad0a84b47bc61d36c644e2a0, type: 3}
   EvolutionFront:

@@ -1,0 +1,18 @@
+{
+  "skill": "Nine Furnace Gates",
+  "source_prototype": "proto-fire-ultimate-flarecaster-salvo",
+  "production_id": "fire-ultimate-flarecaster-salvo",
+  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
+  "frame_contract": [
+    "Row 1 frames 0-3 \"Forge breathes\": caster-side charge around an open centre for the still-visible caster.",
+    "Row 2 frames 4-7 \"First furnace vents\": the projectile or effect in flight, leading RIGHT.",
+    "Row 3 frames 8-11 \"Furnace gate closes\": contact at the target: a centred hit and directional scatter.",
+    "Row 4 frames 12-15 \"Clinker drops\": the remnants dissipating with large transparent gaps."
+  ],
+  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, RANGED Fire skill NINE FURNACE GATES. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: ember orange, crimson cores, golden sparks and soot; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: The caster stays at its anchor. Three vertically staggered gates begin opening before the previous gate finishes. Each vents a cannon of sparks on its own contact. The final gate drops its clinker. Row 1 frames 0-3 \"Forge breathes\": caster-side charge around an open centre for the still-visible caster. Row 2 frames 4-7 \"First furnace vents\": the projectile or effect in flight, leading RIGHT. Row 3 frames 8-11 \"Furnace gate closes\": contact at the target: a centred hit and directional scatter. Row 4 frames 12-15 \"Clinker drops\": the remnants dissipating with large transparent gaps. MULTI-HIT delivery: row 3 holds 3 clearly distinct strike beats, one per gameplay hit, each readable on its own. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
+  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, NINE FURNACE GATES, a Fire Ranged skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in ember orange, crimson cores, golden sparks and soot. Centre motif: the skill's signature, \"Furnace gate closes\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "preparation": "python tools/artwork/pipeline-skill.py fire-ultimate-flarecaster-salvo",
+  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFlarecasterSalvo/ultimate-flarecaster-salvo-atlas.png",
+  "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ultimate-flarecaster-salvo.png",
+  "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ultimate-flarecaster-salvo-small.png"
+}
