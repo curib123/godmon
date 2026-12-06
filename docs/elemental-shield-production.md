@@ -60,3 +60,40 @@ A new checkpoint records the source Shield in the existing support-source field.
 The warmed desktop cast probe sampled all 157 published skills. The 20 Shields averaged 39.20 to 89.90 microseconds per cast sample, with peaks of 9 to 12 authored cast particles. The managed-allocation counter failed calibration in this Editor session. The timing covers cast sampling. [Cast profiling results](../Logs/SkillSystem20261204/buff-indicators-roster-play.xml)
 
 The settled-orbit probe covered all 18 profiles on both fighter sides in Windows Unity 6000.5.6f1 with Direct3D 12 on AMD Radeon graphics. Each case timed 384 updates after a 128-sample warm-up. Case averages ranged from 309.51 to 577.08 microseconds in full motion, with a median of 474.22 microseconds, and from 47.63 to 85.79 microseconds in reduced motion, with a median of 53.89 microseconds. The timings cover aura sampling and two explicit mesh rebuilds on the Editor main thread. The full battle frame and Android GPU remain unmeasured. [Native probe results](../Logs/SkillSystem20261204/elemental-shields-rebuild-profile.xml) · [Per-profile timing CSV](../Logs/SkillSystem20261204/elemental-shields-rebuild-profile.csv)
+
+## Individual Shield faces and HP markers
+
+The 26 playable Shields now have individual faces and display names. Each of the player and enemy HP rows uses the Sprite subasset of the active Shield orbit texture. Shield replacement switches both the faces and the remaining-hit marks at the activation marker. A Shield item without an authored orbit uses the existing fallback mark.
+
+| Shield | Capacity | Absorbed hits | Reflection | Uses |
+| --- | ---: | ---: | ---: | ---: |
+| Oliveheart Phalanx | 38% max HP | 4 | 0% | 4 |
+| Citadel of the Golden Grove | 43% max HP | 3 | 0% | 1 |
+| Pearltide Reprisal | 22% max HP | 4 | 24% | 3 |
+| Nacre Floodgate | 38% max HP | 2 | 34% | 1 |
+| Cinderforge Buckler | 26% max HP | 2 | 36% | 4 |
+| Inferno Crucible Vault | 42% max HP | 2 | 30% | 1 |
+| Cloudharp Canopy | 21% max HP | 2 | 18% | 6 |
+| Stormcoil Relay | 28% max HP | 2 | 34% | 4 |
+| Skybreaker Redoubt | 41% max HP | 2 | 27% | 1 |
+| Rimeglass Bulwark | 44% max HP | 1 | 18% | 3 |
+| Glacier Crown Vault | 50% max HP | 1 | 12% | 1 |
+| Sunburst Purification (cleanses) | 24% max HP | 2 | 0% | 3 |
+| Crescentwing Mantle | 17% max HP | 3 | 24% | 5 |
+| Serpentjade Carapace | 24% max HP | 3 | 28% | 4 |
+| Noetic Prism Ward | 33% max HP | 2 | 22% | 3 |
+| Lionstone Rampart | 34% max HP | 2 | 0% | 4 |
+| Jadewyrm Scaleplate | 29% max HP | 3 | 0% | 4 |
+| Peacock Vow Aegis (cleanses) | 19% max HP | 3 | 0% | 3 |
+| Bronze Twinlock | 39% max HP | 2 | 0% | 4 |
+| Iron Citadel Lock | 47% max HP | 2 | 0% | 1 |
+| Amethyst Spireguard | 36% max HP | 3 | 11% | 3 |
+| Oakwatch Scutum | 24% max HP | 4 | 0% | 4 |
+| Runebark Hallgate | 18% max HP | 2 | 31% | 3 |
+| Mirrorpetal Rebound | 19% max HP | 2 | 40% | 3 |
+| Azure Glassvault | 31% max HP | 2 | 0% | 3 |
+| Violet Circuit Bastion | 36% max HP | 1 | 0% | 4 |
+
+The original Shield IDs, authored family unlocks, use limits, prefab GUIDs, and audio bindings remain compatible. Each face is authored as a transparent 512 px master, with an ASTC override for Android. [Shield art sources and prompts](../tools/artwork/sources/shield-faces.json)
+
+The closed Windows Unity Editor passed 259 EditMode cases and 64 distinct PlayMode cases after targeted retests. All 52 paired Shield battle cases checked the active sprite and visible hit markers at contact and exercised absorption, reflection and cleanup. The refit retest checked the old face during preparation and the new face at contact. The far-side Glass retest confirmed that both fighters retain their own Shields. The 52 activation captures use the 360 × 640 portrait camera. Physical Android verification remains open. [EditMode results](../Logs/ShieldFaces/edit-final.xml) · [Paired PlayMode results](../Logs/ShieldFaces/play.xml) · [Refit retest](../Logs/ShieldFaces/play-refit.xml) · [Far-side retest](../Logs/ShieldFaces/play-clearvault-final.xml) · [Camera examples](../Logs/ShieldFaces/shield-hp-in-battle.jpg)

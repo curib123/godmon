@@ -75,7 +75,10 @@ namespace Aevareth.UI
             if (status != null && !status.IsShield)
                 indicators.SetStat(status.StatEffect);
             else
+            {
                 indicators.SetDesign(status != null ? status.IndicatorDesign : null);
+                indicators.SetShieldSprite(status?.Aura?.FrontRibbon?.Style?.IndicatorSprite);
+            }
             if (status != null) status.Indicators = indicators;
             indicators.SetCount(status != null ? status.RemainingHits + status.RemainingTurns : 0);
         }

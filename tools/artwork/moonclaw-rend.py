@@ -73,6 +73,28 @@ def resize_premultiplied(rgb, alpha, size):
     return np.clip(out_rgb, 0, 1), out_alpha
 
 
+def build_shield_face(source, destination):
+    rgb, alpha = clean(str(source))
+    rows, cols = np.where(alpha > .20)
+    if len(rows) == 0:
+        raise ValueError(f'The Shield face is empty: {source}')
+    ymin, ymax, xmin, xmax = rows.min(), rows.max() + 1, cols.min(), cols.max() + 1
+    height, width = ymax - ymin, xmax - xmin
+    size = int(np.ceil(max(height, width) / .90))
+    y, x = (size - height) // 2, (size - width) // 2
+    color = np.zeros((size, size, 3), np.float32)
+    coverage = np.zeros((size, size), np.float32)
+    color[y:y + height, x:x + width] = rgb[ymin:ymax, xmin:xmax]
+    coverage[y:y + height, x:x + width] = alpha[ymin:ymax, xmin:xmax]
+    color, coverage = resize_premultiplied(color, coverage, 512)
+    if (coverage > .75).mean() < .10 or max(coverage[0].max(), coverage[-1].max(),
+                                           coverage[:, 0].max(), coverage[:, -1].max()) > .01:
+        raise ValueError(f'The Shield face must have a solid body and transparent borders: {source}')
+    pixels = (np.dstack([bleed(color, coverage), coverage]) * 255 + .5).astype('uint8')
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(pixels, 'RGBA').save(destination, optimize=True)
+
+
 def build_atlas():
     rgb, alpha = clean(SHEET_SOURCE)
     rgb, alpha = resize_premultiplied(rgb, alpha, SHEET)

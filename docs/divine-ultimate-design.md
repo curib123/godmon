@@ -212,7 +212,7 @@ The next 20 published Ultimates add one counterpart per element and a second Shi
 | Crown of Falling Acorns | Buddo, Mossalo at level 70 | 2 | 1 |
 | Spectral Sliver Waltz | Shimil, Glasskit at level 90 | 2 | 1 |
 | The Silent Frequency | Bunbit, Pulso at level 70 | 2 | 1 |
-| Athena's Living Citadel | Budbuck, Roslet at level 75 | 1 | 0 |
-| Thetis' Drowned Palace | Rillip, Crabli at level 80 | 1 | 0 |
+| Citadel of the Golden Grove | Budbuck, Roslet at level 75 | 1 | 0 |
+| Nacre Floodgate | Rillip, Crabli at level 80 | 1 | 0 |
 
 The two shield casts activate their own four-face orbits. Continental Shoulder drives two dark basalt plates together along a turquoise mineral seam. The four new Direct effects use measured fractions of the remaining combat lane to keep their art in view on both sides. Twenty original cast atlases, twenty runes and two shield masters are stored with their generation briefs under `tools/artwork/sources/`.

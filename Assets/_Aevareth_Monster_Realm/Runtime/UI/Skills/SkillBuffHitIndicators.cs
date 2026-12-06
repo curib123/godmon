@@ -22,6 +22,7 @@ namespace Aevareth.UI
         private readonly List<SkillStatIcon> _statMarks = new List<SkillStatIcon>(5);
         private readonly List<Image> _marks = new List<Image>(5);
         private SkillBuffHitIndicators _design;
+        private Sprite _shieldSprite;
         private int _visibleCount;
         private float _startedAt;
         private float _center, _size, _gap;
@@ -29,6 +30,7 @@ namespace Aevareth.UI
         private SkillBuffHitIndicators Design => _design != null ? _design : this;
         public int VisibleCount => _visibleCount;
         public Sprite UnitSprite => _statTemplate != null ? _statTemplate.StatSprite(_stat) :
+            _shieldSprite != null ? _shieldSprite :
             Design._frames.Length > 0 ? Design._frames[0] : null;
 
         public bool HasStatTemplate => _statTemplate != null;
@@ -56,6 +58,13 @@ namespace Aevareth.UI
         {
             if (_design == design) return;
             _design = design;
+            _startedAt = Time.unscaledTime;
+        }
+
+        internal void SetShieldSprite(Sprite sprite)
+        {
+            if (_shieldSprite == sprite) return;
+            _shieldSprite = sprite;
             _startedAt = Time.unscaledTime;
         }
 
@@ -111,9 +120,10 @@ namespace Aevareth.UI
             float age = Mathf.Max(0f, time - _startedAt);
             float enter = reducedMotion ? 1f : Mathf.SmoothStep(0f, 1f, age / _transition);
             float opacity = Mathf.Lerp(.78f, 1f, enter) * (reducedFlash ? .82f : 1f);
-            int frame = reducedMotion ? 0 : Mathf.FloorToInt(age * design._framesPerSecond) % design._frames.Length;
-            Sprite sprite = design._frames[frame];
-            Color tint = Color.Lerp(design._accent, Color.white, .8f);
+            bool hasShieldSprite = _shieldSprite != null;
+            int frame = hasShieldSprite || reducedMotion ? 0 : Mathf.FloorToInt(age * design._framesPerSecond) % design._frames.Length;
+            Sprite sprite = hasShieldSprite ? _shieldSprite : design._frames[frame];
+            Color tint = hasShieldSprite ? Color.white : Color.Lerp(design._accent, Color.white, .8f);
             tint.a = opacity;
             for (int index = 0; index < _visibleCount; index++)
             {

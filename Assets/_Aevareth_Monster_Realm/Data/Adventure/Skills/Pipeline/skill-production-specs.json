@@ -323,7 +323,7 @@
   {
    "productionId": "air-zephyr-shell",
    "prototypeId": "proto-air-zephyr-shell",
-   "name": "Apollo's Cloud Shield",
+   "name": "Cloudharp Canopy",
    "element": "Air",
    "category": "Shield",
    "motion": "anchored",
@@ -537,7 +537,7 @@
   {
    "productionId": "electric-faraday-lattice",
    "prototypeId": "proto-electric-faraday-lattice",
-   "name": "Zeus' Thunder Aegis",
+   "name": "Stormcoil Relay",
    "element": "Electric",
    "category": "Shield",
    "motion": "anchored",
@@ -751,7 +751,7 @@
   {
    "productionId": "fire-ember-mantle",
    "prototypeId": "proto-fire-ember-mantle",
-   "name": "Hephaestus' Aegis",
+   "name": "Cinderforge Buckler",
    "element": "Fire",
    "category": "Shield",
    "motion": "anchored",
@@ -965,7 +965,7 @@
   {
    "productionId": "ice-glacial-bastion",
    "prototypeId": "proto-ice-glacial-bastion",
-   "name": "Sol's Svalin Shield",
+   "name": "Rimeglass Bulwark",
    "element": "Ice",
    "category": "Shield",
    "motion": "anchored",
@@ -1179,7 +1179,7 @@
   {
    "productionId": "water-mirrorpool-shield",
    "prototypeId": "proto-water-mirrorpool-shield",
-   "name": "Thetis' Tide Shield",
+   "name": "Pearltide Reprisal",
    "element": "Water",
    "category": "Shield",
    "motion": "anchored",
@@ -1393,7 +1393,7 @@
   {
    "productionId": "dark-umbral-veil",
    "prototypeId": "proto-dark-umbral-veil",
-   "name": "Skuld's Night Shield",
+   "name": "Crescentwing Mantle",
    "element": "Dark",
    "category": "Shield",
    "motion": "anchored",
@@ -1554,7 +1554,7 @@
   {
    "productionId": "light-sanctum-aegis",
    "prototypeId": "proto-light-sanctum-aegis",
-   "name": "Jupiter's Dawn Shield",
+   "name": "Sunburst Purification",
    "element": "Light",
    "category": "Shield",
    "motion": "anchored",
@@ -1715,7 +1715,7 @@
   {
    "productionId": "poison-thornshell-ward",
    "prototypeId": "proto-poison-thornshell-ward",
-   "name": "Minerva's Gorgon Aegis",
+   "name": "Serpentjade Carapace",
    "element": "Poison",
    "category": "Shield",
    "motion": "anchored",
@@ -1982,7 +1982,7 @@
   {
    "productionId": "psychic-prism-mind-ward",
    "prototypeId": "proto-psychic-prism-mind-ward",
-   "name": "Sigrdrifa's Rune Shield",
+   "name": "Noetic Prism Ward",
    "element": "Psychic",
    "category": "Shield",
    "motion": "anchored",
@@ -3258,7 +3258,7 @@
   {
    "productionId": "terra-strata-lock",
    "prototypeId": "proto-terra-strata-lock",
-   "name": "Heracles' Stone Shield",
+   "name": "Lionstone Rampart",
    "element": "Land",
    "category": "Shield",
    "motion": "anchored",
@@ -3525,7 +3525,7 @@
   {
    "productionId": "dragonic-overlap-coat",
    "prototypeId": "proto-dragonic-overlap-coat",
-   "name": "Sigurd's Wyrm Shield",
+   "name": "Jadewyrm Scaleplate",
    "element": "Dragonic",
    "category": "Shield",
    "motion": "anchored",
@@ -3792,7 +3792,7 @@
   {
    "productionId": "mythic-selvedge-shelter",
    "prototypeId": "proto-mythic-selvedge-shelter",
-   "name": "Hera's Argive Shield",
+   "name": "Peacock Vow Aegis",
    "element": "Mythic",
    "category": "Shield",
    "motion": "anchored",
@@ -4218,7 +4218,7 @@
   {
    "productionId": "wood-woven-bark",
    "prototypeId": "proto-wood-woven-bark",
-   "name": "Ajax's Tower Shield",
+   "name": "Oakwatch Scutum",
    "element": "Wood",
    "category": "Shield",
    "motion": "anchored",
@@ -4379,7 +4379,7 @@
   {
    "productionId": "metal-plate-latch",
    "prototypeId": "proto-metal-plate-latch",
-   "name": "Mars' Bronze Ancile",
+   "name": "Bronze Twinlock",
    "element": "Metal",
    "category": "Shield",
    "motion": "anchored",
@@ -4487,7 +4487,7 @@
   {
    "productionId": "glass-mirror-petals",
    "prototypeId": "proto-glass-mirror-petals",
-   "name": "Perseus' Mirror Shield",
+   "name": "Mirrorpetal Rebound",
    "element": "Glass",
    "category": "Shield",
    "motion": "anchored",
@@ -4648,7 +4648,7 @@
   {
    "productionId": "crystal-geode-shell",
    "prototypeId": "proto-crystal-geode-shell",
-   "name": "Achilles' Gem Shield",
+   "name": "Amethyst Spireguard",
    "element": "Crystal",
    "category": "Shield",
    "motion": "anchored",
@@ -4809,7 +4809,7 @@
   {
    "productionId": "tech-partition-field",
    "prototypeId": "proto-tech-partition-field",
-   "name": "Vulcan's Circuit Shield",
+   "name": "Violet Circuit Bastion",
    "element": "Tech",
    "category": "Shield",
    "motion": "anchored",
@@ -4917,7 +4917,7 @@
   {
    "productionId": "wood-bark-palisade",
    "prototypeId": "proto-wood-bark-palisade",
-   "name": "Odin's Hall Shield",
+   "name": "Runebark Hallgate",
    "element": "Wood",
    "category": "Shield",
    "motion": "anchored",
@@ -5348,7 +5348,7 @@
   {
    "productionId": "glass-clearvault-ward",
    "prototypeId": "proto-glass-clearvault-ward",
-   "name": "Pallas' Glass Aegis",
+   "name": "Azure Glassvault",
    "element": "Glass",
    "category": "Shield",
    "motion": "clearvault-ward",
@@ -6061,7 +6061,7 @@
   {
    "productionId": "electric-ultimate-faraday-lattice",
    "prototypeId": "proto-electric-ultimate-faraday-lattice",
-   "name": "Olympus Divine Fortress",
+   "name": "Skybreaker Redoubt",
    "element": "Electric",
    "category": "Shield",
    "motion": "olympus-fortress",
@@ -6493,7 +6493,7 @@
   {
    "productionId": "fire-ultimate-ember-mantle",
    "prototypeId": "proto-fire-ultimate-ember-mantle",
-   "name": "Hephaestus' Crucible Wall",
+   "name": "Inferno Crucible Vault",
    "element": "Fire",
    "category": "Shield",
    "motion": "crucible-wall",
@@ -6549,7 +6549,7 @@
   {
    "productionId": "ice-ultimate-glacial-bastion",
    "prototypeId": "proto-ice-ultimate-glacial-bastion",
-   "name": "Svalin's Polar Vault",
+   "name": "Glacier Crown Vault",
    "element": "Ice",
    "category": "Shield",
    "motion": "polar-vault",
@@ -6817,7 +6817,7 @@
   {
    "productionId": "metal-ultimate-plate-latch",
    "prototypeId": "proto-metal-ultimate-plate-latch",
-   "name": "Mars' Four-Gate Ancile",
+   "name": "Iron Citadel Lock",
    "element": "Metal",
    "category": "Shield",
    "motion": "four-gate-ancile",
@@ -8169,7 +8169,7 @@
   {
    "productionId": "grass-ultimate-root-aegis",
    "prototypeId": "proto-grass-ultimate-root-aegis",
-   "name": "Athena's Living Citadel",
+   "name": "Citadel of the Golden Grove",
    "element": "Grass",
    "category": "Shield",
    "motion": "living-citadel",
@@ -8225,7 +8225,7 @@
   {
    "productionId": "water-ultimate-mirrorpool-shield",
    "prototypeId": "proto-water-ultimate-mirrorpool-shield",
-   "name": "Thetis' Drowned Palace",
+   "name": "Nacre Floodgate",
    "element": "Water",
    "category": "Shield",
    "motion": "drowned-palace",

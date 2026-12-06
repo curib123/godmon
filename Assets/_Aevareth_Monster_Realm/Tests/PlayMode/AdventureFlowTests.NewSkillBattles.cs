@@ -79,7 +79,7 @@ namespace Aevareth.Tests.PlayMode
             enemy.GetType().GetField("Hp", HitTimingMembers).SetValue(enemy, 10000);
 
             int slot = Enumerable.Range(0, battle.Skills.Count).Single(i => battle.Skills[i].Id == ClearvaultWard);
-            int shield = battle.PlayerMaxHp * 28 / 100, hp = battle.PlayerHp;
+            int shield = battle.PlayerMaxHp * battle.Skills[slot].ShieldHpPercent / 100, hp = battle.PlayerHp;
             var move = FindButton("BattleMoveButton" + slot);
             yield return Click(move);
             float forming = Mathf.Lerp(presentation.ReleaseTime, presentation.ContactTime, .4f);

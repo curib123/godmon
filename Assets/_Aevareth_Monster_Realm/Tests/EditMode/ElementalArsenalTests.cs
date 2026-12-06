@@ -80,20 +80,12 @@ namespace Aevareth.Tests.EditMode
             Assert.That(BattleSkills.All.Where(s => s.Readiness == SkillReadiness.ReadyForVisualProduction), Is.Empty);
         }
 
-        [Test] public void SupportsHaveDistinctGameplayTradeoffsExceptTheAuthoredCleanseShields()
+        [Test] public void ShieldsHaveDistinctGameplayTradeoffs()
         {
-            foreach (var kind in new[] { SkillKind.Shield })
-            {
-                var shared = BattleSkills.All.Where(s => s.Kind == kind).GroupBy(s =>
-                    string.Join("/", s.Status, s.PowerPercent, s.SupportOffencePercent, s.SupportDefencePercent,
-                        s.SupportCriticalPoints, s.DurationHits, s.ShieldHpPercent, s.Effects?.SelfHealPercent ?? 0,
-                        s.Effects?.CleanseSelf ?? false, s.Effects?.ReflectPercent ?? 0, s.Effects?.Applies ?? ElementalCondition.None))
-                    .Where(group => group.Count() > 1).SelectMany(group => group.Select(skill => skill.Id));
-                var expected = kind == SkillKind.Shield
-                    ? new[] { "light-sanctum-aegis", "mythic-selvedge-shelter" }
-                    : System.Array.Empty<string>();
-                Assert.That(shared, Is.EquivalentTo(expected), kind.ToString());
-            }
+            var shared = BattleSkills.All.Where(s => s.Kind == SkillKind.Shield).GroupBy(s =>
+                (s.DurationHits, s.ShieldHpPercent, s.Effects?.CleanseSelf ?? false, s.Effects?.ReflectPercent ?? 0))
+                .Where(group => group.Count() > 1).SelectMany(group => group.Select(skill => skill.Id));
+            Assert.That(shared, Is.Empty);
             Assert.That(BattleSkills.Find("light-sanctum-aegis").UnlockLevel, Is.EqualTo(50));
             Assert.That(BattleSkills.Find("mythic-selvedge-shelter").UnlockLevel, Is.EqualTo(15));
         }

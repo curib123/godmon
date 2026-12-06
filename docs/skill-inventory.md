@@ -4,6 +4,10 @@ The playable CSV comes from the running `BattleSkills.All` registry and the save
 
 The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are absent from `BattleSkills.All`. Lab designs outside the code-ready pipeline live in the existing prototype catalog. [Unpublished CSV](skill-pipeline-unpublished.csv)
 
+## December 6 Shield faces and profiles
+
+The 26 published Shields have individual faces, display names and defensive profiles. Their HP markers use the same artwork as the active orbit. The other 142 published rows match the preceding export. [Shield names and properties](elemental-shield-production.md#individual-shield-faces-and-hp-markers)
+
 ## December 6 twenty-Ultimate release
 
 Unity exported 168 playable skills and 1,085 bound sound cues. The 20 new Ultimates have 40 family unlocks. Every field in the previous 148 published rows matches this release. [Skills and family unlocks](divine-ultimate-design.md#twenty-more-playable-counterparts)

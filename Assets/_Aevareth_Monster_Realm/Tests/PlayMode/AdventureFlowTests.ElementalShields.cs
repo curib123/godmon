@@ -66,6 +66,7 @@ namespace Aevareth.Tests.PlayMode
             yield return WaitForBattleAction();
             var firstView = statuses.Find(false, StatusKind.None);
             var firstStyle = AssertElementalShieldLayers(firstView, actor, firstId).FrontRibbon.Style;
+            Assert.That(firstView.Indicators.UnitSprite, Is.SameAs(firstStyle.IndicatorSprite));
 
             yield return Click(FindButton("BattleMoveButton" + slots[replacementId]));
             yield return WaitFor(() => (firstView != null && firstView.IsReplacing) || cinematic.HasImpacted,
@@ -73,15 +74,20 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(firstView != null && firstView.IsReplacing, Is.True);
             Assert.That(cinematic.HasImpacted, Is.False);
             Assert.That(statuses.Find(false, StatusKind.None), Is.SameAs(firstView));
+            Assert.That(firstView.Indicators.UnitSprite, Is.SameAs(firstStyle.IndicatorSprite));
             yield return WaitFor(() => statuses.Find(false, StatusKind.None)?.SourceSkillId == replacementId,
                 "The replacement must install at the confirmed cast marker.");
             Assert.That(cinematic.HasImpacted, Is.True);
             Assert.That(firstView == null || !firstView.gameObject.activeSelf, Is.True, "The two shield views must never overlap.");
-            var replacementAura = AssertElementalShieldLayers(statuses.Find(false, StatusKind.None), actor, replacementId);
-            Assert.That(replacementAura.FrontRibbon.Style, Is.SameAs(firstStyle));
+            var replacementView = statuses.Find(false, StatusKind.None);
+            var replacementAura = AssertElementalShieldLayers(replacementView, actor, replacementId);
+            var replacementStyle = replacementAura.FrontRibbon.Style;
+            Assert.That(replacementStyle, Is.Not.SameAs(firstStyle));
+            Assert.That(replacementView.Indicators.UnitSprite, Is.SameAs(replacementStyle.IndicatorSprite));
+            Assert.That(replacementStyle.IndicatorSprite, Is.Not.SameAs(firstStyle.IndicatorSprite));
             int replacementHp = battle.PlayerMaxHp * replacement.ShieldHpPercent / 100;
             Assert.That(battle.StatusAfterPlayerAction(false).Shield, Is.EqualTo(replacementHp));
-            Assert.That(statuses.Find(false, StatusKind.None).ShieldHp, Is.EqualTo(replacementHp));
+            Assert.That(replacementView.ShieldHp, Is.EqualTo(replacementHp));
             yield return WaitForBattleAction();
             Assert.That(battle.PlayerShield, Is.EqualTo(replacementHp - battle.LastEnemyShieldAbsorbed));
 
@@ -207,6 +213,13 @@ namespace Aevareth.Tests.PlayMode
             var aura = AssertElementalShieldLayers(view, actor, id);
             var style = aura.FrontRibbon.Style;
             Assert.That(style.Element, Is.EqualTo(skill.Element));
+            var indicators = view.Indicators;
+            Assert.That(indicators, Is.Not.Null, "The active Shield is bound to its owner's HP panel.");
+            Assert.That(style.IndicatorSprite, Is.Not.Null, id);
+            Assert.That(indicators.UnitSprite, Is.SameAs(style.IndicatorSprite), id);
+            var visibleMarks = indicators.GetComponentsInChildren<Image>().Where(image => image.enabled).ToArray();
+            Assert.That(visibleMarks, Has.Length.EqualTo(indicators.VisibleCount), id);
+            Assert.That(visibleMarks.All(image => image.sprite == style.IndicatorSprite), Is.True, id);
             var castTextures = presentation.AuthoredSequence.Sprites
                 .Where(track => !track.Suppressed && track.Image != null)
                 .SelectMany(track => track.Frames).Select(frame => frame.texture).Distinct().ToArray();

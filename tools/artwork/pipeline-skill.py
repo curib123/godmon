@@ -65,13 +65,10 @@ def main(skill_id, legacy_atlas=False):
     if s.get('shieldMaster'):
         master_source = sources / 'master-source.png'
         if master_source.is_file():
-            rgb, coverage = art.clean(str(master_source))
-            rgb, coverage = art.resize_premultiplied(rgb, coverage, 512)
-            master = Image.fromarray((np.dstack([art.bleed(rgb, coverage), coverage]) * 255 + .5).astype("uint8"), "RGBA")
+            art.build_shield_face(master_source, REPO / s['shieldMaster'])
         else:
             # The settled third row contains the clear, fully formed orbit silhouette.
-            master = atlas.crop((1024, 1024, 1536, 1536))
-        master.save(REPO / s['shieldMaster'], optimize=True)
+            atlas.crop((1024, 1024, 1536, 1536)).save(REPO / s['shieldMaster'], optimize=True)
     print('Validated sixteen transparent ' + s['name'] + ' frames'
           + (f' at {art.ATLAS}.' if legacy_atlas else ' and two rune sizes.'))
 

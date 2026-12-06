@@ -11,7 +11,7 @@ using static Aevareth.Editor.CinematicAssetAuthoring;
 
 namespace Aevareth.Editor
 {
-    /// <summary>Authors the active Shield prefabs from one master and orbital style per element.</summary>
+    /// <summary>Authors the elemental Shield faces, indicators and orbit bindings.</summary>
     public static class WaterShieldOrbitAuthoring
     {
         private const string Root = "Assets/_Aevareth_Monster_Realm/";
@@ -26,6 +26,12 @@ namespace Aevareth.Editor
 
         internal static string MasterArtworkPath(MapElement element) => element == MapElement.Water ? WaterArtwork :
             Root + "Art/VFX/ElementalShields/" + element.ToString().ToLowerInvariant() + ".png";
+
+        private static string MasterArtworkPath(BattleSkill skill)
+        {
+            string individual = Root + "Art/VFX/ElementalShields/" + skill.Id + ".png";
+            return File.Exists(individual) ? individual : MasterArtworkPath(skill.Element);
+        }
 
         [MenuItem("Tools/Aevareth/Skills/Author Elemental Shield Orbits")]
         public static void AuthorConfigured() => AuthorElements(ConfiguredElements(allowAll: true));
@@ -55,7 +61,7 @@ namespace Aevareth.Editor
                     orbit == null || !orbit.HasShieldOrbit || orbit.FrontRibbon.Style == null ||
                     orbit.FrontRibbon.Style != orbit.RearRibbon.Style || orbit.FrontRibbon.Style.Element != skill.Element ||
                     orbit.FrontRibbon.Current == null ||
-                    AssetDatabase.GetAssetPath(orbit.FrontRibbon.Current) != MasterArtworkPath(skill.Element) ||
+                    AssetDatabase.GetAssetPath(orbit.FrontRibbon.Current) != MasterArtworkPath(skill) ||
                     status.GetComponent<SkillPersistentArtwork>() != null || orbit.Voice == null || orbit.HitCue == null || orbit.ExitCue == null)
                     throw new InvalidOperationException("Validate the replacement Shield and detach obsolete bindings before cleanup: " + skill.Id);
 
@@ -71,7 +77,7 @@ namespace Aevareth.Editor
                 if (!path.StartsWith(Root + "Art/VFX/", StringComparison.Ordinal) ||
                     !path.EndsWith("-atlas.png", StringComparison.Ordinal) ||
                     path.Split('/').Any(part => part is "." or ".." or "") || path.Contains('\\') ||
-                    path == MasterArtworkPath(skill.Element))
+                    path == MasterArtworkPath(skill))
                     throw new InvalidOperationException("Not a superseded Shield atlas path: " + path);
                 if (!File.Exists(path))
                 {
@@ -129,16 +135,84 @@ namespace Aevareth.Editor
                 var (texture, sprite) = ImportArtwork(MasterArtworkPath(element));
                 var preset = AssetDatabase.LoadAssetAtPath<ElementalVfxPreset>(CinematicVfxFoundationAuthoring.Root + "Presets/" + element + ".asset");
                 if (preset == null) throw new InvalidOperationException("Missing elemental preset for " + element);
-                var style = AuthorStyle(element, texture);
+                var style = AuthorStyle(element, texture, sprite);
                 foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && skill.Element == element))
+                {
+                    string path = MasterArtworkPath(skill);
+                    if (path != MasterArtworkPath(element))
+                    {
+                        var (variantTexture, variantSprite) = ImportArtwork(path);
+                        AuthorPrefab(skill, AuthorVariantStyle(skill, style, variantTexture, variantSprite), variantSprite, preset);
+                        continue;
+                    }
                     AuthorPrefab(skill, style, sprite, preset);
+                }
             }
             AssetDatabase.SaveAssets();
         }
 
+        [MenuItem("Tools/Aevareth/Skills/Bind Shield Face Artwork")]
+        public static void BindShieldFaces()
+        {
+            RequireScopedEditor();
+            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield))
+            {
+                string prefabPath = SkillPresentationPolishAuthoring.PrefabPath(skill.Id);
+                var asset = AssetDatabase.LoadAssetAtPath<BattleSkillPresentation>(prefabPath);
+                var orbit = asset?.GetComponentInChildren<SkillStatusPresentation>(true)?.Aura;
+                if (orbit == null || !orbit.HasShieldOrbit || orbit.FrontRibbon.Style != orbit.RearRibbon.Style)
+                    throw new InvalidOperationException("Missing authored Shield orbit for " + skill.Id);
+                var style = orbit.FrontRibbon.Style;
+                string previous = AssetDatabase.GetAssetPath(style.Master);
+                string artwork = skill.UltimateOf != null ? previous : MasterArtworkPath(skill);
+                var (texture, sprite) = ImportArtwork(artwork);
+                if (previous == artwork)
+                {
+                    style.IndicatorSprite = sprite;
+                    EditorUtility.SetDirty(style);
+                }
+                else
+                {
+                    var variant = AuthorVariantStyle(skill, style, texture, sprite);
+                    var root = PrefabUtility.LoadPrefabContents(prefabPath);
+                    try
+                    {
+                        var savedOrbit = root.GetComponentInChildren<SkillStatusPresentation>(true).Aura;
+                        savedOrbit.FrontRibbon.Style = savedOrbit.RearRibbon.Style = variant;
+                        foreach (var track in root.GetComponent<SkillAuthoredSequence>().Sprites)
+                        {
+                            for (int frame = 0; frame < track.Frames.Length; frame++)
+                                if (AssetDatabase.GetAssetPath(track.Frames[frame]) == previous) track.Frames[frame] = sprite;
+                            if (AssetDatabase.GetAssetPath(track.Image.sprite) == previous) track.Image.sprite = sprite;
+                        }
+                        if (PrefabUtility.SaveAsPrefabAsset(root, prefabPath) == null)
+                            throw new InvalidOperationException("Could not save Shield art for " + skill.Id);
+                    }
+                    finally { PrefabUtility.UnloadPrefabContents(root); }
+                }
+                Debug.Log("AEVARETH_SHIELD_FACE: " + skill.Id + " " + artwork);
+            }
+            AssetDatabase.SaveAssets();
+        }
+
+        private static ElementalShieldStyle AuthorVariantStyle(BattleSkill skill, ElementalShieldStyle original, Texture2D texture, Sprite sprite)
+        {
+            string path = StyleFolder + "/" + skill.Id + ".asset";
+            var variant = AssetDatabase.LoadAssetAtPath<ElementalShieldStyle>(path);
+            if (variant == null)
+            {
+                variant = UnityEngine.Object.Instantiate(original);
+                AssetDatabase.CreateAsset(variant, path);
+            }
+            variant.Master = texture;
+            variant.IndicatorSprite = sprite;
+            EditorUtility.SetDirty(variant);
+            return variant;
+        }
+
         internal static void BindIndividualOrbit(GameObject root, BattleSkill skill, string masterPath)
         {
-            var (texture, _) = ImportArtwork(masterPath);
+            var (texture, sprite) = ImportArtwork(masterPath);
             string stylePath = StyleFolder + "/" + skill.Id + ".asset";
             var style = AssetDatabase.LoadAssetAtPath<ElementalShieldStyle>(stylePath);
             if (style == null)
@@ -159,6 +233,9 @@ namespace Aevareth.Editor
                     (style.Period, style.GatherSeconds, style.ExpireSeconds, style.Recoil) = (4.80f, .42f, .47f, .72f);
                 AssetDatabase.CreateAsset(style, stylePath);
             }
+            style.Master = texture;
+            style.IndicatorSprite = sprite;
+            EditorUtility.SetDirty(style);
             var status = root.GetComponentInChildren<SkillStatusPresentation>(true);
             var previous = status.Artwork;
             var orbit = CreateOrbit(status.transform);
@@ -337,7 +414,7 @@ namespace Aevareth.Editor
             return (texture, sprite);
         }
 
-        private static ElementalShieldStyle AuthorStyle(MapElement element, Texture2D texture)
+        private static ElementalShieldStyle AuthorStyle(MapElement element, Texture2D texture, Sprite sprite)
         {
             string path = StyleFolder + "/" + element + ".asset";
             var style = AssetDatabase.LoadAssetAtPath<ElementalShieldStyle>(path);
@@ -370,6 +447,7 @@ namespace Aevareth.Editor
                 AssetDatabase.CreateAsset(style, path);
             }
             style.Master = texture;
+            style.IndicatorSprite = sprite;
             EditorUtility.SetDirty(style);
             return style;
         }

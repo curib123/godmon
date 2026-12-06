@@ -359,9 +359,10 @@ namespace Aevareth.Tests.PlayMode
                             {
                                 var ward = status.Find(true, StatusKind.None);
                                 Assert.That(ward, Is.Not.Null, "The ward appears on the enemy caster at contact.");
-                                Assert.That(ward.ShieldHp, Is.EqualTo(battle.EnemyMaxHp * 28 / 100));
-                                Assert.That(ward.RemainingHits, Is.EqualTo(2));
-                                Assert.That(status.Find(false, StatusKind.None), Is.Null);
+                                Assert.That(ward.ShieldHp, Is.EqualTo(battle.EnemyMaxHp * skill.ShieldHpPercent / 100));
+                                Assert.That(ward.RemainingHits, Is.EqualTo(skill.DurationHits));
+                                Assert.That(status.Find(false, StatusKind.None)?.SourceSkillId, Is.EqualTo(openingMove.Id),
+                                    "The player's opening Shield still belongs to the player.");
                             }
                             if (shieldOrbit != null)
                             {

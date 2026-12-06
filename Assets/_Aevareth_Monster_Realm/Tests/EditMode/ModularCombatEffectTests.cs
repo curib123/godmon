@@ -89,18 +89,19 @@ namespace Aevareth.Tests.EditMode
             var ward = Production("glass-clearvault-ward");
             Assert.That((ward.Element, ward.Kind, ward.Target, ward.DeliveryMethod, ward.EffectComponents),
                 Is.EqualTo((MapElement.Glass, SkillKind.Shield, SkillTarget.Self, SkillDeliveryMethod.SelfActivation, SkillEffectComponents.Shield)));
-            Assert.That((ward.ShieldHpPercent, ward.DurationHits, ward.HitCount, ward.MaxUses), Is.EqualTo((28, 2, 0, 3)));
+            Assert.That((ward.ShieldHpPercent, ward.DurationHits, ward.HitCount, ward.MaxUses), Is.EqualTo((31, 2, 0, 3)));
 
             var attack = Production("grass-leaf-dart");
             var battle = BattleLab.Create(Monster("hero", MapElement.Glass), Monster("foe", MapElement.Grass), 11, 40, 40,
                 new[] { ward }, new[] { attack }, playerStats: new MonsterStats(600, 40, 25, 0), enemyStats: new MonsterStats(700, 360, 25, 0));
             Assert.That(Use(battle, 0), Is.Zero);
             var applied = battle.StatusAfterPlayerAction(false);
-            Assert.That(applied.Shield, Is.EqualTo(168));
+            int capacity = battle.PlayerMaxHp * ward.ShieldHpPercent / 100;
+            Assert.That(applied.Shield, Is.EqualTo(capacity));
             Assert.That(applied.ShieldHits, Is.EqualTo(2));
             Assert.That(battle.StatusAfterPlayerAction(true).Shield, Is.Zero);
             Assert.That(battle.GetSkillUses(0), Is.EqualTo(2));
-            Assert.That(battle.LastEnemyShieldAbsorbed, Is.EqualTo(168));
+            Assert.That(battle.LastEnemyShieldAbsorbed, Is.EqualTo(capacity));
             Assert.That(battle.LastEnemyDamage, Is.GreaterThan(0));
             Assert.That(battle.LastEnemyReflected, Is.Zero);
             Assert.That(battle.PlayerShield, Is.Zero);
@@ -120,7 +121,7 @@ namespace Aevareth.Tests.EditMode
             Assert.That(battle.GetStatusHits(false, StatusKind.Sunder), Is.Zero);
             Assert.That(battle.LastEnemyShieldAbsorbed, Is.Positive);
             Assert.That(battle.LastEnemyDamage, Is.Zero);
-            Assert.That(battle.PlayerShield, Is.EqualTo(battle.PlayerMaxHp * 28 / 100 - battle.LastEnemyShieldAbsorbed));
+            Assert.That(battle.PlayerShield, Is.EqualTo(battle.PlayerMaxHp * ward.ShieldHpPercent / 100 - battle.LastEnemyShieldAbsorbed));
             Assert.That(battle.PlayerShieldHits, Is.EqualTo(1));
         }
 
@@ -138,7 +139,9 @@ namespace Aevareth.Tests.EditMode
 
         [Test] public void FireBurnTicksEachRoundAndEmberwakeGaleConsumesIt()
         {
-            var combo = Lab(new[] { P("Cinder Brand"), P("Emberwake Gale") });
+            var moves = new[] { Production("fire-flarecaster-salvo"), P("Emberwake Gale") };
+            var reply = Production("grass-leaf-dart");
+            var combo = Lab(moves, reply);
             Use(combo, 0);
             Assert.That(combo.EnemyCondition, Is.EqualTo(ElementalCondition.Burn));
             Assert.That(combo.LastEnemyBurnDamage, Is.EqualTo(Math.Max(1, combo.EnemyMaxHp / 20)), "Burn deals 5% of maximum HP at the round's end.");
@@ -146,7 +149,7 @@ namespace Aevareth.Tests.EditMode
             Assert.That(combo.LastPlayerCombo, Is.True);
             Assert.That(combo.EnemyCondition, Is.EqualTo(ElementalCondition.None));
             Assert.That(combo.LastEnemyBurnDamage, Is.Zero, "A consumed Burn no longer ticks.");
-            int plain = Use(Lab(new[] { P("Cinder Brand"), P("Emberwake Gale") }), 1);
+            int plain = Use(Lab(moves, reply), 1);
             Assert.That(finisher, Is.InRange(plain * 1.3, plain * 1.6));
         }
 
@@ -419,10 +422,11 @@ namespace Aevareth.Tests.EditMode
 
         [Test] public void AReflectingShieldReturnsPartOfAbsorbedDamageOnce()
         {
-            var battle = Lab(new[] { Production("poison-thornshell-ward") }, Production("grass-leaf-dart"));
+            var shield = Production("poison-thornshell-ward");
+            var battle = Lab(new[] { shield }, Production("grass-leaf-dart"));
             Use(battle, 0);
             Assert.That(battle.LastEnemyShieldAbsorbed, Is.GreaterThan(0));
-            Assert.That(battle.LastEnemyReflected, Is.EqualTo(Math.Max(1, battle.LastEnemyShieldAbsorbed * 25 / 100)));
+            Assert.That(battle.LastEnemyReflected, Is.EqualTo(Math.Max(1, battle.LastEnemyShieldAbsorbed * shield.Effects.ReflectPercent / 100)));
             Assert.That(battle.EnemyHp, Is.EqualTo(battle.EnemyHpAfterPlayerAction - battle.LastEnemyReflected), "Reflection is direct and never chains.");
         }
 

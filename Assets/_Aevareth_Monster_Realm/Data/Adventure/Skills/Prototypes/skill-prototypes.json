@@ -315,7 +315,7 @@
   },
   {
    "id": "proto-air-zephyr-shell",
-   "name": "Apollo's Cloud Shield",
+   "name": "Cloudharp Canopy",
    "element": "Air",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -342,7 +342,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 15,
+   "reflect": 18,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 15% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -350,7 +350,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: wind whoosh and feather rustle.",
    "placeholder": "Developer placeholder only: the shared Air ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 22
+   "shieldHpPercent": 21
   },
   {
    "id": "proto-electric-tidecall-arc",
@@ -510,7 +510,7 @@
   },
   {
    "id": "proto-electric-faraday-lattice",
-   "name": "Zeus' Thunder Aegis",
+   "name": "Stormcoil Relay",
    "element": "Electric",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -537,7 +537,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 30,
+   "reflect": 34,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 20% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -545,7 +545,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: sharp crackle and hum.",
    "placeholder": "Developer placeholder only: the shared Electric ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 30
+   "shieldHpPercent": 28
   },
   {
    "id": "proto-fire-cinder-brand",
@@ -705,7 +705,7 @@
   },
   {
    "id": "proto-fire-ember-mantle",
-   "name": "Hephaestus' Aegis",
+   "name": "Cinderforge Buckler",
    "element": "Fire",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -732,7 +732,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 40,
+   "reflect": 36,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 20% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -740,7 +740,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: roar, ember crackle and pop.",
    "placeholder": "Developer placeholder only: the shared Fire ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 25
+   "shieldHpPercent": 26
   },
   {
    "id": "proto-ice-rimeshard-volley",
@@ -899,7 +899,7 @@
   },
   {
    "id": "proto-ice-glacial-bastion",
-   "name": "Sol's Svalin Shield",
+   "name": "Rimeglass Bulwark",
    "element": "Ice",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -926,7 +926,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 20,
+   "reflect": 18,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 20% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -934,7 +934,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: crystal ring and shatter.",
    "placeholder": "Developer placeholder only: the shared Ice ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 45
+   "shieldHpPercent": 44
   },
   {
    "id": "proto-water-riptide-lance",
@@ -1058,7 +1058,7 @@
   },
   {
    "id": "proto-water-mirrorpool-shield",
-   "name": "Thetis' Tide Shield",
+   "name": "Pearltide Reprisal",
    "element": "Water",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -1085,7 +1085,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 25,
+   "reflect": 24,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 25% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -1093,7 +1093,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: splash, pressure gush and drip.",
    "placeholder": "Developer placeholder only: the shared Water ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 20
+   "shieldHpPercent": 22
   },
   {
    "id": "proto-dark-hexfang-bite",
@@ -1252,7 +1252,7 @@
   },
   {
    "id": "proto-dark-umbral-veil",
-   "name": "Skuld's Night Shield",
+   "name": "Crescentwing Mantle",
    "element": "Dark",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -1279,7 +1279,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 20,
+   "reflect": 24,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 20% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -1287,7 +1287,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: low whoosh and hollow thud.",
    "placeholder": "Developer placeholder only: the shared Dark ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 18
+   "shieldHpPercent": 17
   },
   {
    "id": "proto-light-dawnward-purge",
@@ -1449,7 +1449,7 @@
   },
   {
    "id": "proto-light-sanctum-aegis",
-   "name": "Jupiter's Dawn Shield",
+   "name": "Sunburst Purification",
    "element": "Light",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -1484,7 +1484,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: bright chime and swell.",
    "placeholder": "Developer placeholder only: the shared Light ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 20
+   "shieldHpPercent": 24
   },
   {
    "id": "proto-poison-venom-rupture",
@@ -1644,7 +1644,7 @@
   },
   {
    "id": "proto-poison-thornshell-ward",
-   "name": "Minerva's Gorgon Aegis",
+   "name": "Serpentjade Carapace",
    "element": "Poison",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -1671,7 +1671,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 25,
+   "reflect": 28,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 25% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -1679,7 +1679,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: hiss, bubble and wet pop.",
    "placeholder": "Developer placeholder only: the shared Poison ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 25
+   "shieldHpPercent": 24
   },
   {
    "id": "proto-psychic-psyshard-sigil",
@@ -1839,7 +1839,7 @@
   },
   {
    "id": "proto-psychic-prism-mind-ward",
-   "name": "Sigrdrifa's Rune Shield",
+   "name": "Noetic Prism Ward",
    "element": "Psychic",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -1866,7 +1866,7 @@
    "consumesPoison": false,
    "selfHeal": 0,
    "cleanseSelf": false,
-   "reflect": 20,
+   "reflect": 22,
    "disrupt": 0,
    "combos": "Punishes attackers: reflects 20% of absorbed damage once.",
    "counterplay": "Break or wait out the shield; status-only moves are never reflected.",
@@ -1874,7 +1874,7 @@
    "camera": "No arena movement; a gentle focus on the affected monster only. Reduced motion removes shake and zoom; the original camera state is restored after completion or cancellation.",
    "sfx": "Five original phases: charge 0.00-0.25 s, release as the shield forms, impact when it locks in, block on every absorbed strike, recovery when it fades or breaks. Material: warbling tone and glassy pulse.",
    "placeholder": "Developer placeholder only: the shared Psychic ElementalVfxPreset burst and an element-tinted rune card. No final sprite sheet, icon or SFX until production assets are supplied.",
-   "shieldHpPercent": 35
+   "shieldHpPercent": 33
   },
   {
    "id": "proto-land-quakeroot-ring",
@@ -3115,7 +3115,7 @@
   },
   {
    "id": "proto-terra-strata-lock",
-   "name": "Heracles' Stone Shield",
+   "name": "Lionstone Rampart",
    "element": "Land",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -3129,7 +3129,7 @@
    "supportOffencePercent": 0,
    "supportDefencePercent": 0,
    "supportCriticalPoints": 0,
-   "shieldHpPercent": 30,
+   "shieldHpPercent": 34,
    "applicationChancePercent": 100,
    "hits": 1,
    "pierce": 0,
@@ -3385,7 +3385,7 @@
   },
   {
    "id": "proto-dragonic-overlap-coat",
-   "name": "Sigurd's Wyrm Shield",
+   "name": "Jadewyrm Scaleplate",
    "element": "Dragonic",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -3399,7 +3399,7 @@
    "supportOffencePercent": 0,
    "supportDefencePercent": 0,
    "supportCriticalPoints": 0,
-   "shieldHpPercent": 25,
+   "shieldHpPercent": 29,
    "applicationChancePercent": 100,
    "hits": 1,
    "pierce": 0,
@@ -3655,7 +3655,7 @@
   },
   {
    "id": "proto-mythic-selvedge-shelter",
-   "name": "Hera's Argive Shield",
+   "name": "Peacock Vow Aegis",
    "element": "Mythic",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -3664,12 +3664,12 @@
    "uses": 3,
    "unlockLevel": 15,
    "status": "None",
-   "statusTurns": 2,
+   "statusTurns": 3,
    "behavior": "Standard",
    "supportOffencePercent": 0,
    "supportDefencePercent": 0,
    "supportCriticalPoints": 0,
-   "shieldHpPercent": 20,
+   "shieldHpPercent": 19,
    "applicationChancePercent": 100,
    "hits": 1,
    "pierce": 0,
@@ -4113,7 +4113,7 @@
   },
   {
    "id": "proto-wood-woven-bark",
-   "name": "Ajax's Tower Shield",
+   "name": "Oakwatch Scutum",
    "element": "Wood",
    "category": "Shield",
    "readiness": "Tested",
@@ -4133,7 +4133,7 @@
    "camera": "Keep the arena fixed and show both combatants. Apply recoil to the receiver only when the gameplay action resolves.",
    "sfx": "Five original phases: charge bark rubbing, release two soft crossings, impact low wooden clasp, block sprung slat, recovery peel and short dust fall.",
    "placeholder": "Published with original art, saved presentation and synchronized audio.",
-   "shieldHpPercent": 22
+   "shieldHpPercent": 24
   },
   {
    "id": "proto-metal-rivet-cast",
@@ -4187,7 +4187,7 @@
   },
   {
    "id": "proto-metal-plate-latch",
-   "name": "Mars' Bronze Ancile",
+   "name": "Bronze Twinlock",
    "element": "Metal",
    "category": "Shield",
    "readiness": "Tested",
@@ -4207,7 +4207,7 @@
    "camera": "Keep the arena fixed and show both combatants. Apply recoil to the receiver only when the gameplay action resolves.",
    "sfx": "Five original phases: charge iron hinge friction, release sliding tongue, impact weighted latch clack, block tempered plate thud, recovery hinge unwind.",
    "placeholder": "Published with original art, saved presentation and synchronized audio.",
-   "shieldHpPercent": 38
+   "shieldHpPercent": 39
   },
   {
    "id": "proto-glass-sliver-step",
@@ -4262,7 +4262,7 @@
   },
   {
    "id": "proto-glass-mirror-petals",
-   "name": "Perseus' Mirror Shield",
+   "name": "Mirrorpetal Rebound",
    "element": "Glass",
    "category": "Shield",
    "readiness": "Tested",
@@ -4282,7 +4282,7 @@
    "camera": "Keep the arena fixed and show both combatants. Apply recoil to the receiver only when the gameplay action resolves.",
    "sfx": "Five original phases: charge plate edge brush, release three short bell-free folds, impact glass-on-leather clap, block compressed mirror tap, recovery thin descending clicks.",
    "placeholder": "Published with original art, saved presentation and synchronized audio.",
-   "shieldHpPercent": 18,
+   "shieldHpPercent": 19,
    "reflect": 40
   },
   {
@@ -4339,7 +4339,7 @@
   },
   {
    "id": "proto-crystal-geode-shell",
-   "name": "Achilles' Gem Shield",
+   "name": "Amethyst Spireguard",
    "element": "Crystal",
    "category": "Shield",
    "readiness": "Tested",
@@ -4359,8 +4359,8 @@
    "camera": "Keep the arena fixed and show both combatants. Apply recoil to the receiver only when the gameplay action resolves.",
    "sfx": "Five original phases: charge muted stone roll, release three fused facet taps, impact soft mineral closure, block brittle rock flutter, recovery dusty slabs.",
    "placeholder": "Published with original art, saved presentation and synchronized audio.",
-   "shieldHpPercent": 35,
-   "reflect": 10
+   "shieldHpPercent": 36,
+   "reflect": 11
   },
   {
    "id": "proto-tech-servo-feint",
@@ -4415,7 +4415,7 @@
   },
   {
    "id": "proto-tech-partition-field",
-   "name": "Vulcan's Circuit Shield",
+   "name": "Violet Circuit Bastion",
    "element": "Tech",
    "category": "Shield",
    "readiness": "Tested",
@@ -4435,7 +4435,7 @@
    "camera": "Keep the arena fixed and show both combatants. Apply recoil to the receiver only when the gameplay action resolves.",
    "sfx": "Five original phases: charge pin extend clicks, release a soft current sweep, impact quiet latching transient, block elastic panel crack, recovery short terminal tick.",
    "placeholder": "Published with original art, saved presentation and synchronized audio.",
-   "shieldHpPercent": 32
+   "shieldHpPercent": 36
   },
   {
    "id": "proto-wood-briar-tangle",
@@ -4664,7 +4664,7 @@
   },
   {
    "id": "proto-wood-bark-palisade",
-   "name": "Odin's Hall Shield",
+   "name": "Runebark Hallgate",
    "element": "Wood",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -4678,8 +4678,8 @@
    "applies": "None",
    "exploits": "None",
    "hits": 1,
-   "shieldHpPercent": 16,
-   "reflect": 32,
+   "shieldHpPercent": 18,
+   "reflect": 31,
    "combos": "The shield absorbs up to 16% maximum HP for two qualifying hits. Its 32% reflection punishes one especially valuable incoming hit while offering less protection than Ajax's Tower Shield.",
    "counterplay": "Break or bypass the shield, or force its owner to choose between protection and attacking. It has fewer casts, less absorption and a shorter hit budget than Ajax's Tower Shield.",
    "animation": "Fern fibres lift low bark shafts up beside the caster. Split staves hinge out into paired wings with a clear central silhouette. An amber ripple marks activation and shield absorption. The staves curl inward and scatter as the shield expires.",
@@ -4920,7 +4920,7 @@
   },
   {
    "id": "proto-glass-clearvault-ward",
-   "name": "Pallas' Glass Aegis",
+   "name": "Azure Glassvault",
    "element": "Glass",
    "category": "Shield",
    "readiness": "ReadyForVisualProduction",
@@ -4934,7 +4934,7 @@
    "applies": "None",
    "exploits": "None",
    "hits": 1,
-   "shieldHpPercent": 28,
+   "shieldHpPercent": 31,
    "combos": "Raises a 28% maximum HP shield for up to two absorbed hits. It blocks incoming status attempts while protected under the existing shield rules.",
    "counterplay": "Direct pressure, piercing attacks and shield breakers can remove protection before the two absorbed hits.",
    "animation": "The caster stays at its anchor as small glass hinges gather. Open champagne ribs unfold upwards around it and meet at a pale turquoise keystone. Native glass sparks mark the join. A compact glint above the caster follows the shield until it expires or breaks.",
@@ -5272,7 +5272,7 @@
    "placeholder": "Original 16-frame cast atlas, original rune and individually composed audio.",
    "id": "proto-electric-ultimate-faraday-lattice",
    "ultimateOf": "electric-faraday-lattice",
-   "name": "Olympus Divine Fortress",
+   "name": "Skybreaker Redoubt",
    "element": "Electric",
    "category": "Shield",
    "power": 0,
@@ -5280,8 +5280,8 @@
    "unlockLevel": 85,
    "statusTurns": 2,
    "hits": 1,
-   "shieldHpPercent": 38,
-   "reflect": 25,
+   "shieldHpPercent": 41,
+   "reflect": 27,
    "shieldMaster": true,
    "combos": "A stronger two-hit barrier reflects 25% of absorbed damage.",
    "counterplay": "Break or bypass the shield. The original shield retains higher reflection and more uses.",
@@ -5482,7 +5482,7 @@
   {
    "id": "proto-fire-ultimate-ember-mantle",
    "ultimateOf": "fire-ember-mantle",
-   "name": "Hephaestus' Crucible Wall",
+   "name": "Inferno Crucible Vault",
    "element": "Fire",
    "category": "Shield",
    "deliveryMethod": "SelfActivation",
@@ -5504,14 +5504,14 @@
    "camera": "Keep the arena steady and readable around the formation.",
    "sfx": "Five original phases with a material-specific guard and tapered recovery.",
    "placeholder": "Original transparent cast atlas and circular rune with native particle feedback.",
-   "shieldHpPercent": 39,
-   "reflect": 32,
+   "shieldHpPercent": 42,
+   "reflect": 30,
    "shieldMaster": true
   },
   {
    "id": "proto-ice-ultimate-glacial-bastion",
    "ultimateOf": "ice-glacial-bastion",
-   "name": "Svalin's Polar Vault",
+   "name": "Glacier Crown Vault",
    "element": "Ice",
    "category": "Shield",
    "deliveryMethod": "SelfActivation",
@@ -5533,8 +5533,8 @@
    "camera": "Keep the arena steady and readable around the formation.",
    "sfx": "Five original phases with a material-specific guard and tapered recovery.",
    "placeholder": "Original transparent cast atlas and circular rune with native particle feedback.",
-   "shieldHpPercent": 48,
-   "reflect": 15,
+   "shieldHpPercent": 50,
+   "reflect": 12,
    "shieldMaster": true
   },
   {
@@ -5648,7 +5648,7 @@
   {
    "id": "proto-metal-ultimate-plate-latch",
    "ultimateOf": "metal-plate-latch",
-   "name": "Mars' Four-Gate Ancile",
+   "name": "Iron Citadel Lock",
    "element": "Metal",
    "category": "Shield",
    "deliveryMethod": "SelfActivation",
@@ -5670,7 +5670,7 @@
    "camera": "Keep the arena steady and readable around the formation.",
    "sfx": "Five original phases with a material-specific guard and tapered recovery.",
    "placeholder": "Original transparent cast atlas and circular rune with native particle feedback.",
-   "shieldHpPercent": 46,
+   "shieldHpPercent": 47,
    "shieldMaster": true
   },
   {
@@ -6349,7 +6349,7 @@
   {
    "id": "proto-grass-ultimate-root-aegis",
    "ultimateOf": "grass-root-aegis",
-   "name": "Athena's Living Citadel",
+   "name": "Citadel of the Golden Grove",
    "element": "Grass",
    "category": "Shield",
    "deliveryMethod": "SelfActivation",
@@ -6372,12 +6372,12 @@
    "sfx": "Five original phases. Wooden pegs, humming bough, shedding leaves.",
    "placeholder": "Original transparent cast atlas, rune and synchronized native feedback.",
    "shieldMaster": true,
-   "shieldHpPercent": 35
+   "shieldHpPercent": 43
   },
   {
    "id": "proto-water-ultimate-mirrorpool-shield",
    "ultimateOf": "water-mirrorpool-shield",
-   "name": "Thetis' Drowned Palace",
+   "name": "Nacre Floodgate",
    "element": "Water",
    "category": "Shield",
    "deliveryMethod": "SelfActivation",
@@ -6400,7 +6400,7 @@
    "sfx": "Five original phases. Bubbling columns, reflected slap, ebbing wash.",
    "placeholder": "Original transparent cast atlas, rune and synchronized native feedback.",
    "shieldMaster": true,
-   "shieldHpPercent": 36,
+   "shieldHpPercent": 38,
    "reflect": 34
   }
  ]

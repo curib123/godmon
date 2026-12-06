@@ -14,8 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Aevareth.Runtime::Aevareth.UI.ElementalShieldStyle
   Element: 14
   Master: {fileID: 2800000, guid: 060d6540a37947a4bb5c56ddfc47feac, type: 3}
+  IndicatorSprite: {fileID: 21300000, guid: 060d6540a37947a4bb5c56ddfc47feac, type: 3}
   Period: 3.8
   GatherSeconds: 0.38
   ExpireSeconds: 0.43
   Recoil: 0.57
   SpinDirection: 1
+  OrbitFaces: 3

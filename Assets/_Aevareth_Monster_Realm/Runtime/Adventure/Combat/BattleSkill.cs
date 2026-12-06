@@ -173,8 +173,8 @@ namespace Aevareth.Adventure
             {
                 new BattleSkill("grass-leaf-dart","Leaf Dart",MapElement.Grass,0,85),
                 new BattleSkill("electric-lightning-dash","Lightning Dash",MapElement.Electric,0,200,SkillKind.Direct,unlockLevel:100,maxUses:6),
-                new BattleSkill("grass-root-aegis","Athena's Olive Aegis",MapElement.Grass,0,0,
-                    SkillKind.Shield,StatusKind.None,4,15,maxUses:4,shieldHpPercent:40),
+                new BattleSkill("grass-root-aegis","Oliveheart Phalanx",MapElement.Grass,0,0,
+                    SkillKind.Shield,StatusKind.None,4,15,maxUses:4,shieldHpPercent:38),
                 new BattleSkill("grass-thornbind","Thornbind",MapElement.Grass,0,75,
                     SkillKind.Ranged,StatusKind.Weaken,2,10,maxUses:8,supportOffencePercent:-25,applicationChancePercent:60,
                     deliveryMethod:SkillDeliveryMethod.GroundEruption),

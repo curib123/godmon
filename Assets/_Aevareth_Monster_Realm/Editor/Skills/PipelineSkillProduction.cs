@@ -68,7 +68,7 @@ namespace Aevareth.Editor
 
         private static IReadOnlyList<string> MissingAssets(Spec spec, ElementalShieldStyle shieldStyle)
         {
-            string artPath = shieldStyle != null ? WaterShieldOrbitAuthoring.MasterArtworkPath(shieldStyle.Element) : spec.atlas;
+            string artPath = shieldStyle != null ? AssetDatabase.GetAssetPath(shieldStyle.Master) : spec.atlas;
             var paths = new[] { artPath, spec.icon, spec.smallIcon }.Concat(spec.phases.Select(p => spec.audioPrefix + p + ".wav"));
             if (!string.IsNullOrEmpty(spec.shieldMaster)) paths = paths.Append(spec.shieldMaster);
             if (spec.hits > 1) paths = paths.Concat(StrikePaths(spec, "impact")).Concat(StrikePaths(spec, "block"));
