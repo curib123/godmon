@@ -21,7 +21,6 @@ MonoBehaviour:
   WorldReferenceSize: {x: 1.55, y: 1.55}
   HeroViewportWidth: 0.86
   HeroViewportHeight: 0.4
-  HeroStageMagnification: {x: 1.25, y: 1.5, z: 1.5}
   Forms:
   - Sprite: {fileID: -7813102268451743204, guid: 97f6259e6aaf4f742bc82a8e824d9863, type: 3}
     Monster: {fileID: 11400000, guid: 540395e5e3669474dac1f680c828ac42, type: 2}

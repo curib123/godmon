@@ -35,7 +35,6 @@ namespace Aevareth.Editor
                         throw new InvalidOperationException("The saved monster tabs are incomplete: " + path);
                     foreach (string field in new[] { "_monsterTabButtons", "_monsterTabLabels", "_monsterTabIndicators", "_monsterTabIcons" })
                         data.FindProperty(field).arraySize = 3;
-                    data.FindProperty("_finalFormPortraitScale").floatValue = 1.5f;
                     PlaceShowcaseTabs(buttons);
                     data.ApplyModifiedPropertiesWithoutUndo();
                     UnityEngine.Object.DestroyImmediate(evolution.gameObject);

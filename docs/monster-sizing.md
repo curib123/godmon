@@ -42,16 +42,10 @@ without a dedicated field use the shared defaults. `HeroViewportWidth` and
 All of these context settings apply to every stage together.
 
 The main Home and Codex portraits project each monster's foot contact onto
-the painted floor circle. Their separate `HeroStageMagnification` setting
-enlarges the displayed Stage 1, 2 and 3 forms by 1.25×, 1.5× and 1.5×.
-Stages 1 and 2 fit within the space available around the circle. Stage 3
-keeps its full magnification on small screens, where wings or tails can extend
-beyond the frame.
-
-The shared Monster View Overview can add up to 50% to the fitted Stage 3
-portrait. The portrait keeps its painted foot contact and scales within the
-space below the nameplate and available frame width. Skills and Stats keep the
-standard hero layout.
+the painted floor circle. The standard stage ratios set the target body size.
+Every stage can scale down uniformly to fit the space around that contact,
+including wide wings and tall horns. Codex Overview, Skills and Stats share
+the same portrait frame.
 
 Foot placement uses the visible rectangle's bottom center or the artist's
 normalized contact override. `FitInRect` preserves the authored slot with

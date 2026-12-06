@@ -112,7 +112,6 @@ namespace Aevareth.Tests.EditMode
             try
             {
                 var art = portrait.GetComponent<Image>();
-                float[] stageTargets = { 1.25f, 1.5f, 1.5f };
                 var clearance = new Rect(0f, 0f, 4000f, 4000f);
                 var ground = new Vector2(2000f, 1000f);
                 for (int stage = 1; stage <= MonsterGrowth.MaxEvolutionStage; stage++)
@@ -125,17 +124,16 @@ namespace Aevareth.Tests.EditMode
                         Vector2 prior = sizing.FitSpriteSize(sprite, visible, reference, context);
                         MonsterSilhouetteLayout.FitHero(art, sprite, visible, ground, reference, clearance, context);
                         Vector2 body = Vector2.Scale(art.rectTransform.rect.size, visible.size);
-                        Vector2 expected = Vector2.Scale(prior, visible.size) * stageTargets[stage - 1];
+                        Vector2 expected = Vector2.Scale(prior, visible.size);
                         Assert.That(Vector2.Distance(body, expected), Is.LessThan(.01f),
-                            $"{context} Stage {stage} should reach its target when the full silhouette fits.");
+                            $"{context} Stage {stage} uses the standard portrait size when there is room.");
 
                         var compactClearance = new Rect(ground.x - 50f, ground.y - 10f, 100f, 160f);
                         MonsterSilhouetteLayout.FitHero(art, sprite, visible, ground, reference, compactClearance, context);
                         body = Vector2.Scale(art.rectTransform.rect.size, visible.size);
-                        if (stage == MonsterGrowth.MaxEvolutionStage)
-                            Assert.That(Vector2.Distance(body, expected), Is.LessThan(.01f), "Stage 3 keeps its full 1.5× scale at the viewport edge.");
-                        else
-                            Assert.That(body.x, Is.LessThanOrEqualTo(compactClearance.width + .01f), "Earlier stages fit the available portrait width.");
+                        Assert.That(body.x, Is.InRange(.01f, compactClearance.width + .01f));
+                        Assert.That(body.y, Is.InRange(.01f, compactClearance.height + .01f));
+                        Assert.That(art.rectTransform.anchoredPosition, Is.EqualTo(ground));
                     }
                 }
             }

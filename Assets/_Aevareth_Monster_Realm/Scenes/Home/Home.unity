@@ -252470,7 +252470,6 @@ MonoBehaviour:
   - {fileID: 1455210499}
   - {fileID: 1652423368}
   _monsterHeroSlot: {fileID: 1307560210}
-  _finalFormPortraitScale: 1.5
   _monsterHpBar: {fileID: 1171099451}
   _unknownHeroBackground: {fileID: 7009187376507514735, guid: bc571acdc8b9d9b478e4a8618bcc258a, type: 3}
   _monsterFormArt:

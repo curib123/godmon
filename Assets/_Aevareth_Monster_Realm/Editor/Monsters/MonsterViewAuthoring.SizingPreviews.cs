@@ -54,7 +54,7 @@ namespace Aevareth.Editor
 
                     details.Open(session, "leafkit", null);
                     InvokeSizing(details, "ShowOwnedLibrary");
-                    if (details.ResultCount != 3) throw new InvalidOperationException("The three-monster collection fixture was not bound.");
+                    if (details.ResultCount != 2) throw new InvalidOperationException("The two reserve monsters were not bound.");
                     var card = details.GetComponentsInChildren<MonsterCodexCard>().Single(value => value.name == "CodexEntry_leafkit");
                     CaptureSizing(canvas, output, "collection", stage, active, card.Art, details.ApplyLayout);
                     details.Close();
@@ -177,8 +177,9 @@ namespace Aevareth.Editor
             string progress = string.Join(",", new[] { "leafkit", "aquafin", "flampio" }.Select(id =>
                 "{\"monsterId\":\"" + id + "\",\"experience\":" + experience + "}"));
             string path = Path.Combine(output, name + "-fixture.json");
-            File.WriteAllText(path, "{\"version\":" + WorldSession.CurrentSaveVersion + ",\"coins\":100000,\"activeMonsterId\":\"leafkit\",\"capturedMonsterIds\":[" + ids +
-                "],\"equippedMonsterIds\":[" + ids + "],\"seenMonsterIds\":[\"aquafin\"],\"completedNodes\":[\"verdant-reach/guardian\"],\"monsterExperience\":[" + progress + "]}");
+            string lead = collection ? "aquafin" : "leafkit";
+            File.WriteAllText(path, "{\"version\":" + WorldSession.CurrentSaveVersion + ",\"coins\":100000,\"activeMonsterId\":\"" + lead + "\",\"capturedMonsterIds\":[" + ids +
+                "],\"equippedMonsterIds\":[\"" + lead + "\"],\"seenMonsterIds\":[\"aquafin\"],\"completedNodes\":[\"verdant-reach/guardian\"],\"monsterExperience\":[" + progress + "]}");
             return path;
         }
 

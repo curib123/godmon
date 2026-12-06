@@ -57,28 +57,24 @@ namespace Aevareth.UI
             return (Vector2)artParent.InverseTransformPoint(world) - artParent.rect.min;
         }
 
-        /// <summary>Magnifies the main portrait about its feet. Final forms may extend beyond the viewport.</summary>
+        /// <summary>Fits the main portrait within the safe space around its painted ground contact.</summary>
         public static void FitHero(Image image, Sprite sprite, Rect visible, Vector2 ground, Vector2 referenceMaximum,
-            Rect clearance, MonsterSizeContext context, float referenceHeadroom = float.PositiveInfinity)
+            Rect clearance, MonsterSizeContext context)
         {
             if (image == null) return;
             FitTinted(image, sprite, visible, ground, referenceMaximum, image.color, context);
             var sizing = MonsterStageSizing.Load();
-            if (sizing == null || !sizing.TryGetForm(sprite, out _, out int stage)) return;
+            if (sizing == null || !sizing.TryGetForm(sprite, out _)) return;
 
             var rect = image.rectTransform;
             visible = sizing.VisibleBounds(sprite, visible);
             Vector2 below = Vector2.Scale(rect.sizeDelta, rect.pivot - visible.min);
             Vector2 above = Vector2.Scale(rect.sizeDelta, visible.max - rect.pivot);
-            float basis = above.y > 0f ? Mathf.Min(1f, referenceHeadroom / above.y) : 1f;
-            float scale = basis * sizing.HeroMagnification(stage);
-            if (stage < Adventure.MonsterGrowth.MaxEvolutionStage)
-            {
-                if (below.x > 0f) scale = Mathf.Min(scale, (ground.x - clearance.xMin) / below.x);
-                if (above.x > 0f) scale = Mathf.Min(scale, (clearance.xMax - ground.x) / above.x);
-                if (below.y > 0f) scale = Mathf.Min(scale, (ground.y - clearance.yMin) / below.y);
-                if (above.y > 0f) scale = Mathf.Min(scale, (clearance.yMax - ground.y) / above.y);
-            }
+            float scale = 1f;
+            if (below.x > 0f) scale = Mathf.Min(scale, (ground.x - clearance.xMin) / below.x);
+            if (above.x > 0f) scale = Mathf.Min(scale, (clearance.xMax - ground.x) / above.x);
+            if (below.y > 0f) scale = Mathf.Min(scale, (ground.y - clearance.yMin) / below.y);
+            if (above.y > 0f) scale = Mathf.Min(scale, (clearance.yMax - ground.y) / above.y);
             rect.sizeDelta *= Mathf.Max(0f, scale);
         }
 
