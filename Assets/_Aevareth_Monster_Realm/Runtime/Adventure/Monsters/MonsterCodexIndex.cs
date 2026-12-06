@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Collections.ObjectModel;
 using System.Linq;
 using UnityEngine;
 
@@ -92,10 +91,16 @@ namespace Aevareth.Adventure
         public IReadOnlyList<BattleSkill> SkillProgression => SkillLearning.Progression(Monster, _instanceSkills);
         public MonsterStats CompanionStats { get; }
         public int CompanionHp { get; }
-        private readonly IReadOnlyDictionary<string,int> _uses;
+        private readonly IReadOnlyDictionary<string, int> _spent;
         private readonly IReadOnlyList<InstanceSkillUnlock> _instanceSkills;
         public int GetSkillUnlockLevel(BattleSkill skill) => SkillLearning.UnlockLevel(Monster, skill, _instanceSkills);
-        public int GetSkillUses(BattleSkill skill)=>skill!=null&&_uses.TryGetValue(skill.Id,out int uses)?uses:-1;
+        public int GetSkillUses(BattleSkill skill)
+        {
+            var known = BattleSkills.Find(skill?.Id);
+            if (!Owned || known == null || !SkillLearning.FullCatalogUnlocked && !KnownSkills.Contains(known)) return -1;
+            return _spent != null && _spent.TryGetValue(known.Id, out int spent)
+                ? Math.Max(0, known.MaxUses - spent) : known.MaxUses;
+        }
         internal MonsterCodexEntry(int number,MonsterDefinition monster,bool discovered,bool owned,IEnumerable<string> habitats,WorldProgress progress)
         {
             Number=number;Monster=monster;Discovered=discovered;Owned=owned;
@@ -116,18 +121,13 @@ namespace Aevareth.Adventure
                     }
             }
             Forms=forms.AsReadOnly();
-            var skills=new List<BattleSkill>();
-            if(owned)foreach(string id in progress.GetKnownSkillIds(monster)){var skill=BattleSkills.Find(id);if(skill!=null)skills.Add(skill);}
-            KnownSkills=skills.AsReadOnly();
-            var equipped=new List<BattleSkill>();
-            var uses=new Dictionary<string,int>(StringComparer.Ordinal);
+            KnownSkills = owned ? progress.GetKnownSkills(monster) : Array.Empty<BattleSkill>();
+            EquippedSkills = owned ? progress.GetEquippedSkills(monster) : Array.Empty<BattleSkill>();
             if(owned)
             {
                 CompanionStats=progress.GetMonsterStats(monster);CompanionHp=progress.GetMonsterHp(monster);
-                equipped.AddRange(progress.GetEquippedSkills(monster));
-                foreach(var skill in skills)uses[skill.Id]=progress.GetSkillUses(Id,skill);
+                _spent = progress.SnapshotSpentMoves(Id);
             }
-            EquippedSkills=equipped.AsReadOnly();_uses=new ReadOnlyDictionary<string,int>(uses);
         }
     }
     public sealed class MonsterCodexForm

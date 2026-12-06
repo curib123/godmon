@@ -31,10 +31,8 @@ namespace Aevareth.UI
                 count++;
                 int missingHp = Math.Max(0, progress.GetMonsterStats(monster).MaxHp - progress.GetMonsterHp(monster));
                 int missingUses = 0;
-                foreach (string id in progress.GetKnownSkillIds(monster))
+                foreach (var skill in progress.GetKnownSkills(monster))
                 {
-                    BattleSkill skill = BattleSkills.Find(id);
-                    if (skill == null) continue; // Future save records stay intact and have no invented capacity.
                     maximum += skill.MaxUses;
                     missingUses += skill.MaxUses - progress.GetSkillUses(monster.Id, skill);
                 }

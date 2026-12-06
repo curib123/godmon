@@ -71,15 +71,17 @@ namespace Aevareth.Adventure
                 hp = Math.Min(maximum, hp + whole);
                 fraction = Math.Max(0, bounded - whole);
             }
-            if (validInterval && HasMissingSkillUses(monster))
+            int missingSkillCharges = SkillRecoveryCharges(monster);
+            if (validInterval && missingSkillCharges > 0)
             {
-                double restored = Math.Min(SkillRecoveryCharges(monster), skillFraction +
+                double restored = Math.Min(missingSkillCharges, skillFraction +
                     (now - previous.UtcTicks) / (TimeSpan.TicksPerSecond * SkillRecoverySecondsPerCharge));
                 int whole = (int)Math.Floor(restored + 1e-9);
                 skillsChanged = RecoverSkillCharges(monster, whole);
+                missingSkillCharges -= whole;
                 skillFraction = Math.Max(0, restored - whole);
             }
-            bool skillsMissing = HasMissingSkillUses(monster);
+            bool skillsMissing = missingSkillCharges > 0;
             if (!skillsMissing) skillFraction = 0;
             if (hp >= maximum) fraction = 0;
             if (hp >= maximum && !skillsMissing)

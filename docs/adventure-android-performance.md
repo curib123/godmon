@@ -10,6 +10,12 @@ A paired Windows Unity run of the full 25-world Atlas route reduced the first At
 update p95 was similar. Use the device procedure below to measure Android frame pacing and thermal behavior.
 [Baseline](../Logs/GameplayOptimization/baseline.xml) · [Candidate](../Logs/GameplayOptimization/candidate.xml)
 
+With the legacy full-cheat backup imported into scoped Windows Unity storage, 20 steady recovery checks took
+561.5 ms before the fix and 40.6 ms after it. The world save shrank from 1,387,665 bytes to 128,678 bytes after saving.
+The test player grants the library from the published catalog and only tracks actual spent skill charges. The
+legacy backup test checks all 25 worlds and all 174 companions, including each companion's equipped moves.
+[Legacy save run](../Logs/GameplayOptimization/cheat-baseline.xml) · [Optimized save run](../Logs/GameplayOptimization/cheat-candidate.xml)
+
 The isolated adventure APK uses `com.aevareth.monster.adventure.test`. A profile requires an instrumented build, an explicit launch label and a physical phone. Ordinary builds exclude the sampler. Playtest APKs started from their launcher do not collect a profile.
 
 ## Build and identify the pair

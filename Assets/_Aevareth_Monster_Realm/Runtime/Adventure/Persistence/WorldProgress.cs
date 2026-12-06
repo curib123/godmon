@@ -200,7 +200,7 @@ namespace Aevareth.Adventure
         {
             var copy = new WorldProgress(CurrentMapId, _completedNodes, _storyFlags, _capturedMonsterIds, Coins,
                 _currentNodes, ActiveMonsterId, _monsterExperience, _seenMonsterIds, _facings, _depletedWildNodes,
-                _monsterHealth, _farmSlots, _statAllocations, _learnedSkills, _equippedSkills, _skillUses.Values, _skillSeed, _monsterSkillSeeds, _monsterRecovery.Values,
+                _monsterHealth, _farmSlots, _statAllocations, _learnedSkills, _equippedSkills, SkillUses, _skillSeed, _monsterSkillSeeds, _monsterRecovery.Values,
                 _inventory,_commerceTransactions,_commerceClaims,PendingItemBattle,_equippedMonsterIds,Crystals,
                 _fixedSkillSlots,PendingProgression.Values,MonsterForms,WildEncounterGenerations,InstanceSkillUnlocks,_legacyInstanceSeed);
             copy.Periodic = Periodic.Clone();
