@@ -22,7 +22,7 @@ MARKERS = {'charge': [('leaf 1 gathers', ('Six leaves gathering', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'leaf', 63000, MARKERS)
+    return crisp_score(SKILL_ID, 63000, MARKERS)
 
 
 if __name__ == '__main__':

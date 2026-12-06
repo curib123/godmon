@@ -19,7 +19,7 @@ MARKERS = {'charge': [('storm frame 1', ('Electric buildup overhead', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'bolt', 70000, MARKERS)
+    return crisp_score(SKILL_ID, 70000, MARKERS)
 
 
 if __name__ == '__main__':

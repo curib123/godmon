@@ -162,6 +162,15 @@ class Timeline(unittest.TestCase):
 
 
 class Catalog(unittest.TestCase):
+    def test_production_skills_have_distinct_material_arrangements(self):
+        from anime_sfx import gestures, native_gaps
+
+        handmade = {'poison-venomglass-dart', 'poison-venom-rupture'}
+        self.assertFalse(gestures.SCORES.keys() & native_gaps.SCORES.keys())
+        profiles = gestures.SCORES | native_gaps.SCORES
+        phases = [profiles[skill_id][2] for skill_id in runner.SKILLS if skill_id not in handmade]
+        self.assertEqual(len(phases), len(set(phases)), 'Changing the random seed alone is not a new skill score.')
+
     def test_rendering_one_skill_preserves_the_other_sync_fixture_entries(self):
         retained = {'skill': 'grass-thornbind', 'cues': [{'phase': 'impact', 'path': 'kept.wav',
                      'beats': [{'name': 'unchanged', 'seconds': .12, 'normalized': .5}]}]}

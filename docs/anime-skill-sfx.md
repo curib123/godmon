@@ -1,28 +1,29 @@
 # Skill SFX
 
-The selected design is option 1: crisp anime. All twelve production skills use their
-existing five cast cues (charge, release, impact, block, recovery). Grove Focus,
-Root Aegis and Thornbind also retain their existing hit/expiry cues: 66 WAVs total.
+All 125 production skills use their five cast cues (charge, release, impact, block,
+recovery). Persistent effects retain their hit and expiry cues. The production
+roster references 666 phase cues, plus 152 separately timed strike slices.
 
 ## Sound and ownership
 
-`tools/audio/<skill>.py` owns each skill's arrangement and named animation frames.
-`tools/audio/anime_sfx/crisp.py` supplies short material attacks, bodies and tails:
+`tools/audio/<skill>.py` and the saved pipeline prefabs own the timing of the
+animation beats. `tools/audio/anime_sfx/gestures.py` and `native_gaps.py` give
+each skill its own material arrangement. `crisp.py` voices the gestures:
 
 | Skills | Material character |
 | --- | --- |
-| Leaf Dart / Seed Lance | Leaf flicks and fine twig hits / denser seed-pod punctures |
-| Grove Focus / Root Aegis / Thornbind | Soft canopy taps / interlocking bark clacks / sharp vine snaps |
-| Pressure Needle | Narrow rushing water and a fuller wet pressure slap |
-| Lightning Dash / Lightning Strike | Fast sparse arcs / heavier electrical crack and thunder body |
-| Skyfang Blitz | Wind rushes, pressure kicks and brief burst accents |
-| Moonclaw Rend / Nightraven Volley | Close fibre rips and a final slam / fluttering wings and short pecks |
-| Orbitfall Breaker | Focused pressure knocks and weightier smash accents |
+| Leaf Dart / Root Aegis | Reed flick and twig snap / bark plates interlock with a hollow knock |
+| Pressure Needle / Breakwater Tsunami | Narrow jet and wet puncture / a visible swell followed by a heavy wave crash |
+| Lightning Dash / Lightning Strike | Sparse zip and crack / a longer electrical snap with a thunder body |
+| Glacier Needle / Needlestorm Rain | One brittle shatter / four distinct bright taps with powder behind them |
+| Pyreclaw Swipe / Cinderstorm Nova | Dry burning rake / expanding combustion and heavy cinders |
+| Abyssal Orb / Prism Mind Ward | Falling pressure and a hollow hit / soft glass panes and a damped barrier rim |
 
-Charge beds use broad, low-resonance air. Impacts have a clear transient with a
-short midrange body; blocks are filtered and lighter. Recovery and status expiry
-are brief material gestures. The score omits the previous sustained FM whines,
-musical pads, creature imitations and long shifted reverb tails.
+Each phase uses a lead gesture and a shorter response. Releases emphasize the
+movement. Impacts pair a clear transient with a short midrange body. Blocks
+absorb or deflect the same material through a damped barrier. Recovery and status
+expiry are brief. Venomglass Dart and Venom Rupture have dedicated glass-and-liquid
+arrangements.
 
 The existing `SkillScore` / `Cue` toolkit remains the timing and mastering owner:
 saved-prefab phase markers, sprite-track frames, the normal 65 ms impact hold,
@@ -32,10 +33,9 @@ critical hits shift those accents 35 ms early, and reduced motion shifts them
 65 ms late, because the existing runtime hold differs.
 
 The existing player owns its three voices, authored pitch of 1, phase gains,
-music ducking, mute and cancellation. This revision changes audio data and offline
-tools, with no gameplay, animation, mixer or prefab changes. All clip GUIDs and
-import settings are retained: 48 kHz mono 16-bit PCM, Decompress On Load, no
-preload. No runtime synthesis, recordings or packages were added.
+music ducking, mute and cancellation. The clips retain their GUIDs and existing
+import settings (48 kHz mono 16-bit PCM, Decompress On Load, no preload). The
+score uses original offline synthesis.
 
 ## Rendering and checking
 
@@ -50,9 +50,9 @@ preload. No runtime synthesis, recordings or packages were added.
    `LightningDashAudioTests`, `BattleSoundMixTests`, then PlayMode
    `SkillSfxPlaybackTests`.
 
-The fixture contains 129 verified transients. EditMode checks the imported samples,
+EditMode checks the fixture's verified transients against the imported samples,
 saved clip bindings, beat timing, phase windows, endpoints, headroom and uniqueness.
-PlayMode casts all twelve skills and checks phase starts, block selection, music
+PlayMode casts the production roster and checks phase starts, block selection, music
 ducking, quiet cast-end handoffs, interruption and clean recasting. Its isolated
 audio scene owns an AudioListener.
 

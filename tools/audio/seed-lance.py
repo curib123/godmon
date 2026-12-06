@@ -19,7 +19,7 @@ MARKERS = {'charge': [('seed 1 aligns', ('Seeds align tip to tail', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'seed', 68000, MARKERS)
+    return crisp_score(SKILL_ID, 68000, MARKERS)
 
 
 if __name__ == '__main__':

@@ -16,12 +16,6 @@ from .unity_yaml import REPO, ROOT
 
 SPECS = os.path.join(ROOT, 'Data', 'Adventure', 'Skills', 'Pipeline', 'skill-production-specs.json')
 KINDS = {'Ranged': 0, 'Direct': 1, 'Buff': 2, 'Shield': 3, 'Debuff': 4}
-# Element -> crisp material; Grass and Dark alternate by category so a ranged and a direct skill never share a palette.
-MATERIALS = {'Grass': ('thorn', 'root'), 'Air': ('air', 'air'), 'Electric': ('bolt', 'dash'), 'Fire': ('fire', 'fire'),
-             'Ice': ('ice', 'ice'), 'Water': ('water', 'water'), 'Dark': ('raven', 'claw'), 'Light': ('light', 'light'),
-             'Poison': ('poison', 'poison'), 'Psychic': ('psychic', 'psychic'),
-             'Land': ('terra', 'terra'), 'Dragonic': ('dragonic', 'dragonic'), 'Mythic': ('mythic', 'mythic'),
-             'Glass': ('glass', 'glass')}
 
 
 def specs():
@@ -133,17 +127,10 @@ def score(skill_id, bootstrap=None):
     s = spec(skill_id)
     if bootstrap is None:
         bootstrap = not os.path.exists(os.path.join(REPO, *s['prefab'].split('/')))
-    melee = s['category'] == 'Direct'
-    # A production spec may explicitly select an existing material language (Leaf Dart's crisp leaf texture is reused by
-    # Leafsplit Volley). The id-specific seed still makes every composed sequence unique.
     seed = 40000 + zlib.crc32(skill_id.encode('utf-8')) % 50000
     designed = SkillScore(skill_id, SpecTimeline(s), _paths(s)) if bootstrap else SkillScore(skill_id)
     events = arrangement(s)
-    if skill_id in native_gaps.SCORES:
-        composed = native_gaps.score(skill_id, seed, events, designed)
-    else:
-        kind = s.get('material') or MATERIALS[s['element']][1 if melee else 0]
-        composed = crisp.score(skill_id, kind, seed, events, s=designed)
+    composed = crisp.score(skill_id, seed, events, s=designed)
     if int(s['hits']) > 1:
         for phase in ('impact', 'block'):
             cue = composed.cues[phase]

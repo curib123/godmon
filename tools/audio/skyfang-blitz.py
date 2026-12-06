@@ -23,7 +23,7 @@ MARKERS = {'charge': [('wind frame 1', ('Wind gathers underfoot', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'air', 71000, MARKERS)
+    return crisp_score(SKILL_ID, 71000, MARKERS)
 
 
 if __name__ == '__main__':

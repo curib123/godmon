@@ -18,7 +18,7 @@ MARKERS = {'charge': [('charge frame 1', ('Lightning charge', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'dash', 64000, MARKERS)
+    return crisp_score(SKILL_ID, 64000, MARKERS)
 
 
 if __name__ == '__main__':

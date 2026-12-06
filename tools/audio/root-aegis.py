@@ -24,7 +24,7 @@ MARKERS = {'charge': [('bark plate 1', 'preparation', True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'root', 66000, MARKERS)
+    return crisp_score(SKILL_ID, 66000, MARKERS)
 
 
 if __name__ == '__main__':

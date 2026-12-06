@@ -23,7 +23,7 @@ MARKERS = {'charge': [('sigil frame 1', ('Eclipse sigil winds up', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'raven', 74000, MARKERS)
+    return crisp_score(SKILL_ID, 74000, MARKERS)
 
 
 if __name__ == '__main__':

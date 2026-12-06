@@ -21,7 +21,7 @@ MARKERS = {'charge': [('ring 1 gathers', ('Gravity rings gather', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'psychic', 73000, MARKERS)
+    return crisp_score(SKILL_ID, 73000, MARKERS)
 
 
 if __name__ == '__main__':

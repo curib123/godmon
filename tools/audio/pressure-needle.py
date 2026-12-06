@@ -14,7 +14,7 @@ MARKERS = {'charge': [('needle forms', ('Pressure needle', 0), True)],
 
 
 def score():
-    return crisp_score(SKILL_ID, 'water', 69000, MARKERS)
+    return crisp_score(SKILL_ID, 69000, MARKERS)
 
 
 if __name__ == '__main__':

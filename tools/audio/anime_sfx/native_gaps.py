@@ -2,10 +2,8 @@
 
 import numpy as np
 
-from . import crisp, dsp, foley
+from . import dsp, foley
 
-
-PHASES = ('charge', 'release', 'impact', 'block', 'recovery', 'status-hit', 'status-exit')
 
 STORM_SCORES = {
     'electric-thunderhead-verdict': (158, .072, ('static grit', 'thunder-roll static', 'thunder-snap thunder-roll', 'plate static', 'static hush')),
@@ -277,63 +275,3 @@ def texture(voice, n, hz, seed):
     if storm is not None:
         return storm
     raise ValueError('Unknown foley voice ' + voice)
-
-
-def score(skill_id, seed, arrangement, designed):
-    base_hz, reply_delay, gestures = SCORES[skill_id]
-    storm = skill_id in STORM_SCORES
-    for phase, events in arrangement.items():
-        cue = designed.cue(phase)
-        phase_no = PHASES.index(phase)
-        lead, reply = gestures[phase_no].split()
-        blocked = phase == 'block'
-        charge = phase == 'charge'
-        release = phase == 'release'
-        heartwood_hit = lead == 'heartwood-break'
-        settling = phase in ('recovery', 'status-exit')
-        length = .19 if charge or settling else .24
-        if release and (storm or lead in ('grid', 'undertow', 'wyrm-breath', 'forge-quench', 'heartwood-rise', 'vault-unfold')):
-            length = cue.length
-        if storm and phase == 'impact':
-            length = .30
-        if phase == 'impact' and lead == 'vault-seal':
-            cue.trim = -2.5
-        n = dsp.samples(length)
-        if charge:
-            breath = foley.whoosh(cue.n, .012, cue.length * .68, cue.length, seed + 37,
-                                 f_lo=220 + base_hz * .8, f_hi=1900 + base_hz * 2.4,
-                                 q=.57, flutter=.16, flutter_rate=25)
-            cue.add(crisp._norm(breath), gain=.085)
-        for beat, (name, marker, verified) in enumerate(events):
-            at = crisp._position(cue, marker)
-            if not verified:
-                cue.beat(name, at, verify=False)
-                continue
-            event_seed = seed + phase_no * 137 + beat * 23
-            beat_pitch = (1.12, 1.00, .83)[beat] if heartwood_hit else 1 + beat * .16
-            if lead == 'snow-crush':
-                beat_pitch = 1 - beat * .14
-            hz = base_hz * beat_pitch * (.72 if blocked else .84 if settling else 1)
-            cutoff = 3350 if blocked else 5100
-            attack = crisp._noise(n / dsp.SR, event_seed, 480 + hz * .6, cutoff, .008)
-            body = dsp.lp(crisp._norm(texture(lead, n, hz, event_seed + 2)), cutoff) * .63
-            tail = np.zeros(n)
-            reply_sound = dsp.lp(crisp._norm(texture(reply, n, hz * 1.22, event_seed + 3)), cutoff - 500)
-            dsp.place(tail, reply_sound, reply_delay * (.65 if blocked else 1), gain=.33 if settling else .26)
-            if phase in ('impact', 'block'):
-                # Reinforce the audible contact on a small speaker before the textured reply.
-                body += crisp._body(n, event_seed + 7, 120 + hz * .18, .043) * .29
-            if phase == 'impact':
-                contact = crisp._noise(n / dsp.SR, event_seed + 11, 200 + hz * .35, 2200 + hz, .063, .004)
-                body += contact * (.24 if lead == 'vault-seal' else .51 if heartwood_hit else .72)
-            if charge or settling:
-                body *= dsp.expdecay(n, .026 if charge else .051)
-                tail *= dsp.expdecay(n, .052 if charge else .088)
-            gain = .55 if charge else .72 if release else .47 if settling else 1
-            if heartwood_hit:
-                gain *= (.83, 1.02, 1.19)[beat]
-            attack_gain = .39 if lead == 'needle-tip' else .43 if heartwood_hit else .41 if settling else .59
-            cue.hit(name, at, attack * attack_gain, body, tail, gain=gain)
-        cue.tail_fade = .025 if charge or release else .06
-        cue.notes = lead + ' with a ' + reply + ' reply, aligned to the authored ' + phase + ' markers'
-    return designed

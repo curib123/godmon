@@ -24,7 +24,7 @@ def score():
                                    contact=2.1 / 2.7, recovery=2.5 / 2.7)
         prefix = Path('Assets/_Aevareth_Monster_Realm/Audio/Skills/V2')
         designed = SkillScore(SKILL_ID, timeline, {p: str(prefix / (SKILL_ID + '-' + p + '.wav')) for p in MARKERS})
-    return crisp_score(SKILL_ID, 'psychic', 91623, MARKERS, s=designed)
+    return crisp_score(SKILL_ID, 91623, MARKERS, s=designed)
 
 
 if __name__ == '__main__':

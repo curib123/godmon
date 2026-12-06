@@ -20,7 +20,7 @@ MARKERS = {'charge': [('wolf frame 1', ('Shadow wolf gathers', 0), True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'claw', 72000, MARKERS)
+    return crisp_score(SKILL_ID, 72000, MARKERS)
 
 
 if __name__ == '__main__':

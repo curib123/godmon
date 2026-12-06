@@ -20,8 +20,9 @@ def score():
     charge = s.cue('charge')
     n = charge.n
     charge.notes = 'Dry toxic spines flex and lock around the still-visible caster; no sustained pitched carrier.'
-    tension = foley.crumple(n, 460, 89301, lo=280, hi=4200, bands=5, grain=.003)
-    charge.add(norm(tension) * dsp.swell(n, 0, charge.length * .65, charge.length), gain=.24,
+    tension = foley.crumple(n, 580, 89301, lo=360, hi=3600, bands=5, grain=.004)
+    tension += foley.bubbles(n, 27, 89302, r_min=2.3, r_max=6.0, rise=.22) * .24
+    charge.add(norm(tension) * dsp.swell(n, 0, charge.length * .62, charge.length), gain=.21,
                layer='dry toxic-spine tension')
     for frame in range(4):
         at = charge.frame('Toxin spines gather', frame)
@@ -33,9 +34,10 @@ def score():
     n = release.n
     release.notes = 'One close shoulder push leads a short low hiss; the caster travels to the target.'
     release.beat('venom shoulder launch', release.frame('Venom shoulder rush', 0))
-    release.add(norm(foley.knock(n, 0, 89331, f=380, decay=.013)), gain=.5, layer='shoulder push')
-    release.add(norm(foley.whoosh(n, 0, .055, release.length * .88, 89332, f_lo=190, f_hi=2400, q=.6)),
-                gain=.44, layer='short lunge hiss')
+    release.add(norm(foley.wood_snap(n, 0, 89331, f0=465, size=.72)), gain=.47, layer='spines snap forward')
+    rush = dsp.sweep_band(dsp.noise(n, 89332, 'pink'), 1890, 390, .79)
+    release.add(norm(rush) * dsp.swell(n, 0, .065, release.length * .92),
+                gain=.49, layer='downward lunge hiss')
     release.add(norm(foley.crumple(n, 320, 89333, lo=550, hi=3400, bands=4, grain=.002)) * dsp.expdecay(n, .11),
                 gain=.14, layer='spines cutting air')
 
@@ -43,11 +45,11 @@ def score():
     n = impact.n
     impact.notes = 'One body puncture and wet pressure rupture; later liquid and spine scatter is decorative.'
     impact.beat('spine puncture and rupture', impact.at(s.tl.contact))
-    impact.add(norm(foley.thump(n, 0, 142, 89351, decay=.052, harmonics=.38, click=.16)), gain=.57,
+    impact.add(norm(foley.thump(n, 0, 173, 89351, drop=1.58, decay=.056, harmonics=.66, click=.12)), gain=.63,
                layer='body puncture')
-    impact.add(norm(foley.wood_snap(n, 0, 89352, f0=760, size=.5)), gain=.3, layer='toxic spine crack')
-    impact.add(norm(foley.splash(n, 0, 89353, size=.68, droplets=7, spread=.13)) * dsp.expdecay(n, .105),
-               gain=.58, layer='wet venom pressure rupture')
+    impact.add(norm(foley.wood_snap(n, 0, 89352, f0=610, size=.6)), gain=.36, layer='toxic spine crack')
+    splash = foley.splash(n, 0, 89353, size=.79, droplets=8, spread=.09)
+    impact.add(norm(dsp.lp(splash, 3600)) * dsp.expdecay(n, .095), .013, .57, 'wet venom pressure rupture')
     scatter = impact.at(.68)
     impact.beat('liquid and spine scatter', scatter)
     impact.add(norm(foley.knock(n, 0, 89354, f=1850, decay=.006)), scatter, .16, 'scattered spine edge')
@@ -58,8 +60,8 @@ def score():
     n = block.n
     block.notes = 'A padded shield knock and dry deflection; no successful puncture or Poison combo layer.'
     block.beat('shield catches the spines', 0)
-    block.add(norm(foley.knock(n, 0, 89371, f=540, decay=.022)), gain=.6, layer='shield knock')
-    block.add(norm(foley.wood_snap(n, 0, 89372, f0=680, size=.45)), gain=.3, layer='deflected dry spines')
+    block.add(norm(foley.knock(n, 0, 89371, f=486, decay=.031)), gain=.63, layer='shield knock')
+    block.add(norm(foley.wood_snap(n, 0, 89372, f0=770, size=.39)), .013, .32, 'deflected dry spines')
     block.add(norm(dsp.lp(foley.crumple(n, 260, 89373, lo=650, hi=3600, bands=4, grain=.002), 2800)) *
               dsp.expdecay(n, .055), gain=.16, layer='shield-side debris')
 
@@ -67,7 +69,7 @@ def score():
     n = recovery.n
     recovery.notes = 'Spent spines loosen and dissolve as the caster returns to its exact anchor.'
     recovery.beat('spent spines dissolve', recovery.frame('Spent spines dissolve', 0))
-    recovery.add(norm(foley.knock(n, 0, 89391, f=670, decay=.008)), gain=.3, layer='spines release')
+    recovery.add(norm(foley.knock(n, 0, 89391, f=587, decay=.013)), gain=.37, layer='spines release')
     recovery.add(norm(foley.crumple(n, 420, 89392, lo=380, hi=3900, bands=5, grain=.0025)) *
                  dsp.expdecay(n, .048), gain=.28, layer='dry spine dissolution')
     recovery.add(norm(foley.whoosh(n, 0, .018, min(.17, recovery.length * .7), 89393, f_lo=250, f_hi=1300, q=.55)),
@@ -78,8 +80,8 @@ def score():
     combo.beats = [dict(beat) for beat in impact.beats]
     combo.layers = list(impact.layers)
     combo.notes = 'Confirmed Poison consumption adds one short pressure pop at the existing puncture; one gameplay hit.'
-    combo.add(norm(foley.thump(combo.n, 0, 106, 89411, drop=3.1, decay=.05, harmonics=.7, click=.08)),
-              .032, .5, 'consumed Poison pressure pop')
+    combo.add(norm(foley.thump(combo.n, 0, 155, 89411, drop=2.04, decay=.046, harmonics=.72, click=.08)),
+              .033, .53, 'consumed Poison pressure pop')
     combo.add(norm(dsp.lp(foley.splash(combo.n, 0, 89412, size=.35, droplets=2, spread=.035), 2900)) *
               dsp.expdecay(combo.n, .025), gain=.18, layer='compressed venom release')
     return s

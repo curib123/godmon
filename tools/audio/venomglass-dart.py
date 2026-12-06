@@ -21,7 +21,8 @@ def score():
         n, seed = cue.n, 88100 + index * 97
         if phase == 'charge':
             cue.notes = 'Viscous droplets gather; short glass facets lock to the four charging frames.'
-            cue.add(norm(foley.bubbles(n, 18, seed, r_min=2, r_max=5)) * dsp.swell(n, 0, .35, cue.length), gain=.025, layer='liquid tension')
+            cue.add(norm(foley.bubbles(n, 31, seed, r_min=1.7, r_max=4.6, rise=.23)) *
+                    dsp.swell(n, 0, .31, cue.length), gain=.095, layer='liquid climbs into the glass facets')
             texture = foley.crumple(n, 500, seed + 30, lo=400, hi=3600, bands=4, grain=.002)
             cue.add(norm(texture) * dsp.swell(n, 0, .35, cue.length), gain=.32, layer='viscous gathering')
             for frame in range(4):
@@ -31,15 +32,17 @@ def score():
         elif phase == 'release':
             cue.notes = 'A dry glass flick leads a narrow, liquid-edged rush.'
             cue.beat('thorn release', 0)
-            cue.add(norm(foley.glass(n, 0, 1180, seed, decay=.018)), gain=.52, layer='glass flick')
-            cue.add(norm(foley.whoosh(n, 0, .035, cue.length * .85, seed + 1, f_lo=850, f_hi=3600, q=.65)), gain=.38, layer='helical wake')
+            cue.add(norm(foley.glass(n, 0, 875, seed, decay=.027)), gain=.51, layer='glass flick')
+            wake = dsp.sweep_band(dsp.noise(n, seed + 1), 840, 3500, 1.4)
+            cue.add(norm(wake) * dsp.swell(n, 0, .046, cue.length * .9), gain=.44, layer='tight spinning wake')
             cue.add(norm(foley.bubbles(n, 24, seed + 2, r_min=1, r_max=2.8)) * dsp.expdecay(n, .14), gain=.1, layer='venom beads')
         elif phase == 'impact':
             cue.notes = 'One puncture at contact, followed by restrained wet glass fragments; no additional gameplay hits.'
             cue.beat('venomglass puncture', 0)
             cue.add(norm(foley.thump(n, 0, 160, seed, decay=.045, harmonics=.25, click=.12)), gain=.45, layer='puncture body')
-            cue.add(norm(foley.glass(n, 0, 1740, seed + 1, decay=.045)), gain=.28, layer='brittle fracture')
-            cue.add(norm(foley.splash(n, 0, seed + 2, size=.5, droplets=5, spread=.12)) * dsp.expdecay(n, .11), gain=.5, layer='venom splash')
+            cue.add(norm(foley.glass(n, 0, 1250, seed + 1, decay=.027)), gain=.42, layer='brittle fracture')
+            splash = foley.splash(n, 0, seed + 2, size=.47, droplets=7, spread=.084)
+            cue.add(norm(dsp.lp(splash, 4150)) * dsp.expdecay(n, .090), .008, .58, 'venom splash')
             at = cue.at(.67)
             cue.beat('liquid spray', at, verify=False)
             cue.add(norm(foley.bubbles(n, 38, seed + 3, r_min=.7, r_max=3)) * dsp.expdecay(n, .065), at, .12, 'scattered drops')
@@ -47,7 +50,13 @@ def score():
             cue.notes = 'Muffled glass skitters across the shield; no successful poison accent.'
             cue.beat('guarded ricochet', 0)
             cue.add(norm(foley.knock(n, 0, seed, f=560, decay=.02)), gain=.5, layer='shield knock')
-            cue.add(norm(dsp.lp(foley.glass(n, 0, 1350, seed + 1, decay=.04), 3400)), gain=.25, layer='deflected glass')
+            cue.add(norm(dsp.lp(foley.glass(n, 0, 1100, seed + 1, decay=.032), 3400)), .011, .29,
+                    'deflected glass')
+        else:
+            cue.notes = 'A bead drops as the split glass cools off.'
+            cue.beat('spent shard drops', 0)
+            cue.add(norm(foley.glass(n, 0, 780, seed, decay=.021)), gain=.42, layer='loose facet')
+            cue.add(norm(foley.drip(n, 0, radius_mm=2.3)), .032, .28, 'falling venom bead')
     return s
 
 

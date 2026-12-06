@@ -195,6 +195,11 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/RootAegis/release.wav",
      "beats": [
       {
+       "name": "release",
+       "normalized": 0.468,
+       "seconds": 0.0
+      },
+      {
        "name": "bark plate 6",
        "normalized": 0.509143,
        "seconds": 0.1029
@@ -208,11 +213,6 @@
        "name": "bark plate 8",
        "normalized": 0.652,
        "seconds": 0.46
-      },
-      {
-       "name": "release",
-       "normalized": 0.468,
-       "seconds": 0
       }
      ]
     },
@@ -919,7 +919,7 @@
       {
        "name": "release",
        "normalized": 0.3,
-       "seconds": 0
+       "seconds": 0.0
       }
      ]
     },
@@ -1024,7 +1024,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-venomglass-dart-recovery.wav",
      "beats": [
       {
-       "name": "venom dispersal",
+       "name": "spent shard drops",
        "normalized": 0.82,
        "seconds": 0
       }
@@ -4394,7 +4394,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/air-zephyr-shell-block.wav",
      "beats": [
       {
-       "name": "shield catches zephyr shell",
+       "name": "shield catches apollo's cloud shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -4481,7 +4481,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-faraday-lattice-block.wav",
      "beats": [
       {
-       "name": "shield catches faraday lattice",
+       "name": "shield catches zeus' thunder aegis",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -4568,7 +4568,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ember-mantle-block.wav",
      "beats": [
       {
-       "name": "shield catches ember mantle",
+       "name": "shield catches hephaestus' aegis",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -4805,7 +4805,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-glacial-bastion-block.wav",
      "beats": [
       {
-       "name": "shield catches glacial bastion",
+       "name": "shield catches sol's svalin shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -4957,7 +4957,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/water-mirrorpool-shield-block.wav",
      "beats": [
       {
-       "name": "shield catches mirrorpool shield",
+       "name": "shield catches thetis' tide shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -5109,7 +5109,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dark-umbral-veil-block.wav",
      "beats": [
       {
-       "name": "shield catches umbral veil",
+       "name": "shield catches skuld's night shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -5196,7 +5196,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-sanctum-aegis-block.wav",
      "beats": [
       {
-       "name": "shield catches sanctum aegis",
+       "name": "shield catches jupiter's dawn shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -5283,7 +5283,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-thornshell-ward-block.wav",
      "beats": [
       {
-       "name": "shield catches thornshell ward",
+       "name": "shield catches minerva's gorgon aegis",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -5500,7 +5500,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/psychic-prism-mind-ward-block.wav",
      "beats": [
       {
-       "name": "shield catches prism mind ward",
+       "name": "shield catches sigrdrifa's rune shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -5802,7 +5802,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-strata-lock-block.wav",
      "beats": [
       {
-       "name": "shield catches strata lock",
+       "name": "shield catches heracles' stone shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -6149,7 +6149,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-overlap-coat-block.wav",
      "beats": [
       {
-       "name": "shield catches overlap coat",
+       "name": "shield catches sigurd's wyrm shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -6496,7 +6496,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/mythic-selvedge-shelter-block.wav",
      "beats": [
       {
-       "name": "shield catches selvedge shelter",
+       "name": "shield catches hera's argive shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7038,7 +7038,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-woven-bark-block.wav",
      "beats": [
       {
-       "name": "shield catches woven bark",
+       "name": "shield catches ajax's tower shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7255,7 +7255,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-plate-latch-block.wav",
      "beats": [
       {
-       "name": "shield catches plate latch",
+       "name": "shield catches mars' bronze ancile",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7407,7 +7407,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-mirror-petals-block.wav",
      "beats": [
       {
-       "name": "shield catches mirror petals",
+       "name": "shield catches perseus' mirror shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7624,7 +7624,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-geode-shell-block.wav",
      "beats": [
       {
-       "name": "shield catches geode shell",
+       "name": "shield catches achilles' gem shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7841,7 +7841,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-partition-field-block.wav",
      "beats": [
       {
-       "name": "shield catches partition field",
+       "name": "shield catches vulcan's circuit shield",
        "normalized": 0.7,
        "seconds": 0.0
       }
@@ -7993,7 +7993,7 @@
      "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-bark-palisade-block.wav",
      "beats": [
       {
-       "name": "shield catches bark palisade",
+       "name": "shield catches odin's hall shield",
        "normalized": 0.7,
        "seconds": 0.0
       }

@@ -20,7 +20,7 @@ MARKERS = {'charge': [('briars creep 1', 'preparation', True),
 
 
 def score():
-    return crisp_score(SKILL_ID, 'thorn', 67000, MARKERS)
+    return crisp_score(SKILL_ID, 67000, MARKERS)
 
 
 if __name__ == '__main__':
