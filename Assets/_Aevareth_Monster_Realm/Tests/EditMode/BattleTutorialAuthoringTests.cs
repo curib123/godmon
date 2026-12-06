@@ -81,7 +81,7 @@ namespace Aevareth.Tests.EditMode
             {
                 ("Introduction", script.Introduction), ("Skills", script.Skills), ("SkillPrompt", script.SkillPrompt), ("NoReadySkill", script.NoReadySkill),
                 ("Effectiveness", script.Effectiveness), ("Stats", script.Stats), ("Winning", script.Winning), ("RewardsExplained", script.RewardsExplained),
-                ("LevelUpExplanation", script.LevelUpExplanation), ("SkillUnlockExplanation", script.SkillUnlockExplanation),
+                ("LevelUpExplanation", script.LevelUpExplanation),
                 ("NotWon", script.NotWon), ("CaptureIntroduction", script.CaptureIntroduction), ("CaptureOpenBag", script.CaptureOpenBag),
                 ("CaptureNoPrism", script.CaptureNoPrism), ("CaptureChoosePrism", script.CaptureChoosePrism), ("CaptureThrow", script.CaptureThrow),
                 ("CaptureFailure", script.CaptureFailure), ("CaptureSuccess", script.CaptureSuccess)

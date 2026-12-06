@@ -252,23 +252,14 @@ namespace Aevareth.UI
             Set("stats", "HP +" + Math.Max(0, after.MaxHp - before.MaxHp) + " · Offense +" + Math.Max(0, after.Offence - before.Offence) +
                 " · Defense +" + Math.Max(0, after.Defence - before.Defence) + " · Critical +" +
                 ((after.CriticalChance - before.CriticalChance) * 100f).ToString("0.#") + "%");
-            var lines = new List<string>();
-            lines.AddRange(_script.LevelUpExplanation);
-            if (record.NewSkills != null && record.NewSkills.Count > 0)
+            var lines = Resolve(_script.LevelUpExplanation);
+            if (lines.Length > 0 && _battle.ResultCompanion?.Id == record.MonsterId &&
+                root.World.Progress.GetFreeStatPoints(_battle.ResultCompanion) > 0)
             {
-                var names = new List<string>();
-                foreach (BattleSkill skill in record.NewSkills) if (skill != null) names.Add(skill.DisplayName);
-                Set("newskills", string.Join(" · ", names));
-                lines.AddRange(_script.SkillUnlockExplanation);
+                root.CompleteLesson(TutorialLesson.LevelUp, LevelUpStepCount);
+                _battle.ShowTrainingTip(string.Join("\n", lines));
+                yield return GuideResultAllocation(record.MonsterId);
             }
-            if (lines.Count == 0) { _lesson = Lesson.None; yield break; }
-            // The committed progression animation has already shown the receipt; persist before the optional wording.
-            root.CompleteLesson(TutorialLesson.LevelUp, LevelUpStepCount);
-            AevarethUiRuntime.PlayCue("sfx_tutorial_complete");
-            _speakingAtResult = true;
-            yield return Speak(lines.ToArray(), null);
-            _speakingAtResult = false;
-            if (!_aborted && !_quiet) yield return GuideResultAllocation(record.MonsterId);
             _lesson = Lesson.None;
         }
 

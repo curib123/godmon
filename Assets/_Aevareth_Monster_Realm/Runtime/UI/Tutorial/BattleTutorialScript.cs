@@ -20,7 +20,7 @@ namespace Aevareth.UI
     /// <summary>
     /// Authored wording for the battle, capture and item lessons. Placeholders: {player}, {starter}, {companion}, {enemy},
     /// {skill}, {uses}, {damage}, {element}, {enemyelement}, {hp}, {offence}, {defence}, {critical}, {coins}, {experience},
-    /// {level}, {statpoints}, {stats}, {newskills}, {prism}, {chance}, {item}. Gameplay never reads this asset.
+    /// {level}, {statpoints}, {stats}, {prism}, {chance}, {item}. Gameplay never reads this asset.
     /// </summary>
     [CreateAssetMenu(menuName = "Aevareth/Battle Tutorial Script")]
     public sealed class BattleTutorialScript : ScriptableObject
@@ -48,8 +48,8 @@ namespace Aevareth.UI
         [TextArea(2, 6)] public string RewardsWithCoins, RewardsWithoutCoins;
         [TextArea(2, 6)] public string[] RewardsExplained = Array.Empty<string>();
         [Header("First level-up milestone")]
+        [Tooltip("Short lines shown on the Victory card while training points are available.")]
         [TextArea(2, 6)] public string[] LevelUpExplanation = Array.Empty<string>();
-        [TextArea(2, 6)] public string[] SkillUnlockExplanation = Array.Empty<string>();
         [TextArea(2, 6)] public string[] NotWon = Array.Empty<string>();
 
         [Header("First capture")]

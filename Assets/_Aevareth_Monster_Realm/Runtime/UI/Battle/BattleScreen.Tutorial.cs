@@ -31,6 +31,7 @@ namespace Aevareth.UI
         public MonsterDefinition PresentedPlayerMonster => _battle != null && _battle.PlayerMonster != null ? _battle.PlayerMonster : _playerMonster;
         internal MonsterDefinition ResultCompanion => _resultDisplayedMonster ?? _playerMonster;
         internal Button ResultOffenceButton => _resultStatButtons.Length > 0 ? _resultStatButtons[(int)MonsterStat.Offence] : null;
+        internal void ShowTrainingTip(string text) => SetResultNotice(text);
         public int CoinsEarnedThisBattle => _world != null && _resolved ? Math.Max(0, _world.Progress.Coins - _coinsBeforeBattle) : 0;
         public int ExperienceEarnedThisBattle =>
             _resolved && _battle?.Victory == true && PresentedPlayerMonster != null

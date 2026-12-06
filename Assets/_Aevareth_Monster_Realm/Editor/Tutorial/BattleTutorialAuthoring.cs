@@ -89,16 +89,13 @@ namespace Aevareth.Editor
             s.RewardsWithoutCoins = "Victory! {companion} earned {experience} experience.";
             s.RewardsExplained = new[]
             {
-                "Experience grows {companion}'s stats and unlocks skills. When you earn training points, you can spend them on the Victory card.",
-                "Spend coins in the Shop on healing items and Prisms."
+                "Experience grows {companion}'s stats. Earned points can be spent on the Victory card."
             };
             s.LevelUpExplanation = new[]
             {
-                "{companion} reached level {level}! Its stats grew automatically, and it earned training points.",
-                "Tap + on the Victory card to spend and save one point. Try Offense to deal more damage. HP and Defense help you survive, and Critical Chance makes big hits more frequent.",
-                "Keep any spare points for later in your companion's Growth tab at Home."
+                "Offence hits harder. HP and Defence help you last.",
+                "Critical boosts big hits. Tap + or train later at Home."
             };
-            s.SkillUnlockExplanation = new[] { "You unlocked {newskills}. Check your equipped skills before the next battle." };
             s.NotWon = new[] { "That one got away. It happens to every Wayfarer! Rest at Home to recover HP and skill uses, then let's try again." };
 
             s.CaptureIntroduction = new[]

@@ -115,12 +115,11 @@ namespace Aevareth.Tests.PlayMode
                 $"dialogue={dialogue.IsOpen}/{dialogue.CoversInput} result={screen.ResultPanelVisible}/{screen.ResultCommitted} " +
                 $"progression={screen.ProgressionPlaying} animation={screen.IsPresentingAction}\n" + string.Join("\n", transcript));
             yield return ReadDialogue(dialogue, transcript);
-            yield return WaitFor(() => dialogue.IsOpen && lesson.CurrentLesson == BattleTutorialController.Lesson.LevelUp,
-                "The first level-up explains training on the Victory card.", 45f);
-            yield return ReadDialogue(dialogue, transcript);
             var offence = FindButton("Result Add Offence");
-            yield return WaitFor(() => arrow.IsShowing && arrow.Target == offence.transform,
-                "The arrow suggests the real Offense allocation control.");
+            yield return WaitFor(() => arrow.IsShowing && arrow.Target == offence.transform && !dialogue.CoversInput,
+                "The Victory card guides training with the controls available.");
+            string tip = FindText("ResultDescription").text;
+            Assert.That(tip, Does.Contain("Offence").And.Contain("Defence").And.Contain("HP").And.Contain("Critical"));
             var starter = state.PlayerMonster;
             int free = world.Progress.GetFreeStatPoints(starter);
             var previous = world.Progress.GetAllocation(starter.Id);
@@ -140,9 +139,7 @@ namespace Aevareth.Tests.PlayMode
             StringAssert.Contains("Critical Chance", all);
             StringAssert.Contains("Now win the battle", all);
             StringAssert.Contains("Victory!", all);
-            StringAssert.Contains("stats grew automatically", all);
-            StringAssert.Contains("Offense", all);
-            StringAssert.Contains("Growth tab", all);
+            StringAssert.Contains("Experience grows", all);
             Assert.That(root.SavedProfile.BattleTutorial, Is.EqualTo(HomeTutorialStatus.Completed));
             Assert.That(new JourneyProfileStore(ProfilePath).Load().BattleTutorial, Is.EqualTo(HomeTutorialStatus.Completed), "Completion is saved.");
             Assert.That(new JourneyProfileStore(ProfilePath).Load().LevelUpTutorial, Is.EqualTo(HomeTutorialStatus.Completed));
@@ -164,10 +161,8 @@ namespace Aevareth.Tests.PlayMode
             var lesson = SceneComponent<BattleTutorialController>();
             var dialogue = SceneComponent<StoryDialogueView>();
             var arrow = SceneComponent<TutorialArrowPresenter>();
-            yield return WaitFor(() => lesson.CurrentLesson == BattleTutorialController.Lesson.LevelUp && dialogue.IsOpen,
-                "A normal battle still teaches the first real level-up.");
-            yield return ReadDialogue(dialogue, new List<string>());
-            yield return WaitFor(() => arrow.IsShowing, "The allocation suggestion becomes visible.");
+            yield return WaitFor(() => lesson.CurrentLesson == BattleTutorialController.Lesson.LevelUp && arrow.IsShowing && !dialogue.CoversInput,
+                "A normal battle teaches the first real level-up without blocking the Victory card.");
             int points = screen.Session.Progress.GetFreeStatPoints(starter);
             Assert.That(points, Is.Positive);
             yield return ReturnFromBattle();

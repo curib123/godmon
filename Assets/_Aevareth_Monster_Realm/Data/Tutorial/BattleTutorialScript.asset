@@ -59,17 +59,10 @@ MonoBehaviour:
     collected {coins} coins.
   RewardsWithoutCoins: Victory! {companion} earned {experience} experience.
   RewardsExplained:
-  - Experience grows {companion}'s stats and unlocks skills. When you earn training
-    points, you can spend them on the Victory card.
-  - Spend coins in the Shop on healing items and Prisms.
+  - Experience grows {companion}'s stats. Earned points can be spent on the Victory card.
   LevelUpExplanation:
-  - '{companion} reached level {level}! Its stats grew automatically, and it earned
-    training points.'
-  - Tap + on the Victory card to spend and save one point. Try Offense to deal
-    more damage. HP and Defense help you survive, and Critical Chance makes big hits more frequent.
-  - Keep any spare points for later in your companion's Growth tab at Home.
-  SkillUnlockExplanation:
-  - You unlocked {newskills}. Check your equipped skills before the next battle.
+  - Offence hits harder. HP and Defence help you last.
+  - Critical boosts big hits. Tap + or train later at Home.
   NotWon:
   - That one got away. It happens to every Wayfarer! Rest at Home to recover HP and
     skill uses, then let's try again.
