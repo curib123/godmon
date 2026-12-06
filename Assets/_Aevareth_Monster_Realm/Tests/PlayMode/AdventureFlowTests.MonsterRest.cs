@@ -50,8 +50,8 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(fainted.transform.Find("Rest Status").GetComponent<Text>().text, Does.Match(@"Lv\. 3 .*\d+:\d{2}"));
             var recoveryCaption = fainted.transform.Find("Rest Status").GetComponent<Text>();
             Assert.That(recoveryCaption.preferredHeight, Is.LessThanOrEqualTo(recoveryCaption.rectTransform.rect.height + 1f), "Keep the recovery clock on the card.");
-            Assert.That(fainted.GetComponentsInChildren<Text>(true).Single(t => t.name == "Rest ETA").text, Does.Contain("0 / " + MonsterStats.For(fainted.Monster, GameBalance.Current.StarterLevel).MaxHp + " HP"),
-                "The fainted first bond is raised to the starter level but keeps its zero HP.");
+            Assert.That(fainted.GetComponentsInChildren<Text>(true).Single(t => t.name == "Rest ETA").text, Does.Contain("0 / " + MonsterStats.For(fainted.Monster, 3).MaxHp + " HP"),
+                "The fainted first bond gets the returning journey's minimum level and keeps its zero HP.");
             yield return new WaitForSecondsRealtime(.1f);
             Assert.That(Quaternion.Angle(fainted.transform.Find("Rest Portrait").localRotation, Quaternion.identity), Is.GreaterThan(5f));
             CaptureRestFrame("sleeping");

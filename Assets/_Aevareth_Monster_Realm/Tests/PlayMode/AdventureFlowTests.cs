@@ -1147,8 +1147,8 @@ namespace Aevareth.Tests.PlayMode
         [UnityTest]
         public IEnumerator DefeatSavesZeroHpAndRecoversAutomaticallyAtHome()
         {
-            // The first bond never starts below the configured starter level (3: two free points).
-            int initialExperience = MonsterGrowth.ExperienceForLevel(GameBalance.Current.StarterLevel);
+            // This returning journey has a level-3 companion with two free points.
+            int initialExperience = MonsterGrowth.ExperienceForLevel(3);
             File.WriteAllText(WorldPath, "{\"version\":" + WorldSession.CurrentSaveVersion + ",\"storyFlags\":[\"realm-expansion-legacy-cohort\"],\"monsterHealth\":[{\"monsterId\":\"flampio\",\"hp\":1}],\"monsterExperience\":[{\"monsterId\":\"flampio\",\"experience\":" + initialExperience + "}]}");
             yield return OpenWildBattle(MapElement.Grass);
             yield return Click(FindButton("BattleMoveButton0")); yield return WaitForBattleAction();

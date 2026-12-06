@@ -259,6 +259,7 @@ namespace Aevareth.Tests.PlayMode
             yield return Click(FindButton("IntroductionContinueButton"));
             yield return WaitTutorial();
             Assert.That(AppRoot.Instance.SavedProfile.StarterId, Is.EqualTo(id));
+            Assert.That(AppRoot.Instance.World.Progress.GetMonsterLevel(id), Is.EqualTo(5));
             Assert.That(AppRoot.Instance.SavedProfile.OnboardingStage, Is.EqualTo(JourneyOnboardingStage.Complete));
             Assert.That(Object.FindAnyObjectByType<WorldMapScreen>().IsPlatformerOpen, Is.True);
         }

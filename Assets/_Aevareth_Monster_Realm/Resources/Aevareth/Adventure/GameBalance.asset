@@ -37,7 +37,7 @@ MonoBehaviour:
   TrainerExperienceMultiplier: 1.5
   BossExperienceMultiplier: 2.5
   BattleExperienceScale: 0.5
-  StarterLevel: 3
+  StarterLevel: 5
   OpeningEnemyMapId: verdant-reach
   OpeningEnemyNodeId: gameplay-wild-006
   FirstClearExperienceMilestones:

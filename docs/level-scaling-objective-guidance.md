@@ -15,8 +15,9 @@ This removes the severe reduction in the ten older maps without changing the
 `OpeningEnemyMapId` and `OpeningEnemyNodeId`: Verdant's required level-3
 `gameplay-wild-006`. Captured companions retain normal species stats.
 
-The first victory at that location uses the existing configured EXP milestone
-mechanism, with start level 3 and target level 5. A solo starter earns its second skill.
+The first victory at that location retains the configured catch-up EXP
+milestone from level 3 to 5. New starters begin at level 5 and earn ordinary
+battle EXP there.
 Multiple party members share one fixed pool through normal contribution
 rules. Unconfigured encounters keep ordinary rewards. The existing completion
 receipt prevents the milestone from being paid again after a reload, repeat

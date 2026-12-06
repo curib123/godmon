@@ -100,7 +100,7 @@ namespace Aevareth.Adventure
         public double AdditionalEnemyExperienceMultiplier=.65,RepeatBattleExperienceMultiplier=1;
         [Header("Starter level")]
         [Tooltip("Level the chosen first bond begins its journey at, below its first evolution. Higher saved progress is never lowered.")]
-        public int StarterLevel=3;
+        public int StarterLevel=5;
         [Header("First-clear campaign EXP")]
         [Tooltip("Explicit first-clear budgets take precedence over retained campaign pacing.")]
         public CampaignExperienceMilestone[] FirstClearExperienceMilestones=Array.Empty<CampaignExperienceMilestone>();

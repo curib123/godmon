@@ -46,7 +46,7 @@ Ordinary habitats start eight levels below the boss and stop at least three
 levels below it. Ordinary trainer teams stop one level below the boss; explicitly
 elite trainers can reach two levels above it, with an absolute cap of 100.
 Named story encounters occupy positions within the chapter range. Verdant's
-required tutorial wild is explicitly level 3, matching the starter; its later
+required tutorial wild is explicitly level 3. Its later
 ordinary wilds and trainer reserves retain their authored levels. Optional
 legacy postgame challenges, fixed Divine policies and Origin
 Realm retain their separate encounter rules.

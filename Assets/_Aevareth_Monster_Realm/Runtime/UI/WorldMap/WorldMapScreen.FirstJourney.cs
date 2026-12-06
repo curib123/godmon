@@ -21,10 +21,12 @@ namespace Aevareth.UI
         internal bool TryInitializeFirstJourneyWorld()
         {
             if(_session==null||AppRoot.Instance==null)return false;
-            var starter=AppRoot.Instance.SavedProfile.StarterId;
+            var profile = AppRoot.Instance.SavedProfile;
+            var starter = profile.StarterId;
+            bool startingJourney = profile.OnboardingStage < JourneyOnboardingStage.Complete;
             _realmCatalog=RealmAdventureCatalog.Load();
             if(!_session.TryInitializeAdventure(_realmCatalog,CommerceCatalog.Load(),starter,_monsterCatalog,_maps))return false;
-            if(!_session.TryUpdateRecovery(starter,_monsterCatalog)||!_session.EnsureStarterLevel(starter,_monsterCatalog)||
+            if(!_session.TryUpdateRecovery(starter,_monsterCatalog)||!_session.EnsureStarterLevel(starter,_monsterCatalog,startingJourney)||
                 !_session.InitializeCompanionSkills(starter,_monsterCatalog))return false;
             if(!_session.EnsurePlayableWorld(_maps))return false;
             return true;

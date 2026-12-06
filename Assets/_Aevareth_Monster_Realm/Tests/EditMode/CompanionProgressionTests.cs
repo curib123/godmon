@@ -470,21 +470,29 @@ namespace Aevareth.Tests.EditMode
         [TestCase("flampio")]
         public void ANewJourneyBeginsItsFirstBondAtTheConfiguredStarterLevelWithFullHealth(string id)
         {
-            Assert.That(GameBalance.Current.StarterLevel, Is.EqualTo(3));
+            const int startingLevel = 5;
+            Assert.That(GameBalance.Current.StarterLevel, Is.EqualTo(startingLevel));
             MonsterDefinition starter = Monster(id);
             var session = new WorldSession(_savePath);
-            Assert.That(session.EnsureStarterLevel(id, new[] { starter }), Is.True, session.LastError);
+            Assert.That(session.EnsureStarterLevel(id, new[] { starter }, startingJourney: true), Is.True, session.LastError);
 
-            Assert.That(session.Progress.GetMonsterLevel(id), Is.EqualTo(3));
-            Assert.That(session.Progress.GetMonsterExperience(id), Is.EqualTo(MonsterGrowth.ExperienceForLevel(3)));
-            Assert.That(session.Progress.GetMonsterHp(starter), Is.EqualTo(session.Progress.GetMonsterStats(starter).MaxHp));
-            Assert.That(session.Progress.GetFreeStatPoints(starter), Is.EqualTo(MonsterGrowth.PointBudget(3)));
+            Assert.That(session.Progress.GetMonsterLevel(id), Is.EqualTo(startingLevel));
+            Assert.That(session.Progress.GetMonsterExperience(id), Is.EqualTo(MonsterGrowth.ExperienceForLevel(startingLevel)));
+            var startingStats = session.Progress.GetMonsterStats(starter);
+            var previousStats = MonsterStats.For(starter, 3);
+            Assert.That(startingStats, Is.EqualTo(MonsterStats.For(starter, startingLevel)));
+            Assert.That(startingStats.MaxHp, Is.GreaterThan(previousStats.MaxHp));
+            Assert.That(startingStats.Offence, Is.GreaterThanOrEqualTo(previousStats.Offence));
+            Assert.That(startingStats.Defence, Is.GreaterThan(previousStats.Defence));
+            Assert.That(startingStats.CriticalChance, Is.GreaterThan(previousStats.CriticalChance));
+            Assert.That(session.Progress.GetMonsterHp(starter), Is.EqualTo(startingStats.MaxHp));
+            Assert.That(session.Progress.GetFreeStatPoints(starter), Is.EqualTo(MonsterGrowth.PointBudget(startingLevel)));
             var reloaded = new WorldSession(_savePath);
-            Assert.That(reloaded.Progress.GetMonsterLevel(id), Is.EqualTo(3));
+            Assert.That(reloaded.Progress.GetMonsterLevel(id), Is.EqualTo(startingLevel));
             Assert.That(reloaded.Progress.GetMonsterHp(starter), Is.EqualTo(reloaded.Progress.GetMonsterStats(starter).MaxHp));
 
             string saved = File.ReadAllText(_savePath);
-            Assert.That(reloaded.EnsureStarterLevel(id, new[] { starter }), Is.True);
+            Assert.That(reloaded.EnsureStarterLevel(id, new[] { starter }, startingJourney: true), Is.True);
             Assert.That(File.ReadAllText(_savePath), Is.EqualTo(saved), "Repeating initialization must not rewrite the save.");
         }
 
@@ -493,7 +501,7 @@ namespace Aevareth.Tests.EditMode
         [TestCase(100, 3)]
         [TestCase(181, 4)]
         [TestCase(500, 7)]
-        public void ExistingStarterProgressIsRaisedToTheStartingLevelButNeverLowered(int experience, int expected)
+        public void ReturningStartersKeepTheirExistingLevelFloor(int experience, int expected)
         {
             MonsterDefinition starter = Monster("leafkit");
             MonsterDefinition companion = Monster("aquafin");
@@ -501,11 +509,14 @@ namespace Aevareth.Tests.EditMode
             WriteSave("{\"monsterId\":\"leafkit\",\"experience\":" + experience + "}", companion.Id,
                 version: WorldSession.CurrentSaveVersion);
             var session = new WorldSession(_savePath);
+            string saved = File.ReadAllText(_savePath);
+            int legacyFloor = MonsterGrowth.ExperienceForLevel(3);
             Assert.That(session.EnsureStarterLevel(starter.Id, new[] { starter, companion }), Is.True, session.LastError);
 
             Assert.That(session.Progress.GetMonsterLevel(starter.Id), Is.EqualTo(expected));
             Assert.That(session.Progress.GetMonsterExperience(starter.Id),
-                Is.EqualTo(Math.Max(experience, MonsterGrowth.ExperienceForLevel(3))));
+                Is.EqualTo(Math.Max(experience, legacyFloor)));
+            if (experience >= legacyFloor) Assert.That(File.ReadAllText(_savePath), Is.EqualTo(saved));
             Assert.That(session.Progress.GetMonsterLevel(companion.Id), Is.EqualTo(1), "Only the first bond receives the starting level.");
         }
 

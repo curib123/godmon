@@ -27,11 +27,11 @@ namespace Aevareth.Tests.EditMode
             var story = AssetDatabase.LoadAssetAtPath<RealmWorldStory>(Root + "WorldStories/verdant-reach.asset");
             Assert.That(story.GameplayObjectives.Count(objective => objective.Kind == GameplayObjectiveKind.Main), Is.EqualTo(2));
             var firstWild = map.Nodes.Single(node => node.Id == "gameplay-wild-006");
-            Assert.That(firstWild.Level, Is.EqualTo(GameBalance.Current.StarterLevel), "The tutorial displays its truthful starting level.");
+            Assert.That(firstWild.Level, Is.EqualTo(3), "The opening wild keeps its authored level.");
             var milestone = GameBalance.Current.FirstClearExperienceMilestones.Single(item => item.MapId == map.Id && item.NodeId == firstWild.Id);
-            Assert.That(milestone.StartLevel, Is.EqualTo(GameBalance.Current.StarterLevel));
+            Assert.That(milestone.StartLevel, Is.EqualTo(firstWild.Level));
             Assert.That(milestone.TargetLevel, Is.EqualTo(OpeningVictoryLevel));
-            int startingExperience = MonsterGrowth.ExperienceForLevel(GameBalance.Current.StarterLevel);
+            int startingExperience = MonsterGrowth.ExperienceForLevel(milestone.StartLevel);
             string directory = Path.Combine(Path.GetTempPath(), "aevareth-opening-route-" + Guid.NewGuid().ToString("N"));
             Directory.CreateDirectory(directory);
             try
@@ -137,7 +137,7 @@ namespace Aevareth.Tests.EditMode
                     File.WriteAllText(path, initial);
                     var session = new WorldSession(path, () => start) { ExplorationContent = false };
                     session.SelectMap(map);
-                    Assert.That(session.EnsureStarterLevel(starterId, catalog), Is.True, session.LastError);
+                    Assert.That(session.EnsureStarterLevel(starterId, catalog, startingJourney: true), Is.True, session.LastError);
                     Assert.That(NextObjective(session, map), Is.EqualTo("gameplay-guide-001"));
                     Arrive(session, map, "gameplay-guide-001");
                     Assert.That(NextObjective(session, map), Is.EqualTo(firstWildId));

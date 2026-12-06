@@ -49,7 +49,7 @@ namespace Aevareth.Tests.PlayMode
         {
             new JourneyProfileStore(ProfilePath).Save(LessonProfile("leafkit", HomeTutorialStatus.Pending, HomeTutorialStatus.Pending, false));
             File.WriteAllText(WorldPath, LessonWorld(FirstLessonWild,
-                "{\"monsterId\":\"leafkit\",\"experience\":" + MonsterGrowth.ExperienceForLevel(GameBalance.Current.StarterLevel) + "}", string.Empty));
+                "{\"monsterId\":\"leafkit\",\"experience\":" + MonsterGrowth.ExperienceForLevel(3) + "}", string.Empty));
             yield return LoadScene(MapPath);
             var root = AppRoot.Instance; var world = root.World; var map = CurrentMapScreen().CurrentMap;
             var node = PilotNode(map, FirstLessonWild, NodeTrigger.Wild);

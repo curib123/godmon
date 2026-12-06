@@ -1,19 +1,14 @@
 # Starter level and the Verdant opening
 
 The chosen first bond (Leafkit, Aquafin or Flampio) begins its journey at
-`GameBalance.StarterLevel`, currently 3. Tune it in the Inspector on
+`GameBalance.StarterLevel`, currently 5. Tune it in the Inspector on
 `Resources/Aevareth/Adventure/GameBalance.asset`. It must be below
 `EvolutionTwo`, so the starter keeps its first form.
 
-`WorldSession.EnsureStarterLevel` applies it as explicit spawn
-initialization. The first journey, Atlas entry and Home refresh call it. It
-only ever raises the starter's saved experience to that level's threshold:
-- Higher progress, other companions and pending encounters are untouched.
-- A healthy starter stays at full HP; an injured one keeps its HP.
-- Repeating it does not rewrite the save.
-
-Existing journeys whose starter is below level 3 are raised the next time
-they reach Home or the Atlas.
+Onboarding applies the spawn level through `WorldSession.EnsureStarterLevel`.
+The existing growth rules supply the starting stats and skills. Atlas entry
+and Home refresh retain the historical level-3 floor for returning starters.
+Healthy starters stay at full HP, and injured starters keep their current HP.
 
 ## Current gameplay opening
 
@@ -24,12 +19,12 @@ Vinelo (`bramblekin`). Only this configured encounter receives the opening allow
 use their species, level, strategy and training budget without the former
 map-wide HP cap or offence reduction.
 
-The required wild's first victory has one explicit battle EXP budget from level
-3 toward level 5. A solo starter reaches level 5 and earns its second skill.
-A larger party shares the same fixed pool through the normal battle contribution rules. Exploration,
-retreats and repeated victories do not grant that budget. Unconfigured battles
-keep their ordinary EXP. Reloading a completed result does not repeat it, and a
-previously accepted battle keeps its saved opponent stats.
+The required wild's first victory retains its EXP budget for catching up from
+level 3 to level 5. New level-5 starters earn the ordinary battle EXP. Parties
+share rewards through the normal battle contribution rules. Exploration,
+retreats and repeated victories cannot grant the one-time budget. Reloading a
+completed result preserves its receipt and previously accepted battles retain
+their saved opponent stats.
 
 The first level-up lesson uses the Victory card's own stat buttons. The guide
 suggests Offense for damage, explains what the other stats do, and lets the
@@ -243,7 +238,7 @@ A small position counter and **Details** control replace the repeated selected-n
 **Begin together** remains the manual commitment, with a short notice that the first companion is permanent.
 
 **Details** opens a separate inspection state within the same screen. It shows the focused companion's current
-portrait, actual starting level (`GameBalance.StarterLevel`, currently 3), starting HP, offence, defence and critical
+portrait, actual starting level (`GameBalance.StarterLevel`, currently 5), starting HP, offence, defence and critical
 chance, four skill runes/names/unlock levels, the first own-element skill, and the incoming first-world matchup.
 The skills heading identifies the numbers as unlock levels; listing a future skill does not equip it or mark it learned.
 All values still come from `MonsterStats.For`, `SkillLearning` and the element effectiveness table.

@@ -2,18 +2,21 @@ namespace Aevareth.Adventure
 {
     public sealed partial class WorldSession
     {
+        private const int LegacyStarterLevel = 3;
+
         /// <summary>
-        /// Explicit spawn initialization: raises the first bond to the configured starting level.
+        /// Applies the configured spawn level during onboarding and the historical floor on returning journeys.
         /// Higher saved progress, other companions and pending encounters are left untouched.
         /// </summary>
-        public bool EnsureStarterLevel(string starterId, MonsterDefinition[] catalog)
+        public bool EnsureStarterLevel(string starterId, MonsterDefinition[] catalog, bool startingJourney = false)
         {
             if (!string.IsNullOrEmpty(_loadError)) return TrainingError(_loadError);
             if (IsTravelling || Encounter != null || HasPendingBattle) return true;
             MonsterDefinition starter = null;
             foreach (var monster in GetOwnedMonsters(starterId, catalog))
                 if (monster.Id == starterId) { starter = monster; break; }
-            int floor = MonsterGrowth.ExperienceForLevel(GameBalance.Current.StarterLevel);
+            int startingLevel = GameBalance.Current.StarterLevel;
+            int floor = MonsterGrowth.ExperienceForLevel(startingJourney ? startingLevel : System.Math.Min(startingLevel, LegacyStarterLevel));
             if (starter == null || Progress.GetMonsterExperience(starter.Id) >= floor) { LastError = string.Empty; return true; }
             WorldProgress updated = Progress.Copy();
             int previousMaximum = updated.GetMonsterStats(starter).MaxHp;
