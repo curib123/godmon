@@ -186,7 +186,7 @@ namespace Aevareth.Editor
         private static string LocalId(UnityEngine.Object item) =>
             GlobalObjectId.GetGlobalObjectIdSlow(item).targetObjectId.ToString();
 
-        private static void MergeLayerBlocks(string original, HashSet<string> updated, HashSet<string> newIds)
+        internal static void MergeLayerBlocks(string original, HashSet<string> updated, HashSet<string> newIds)
         {
             // Keep unrelated hierarchy, combat bindings and artist-authored scene blocks byte-stable.
             const string block = @"(?ms)^--- !u!\d+ &(-?\d+)[^\r\n]*\r?\n.*?(?=^--- !u!|\z)";

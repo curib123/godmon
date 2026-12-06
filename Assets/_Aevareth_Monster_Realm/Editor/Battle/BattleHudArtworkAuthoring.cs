@@ -18,29 +18,48 @@ namespace Aevareth.Editor
         private const string ScenePath = "Assets/_Aevareth_Monster_Realm/Scenes/Battle/Battle.unity";
         private const string ArtPath = "Assets/_Aevareth_Monster_Realm/Art/UI/Battle/";
         private static readonly Vector4 SkillTitleRegion = new Vector4(.30f, .53f, .94f, .85f);
-        private static readonly Vector4 SkillUsesRegion = new Vector4(.78f, .30f, .94f, .52f);
+        private static readonly Vector4 SkillRoleRegion = new Vector4(.30f, .29f, .76f, .53f);
+        private static readonly Vector4 SkillUsesRegion = new Vector4(.77f, .29f, .965f, .53f);
+        private static readonly Vector4 SkillStateRegion = new Vector4(.30f, .065f, .96f, .29f);
 
-        [MenuItem("Tools/Aevareth/Project/Author Battle Skill Title Space")]
+        [MenuItem("Tools/Aevareth/Project/Author Battle Skill Text")]
         public static void AuthorBattleSkillTitleSpace()
         {
             if (!Application.isBatchMode || !JourneySavePaths.IsTestSession)
                 throw new InvalidOperationException("Use a closed batch Editor with AEVARETH_TEST_SESSION.");
             PlatformerWorldSceneAuthoring.RequireIdleCleanScenes();
+            string original = File.ReadAllText(ScenePath);
             var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             var cards = scene.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<BattleSkillCardView>(true)).ToArray();
             if (cards.Length != 4) throw new InvalidOperationException("Expected four saved battle skill cards.");
+            var savedLabels = new HashSet<string>();
             foreach (var card in cards)
             {
                 var panel = new SerializedObject(card.GetComponent<SkillCardPanel>());
-                SetLabelRegion((Text)panel.FindProperty("_title").objectReferenceValue, SkillTitleRegion);
-                SetLabelRegion((Text)panel.FindProperty("_uses").objectReferenceValue, SkillUsesRegion);
+                AuthorLabel("_title", SkillTitleRegion, 22, 34);
+                AuthorLabel("_role", SkillRoleRegion, 24, 30);
+                AuthorLabel("_uses", SkillUsesRegion, 27, 32);
+                AuthorLabel("_state", SkillStateRegion, 23, 28);
+
+                void AuthorLabel(string field, Vector4 region, int minSize, int size)
+                {
+                    var label = (Text)panel.FindProperty(field).objectReferenceValue;
+                    ApplySkillLabel(label, region, minSize, size);
+                    savedLabels.Add(GlobalObjectId.GetGlobalObjectIdSlow(label).targetObjectId.ToString());
+                    savedLabels.Add(GlobalObjectId.GetGlobalObjectIdSlow(label.rectTransform).targetObjectId.ToString());
+                }
             }
             EditorSceneManager.MarkSceneDirty(scene);
-            if (!EditorSceneManager.SaveScene(scene)) throw new InvalidOperationException("Could not save the battle skill title regions.");
+            if (!EditorSceneManager.SaveScene(scene)) throw new InvalidOperationException("Could not save the battle skill text.");
+            BattleGroundPerspectiveAuthoring.MergeLayerBlocks(original, savedLabels, new HashSet<string>());
         }
 
-        private static void SetLabelRegion(Text label, Vector4 region) =>
+        private static void ApplySkillLabel(Text label, Vector4 region, int minSize, int size)
+        {
             CommerceUi.Region(label.rectTransform, region.x, region.y, region.z, region.w);
+            label.fontSize = label.resizeTextMaxSize = size;
+            label.resizeTextMinSize = minSize;
+        }
 
         internal static void ConfigureCommandDeck(BattleStageLayout stage, HashSet<string> savedObjects)
         {
@@ -91,10 +110,10 @@ namespace Aevareth.Editor
                 data.ApplyModifiedPropertiesWithoutUndo();
                 Save(panel);
 
-                CardLabel("_title", Color.white, SkillTitleRegion);
-                CardLabel("_uses", Color.white, SkillUsesRegion);
-                CardLabel("_role", muted, new Vector4(.30f, .30f, .76f, .52f));
-                CardLabel("_state", cream, new Vector4(.30f, .065f, .76f, .28f));
+                CardLabel("_title", Color.white, SkillTitleRegion, 22, 34);
+                CardLabel("_role", muted, SkillRoleRegion, 24, 30);
+                CardLabel("_uses", Color.white, SkillUsesRegion, 27, 32);
+                CardLabel("_state", cream, SkillStateRegion, 23, 28);
 
                 var accent = card.transform.Find("Element Accent").GetComponent<Image>();
                 accent.gameObject.SetActive(true);
@@ -105,10 +124,10 @@ namespace Aevareth.Editor
                 Save(accent);
                 Save(accent.rectTransform);
 
-                void CardLabel(string field, Color color, Vector4 region)
+                void CardLabel(string field, Color color, Vector4 region, int minSize, int size)
                 {
                     var label = (Text)data.FindProperty(field).objectReferenceValue;
-                    SetLabelRegion(label, region);
+                    ApplySkillLabel(label, region, minSize, size);
                     label.color = color;
                     Save(label);
                     Save(label.rectTransform);
