@@ -218,11 +218,17 @@ namespace Aevareth.Tests.EditMode
             var profiles = new HashSet<(int, int, int, int, SkillBehavior)>();
             foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield))
             {
-                var status = presentations.Find(skill.Id).GetComponentInChildren<SkillStatusPresentation>(true);
+                var presentation = presentations.Find(skill.Id);
+                var status = presentation.GetComponentInChildren<SkillStatusPresentation>(true);
                 var style = status.Aura.FrontRibbon.Style;
                 Assert.That(status.Aura.RearRibbon.Style, Is.SameAs(style), skill.Id);
                 Assert.That(style.IndicatorSprite, Is.Not.Null, skill.Id);
                 Assert.That(style.IndicatorSprite.texture, Is.SameAs(style.Master), skill.Id);
+                Assert.That(SkillArtworkView.Resolve(skill), Is.SameAs(presentation.Artwork), skill.Id);
+                string facePath = AssetDatabase.GetAssetPath(style.Master);
+                string runePath = AssetDatabase.GetAssetPath(presentation.Artwork);
+                Assert.That(File.ReadAllBytes(runePath).SequenceEqual(File.ReadAllBytes(facePath)), Is.True,
+                    skill.Id + " uses its Shield face as its skill icon");
                 Assert.That(sprites.Add(style.IndicatorSprite), Is.True, skill.Id);
                 Assert.That(profiles.Add((skill.ShieldHpPercent, skill.DurationHits, skill.MaxUses,
                     skill.Effects?.ReflectPercent ?? 0, skill.Behavior)), Is.True, skill.Id);

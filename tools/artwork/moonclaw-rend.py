@@ -121,10 +121,11 @@ def build_atlas():
     return bounds
 
 
-def build_icons():
+def build_icons(*, include_large=True):
     a = np.asarray(Image.open(RUNE_SOURCE).convert("RGBA")).astype(np.float32) / 255
     rgb, alpha = bleed(a[..., :3], a[..., 3], .6), a[..., 3]
-    for path, size in ((ICON, 512), (ICON_SMALL, 256)):
+    sizes = ((ICON, 512), (ICON_SMALL, 256)) if include_large else ((ICON_SMALL, 256),)
+    for path, size in sizes:
         r, al = resize_premultiplied(rgb, alpha, size)
         r = bleed(r, al, .6)
         os.makedirs(os.path.dirname(path), exist_ok=True)

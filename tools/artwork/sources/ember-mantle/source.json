@@ -2,17 +2,9 @@
   "skill": "Cinderforge Buckler",
   "source_prototype": "proto-fire-ember-mantle",
   "production_id": "fire-ember-mantle",
-  "generation": "Pending: supply atlas-source.png (4x4 transparent) and rune-source.png (1024 round rune) generated from these prompts.",
-  "frame_contract": [
-    "Row 1 frames 0-3 \"Sparks drift up\": the first half of the shield formation in front of an open centre.",
-    "Row 2 frames 4-7 \"Ember cape sweeps\": the shield completing its formation.",
-    "Row 3 frames 8-11 \"Ember mantle loop\": the formed shield, four seamless loop frames, never hiding the monster.",
-    "Row 4 frames 12-15 \"Embers dim to ash\": the shield absorbing a hit, then breaking or fading."
-  ],
-  "atlas_prompt": "Use case: stylized-concept. Asset type: production 16-frame VFX animation atlas for a 2D anime-fantasy monster RPG, SHIELD Fire skill CINDERFORGE BUCKLER. Square 2048x2048 PNG, REAL TRANSPARENT alpha background. EXACTLY 4 columns x 4 rows, 16 centered equal 512px cells, read left to right top to bottom; no grid lines, text, letters, numbers or labels. Leave a 15% clear margin inside every cell; NO pixels crossing a cell edge. Original hand-painted crisp game illustration, palette: ember orange, crimson cores, golden sparks and soot; clean silhouettes and minimal glow. These are effects around the existing monster; never draw a replacement monster, character, face, scenery or ground. Choreography: Sequence (~1.6 s). Anticipation: sparks drift up from the ground around the caster. Forming: a cloak of embers sweeps up and wraps its shoulders like a cape, leaving the face and body visible. Absorb: each blocked strike makes the embers flare and a singe spark flick back toward the attacker as a visual reaction only. Signature: a cape of rising embers. Finish: the embers dim to ash and blow away when it ends or breaks. Row 1 frames 0-3 \"Sparks drift up\": the first half of the shield formation in front of an open centre. Row 2 frames 4-7 \"Ember cape sweeps\": the shield completing its formation. Row 3 frames 8-11 \"Ember mantle loop\": the formed shield, four seamless loop frames, never hiding the monster. Row 4 frames 12-15 \"Embers dim to ash\": the shield absorbing a hit, then breaking or fading. Same rendering and palette in all frames. Exact transparency outside the effects: no haze, fog, checkerboard or borders.",
-  "rune_prompt": "Use case: stylized-concept. Asset type: original circular skill rune icon for a polished anime-fantasy 2D monster RPG, CINDERFORGE BUCKLER, a Fire Shield skill. Square PNG with genuine transparent alpha outside one round disk, circle diameter about 82% of canvas, narrow ornate aged-gold rim, solid enamel centre in ember orange, crimson cores, golden sparks and soot. Centre motif: the skill's signature, \"Ember mantle loop\", as one bold readable silhouette at 64px. No creature, face, text, numbers, letters, watermark, square panel or checkerboard.",
+  "generation": "Built-in ImageGen. The world exploration style reference and Shield face prompt are recorded in ../shield-faces.json.",
+  "rune_prompt": "Both sizes are derived from the current Shield face.",
   "preparation": "python tools/artwork/pipeline-skill.py fire-ember-mantle",
-  "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/EmberMantle/ember-mantle-atlas.png",
   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ember-mantle.png",
   "small_icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_fire-ember-mantle-small.png"
 }

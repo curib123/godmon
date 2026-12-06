@@ -71,27 +71,6 @@
       "retainedFor": "The explicit earlier separate-commerce authoring tool still references this artwork; retain for compatibility and design history."
     },
     {
-      "asset": "Art/VFX/MirrorpoolShield/mirrorpool-shield-current.png",
-      "guid": "5072960c250f64c449939f17f19a8419",
-      "replacement": "Art/VFX/MirrorpoolShield/glowing-swirling-water-shield.png",
-      "reason": "The supplied Water master and shared depth-layered orbit supersede the painted Mirrorpool ribbon texture.",
-      "retainedFor": "Keep the original texture and GUID while archived Mirrorpool Shield ribbon revisions may be restored."
-    },
-    {
-      "asset": "Art/VFX/RootAegis/root-aegis-atlas.png",
-      "guid": "85ba4d8aa2d5f8948bb936bb977e6f98",
-      "replacement": "Art/VFX/ElementalShields/grass.png",
-      "reason": "The elemental Shield master and its shared depth-layered orbit supersede the previous cast and status frames.",
-      "retainedFor": "Preserve the exact Root Aegis PNG, GUID, and sprite slices for historical source reproduction. The original unsliced generation is external to this repository."
-    },
-    {
-      "asset": "Art/VFX/RootAegis/amber-wood.mat",
-      "guid": "134e7d7a016b581438ab7d0e81129d06",
-      "replacement": "Art/VFX/Cinematic/Presets/Grass.asset",
-      "reason": "The archived Root Aegis emitters were detached from this material when the Grass orbit replaced the old Shield visuals.",
-      "retainedFor": "Record the former renderer material if the exact archived Root Aegis authoring assets are retained alongside the original atlas."
-    },
-    {
       "asset": "Prefabs/Skills/grass-grovebark-bulwark.prefab",
       "guid": "ded852e92ce11a343be712b43654f9c4",
       "replacement": "Prefabs/Skills/grass-thornspire-barrage.prefab",

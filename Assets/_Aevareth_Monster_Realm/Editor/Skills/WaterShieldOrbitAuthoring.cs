@@ -34,81 +34,46 @@ namespace Aevareth.Editor
         }
 
         [MenuItem("Tools/Aevareth/Skills/Author Elemental Shield Orbits")]
-        public static void AuthorConfigured() => AuthorElements(ConfiguredElements(allowAll: true));
+        public static void AuthorConfigured() => AuthorElements(ConfiguredElements());
 
-        [MenuItem("Tools/Aevareth/Skills/Detach Superseded Shield Bindings")]
-        public static void DetachConfiguredLegacyBindings()
+        [MenuItem("Tools/Aevareth/Skills/Purge Superseded Shield Artwork")]
+        public static void PurgeSupersededShieldArtwork()
         {
             RequireScopedEditor();
-            var elements = ConfiguredElements(allowAll: false);
-            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && elements.Contains(skill.Element)))
-                DetachLegacyBindings(skill);
-            AssetDatabase.SaveAssets();
-        }
-
-        [MenuItem("Tools/Aevareth/Skills/Purge Verified Legacy Shield Atlases")]
-        public static void PurgeConfiguredLegacyAtlases()
-        {
-            RequireScopedEditor();
-            var elements = ConfiguredElements(allowAll: false);
-            var candidates = new HashSet<string>(StringComparer.Ordinal);
-            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && elements.Contains(skill.Element)))
+            const string formerRootAegisArt = Root + "Art/VFX/RootAegis";
+            var candidates = new HashSet<string>(StringComparer.Ordinal)
             {
-                var owner = AssetDatabase.LoadAssetAtPath<BattleSkillPresentation>(SkillPresentationPolishAuthoring.PrefabPath(skill.Id));
-                var status = owner != null ? owner.GetComponentInChildren<SkillStatusPresentation>(true) : null;
-                var orbit = status?.Aura;
-                if (owner == null || owner.SkillId != skill.Id || status == null || !status.IsShield ||
-                    orbit == null || !orbit.HasShieldOrbit || orbit.FrontRibbon.Style == null ||
-                    orbit.FrontRibbon.Style != orbit.RearRibbon.Style || orbit.FrontRibbon.Style.Element != skill.Element ||
-                    orbit.FrontRibbon.Current == null ||
-                    AssetDatabase.GetAssetPath(orbit.FrontRibbon.Current) != MasterArtworkPath(skill) ||
-                    status.GetComponent<SkillPersistentArtwork>() != null || orbit.Voice == null || orbit.HitCue == null || orbit.ExitCue == null)
-                    throw new InvalidOperationException("Validate the replacement Shield and detach obsolete bindings before cleanup: " + skill.Id);
-
-                // The dedicated historical Root Aegis sheet is retained for archive import and compatibility.
-                if (skill.Id == RootAegisAuthoring.Id) continue;
-                var spec = PipelineSkillProduction.FindSpec(skill.Id);
-                if (spec == null || spec.category != "Shield" || !File.Exists(Path.Combine(spec.artSource, "atlas-source.png")))
-                    throw new InvalidOperationException("No original offline atlas source for " + skill.Id);
-                var issues = PipelineSkillProduction.Validate(spec, owner);
-                if (issues.Count > 0 || PipelineSkillProduction.MissingAssets(spec).Count > 0)
-                    throw new InvalidOperationException("The replacement Shield must pass saved binding validation: " + skill.Id + " " + string.Join("; ", issues));
-                string path = spec.atlas;
-                if (!path.StartsWith(Root + "Art/VFX/", StringComparison.Ordinal) ||
-                    !path.EndsWith("-atlas.png", StringComparison.Ordinal) ||
-                    path.Split('/').Any(part => part is "." or ".." or "") || path.Contains('\\') ||
-                    path == MasterArtworkPath(skill))
-                    throw new InvalidOperationException("Not a superseded Shield atlas path: " + path);
-                if (!File.Exists(path))
-                {
-                    if (File.Exists(path + ".meta")) throw new InvalidOperationException("Orphaned Shield asset metadata: " + path);
-                    continue;
-                }
-                if (!File.Exists(path + ".meta") || AssetDatabase.LoadMainAssetAtPath(path) == null)
-                    throw new InvalidOperationException("Unresolved legacy Shield path: " + path);
-                candidates.Add(path);
-            }
+                Root + "Art/VFX/MirrorpoolShield/mirrorpool-shield-current.png",
+                formerRootAegisArt + "/root-aegis-atlas.png",
+                formerRootAegisArt + "/amber-wood.mat"
+            };
+            candidates.RemoveWhere(path => !File.Exists(path) && !File.Exists(path + ".meta"));
+            if (candidates.Any(path => AssetDatabase.LoadMainAssetAtPath(path) == null))
+                throw new InvalidOperationException("Unity must resolve all superseded Shield assets before cleanup.");
 
             // Check incoming serialized references from the whole project before changing any file.
-            if (candidates.Count == 0) return;
-            var owners = AssetDatabase.GetAllAssetPaths().Where(path =>
-                (path.StartsWith("Assets/", StringComparison.Ordinal) || path.StartsWith("Packages/", StringComparison.Ordinal)) &&
-                !candidates.Contains(path) && !AssetDatabase.IsValidFolder(path)).ToArray();
-            var stillInUse = AssetDatabase.GetDependencies(owners, recursive: false).Where(candidates.Contains).Distinct().ToArray();
-            if (stillInUse.Length > 0)
-                throw new InvalidOperationException("Legacy Shield atlases have incoming asset dependencies: " + string.Join(", ", stillInUse));
-            var failed = new List<string>();
-            if (!AssetDatabase.DeleteAssets(candidates.OrderBy(path => path, StringComparer.Ordinal).ToArray(), failed))
-                throw new InvalidOperationException("Unity could not remove verified Shield atlases: " + string.Join(", ", failed));
+            if (candidates.Count > 0)
+            {
+                var owners = AssetDatabase.GetAllAssetPaths().Where(path =>
+                    (path.StartsWith("Assets/", StringComparison.Ordinal) || path.StartsWith("Packages/", StringComparison.Ordinal)) &&
+                    !candidates.Contains(path) && !AssetDatabase.IsValidFolder(path)).ToArray();
+                var stillInUse = AssetDatabase.GetDependencies(owners, recursive: false).Where(candidates.Contains).Distinct().ToArray();
+                if (stillInUse.Length > 0)
+                    throw new InvalidOperationException("Superseded Shield artwork has incoming asset dependencies: " + string.Join(", ", stillInUse));
+                var failed = new List<string>();
+                if (!AssetDatabase.DeleteAssets(candidates.OrderBy(path => path, StringComparer.Ordinal).ToArray(), failed))
+                    throw new InvalidOperationException("Unity could not remove verified Shield artwork: " + string.Join(", ", failed));
+                Debug.Log("AEVARETH_SHIELD_LEGACY_PURGED: " + string.Join(", ", candidates.OrderBy(path => path, StringComparer.Ordinal)));
+            }
+            if (AssetDatabase.IsValidFolder(formerRootAegisArt) && !Directory.EnumerateFileSystemEntries(formerRootAegisArt).Any() &&
+                !AssetDatabase.DeleteAsset(formerRootAegisArt))
+                throw new InvalidOperationException("Unity could not remove the empty Root Aegis artwork folder.");
             AssetDatabase.SaveAssets();
-            Debug.Log("AEVARETH_SHIELD_LEGACY_PURGED: " + string.Join(", ", candidates.OrderBy(path => path, StringComparer.Ordinal)));
         }
 
-        private static MapElement[] ConfiguredElements(bool allowAll)
+        private static MapElement[] ConfiguredElements()
         {
             string requested = Environment.GetEnvironmentVariable("AEVARETH_SHIELD_ELEMENTS");
-            if (!allowAll && string.IsNullOrWhiteSpace(requested))
-                throw new InvalidOperationException("Select the verified elements in AEVARETH_SHIELD_ELEMENTS.");
             var published = BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield).Select(skill => skill.Element).Distinct().ToArray();
             return string.IsNullOrWhiteSpace(requested) ? published : requested.Split(',').Select(name =>
             {
@@ -317,78 +282,12 @@ namespace Aevareth.Editor
             finally { PrefabUtility.UnloadPrefabContents(root); }
         }
 
-        private static void DetachLegacyBindings(BattleSkill skill)
-        {
-            string path = SkillPresentationPolishAuthoring.PrefabPath(skill.Id);
-            string oldAtlas = skill.Id == RootAegisAuthoring.Id ? RootAegisAuthoring.Sheet : PipelineSkillProduction.FindSpec(skill.Id)?.atlas;
-            var root = PrefabUtility.LoadPrefabContents(path);
-            try
-            {
-                var presentation = root.GetComponent<BattleSkillPresentation>();
-                var status = root.GetComponentInChildren<SkillStatusPresentation>(true);
-                var orbit = status?.Aura;
-                if (presentation == null || presentation.SkillId != skill.Id || status == null || !status.IsShield ||
-                    orbit == null || !orbit.HasShieldOrbit || orbit.FrontRibbon.Style == null ||
-                    orbit.FrontRibbon.Style != orbit.RearRibbon.Style || orbit.FrontRibbon.Style.Element != skill.Element ||
-                    orbit.FrontRibbon.Current == null || orbit.Voice == null || orbit.HitCue == null || orbit.ExitCue == null ||
-                    status.Artwork != null || status.Energy != null)
-                    throw new InvalidOperationException("Verify the replacement Shield before detaching " + skill.Id);
-
-                var legacy = status.GetComponent<SkillPersistentArtwork>();
-                if (legacy == null)
-                {
-                    ValidateLegacyDependency(path, oldAtlas, skill.Id);
-                    return;
-                }
-                if (legacy.enabled || orbit.Voice != legacy.Voice || orbit.HitCue != legacy.HitCue || orbit.ExitCue != legacy.ExitCue)
-                    throw new InvalidOperationException("The retired Shield still owns presentation or audio for " + skill.Id);
-
-                var images = legacy.Loops.Select(track => track.Image).Append(legacy.Reaction).Where(image => image != null).Distinct();
-                foreach (var image in images)
-                {
-                    if (image.enabled || image.transform == status.transform || !image.transform.IsChildOf(status.transform))
-                        throw new InvalidOperationException("The retired Shield Image is still active or shared for " + skill.Id);
-                    image.sprite = null;
-                }
-                var score = presentation.AuthoredSequence;
-                BindGlowDefaults(score);
-                if (skill.Id == RootAegisAuthoring.Id)
-                    DetachRootAegisLegacyParticles(score, orbit, oldAtlas);
-                UnityEngine.Object.DestroyImmediate(legacy);
-                if (PrefabUtility.SaveAsPrefabAsset(root, path) == null)
-                    throw new InvalidOperationException("Could not save detached Shield bindings for " + skill.Id);
-            }
-            finally { PrefabUtility.UnloadPrefabContents(root); }
-            ValidateLegacyDependency(path, oldAtlas, skill.Id);
-            Debug.Log("AEVARETH_SHIELD_LEGACY_DETACHED: " + skill.Id);
-        }
-
-        private static void ValidateLegacyDependency(string path, string oldAtlas, string skillId)
-        {
-            if (!string.IsNullOrEmpty(oldAtlas) && AssetDatabase.GetDependencies(path).Contains(oldAtlas))
-                throw new InvalidOperationException("The saved Shield still references its former atlas: " + skillId);
-        }
-
         private static void BindGlowDefaults(SkillAuthoredSequence score)
         {
             foreach (var glow in score.Glows)
             {
                 if (glow.Image == null || glow.Source < 0 || glow.Source >= score.Sprites.Length) continue;
                 glow.Image.sprite = score.Sprites[glow.Source].Image?.sprite;
-            }
-        }
-
-        private static void DetachRootAegisLegacyParticles(SkillAuthoredSequence score, SkillAuraPresentation orbit, string atlas)
-        {
-            const string oldMaterial = Root + "Art/VFX/RootAegis/amber-wood.mat";
-            foreach (var track in score.Particles.Where(track => track.Suppressed && track.System != null))
-            {
-                var sheet = track.System.textureSheetAnimation;
-                for (int i = sheet.spriteCount - 1; i >= 0; i--)
-                    if (AssetDatabase.GetAssetPath(sheet.GetSprite(i)) == atlas) sheet.RemoveSprite(i);
-                var renderer = track.System.GetComponent<ParticleSystemRenderer>();
-                if (renderer == null || AssetDatabase.GetAssetPath(renderer.sharedMaterial) != oldMaterial) continue;
-                renderer.sharedMaterial = orbit.Preset.ParticleMaterial;
             }
         }
 

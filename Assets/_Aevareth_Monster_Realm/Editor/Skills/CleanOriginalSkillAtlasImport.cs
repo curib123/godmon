@@ -10,7 +10,7 @@ using UnityEngine;
 namespace Aevareth.Editor
 {
     /// <summary>
-    /// Replaces only the three retained Batch 01 atlas images from the
+    /// Replaces the retained Thornbind atlas from the
     /// minimal redesign Round 1 ZIP. Keeps all existing sprite subasset GUIDs
     /// and authored skill prefabs; never changes combat or normal save data.
     /// </summary>
@@ -20,27 +20,24 @@ namespace Aevareth.Editor
 
         public static readonly string[] SkillIds =
         {
-            RootAegisAuthoring.Id,
             ThornbindAuthoring.Id
         };
         private static readonly string[] Sheets =
         {
-            RootAegisAuthoring.Sheet,
             ThornbindAuthoring.Sheet
         };
         private static readonly string[] FramePrefixes =
         {
-            "aegis", "thorn"
+            "thorn"
         };
 
-        [MenuItem("Tools/Aevareth/Skills/Import Two Original Skill Animations ZIP")]
+        [MenuItem("Tools/Aevareth/Skills/Import Original Thornbind Animation ZIP")]
         public static void ImportZip()
         {
             PlatformerWorldSceneAuthoring.RequireIdleCleanScenes();
             CommerceShellBuilder.Guard(allowScopedSession:true);
 
-            var indices = Enumerable.Range(0, SkillIds.Length)
-                .Where(index => SkillIds[index] != RootAegisAuthoring.Id || !RootAegisAuthoring.HasElementalOrbit).ToArray();
+            var indices = Enumerable.Range(0, SkillIds.Length).ToArray();
             var names = string.Join(" and ", indices.Select(index => SkillIds[index]));
             var file=EditorUtility.OpenFilePanel(
                 "Choose Clean Minimal Round 1 skill atlas ZIP",string.Empty,"zip");

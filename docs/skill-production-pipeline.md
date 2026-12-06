@@ -52,8 +52,8 @@ To inspect a saved candidate before promotion, set `AEVARETH_PREVIEW_SKILL_IDS` 
    | Shield | formation, first half | formation complete | four seamless loop frames | absorb, then break or fade |
 
    Then run `python tools/artwork/pipeline-skill.py <id>` to write and validate the 2048 atlas and both runes.
-   Published elemental Shields use the master PNG and shared orbit described in the [Shield tracker](elemental-shield-production.md).
-   For a historical Shield atlas, add `--legacy-atlas` to reconstruct its original frames from the offline source under `Builds/LegacyShieldArt`.
+   Published Shields use a single face source for the orbit, HP markers, and both rune sizes. Regular Shields build only
+   the face and runes. Ultimate Shields also build their authored cast atlas. See the [Shield tracker](elemental-shield-production.md).
    For the six condition skills, first ensure the saved Battle scene has its two condition bindings by running the explicit
    `Tools/Aevareth/Project/Author Battle Condition Indicators` operation (or
    `Aevareth.Editor.BattleConditionHudAuthoring.ApplyBatch` in a closed batch Editor).
