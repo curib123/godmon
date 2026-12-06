@@ -6,7 +6,7 @@ The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are ab
 
 ## December 6 Ultimate release
 
-The native export contains 135 published skills and 882 cue bindings. Ten Ultimate counterparts are playable alongside the original 125. The original rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#second-production-wave)
+The native export contains 146 published skills and 943 cue bindings. Twenty-one Ultimate counterparts are playable across all 18 elements. The original 125 rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#production-coverage-across-all-elements)
 
 ## December 5 roster
 

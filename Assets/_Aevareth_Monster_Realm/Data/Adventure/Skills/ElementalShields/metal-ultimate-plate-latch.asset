@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8496929548e463380ad525564e7f5a1, type: 3}
+  m_Name: metal-ultimate-plate-latch
+  m_EditorClassIdentifier: Aevareth.Runtime::Aevareth.UI.ElementalShieldStyle
+  Element: 13
+  Master: {fileID: 2800000, guid: 52e385c44a40d5e4da395b5f55f7e6c7, type: 3}
+  Period: 4.8
+  GatherSeconds: 0.42
+  ExpireSeconds: 0.47
+  Recoil: 0.72
+  SpinDirection: 1
+  OrbitFaces: 4

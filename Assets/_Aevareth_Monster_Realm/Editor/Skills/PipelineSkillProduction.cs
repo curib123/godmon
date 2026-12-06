@@ -373,8 +373,9 @@ namespace Aevareth.Editor
                 if (spec.persistent) AuthorStatus(spec, root, skill, frames);
                 SkillPresentationPolishAuthoring.RefineSkill(view, skill, spec);
                 if (spec.motion == "godspeed") GodspeedScore(spec, score);
-                if (spec.motion == "olympus-fortress") FortressScore(score);
-                if (spec.motion is "eclipse-reaper" or "universal-collapse") DivineDirectScore(spec, root, score, frames);
+                if (!string.IsNullOrEmpty(spec.shieldMaster)) DivineShieldScore(spec, score);
+                if (spec.motion is "eclipse-reaper" or "universal-collapse" or "high-noon" or "atlas-overturn" or "jade-descent" or "worldbough-lever")
+                    DivineDirectScore(spec, root, score, frames);
                 score.ResetEffect();
                 return root;
             }
@@ -401,7 +402,7 @@ namespace Aevareth.Editor
                 edge.Rotation = Curve(0, -28, .45f, 19, .75f, -14, 1, 8);
                 edge.MeleeReach = new Vector2(92, 23);
             }
-            else
+            else if (spec.motion == "universal-collapse")
             {
                 score.CasterAdvance = Curve(0, 0, r, 0, .43f, .48f, .52f, .66f, c, 1, c + .07f, 1,
                     v, .55f, .96f, 0, 1, 0);
@@ -416,9 +417,47 @@ namespace Aevareth.Editor
                 orbit.Rotation = Curve(0, -20, .53f, 22, 1, 44);
                 score.Sprites = score.Sprites.Append(orbit).ToArray();
             }
+            else if (spec.motion == "high-noon")
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .36f, .22f, .43f, .34f, .52f, .78f, c, 1,
+                    c + .07f, 1, v, .63f, 1, 0);
+                score.CasterLift = Curve(0, 0, r, 0, .44f, 25, .53f, 35, c, 0, v, 11, 1, 0);
+                score.CasterLean = Curve(0, 0, r, -10, .44f, 2, c, 13, c + .07f, 13, .92f, -2, 1, 0);
+                edge.Rotation = Curve(0, -12, .46f, -3, 1, 1);
+                edge.MeleeReach = new Vector2(149, 28);
+            }
+            else if (spec.motion == "atlas-overturn")
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .48f, .24f, .58f, .67f, c, 1,
+                    c + .085f, 1, v, .72f, .98f, 0, 1, 0);
+                score.CasterLift = Curve(0, 0, r, -7, .47f, 33, .57f, 63, c, 5, v, 0, 1, 0);
+                score.CasterLean = Curve(0, 0, r, -16, .49f, -9, .59f, 18, c, 20, c + .08f, 20, .94f, -5, 1, 0);
+                edge.Rotation = Curve(0, -24, .6f, -6, 1, 25);
+                edge.ScaleX = Curve(0, .77f, .54f, .87f, 1, 1.08f);
+                edge.MeleeReach = new Vector2(62, -21);
+            }
+            else if (spec.motion == "worldbough-lever")
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .42f, .53f, .47f, .51f, c, 1,
+                    c + .08f, 1, v, .62f, .98f, 0, 1, 0);
+                score.CasterLift = Curve(0, 0, r, -3, .42f, 18, .46f, 2, .54f, 32, c, 5, v, 13, 1, 0);
+                score.CasterLean = Curve(0, 0, r, -11, .45f, -15, .55f, 3, c, 18, c + .07f, 17, .92f, -2, 1, 0);
+                edge.Rotation = Curve(0, 7, .29f, -30, .58f, -14, 1, 26);
+                edge.MeleeReach = new Vector2(66, 38);
+            }
+            else
+            {
+                score.CasterAdvance = Curve(0, 0, r, 0, .34f, .23f, .47f, .61f, .57f, .78f,
+                    c, 1, c + .073f, 1, v, .48f, 1, 0);
+                score.CasterLift = Curve(0, 0, r, 0, .38f, 116, .48f, 154, .56f, 112, c, 12,
+                    c + .073f, 12, v, 39, .97f, 0, 1, 0);
+                score.CasterLean = Curve(0, 0, r, -9, .47f, -12, .61f, 19, c, 15, c + .074f, 15, 1, 0);
+                edge.Rotation = Curve(0, 15, .41f, 6, .75f, -21, 1, -30);
+                edge.MeleeReach = new Vector2(83, -16);
+            }
         }
 
-        private static void FortressScore(SkillAuthoredSequence score)
+        private static void DivineShieldScore(Spec spec, SkillAuthoredSequence score)
         {
             score.AnchorCasterSpritesAboveMonster = false;
             score.CameraZoom = Curve(0, 1, 1, 1);
@@ -433,6 +472,31 @@ namespace Aevareth.Editor
             gate.Travel = new Vector2(0, 24);
             gate.ScaleX = Curve(0, .66f, .61f, .93f, 1, 1.04f);
             gate.Opacity = Curve(0, 0, .2f, .54f, .76f, .78f, 1, .42f);
+            if (spec.motion == "crucible-wall")
+            {
+                gather.Travel = new Vector2(0, 48);
+                gate.Offset = new Vector2(0, -11);
+                gate.Travel = new Vector2(0, 64);
+                gate.ScaleY = Curve(0, .52f, .3f, .76f, .9f, 1.03f, 1, 1);
+                gate.Opacity = Curve(0, 0, .32f, .72f, .71f, .86f, 1, .48f);
+            }
+            else if (spec.motion == "polar-vault")
+            {
+                gather.Offset = new Vector2(0, 38);
+                gather.Travel = new Vector2(0, -33);
+                gate.Size = Vector2.one * 433;
+                gate.ScaleX = Curve(0, .40f, .45f, .71f, .77f, 1.03f, 1, .98f);
+                gate.Rotation = Curve(0, -12, .61f, 4, 1, 0);
+            }
+            else if (spec.motion == "four-gate-ancile")
+            {
+                gather.Offset = new Vector2(0, -36);
+                gather.Rotation = Curve(0, -21, .6f, 7, 1, 0);
+                gate.Offset = new Vector2(0, -20);
+                gate.ScaleX = Curve(0, .48f, .28f, .53f, .67f, 1.01f, 1, 1);
+                gate.ScaleY = Curve(0, .73f, .48f, .98f, 1, 1);
+                gate.Rotation = Curve(0, 14, .4f, -8, .75f, 0, 1, 0);
+            }
         }
 
         private static SkillAuthoredSequence.SpriteTrack Row(Spec s, GameObject root, Sprite[] frames, int row, int count,

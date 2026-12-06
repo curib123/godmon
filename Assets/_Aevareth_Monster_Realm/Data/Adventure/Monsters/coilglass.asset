@@ -33,8 +33,9 @@ MonoBehaviour:
   - air-emberwake-gale
   - glass-clearvault-ward
   - light-prism-lance-salvo
+  - glass-ultimate-razor-refract
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d000000320000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d000000320000004b0000005000000064000000
   Front: {fileID: 21300000, guid: 2587657888024be1adf5ff2bd367940a, type: 3}
   Back: {fileID: 21300000, guid: 2587657888024be1adf5ff2bd367940a, type: 3}
   EvolutionFront:

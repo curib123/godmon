@@ -11,6 +11,10 @@ namespace Aevareth.Editor
     {
         private static readonly Dictionary<string, (float Size, float Height, float Lean)> LargeFormations = new()
         {
+            ["last-lattice-spear"] = (550, 245, -3),
+            ["bent-light-cathedral"] = (565, 234, -3),
+            ["terminal-grid-shear"] = (567, 228, -5),
+            ["basilisk-fang"] = (505, 238, -4),
             ["heavenly-cataclysm"] = (586, 268, -4),
             ["divine-sky-collapse"] = (584, 240, -6),
             ["infinite-abyss"] = (612, 240, -3),
@@ -98,6 +102,30 @@ namespace Aevareth.Editor
         {
             switch (motion)
             {
+                case "last-lattice-spear":
+                    shape.ScaleX = Curve(0, .67f, .44f, 1.02f, .65f, .85f, 1, .42f);
+                    shape.ScaleY = Curve(0, .52f, .56f, 1, .88f, 1.06f, 1, .97f);
+                    shape.Rotation = Curve(0, 11, .41f, 7, .68f, -9, 1, -13);
+                    ApproachReceiver(shape, new Vector2(42, 94));
+                    break;
+                case "bent-light-cathedral":
+                    shape.ScaleX = Curve(0, .71f, .32f, .88f, .63f, 1.11f, .82f, .96f, 1, .56f);
+                    shape.ScaleY = Curve(0, .92f, .55f, 1.03f, .80f, .96f, 1, .87f);
+                    shape.Rotation = Curve(0, -19, .27f, -4, .52f, 8, .76f, -10, 1, 4);
+                    shape.Opacity = Curve(0, .28f, .29f, .69f, .71f, .78f, 1, 0);
+                    break;
+                case "terminal-grid-shear":
+                    shape.ScaleX = Curve(0, .54f, .34f, .68f, .58f, 1.10f, .72f, .96f, 1, .72f);
+                    shape.ScaleY = Curve(0, .87f, .59f, .90f, .76f, 1.09f, 1, .41f);
+                    shape.Rotation = Curve(0, 19, .43f, -8, .61f, -5, .86f, 15, 1, 19);
+                    ApproachReceiver(shape, new Vector2(32, 14));
+                    break;
+                case "basilisk-fang":
+                    shape.ScaleX = Curve(0, .49f, .41f, .86f, .75f, .96f, 1, .81f);
+                    shape.ScaleY = Curve(0, .63f, .55f, 1, .84f, 1.15f, 1, .83f);
+                    shape.Rotation = Curve(0, -16, .38f, -10, .82f, 4, 1, 10);
+                    ApproachReceiver(shape, new Vector2(-40, 80));
+                    break;
                 case "heavenly-cataclysm":
                     shape.ScaleX = Curve(0, .73f, .46f, 1.06f, .69f, 1, .81f, .72f, 1, .81f);
                     shape.ScaleY = Curve(0, .59f, .62f, .93f, .78f, 1.09f, 1, 1.04f);

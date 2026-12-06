@@ -29,8 +29,9 @@ MonoBehaviour:
   - fire-ember-mantle
   - fire-cinderstorm-nova
   - air-swiftwing-rush
+  - fire-ultimate-ember-mantle
   - fire-pyreclaw-swipe
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005500000064000000
   Front: {fileID: 21300000, guid: 8adfc8d3d99c0664387976ac1386add7, type: 3}
   Back: {fileID: 21300000, guid: 8adfc8d3d99c0664387976ac1386add7, type: 3}
   EvolutionFront:

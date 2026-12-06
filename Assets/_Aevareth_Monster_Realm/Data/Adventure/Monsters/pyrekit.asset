@@ -32,8 +32,9 @@ MonoBehaviour:
   - fire-molten-fault
   - fire-cinderstorm-nova
   - fire-pyreclaw-swipe
+  - fire-ultimate-ember-mantle
   - poison-venom-rupture
-  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000028000000320000003c000000500000005500000064000000
   Front: {fileID: -3811724037486702110, guid: dd2842c9948203346bd8b47646a84eb6, type: 3}
   Back: {fileID: -3811724037486702110, guid: dd2842c9948203346bd8b47646a84eb6, type: 3}
   EvolutionFront:

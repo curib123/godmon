@@ -129,7 +129,7 @@ namespace Aevareth.Tests.PlayMode
                 Assert.That(player.IsPlaying, Is.True, AppRoot.Instance.World.LastError);
                 int castGeneration = NativeField<int>(player, "_generation");
                 float start = Time.realtimeSinceStartup;
-                int lastSample = -1, lastHits = -1;
+                int lastSample = -1, lastHits = -1, peakParticles = 0;
                 bool impacted = false, spentEarly = false;
                 bool healingLabelObserved = false;
                 while (player.IsPlaying && NativeField<int>(player, "_generation") == castGeneration && Time.realtimeSinceStartup < deadline)
@@ -147,6 +147,10 @@ namespace Aevareth.Tests.PlayMode
                     int tick = Mathf.FloorToInt(time * prefab.Duration * 20);
                     if (tick != lastSample || impacted != player.HasImpacted || lastHits != battle.LastPlayerHits)
                     {
+                        var score = NativeField<BattleSkillPresentation>(player, "_active")?.AuthoredSequence;
+                        if (score != null)
+                            peakParticles = Mathf.Max(peakParticles, score.Particles.Concat(score.ImpactParticles)
+                                .Where(track => !track.Suppressed && track.System != null).Sum(track => track.System.particleCount));
                         string file = (frames.Count - 1).ToString("D3") + ".png";
                         float wall = Time.realtimeSinceStartup - start;
                         double dsp = AudioSettings.dspTime;
@@ -199,7 +203,7 @@ namespace Aevareth.Tests.PlayMode
                 Assert.That(battle.EnemyHpAfterPlayerAction, Is.EqualTo(expected.EnemyHpAfterPlayerAction));
                 if (healingCast) Assert.That(battle.LastPlayerHealing, Is.EqualTo(expected.LastPlayerHealing));
                 if (id == "metal-alloy-reforge") Assert.That(healingLabelObserved, Is.True);
-                TestContext.WriteLine($"WORLD_SKILL_TURN {map.Id}/{id} frames={frames.Count-1} clips={observed.Count} hits={lastHits}");
+                TestContext.WriteLine($"WORLD_SKILL_TURN {map.Id}/{id} frames={frames.Count-1} clips={observed.Count} hits={lastHits} peakParticles={peakParticles}");
             }
             finally
             {

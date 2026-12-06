@@ -29,9 +29,10 @@ MonoBehaviour:
   - poison-venomglass-dart
   - poison-miasma-bloom
   - poison-venomthorn-spray
+  - poison-ultimate-venomglass-dart
   - fire-emberfist-flurry
   - poison-venom-rupture
-  SkillUnlockLevels: 01000000050000000a0000000f0000002d0000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f0000002d000000460000004b00000064000000
   Front: {fileID: -2690792559708188323, guid: fba46c03eceebc84ea9a1917cb2ebbbb, type: 3}
   Back: {fileID: -2690792559708188323, guid: fba46c03eceebc84ea9a1917cb2ebbbb, type: 3}
   EvolutionFront:

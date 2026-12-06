@@ -29,8 +29,9 @@ MonoBehaviour:
   - fire-ember-mantle
   - fire-cinderstorm-nova
   - ice-glacial-bastion
+  - ice-ultimate-glacial-bastion
   - fire-pyreclaw-swipe
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000500000005500000064000000
   Front: {fileID: 21300000, guid: f96bec6826b649bcad03bd3e6935592b, type: 3}
   Back: {fileID: 21300000, guid: f96bec6826b649bcad03bd3e6935592b, type: 3}
   EvolutionFront:

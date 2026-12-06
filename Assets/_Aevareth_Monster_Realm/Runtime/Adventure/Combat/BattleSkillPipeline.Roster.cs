@@ -130,6 +130,17 @@ namespace Aevareth.Adventure
             "air-ultimate-spirewind-tornado",
             "dark-ultimate-moonclaw-rend",
             "psychic-ultimate-orbitfall-breaker",
+            "fire-ultimate-ember-mantle",
+            "ice-ultimate-glacial-bastion",
+            "light-ultimate-radiant-lance-charge",
+            "poison-ultimate-venomglass-dart",
+            "terra-ultimate-mesa-overturn",
+            "dragonic-ultimate-regal-piledive",
+            "metal-ultimate-plate-latch",
+            "crystal-ultimate-lattice-spear",
+            "wood-ultimate-bough-lever",
+            "glass-ultimate-razor-refract",
+            "tech-ultimate-grid-shear",
         };
     }
 }

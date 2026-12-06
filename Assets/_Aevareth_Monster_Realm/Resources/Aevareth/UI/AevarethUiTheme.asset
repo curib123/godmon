@@ -561,6 +561,28 @@ MonoBehaviour:
     Sprite: {fileID: 21300000, guid: c4b588918f6cb6c4cb482f5f849fd8ac, type: 3}
   - Id: rune_psychic-ultimate-orbitfall-breaker
     Sprite: {fileID: 21300000, guid: 6d4b0ea02afce844bbb254102a7ac8c3, type: 3}
+  - Id: rune_fire-ultimate-ember-mantle
+    Sprite: {fileID: 21300000, guid: cd8e27f6cdce00149b2fd07246c9347a, type: 3}
+  - Id: rune_ice-ultimate-glacial-bastion
+    Sprite: {fileID: 21300000, guid: f2b94c16d96404044bb5b57a2536098f, type: 3}
+  - Id: rune_light-ultimate-radiant-lance-charge
+    Sprite: {fileID: 21300000, guid: d00b62b052388994fbc158ef10ac9476, type: 3}
+  - Id: rune_poison-ultimate-venomglass-dart
+    Sprite: {fileID: 21300000, guid: b031849ac7eddf54a8971fdff504e1c9, type: 3}
+  - Id: rune_terra-ultimate-mesa-overturn
+    Sprite: {fileID: 21300000, guid: 9f4a4d70f98716445aa55fc31cbd3786, type: 3}
+  - Id: rune_dragonic-ultimate-regal-piledive
+    Sprite: {fileID: 21300000, guid: 161ec3edff97eb94b89fe64e05132e6c, type: 3}
+  - Id: rune_metal-ultimate-plate-latch
+    Sprite: {fileID: 21300000, guid: 1bddca4ccefbf8246843ffa31e5b0e5e, type: 3}
+  - Id: rune_crystal-ultimate-lattice-spear
+    Sprite: {fileID: 21300000, guid: b766be8f7a485804e831aadffb6276ba, type: 3}
+  - Id: rune_wood-ultimate-bough-lever
+    Sprite: {fileID: 21300000, guid: aa7eaf213d0bed6489dc4d5174df42d0, type: 3}
+  - Id: rune_glass-ultimate-razor-refract
+    Sprite: {fileID: 21300000, guid: 0ea84dbdf9692174098baf32b740c8dd, type: 3}
+  - Id: rune_tech-ultimate-grid-shear
+    Sprite: {fileID: 21300000, guid: f0427a1b4caf184439d72465255f3f50, type: 3}
   _cues:
   - Id: ui_cancel
     Clip: {fileID: 8300000, guid: 8e1ec39c72035249b1da5fb23f9528be, type: 3}

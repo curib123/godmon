@@ -6,6 +6,10 @@ from . import dsp, foley
 
 
 STORM_SCORES = {
+    'crystal-ultimate-lattice-spear': (481, 0.055, ("chime grit", "chime spring", "chip chime", "stone glass", "chip hush")),
+    'glass-ultimate-razor-refract': (568, 0.047, ("glass hush", "vault-unfold chime", "slivers glass", "vault-guard glass", "chip chime")),
+    'tech-ultimate-grid-shear': (408, 0.053, ("relay interlock", "grid servo", "shear plate", "vault-guard relay", "interlock hush")),
+    'poison-ultimate-venomglass-dart': (346, 0.067, ("glass drop", "chip hiss", "chip drop", "vault-guard chip", "hush drop")),
     'electric-ultimate-lightning-strike': (131, 0.079, ("grit static", "thunder-roll spring", "thunder-snap chime", "stone static", "drop static")),
     'air-ultimate-spirewind-tornado': (178, 0.042, ("air fiber", "spire-wind gale-swells", "thud wind-lash", "plate gale-breath", "gale-breath fiber")),
     'dark-ultimate-abyssal-orb': (123, 0.069, ("spectral-breath hush", "spectral-rise grain", "spectral-grip thud", "stone spectral-breath", "hush grain")),
@@ -25,6 +29,13 @@ STORM_SCORES = {
 
 # Each phase names its lead gesture and a quieter reply. Pitch and reply timing belong to the skill's score.
 SCORES = {
+    'metal-ultimate-plate-latch': (214, 0.063, ("plate spring", "iron latch", "forge-lock plate", "iron thud", "chime grit", "plate spring", "grit iron")),
+    'wood-ultimate-bough-lever': (152, 0.059, ("grain wood", "heartwood-rise fiber", "heartwood-break thud", "wood plate", "mulch grain")),
+    'fire-ultimate-ember-mantle': (172, 0.075, ("heat grit", "forge-quench iron", "forge-lock spring", "plate stone", "hush iron", "plate magma", "magma hush")),
+    'ice-ultimate-glacial-bastion': (282, 0.057, ("ice-creak hush", "ice-creak chime", "ice-brittle glass", "vault-guard chip", "chip powder", "ice-brittle thud", "powder hush")),
+    'light-ultimate-radiant-lance-charge': (358, 0.048, ("chime plate", "lens spring", "thud chime", "vault-guard glass", "chime hush")),
+    'terra-ultimate-mesa-overturn': (115, 0.083, ("stone grit", "grit mineral", "meteor-quake basalt", "plate stone", "grit hush")),
+    'dragonic-ultimate-regal-piledive': (151, 0.055, ("scale wyrm-breath", "scale reentry", "thud scale", "stone scale", "scale hush")),
     'dark-ultimate-moonclaw-rend': (205, 0.087, ("spectral-breath chime", "spectral-grip fiber", "spectral-grip wood", "plate fiber", "hush chime")),
     'psychic-ultimate-orbitfall-breaker': (147, 0.095, ("chime gravity", "mineral grit", "meteor-quake chime", "vault-guard thud", "grit spectral-breath")),
     'grass-ultimate-leaf-dart': (175, .082, ('grain seed', 'heartwood-rise leaf', 'heartwood-break seed', 'wood plate', 'leaf mulch')),

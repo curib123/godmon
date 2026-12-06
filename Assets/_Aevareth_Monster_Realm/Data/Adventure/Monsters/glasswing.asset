@@ -34,8 +34,9 @@ MonoBehaviour:
   - glass-shatter-bloom
   - glass-clearvault-ward
   - light-prism-lance-salvo
+  - glass-ultimate-razor-refract
   - light-radiant-lance-charge
-  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d00000032000000370000004b00000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000014000000190000001e00000023000000280000002d00000032000000370000004b0000005000000064000000
   Front: {fileID: 21300000, guid: dc2eefe7e0974065a60e650f70bfed55, type: 3}
   Back: {fileID: 21300000, guid: dc2eefe7e0974065a60e650f70bfed55, type: 3}
   EvolutionFront:

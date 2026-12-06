@@ -10047,6 +10047,787 @@
      ]
     }
    ]
+  },
+  {
+   "skill": "fire-ultimate-ember-mantle",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-charge.wav",
+     "beats": [
+      {
+       "name": "Billets rise from the floor begins",
+       "normalized": 0.058252,
+       "seconds": 0.12
+      },
+      {
+       "name": "Billets rise from the floor peaks",
+       "normalized": 0.196602,
+       "seconds": 0.405
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-release.wav",
+     "beats": [
+      {
+       "name": "The iron panels quench upright",
+       "normalized": 0.242718,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-impact.wav",
+     "beats": [
+      {
+       "name": "The crucible locks into place",
+       "normalized": 0.592233,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-block.wav",
+     "beats": [
+      {
+       "name": "shield catches hephaestus' crucible wall",
+       "normalized": 0.592233,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-recovery.wav",
+     "beats": [
+      {
+       "name": "The crucible locks into place settles",
+       "normalized": 0.800971,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-status-hit.wav",
+     "beats": [
+      {
+       "name": "Spent clinker breaks away reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/fire-ultimate-ember-mantle-status-exit.wav",
+     "beats": [
+      {
+       "name": "Spent clinker breaks away fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "ice-ultimate-glacial-bastion",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-charge.wav",
+     "beats": [
+      {
+       "name": "Cold facets settle at the feet begins",
+       "normalized": 0.067873,
+       "seconds": 0.15
+      },
+      {
+       "name": "Cold facets settle at the feet peaks",
+       "normalized": 0.196833,
+       "seconds": 0.435
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-release.wav",
+     "beats": [
+      {
+       "name": "Four buttresses unfold",
+       "normalized": 0.239819,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-impact.wav",
+     "beats": [
+      {
+       "name": "The ice keystone clasps",
+       "normalized": 0.58371,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-block.wav",
+     "beats": [
+      {
+       "name": "shield catches svalin's polar vault",
+       "normalized": 0.58371,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-recovery.wav",
+     "beats": [
+      {
+       "name": "The ice keystone clasps settles",
+       "normalized": 0.778281,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-status-hit.wav",
+     "beats": [
+      {
+       "name": "Facets relax into frost reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/ice-ultimate-glacial-bastion-status-exit.wav",
+     "beats": [
+      {
+       "name": "Facets relax into frost fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "light-ultimate-radiant-lance-charge",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-radiant-lance-charge-charge.wav",
+     "beats": [
+      {
+       "name": "Two lenses tip inward begins",
+       "normalized": 0.03,
+       "seconds": 0.0717
+      },
+      {
+       "name": "Two lenses tip inward peaks",
+       "normalized": 0.167542,
+       "seconds": 0.4004
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-radiant-lance-charge-release.wav",
+     "beats": [
+      {
+       "name": "A long spear follows the shoulder",
+       "normalized": 0.213389,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-radiant-lance-charge-impact.wav",
+     "beats": [
+      {
+       "name": "The spear breaks the facing guard",
+       "normalized": 0.619247,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-radiant-lance-charge-block.wav",
+     "beats": [
+      {
+       "name": "shield catches spear of the high noon",
+       "normalized": 0.619247,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/light-ultimate-radiant-lance-charge-recovery.wav",
+     "beats": [
+      {
+       "name": "A gold rim folds back",
+       "normalized": 0.811716,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "poison-ultimate-venomglass-dart",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-venomglass-dart-charge.wav",
+     "beats": [
+      {
+       "name": "An acid drop gathers begins",
+       "normalized": 0.053333,
+       "seconds": 0.12
+      },
+      {
+       "name": "An acid drop gathers peaks",
+       "normalized": 0.186667,
+       "seconds": 0.42
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-venomglass-dart-release.wav",
+     "beats": [
+      {
+       "name": "A hollow glass fang forms",
+       "normalized": 0.231111,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-venomglass-dart-impact.wav",
+     "beats": [
+      {
+       "name": "The falling drop releases venom",
+       "normalized": 0.662222,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-venomglass-dart-block.wav",
+     "beats": [
+      {
+       "name": "shield catches basilisk's glass fang",
+       "normalized": 0.662222,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/poison-ultimate-venomglass-dart-recovery.wav",
+     "beats": [
+      {
+       "name": "The glass thread beads and breaks",
+       "normalized": 0.786667,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "terra-ultimate-mesa-overturn",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-mesa-overturn-charge.wav",
+     "beats": [
+      {
+       "name": "One stone edge lifts begins",
+       "normalized": 0.03,
+       "seconds": 0.0792
+      },
+      {
+       "name": "One stone edge lifts peaks",
+       "normalized": 0.195,
+       "seconds": 0.5148
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-mesa-overturn-release.wav",
+     "beats": [
+      {
+       "name": "The inverted mesa turns with the caster",
+       "normalized": 0.25,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-mesa-overturn-impact.wav",
+     "beats": [
+      {
+       "name": "A steep ledge presses the target",
+       "normalized": 0.647727,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-mesa-overturn-block.wav",
+     "beats": [
+      {
+       "name": "shield catches atlas turns the mountain",
+       "normalized": 0.647727,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/terra-ultimate-mesa-overturn-recovery.wav",
+     "beats": [
+      {
+       "name": "The overhang comes apart",
+       "normalized": 0.825758,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "dragonic-ultimate-regal-piledive",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-regal-piledive-charge.wav",
+     "beats": [
+      {
+       "name": "A jade crest lifts begins",
+       "normalized": 0.03,
+       "seconds": 0.078
+      },
+      {
+       "name": "A jade crest lifts peaks",
+       "normalized": 0.183462,
+       "seconds": 0.477
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-regal-piledive-release.wav",
+     "beats": [
+      {
+       "name": "The layered spine rolls into the dive",
+       "normalized": 0.234615,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-regal-piledive-impact.wav",
+     "beats": [
+      {
+       "name": "The plated horn lands",
+       "normalized": 0.634615,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-regal-piledive-block.wav",
+     "beats": [
+      {
+       "name": "shield catches descent of the jade emperor",
+       "normalized": 0.634615,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/dragonic-ultimate-regal-piledive-recovery.wav",
+     "beats": [
+      {
+       "name": "Loose scales float back",
+       "normalized": 0.815385,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "metal-ultimate-plate-latch",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-charge.wav",
+     "beats": [
+      {
+       "name": "Bronze pins unlock in a spiral begins",
+       "normalized": 0.061321,
+       "seconds": 0.13
+      },
+      {
+       "name": "Bronze pins unlock in a spiral peaks",
+       "normalized": 0.195755,
+       "seconds": 0.415
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-release.wav",
+     "beats": [
+      {
+       "name": "Gates interlock around the caster",
+       "normalized": 0.240566,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-impact.wav",
+     "beats": [
+      {
+       "name": "The ancile seats securely",
+       "normalized": 0.561321,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-block.wav",
+     "beats": [
+      {
+       "name": "shield catches mars' four-gate ancile",
+       "normalized": 0.561321,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-recovery.wav",
+     "beats": [
+      {
+       "name": "The ancile seats securely settles",
+       "normalized": 0.811321,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-status-hit.wav",
+     "beats": [
+      {
+       "name": "The latch pins retract reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/metal-ultimate-plate-latch-status-exit.wav",
+     "beats": [
+      {
+       "name": "The latch pins retract fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "crystal-ultimate-lattice-spear",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-lattice-spear-charge.wav",
+     "beats": [
+      {
+       "name": "Quartz beams rotate off-axis begins",
+       "normalized": 0.057018,
+       "seconds": 0.13
+      },
+      {
+       "name": "Quartz beams rotate off-axis peaks",
+       "normalized": 0.195175,
+       "seconds": 0.445
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-lattice-spear-release.wav",
+     "beats": [
+      {
+       "name": "The crystal passage comes to a point",
+       "normalized": 0.241228,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-lattice-spear-impact.wav",
+     "beats": [
+      {
+       "name": "One turquoise spear clears the gate",
+       "normalized": 0.653509,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-lattice-spear-block.wav",
+     "beats": [
+      {
+       "name": "shield catches the lattice's last spear",
+       "normalized": 0.653509,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/crystal-ultimate-lattice-spear-recovery.wav",
+     "beats": [
+      {
+       "name": "Passage facets drift away",
+       "normalized": 0.789474,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "wood-ultimate-bough-lever",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-bough-lever-charge.wav",
+     "beats": [
+      {
+       "name": "A dry fork bends under load begins",
+       "normalized": 0.03,
+       "seconds": 0.0723
+      },
+      {
+       "name": "A dry fork bends under load peaks",
+       "normalized": 0.184886,
+       "seconds": 0.4456
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-bough-lever-release.wav",
+     "beats": [
+      {
+       "name": "The large bough travels with the caster",
+       "normalized": 0.236515,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-bough-lever-impact.wav",
+     "beats": [
+      {
+       "name": "The rooted fulcrum releases",
+       "normalized": 0.589212,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-bough-lever-block.wav",
+     "beats": [
+      {
+       "name": "shield catches worldbough lever",
+       "normalized": 0.589212,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/wood-ultimate-bough-lever-recovery.wav",
+     "beats": [
+      {
+       "name": "Cedar grains and bark split away",
+       "normalized": 0.788382,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "glass-ultimate-razor-refract",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-razor-refract-charge.wav",
+     "beats": [
+      {
+       "name": "Two mirrors focus out of step begins",
+       "normalized": 0.061224,
+       "seconds": 0.15
+      },
+      {
+       "name": "Two mirrors focus out of step peaks",
+       "normalized": 0.202041,
+       "seconds": 0.495
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-razor-refract-release.wav",
+     "beats": [
+      {
+       "name": "The angled cathedral unfolds",
+       "normalized": 0.24898,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-razor-refract-impact.wav",
+     "beats": [
+      {
+       "name": "One refracted edge crosses the pane",
+       "normalized": 0.64898,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-razor-refract-block.wav",
+     "beats": [
+      {
+       "name": "shield catches cathedral of bent light",
+       "normalized": 0.64898,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/glass-ultimate-razor-refract-recovery.wav",
+     "beats": [
+      {
+       "name": "The remaining panes turn edge-on",
+       "normalized": 0.820408,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "tech-ultimate-grid-shear",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-charge.wav",
+     "beats": [
+      {
+       "name": "Offset relays arm begins",
+       "normalized": 0.050633,
+       "seconds": 0.12
+      },
+      {
+       "name": "Offset relays arm peaks",
+       "normalized": 0.18038,
+       "seconds": 0.4275
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-release.wav",
+     "beats": [
+      {
+       "name": "Two ceramic meshes cross",
+       "normalized": 0.223629,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-impact.wav",
+     "beats": [
+      {
+       "name": "The last aligned nodes shear",
+       "normalized": 0.590717,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-block.wav",
+     "beats": [
+      {
+       "name": "shield catches terminal grid shear",
+       "normalized": 0.590717,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/tech-ultimate-grid-shear-recovery.wav",
+     "beats": [
+      {
+       "name": "Isolated circuits drain in strips",
+       "normalized": 0.780591,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
   }
  ]
 }

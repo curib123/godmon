@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: 0cf8cba4f2649d442ac30fbb28d8409f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9164404245319294792
+    second: ultimate-regal-piledive-atlas_0
+  - first:
+      213: 357509784223007403
+    second: ultimate-regal-piledive-atlas_1
+  - first:
+      213: 1178117542848563295
+    second: ultimate-regal-piledive-atlas_2
+  - first:
+      213: 3153680036158204978
+    second: ultimate-regal-piledive-atlas_3
+  - first:
+      213: 1525250714538895121
+    second: ultimate-regal-piledive-atlas_4
+  - first:
+      213: 7955883839235230917
+    second: ultimate-regal-piledive-atlas_5
+  - first:
+      213: 2912378040387644884
+    second: ultimate-regal-piledive-atlas_6
+  - first:
+      213: -6223865925959908185
+    second: ultimate-regal-piledive-atlas_7
+  - first:
+      213: 5679909612213858605
+    second: ultimate-regal-piledive-atlas_8
+  - first:
+      213: 8527314903796025513
+    second: ultimate-regal-piledive-atlas_9
+  - first:
+      213: 5012433430015321231
+    second: ultimate-regal-piledive-atlas_10
+  - first:
+      213: -1748479006029525446
+    second: ultimate-regal-piledive-atlas_11
+  - first:
+      213: 8378634690417791559
+    second: ultimate-regal-piledive-atlas_12
+  - first:
+      213: 1479895113159584764
+    second: ultimate-regal-piledive-atlas_13
+  - first:
+      213: -488797583045882987
+    second: ultimate-regal-piledive-atlas_14
+  - first:
+      213: -8673008470750356707
+    second: ultimate-regal-piledive-atlas_15
+  - first:
+      213: 8130876524063483159
+    second: ultimate-regal-piledive-atlas_16
+  - first:
+      213: -7798874892414046373
+    second: ultimate-regal-piledive-atlas_17
+  - first:
+      213: 4794460759754259303
+    second: ultimate-regal-piledive-atlas_18
+  - first:
+      213: -7798900023575222020
+    second: ultimate-regal-piledive-atlas_19
+  - first:
+      213: -8469199879964238900
+    second: ultimate-regal-piledive-atlas_20
+  - first:
+      213: 6488980565991954502
+    second: ultimate-regal-piledive-atlas_21
+  - first:
+      213: 4650919548910149451
+    second: ultimate-regal-piledive-atlas_22
+  - first:
+      213: -1543002147955151868
+    second: ultimate-regal-piledive-atlas_23
+  - first:
+      213: 5156413348276888089
+    second: ultimate-regal-piledive-atlas_24
+  - first:
+      213: -2311943408070586009
+    second: ultimate-regal-piledive-atlas_25
+  - first:
+      213: 6716578417772683218
+    second: ultimate-regal-piledive-atlas_26
+  - first:
+      213: 8966070097445814391
+    second: ultimate-regal-piledive-atlas_27
+  - first:
+      213: 9220539503519574698
+    second: ultimate-regal-piledive-atlas_28
+  - first:
+      213: 9003776527800213885
+    second: ultimate-regal-piledive-atlas_29
+  - first:
+      213: -1897623795841672092
+    second: ultimate-regal-piledive-atlas_30
+  - first:
+      213: -2256930851835654205
+    second: ultimate-regal-piledive-atlas_31
+  - first:
+      213: 5850195869077221301
+    second: ultimate-regal-piledive-atlas_32
+  - first:
+      213: -1116871385915554510
+    second: ultimate-regal-piledive-atlas_33
+  - first:
+      213: 8664481053891094840
+    second: ultimate-regal-piledive-atlas_34
+  - first:
+      213: 2818215843460609163
+    second: ultimate-regal-piledive-atlas_35
+  - first:
+      213: -352594236679600991
+    second: ultimate-regal-piledive-atlas_36
+  - first:
+      213: -3855982538701192823
+    second: ultimate-regal-piledive-atlas_37
+  - first:
+      213: 8898581681762354722
+    second: ultimate-regal-piledive-atlas_38
+  - first:
+      213: -1715465011766088817
+    second: ultimate-regal-piledive-atlas_39
+  - first:
+      213: -8746024599623836997
+    second: ultimate-regal-piledive-atlas_40
+  - first:
+      213: -5293340584001731349
+    second: ultimate-regal-piledive-atlas_41
+  - first:
+      213: -4530278067932385111
+    second: ultimate-regal-piledive-atlas_42
+  - first:
+      213: -1439394200646381749
+    second: ultimate-regal-piledive-atlas_43
+  - first:
+      213: 566058600896326599
+    second: ultimate-regal-piledive-atlas_44
+  - first:
+      213: -4826852776356120004
+    second: ultimate-regal-piledive-atlas_45
+  - first:
+      213: 1190533205813967826
+    second: ultimate-regal-piledive-atlas_46
+  - first:
+      213: 8521738213148514254
+    second: ultimate-regal-piledive-atlas_47
+  - first:
+      213: 9018690968701666988
+    second: ultimate-regal-piledive-atlas_48
+  - first:
+      213: 6776779216449474489
+    second: ultimate-regal-piledive-atlas_49
+  - first:
+      213: 8086770144887230752
+    second: ultimate-regal-piledive-atlas_50
+  - first:
+      213: 1330537086335156922
+    second: ultimate-regal-piledive-atlas_51
+  - first:
+      213: 2792813295939024651
+    second: ultimate-regal-piledive-atlas_52
+  - first:
+      213: 8383112839128277657
+    second: ultimate-regal-piledive-atlas_53
+  - first:
+      213: 3169065290632703079
+    second: ultimate-regal-piledive-atlas_54
+  - first:
+      213: 4779217968127510975
+    second: ultimate-regal-piledive-atlas_55
+  - first:
+      213: -4969067227230970952
+    second: ultimate-regal-piledive-atlas_56
+  - first:
+      213: 611161876411537836
+    second: ultimate-regal-piledive-atlas_57
+  - first:
+      213: 5064478554090972824
+    second: ultimate-regal-piledive-atlas_58
+  - first:
+      213: -9013582129364778260
+    second: ultimate-regal-piledive-atlas_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350e9bdfdeff972448d1af1a24071f4e
+      internalID: 1310669148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a09eae5719ec346850230fb77ab6f3
+      internalID: -1068121101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894777f4f5668a9418d26b1da9670d38
+      internalID: -169211672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8fe71b23dbd4ab41a765e8ed9b06be8
+      internalID: 263572404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19610489305ef5548af7d52bb2717cd3
+      internalID: -1234104771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a50e3625d2265544a32b19eae7762b0
+      internalID: -95149334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0789ee9580cc60241b55d04a27f8cb84
+      internalID: 149138215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f01370bd8ac45c47933c21a6cf51424
+      internalID: -2033819364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204944223a0dcfc4d8ce4284afda8a48
+      internalID: -60526670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5533c5411f72d7b499ec0a2cff22638b
+      internalID: 347221658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df65cbce572fa945b39d54d8257b827
+      internalID: -517028529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c0a84f6d884e0947ab059a74e168b9b
+      internalID: -58060188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5058e77a83889ec4a83215491af6bc64
+      internalID: -847047742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd3da39f1653ae440ace53e0370f70d2
+      internalID: 329223421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32be07478fcf7e949bea2819e112b6cb
+      internalID: 35183644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-regal-piledive-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d88664e8a79bf8b42a37d1bf2b7dac55
+      internalID: -1904545885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 802440e8b1881dd45ab0b6fc82bd7387
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-regal-piledive-00: 1310669148
+      ultimate-regal-piledive-01: -1068121101
+      ultimate-regal-piledive-02: -169211672
+      ultimate-regal-piledive-03: 263572404
+      ultimate-regal-piledive-04: -1234104771
+      ultimate-regal-piledive-05: -95149334
+      ultimate-regal-piledive-06: 149138215
+      ultimate-regal-piledive-07: -2033819364
+      ultimate-regal-piledive-08: -60526670
+      ultimate-regal-piledive-09: 347221658
+      ultimate-regal-piledive-10: -517028529
+      ultimate-regal-piledive-11: -58060188
+      ultimate-regal-piledive-12: -847047742
+      ultimate-regal-piledive-13: 329223421
+      ultimate-regal-piledive-14: 35183644
+      ultimate-regal-piledive-15: -1904545885
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

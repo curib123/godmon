@@ -47,6 +47,17 @@ namespace Aevareth.Tests.EditMode
         [TestCase("air-ultimate-spirewind-tornado", "aerogryph", 90, 3)]
         [TestCase("dark-ultimate-moonclaw-rend", "shadillo", 95, 1)]
         [TestCase("psychic-ultimate-orbitfall-breaker", "lunabun", 95, 1)]
+        [TestCase("fire-ultimate-ember-mantle", "pyrekit", 85, 0)]
+        [TestCase("ice-ultimate-glacial-bastion", "geodepaw", 85, 0)]
+        [TestCase("light-ultimate-radiant-lance-charge", "lumink", 95, 1)]
+        [TestCase("poison-ultimate-venomglass-dart", "stinglet", 70, 1)]
+        [TestCase("terra-ultimate-mesa-overturn", "relicub", 95, 1)]
+        [TestCase("dragonic-ultimate-regal-piledive", "cloudcoil", 95, 1)]
+        [TestCase("metal-ultimate-plate-latch", "anviljack", 85, 0)]
+        [TestCase("crystal-ultimate-lattice-spear", "divine-amethyst-colossus", 70, 1)]
+        [TestCase("wood-ultimate-bough-lever", "boughowl", 85, 1)]
+        [TestCase("glass-ultimate-razor-refract", "glasswing", 80, 1)]
+        [TestCase("tech-ultimate-grid-shear", "bytebell", 85, 1)]
         public void UltimateCounterpartUsesTheAuthoredFamilyUnlock(string id, string familyId, int level, int hits)
         {
             var skill = BattleSkills.Find(id);
@@ -63,6 +74,10 @@ namespace Aevareth.Tests.EditMode
             var spec = PipelineSkillProduction.FindSpec(id);
             var presentation = LoadPresentationCatalog().Find(id);
             Assert.That(PipelineSkillProduction.Validate(spec, presentation), Is.Empty);
+            var atlas = ((TextureImporter)AssetImporter.GetAtPath(spec.atlas)).GetPlatformTextureSettings("Android");
+            Assert.That(atlas.overridden, Is.True);
+            Assert.That(atlas.format, Is.EqualTo(TextureImporterFormat.ASTC_6x6));
+            Assert.That(atlas.maxTextureSize, Is.LessThanOrEqualTo(2048));
             if (hits > 1)
             {
                 var contacts = presentation.AuthoredSequence.StrikeMarkers;
@@ -76,6 +91,10 @@ namespace Aevareth.Tests.EditMode
                 var orbit = presentation.GetComponentInChildren<SkillStatusPresentation>(true).Aura;
                 Assert.That(orbit.HasShieldOrbit, Is.True);
                 Assert.That(AssetDatabase.GetAssetPath(orbit.FrontRibbon.Style.Master), Is.EqualTo(spec.shieldMaster));
+                Assert.That(orbit.FrontRibbon.Style.FaceCount, Is.EqualTo(4));
+                var master = ((TextureImporter)AssetImporter.GetAtPath(spec.shieldMaster)).GetPlatformTextureSettings("Android");
+                Assert.That(master.format, Is.EqualTo(TextureImporterFormat.ASTC_6x6));
+                Assert.That(master.maxTextureSize, Is.EqualTo(512));
             }
         }
 

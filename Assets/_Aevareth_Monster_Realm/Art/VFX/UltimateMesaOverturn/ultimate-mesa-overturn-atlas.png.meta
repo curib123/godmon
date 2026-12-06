@@ -1,0 +1,643 @@
+fileFormatVersion: 2
+guid: 09091cc529a91354e8086fdc7e34753c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1028152586702862465
+    second: ultimate-mesa-overturn-atlas_0
+  - first:
+      213: -2148964230303259555
+    second: ultimate-mesa-overturn-atlas_1
+  - first:
+      213: -787933438424051157
+    second: ultimate-mesa-overturn-atlas_2
+  - first:
+      213: -3521920245822924204
+    second: ultimate-mesa-overturn-atlas_3
+  - first:
+      213: -2169246434096978679
+    second: ultimate-mesa-overturn-atlas_4
+  - first:
+      213: -8477903938504730563
+    second: ultimate-mesa-overturn-atlas_5
+  - first:
+      213: -4365709787960588243
+    second: ultimate-mesa-overturn-atlas_6
+  - first:
+      213: -1812221743579044050
+    second: ultimate-mesa-overturn-atlas_7
+  - first:
+      213: 6087024367389178505
+    second: ultimate-mesa-overturn-atlas_8
+  - first:
+      213: -3853396292772036783
+    second: ultimate-mesa-overturn-atlas_9
+  - first:
+      213: -3441220145009354035
+    second: ultimate-mesa-overturn-atlas_10
+  - first:
+      213: 3948873736693040878
+    second: ultimate-mesa-overturn-atlas_11
+  - first:
+      213: -7933904501144483458
+    second: ultimate-mesa-overturn-atlas_12
+  - first:
+      213: 3886291762689728603
+    second: ultimate-mesa-overturn-atlas_13
+  - first:
+      213: 972406543973147372
+    second: ultimate-mesa-overturn-atlas_14
+  - first:
+      213: -6535897532764693569
+    second: ultimate-mesa-overturn-atlas_15
+  - first:
+      213: 3322430127482226677
+    second: ultimate-mesa-overturn-atlas_16
+  - first:
+      213: -3668921774132336381
+    second: ultimate-mesa-overturn-atlas_17
+  - first:
+      213: -8699524367201039534
+    second: ultimate-mesa-overturn-atlas_18
+  - first:
+      213: 3141578350755548117
+    second: ultimate-mesa-overturn-atlas_19
+  - first:
+      213: -3075271616378881421
+    second: ultimate-mesa-overturn-atlas_20
+  - first:
+      213: 4374901604838953134
+    second: ultimate-mesa-overturn-atlas_21
+  - first:
+      213: -4328046692248282051
+    second: ultimate-mesa-overturn-atlas_22
+  - first:
+      213: 6442722871185879871
+    second: ultimate-mesa-overturn-atlas_23
+  - first:
+      213: -5295373245988129609
+    second: ultimate-mesa-overturn-atlas_24
+  - first:
+      213: -8703026320713605467
+    second: ultimate-mesa-overturn-atlas_25
+  - first:
+      213: 5061870015204012691
+    second: ultimate-mesa-overturn-atlas_26
+  - first:
+      213: 5393131768665411945
+    second: ultimate-mesa-overturn-atlas_27
+  - first:
+      213: 772421343260339120
+    second: ultimate-mesa-overturn-atlas_28
+  - first:
+      213: -1452048133527477912
+    second: ultimate-mesa-overturn-atlas_29
+  - first:
+      213: -9085391767406022132
+    second: ultimate-mesa-overturn-atlas_30
+  - first:
+      213: 6966597036129512773
+    second: ultimate-mesa-overturn-atlas_31
+  - first:
+      213: -4827297679540505397
+    second: ultimate-mesa-overturn-atlas_32
+  - first:
+      213: -5069768756645241347
+    second: ultimate-mesa-overturn-atlas_33
+  - first:
+      213: 3373440110225146366
+    second: ultimate-mesa-overturn-atlas_34
+  - first:
+      213: 7723687308082564386
+    second: ultimate-mesa-overturn-atlas_35
+  - first:
+      213: -5866269623156095265
+    second: ultimate-mesa-overturn-atlas_36
+  - first:
+      213: 3540890411828106519
+    second: ultimate-mesa-overturn-atlas_37
+  - first:
+      213: -5691098323374172988
+    second: ultimate-mesa-overturn-atlas_38
+  - first:
+      213: -1014986346021090221
+    second: ultimate-mesa-overturn-atlas_39
+  - first:
+      213: -320027960586680129
+    second: ultimate-mesa-overturn-atlas_40
+  - first:
+      213: 4723660348620554308
+    second: ultimate-mesa-overturn-atlas_41
+  - first:
+      213: -4022579698595550586
+    second: ultimate-mesa-overturn-atlas_42
+  - first:
+      213: -9082652919910437013
+    second: ultimate-mesa-overturn-atlas_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ad127027632524caf28c29ce473b9f
+      internalID: -91986437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a64efb6756c4a914c9bdede5b5e3af06
+      internalID: 2107679040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d529b294f16354e4a9bae170f50c6ac5
+      internalID: 759401659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12dbcc572cfa13449a1d28982f68e91b
+      internalID: -1868230288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d97c7002a9036f42827cca77dce6e99
+      internalID: 1897999110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd0f8187c768544c8444ccbc795398b
+      internalID: -76291887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b602fc13fdfbea44b76342aca1e32e6
+      internalID: -50272372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc542339a26ce243acac55f5a5239d6
+      internalID: 949632867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7979f17d7c4fcda4685f8d4073905e49
+      internalID: -2127222523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6e7ce5953734b4e8d47d33f85e5c32
+      internalID: -1259355772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddce0b5a9a4693547a224d454f82e3a3
+      internalID: 1467102335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac4743c12c591542bc8d0655edeafdb
+      internalID: 1818518058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd3b9007b9c37f4596b8977c8c9bacc
+      internalID: -768033709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e744fc9a63062534ab089698019ae3ef
+      internalID: 1243671474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4d6bc684df86c49be1bd4cf54f2dbe
+      internalID: -897099647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-mesa-overturn-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fec9b8393c3149489ad3c71575697f2
+      internalID: -1477140975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eb9296236beffd44d8fdcb674dc3451f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-mesa-overturn-00: -91986437
+      ultimate-mesa-overturn-01: 2107679040
+      ultimate-mesa-overturn-02: 759401659
+      ultimate-mesa-overturn-03: -1868230288
+      ultimate-mesa-overturn-04: 1897999110
+      ultimate-mesa-overturn-05: -76291887
+      ultimate-mesa-overturn-06: -50272372
+      ultimate-mesa-overturn-07: 949632867
+      ultimate-mesa-overturn-08: -2127222523
+      ultimate-mesa-overturn-09: -1259355772
+      ultimate-mesa-overturn-10: 1467102335
+      ultimate-mesa-overturn-11: 1818518058
+      ultimate-mesa-overturn-12: -768033709
+      ultimate-mesa-overturn-13: 1243671474
+      ultimate-mesa-overturn-14: -897099647
+      ultimate-mesa-overturn-15: -1477140975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

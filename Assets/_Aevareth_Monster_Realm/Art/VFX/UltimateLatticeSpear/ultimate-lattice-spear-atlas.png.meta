@@ -1,0 +1,739 @@
+fileFormatVersion: 2
+guid: 272bccc130445bf459d7d5aabe91cd3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -173960999178612048
+    second: ultimate-lattice-spear-atlas_0
+  - first:
+      213: 4889823672041690849
+    second: ultimate-lattice-spear-atlas_1
+  - first:
+      213: -9079083164230473073
+    second: ultimate-lattice-spear-atlas_2
+  - first:
+      213: 607003918877745939
+    second: ultimate-lattice-spear-atlas_3
+  - first:
+      213: -6227668872686924037
+    second: ultimate-lattice-spear-atlas_4
+  - first:
+      213: 1508939438563451308
+    second: ultimate-lattice-spear-atlas_5
+  - first:
+      213: 1721796205693750884
+    second: ultimate-lattice-spear-atlas_6
+  - first:
+      213: -3776764487851508806
+    second: ultimate-lattice-spear-atlas_7
+  - first:
+      213: 3703767003288602924
+    second: ultimate-lattice-spear-atlas_8
+  - first:
+      213: -4496061071759177880
+    second: ultimate-lattice-spear-atlas_9
+  - first:
+      213: 2610456970232541467
+    second: ultimate-lattice-spear-atlas_10
+  - first:
+      213: -8946838837643454002
+    second: ultimate-lattice-spear-atlas_11
+  - first:
+      213: 2976066468914765334
+    second: ultimate-lattice-spear-atlas_12
+  - first:
+      213: 2850604374699866071
+    second: ultimate-lattice-spear-atlas_13
+  - first:
+      213: -1230624689812149086
+    second: ultimate-lattice-spear-atlas_14
+  - first:
+      213: 4174021230436843857
+    second: ultimate-lattice-spear-atlas_15
+  - first:
+      213: -7863271950891575127
+    second: ultimate-lattice-spear-atlas_16
+  - first:
+      213: -7871207028290052167
+    second: ultimate-lattice-spear-atlas_17
+  - first:
+      213: -1432629532863425461
+    second: ultimate-lattice-spear-atlas_18
+  - first:
+      213: 6041081980722734351
+    second: ultimate-lattice-spear-atlas_19
+  - first:
+      213: -7309420826165800231
+    second: ultimate-lattice-spear-atlas_20
+  - first:
+      213: 47710395842572883
+    second: ultimate-lattice-spear-atlas_21
+  - first:
+      213: 44025373312002649
+    second: ultimate-lattice-spear-atlas_22
+  - first:
+      213: 8512309524418106620
+    second: ultimate-lattice-spear-atlas_23
+  - first:
+      213: 7146879162234008242
+    second: ultimate-lattice-spear-atlas_24
+  - first:
+      213: -9044871246775625789
+    second: ultimate-lattice-spear-atlas_25
+  - first:
+      213: -7669349082057594488
+    second: ultimate-lattice-spear-atlas_26
+  - first:
+      213: 5045802458246854198
+    second: ultimate-lattice-spear-atlas_27
+  - first:
+      213: 7262615830117504326
+    second: ultimate-lattice-spear-atlas_28
+  - first:
+      213: 1432632504397102819
+    second: ultimate-lattice-spear-atlas_29
+  - first:
+      213: -3278786405812990133
+    second: ultimate-lattice-spear-atlas_30
+  - first:
+      213: -1301111090148862771
+    second: ultimate-lattice-spear-atlas_31
+  - first:
+      213: -3343834807364718422
+    second: ultimate-lattice-spear-atlas_32
+  - first:
+      213: 1023694405544805287
+    second: ultimate-lattice-spear-atlas_33
+  - first:
+      213: -8998602568923122922
+    second: ultimate-lattice-spear-atlas_34
+  - first:
+      213: 7025757771616409388
+    second: ultimate-lattice-spear-atlas_35
+  - first:
+      213: -353570676844262907
+    second: ultimate-lattice-spear-atlas_36
+  - first:
+      213: -7330024155054442915
+    second: ultimate-lattice-spear-atlas_37
+  - first:
+      213: -6535773319295813246
+    second: ultimate-lattice-spear-atlas_38
+  - first:
+      213: 2945399977441693258
+    second: ultimate-lattice-spear-atlas_39
+  - first:
+      213: 3093661351413837911
+    second: ultimate-lattice-spear-atlas_40
+  - first:
+      213: 962696282781048724
+    second: ultimate-lattice-spear-atlas_41
+  - first:
+      213: 3941419529323922950
+    second: ultimate-lattice-spear-atlas_42
+  - first:
+      213: -2750738497010461550
+    second: ultimate-lattice-spear-atlas_43
+  - first:
+      213: -7016017727331102297
+    second: ultimate-lattice-spear-atlas_44
+  - first:
+      213: -7819218038553275199
+    second: ultimate-lattice-spear-atlas_45
+  - first:
+      213: 5824346336626965170
+    second: ultimate-lattice-spear-atlas_46
+  - first:
+      213: 8325048465586303879
+    second: ultimate-lattice-spear-atlas_47
+  - first:
+      213: -5736191929541883409
+    second: ultimate-lattice-spear-atlas_48
+  - first:
+      213: -1579711495428243600
+    second: ultimate-lattice-spear-atlas_49
+  - first:
+      213: 3495589987198049865
+    second: ultimate-lattice-spear-atlas_50
+  - first:
+      213: -7397489334418388890
+    second: ultimate-lattice-spear-atlas_51
+  - first:
+      213: 5269556718638822205
+    second: ultimate-lattice-spear-atlas_52
+  - first:
+      213: 4998216822286685002
+    second: ultimate-lattice-spear-atlas_53
+  - first:
+      213: 1325861682770053432
+    second: ultimate-lattice-spear-atlas_54
+  - first:
+      213: -5679465345249599507
+    second: ultimate-lattice-spear-atlas_55
+  - first:
+      213: 5754044069654604284
+    second: ultimate-lattice-spear-atlas_56
+  - first:
+      213: 5830848012249707426
+    second: ultimate-lattice-spear-atlas_57
+  - first:
+      213: -7952908503325162631
+    second: ultimate-lattice-spear-atlas_58
+  - first:
+      213: -7053031954667146888
+    second: ultimate-lattice-spear-atlas_59
+  - first:
+      213: -7692235201751412343
+    second: ultimate-lattice-spear-atlas_60
+  - first:
+      213: -8859668967840656846
+    second: ultimate-lattice-spear-atlas_61
+  - first:
+      213: -4613884420561132157
+    second: ultimate-lattice-spear-atlas_62
+  - first:
+      213: 5010296043678818021
+    second: ultimate-lattice-spear-atlas_63
+  - first:
+      213: 5253007426828255089
+    second: ultimate-lattice-spear-atlas_64
+  - first:
+      213: -8950786146591966374
+    second: ultimate-lattice-spear-atlas_65
+  - first:
+      213: -5125802484038527320
+    second: ultimate-lattice-spear-atlas_66
+  - first:
+      213: 9165821678842143006
+    second: ultimate-lattice-spear-atlas_67
+  - first:
+      213: 7412471775546544851
+    second: ultimate-lattice-spear-atlas_68
+  - first:
+      213: 3147649028859575134
+    second: ultimate-lattice-spear-atlas_69
+  - first:
+      213: -8363703067392503711
+    second: ultimate-lattice-spear-atlas_70
+  - first:
+      213: 6358055581400970873
+    second: ultimate-lattice-spear-atlas_71
+  - first:
+      213: -1333219030040703237
+    second: ultimate-lattice-spear-atlas_72
+  - first:
+      213: 2071803528341532057
+    second: ultimate-lattice-spear-atlas_73
+  - first:
+      213: -8254464237612647059
+    second: ultimate-lattice-spear-atlas_74
+  - first:
+      213: -3056017564567458341
+    second: ultimate-lattice-spear-atlas_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676de4143a18a8044bf1941857ad49bb
+      internalID: -336209188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca05b0379d3c6a74f9fbabc6e8539120
+      internalID: 1874023336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94960adfef9481142b5df5bfe177903f
+      internalID: -1815855417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d67b3279aac7f40ba8f17b81c6d135
+      internalID: 1737828883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b248b0c61a53d184bbc17e60474050a2
+      internalID: -1053364131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e609d1148b024e4a8cc6def77cbf686
+      internalID: 653370865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d28bd5400942384b8690faea027fc33
+      internalID: 1667435210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce3c8533f7b32949b059ee99908e00e
+      internalID: 908618240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1c66b0135ea61489fa10932f3fdbdb
+      internalID: 1309172581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04600158401863458237a33b8f52ea1
+      internalID: -475962995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f378d3ea0a318af439d4efb7b933d32a
+      internalID: 1524070671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5da144f0d914784f9957979a622c8b0
+      internalID: -897618453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 246d0af046aef3743958a97500609ed5
+      internalID: 1652599217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eecde51d688e22043a733c71eb79ef56
+      internalID: -297098135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f268ee4e9981a8a43b0c98859b77cd30
+      internalID: -148297548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-lattice-spear-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bcd5dfaaddd9f64bba6bdf96d7ee061
+      internalID: 211344764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fa520d89ffd333c419f9fada9f6a92d2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-lattice-spear-00: -336209188
+      ultimate-lattice-spear-01: 1874023336
+      ultimate-lattice-spear-02: -1815855417
+      ultimate-lattice-spear-03: 1737828883
+      ultimate-lattice-spear-04: -1053364131
+      ultimate-lattice-spear-05: 653370865
+      ultimate-lattice-spear-06: 1667435210
+      ultimate-lattice-spear-07: 908618240
+      ultimate-lattice-spear-08: 1309172581
+      ultimate-lattice-spear-09: -475962995
+      ultimate-lattice-spear-10: 1524070671
+      ultimate-lattice-spear-11: -897618453
+      ultimate-lattice-spear-12: 1652599217
+      ultimate-lattice-spear-13: -297098135
+      ultimate-lattice-spear-14: -148297548
+      ultimate-lattice-spear-15: 211344764
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

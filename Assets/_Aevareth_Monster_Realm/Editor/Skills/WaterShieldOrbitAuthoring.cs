@@ -151,6 +151,12 @@ namespace Aevareth.Editor
                 style.ExpireSeconds = .45f;
                 style.Recoil = .68f;
                 style.OrbitFaces = 4;
+                if (skill.Element == MapElement.Fire)
+                    (style.Period, style.GatherSeconds, style.ExpireSeconds, style.Recoil) = (4.75f, .49f, .42f, .74f);
+                else if (skill.Element == MapElement.Ice)
+                    (style.Period, style.GatherSeconds, style.ExpireSeconds, style.Recoil, style.SpinDirection) = (5.10f, .45f, .54f, .44f, -1);
+                else if (skill.Element == MapElement.Metal)
+                    (style.Period, style.GatherSeconds, style.ExpireSeconds, style.Recoil) = (4.80f, .42f, .47f, .72f);
                 AssetDatabase.CreateAsset(style, stylePath);
             }
             var status = root.GetComponentInChildren<SkillStatusPresentation>(true);

@@ -61,6 +61,17 @@ PALETTE = {
 # Per-skill choreography: duration, motion preset and the four sprite-track names (frames 0-3, 4-7, 8-11, 12-15).
 # Track names are the beats the audio score and art contract refer to; keep them unique within a skill.
 SKILLS = {
+    'proto-metal-ultimate-plate-latch': (2.12, 'four-gate-ancile', ("Bronze pins unlock in a spiral", "Gates interlock around the caster", "The ancile seats securely", "The latch pins retract")),
+    'proto-crystal-ultimate-lattice-spear': (2.28, 'last-lattice-spear', ("Quartz beams rotate off-axis", "The crystal passage comes to a point", "One turquoise spear clears the gate", "Passage facets drift away")),
+    'proto-wood-ultimate-bough-lever': (2.41, 'worldbough-lever', ("A dry fork bends under load", "The large bough travels with the caster", "The rooted fulcrum releases", "Cedar grains and bark split away")),
+    'proto-glass-ultimate-razor-refract': (2.45, 'bent-light-cathedral', ("Two mirrors focus out of step", "The angled cathedral unfolds", "One refracted edge crosses the pane", "The remaining panes turn edge-on")),
+    'proto-tech-ultimate-grid-shear': (2.37, 'terminal-grid-shear', ("Offset relays arm", "Two ceramic meshes cross", "The last aligned nodes shear", "Isolated circuits drain in strips")),
+    'proto-fire-ultimate-ember-mantle': (2.06, 'crucible-wall', ("Billets rise from the floor", "The iron panels quench upright", "The crucible locks into place", "Spent clinker breaks away")),
+    'proto-ice-ultimate-glacial-bastion': (2.21, 'polar-vault', ("Cold facets settle at the feet", "Four buttresses unfold", "The ice keystone clasps", "Facets relax into frost")),
+    'proto-light-ultimate-radiant-lance-charge': (2.39, 'high-noon', ("Two lenses tip inward", "A long spear follows the shoulder", "The spear breaks the facing guard", "A gold rim folds back")),
+    'proto-poison-ultimate-venomglass-dart': (2.25, 'basilisk-fang', ("An acid drop gathers", "A hollow glass fang forms", "The falling drop releases venom", "The glass thread beads and breaks")),
+    'proto-terra-ultimate-mesa-overturn': (2.64, 'atlas-overturn', ("One stone edge lifts", "The inverted mesa turns with the caster", "A steep ledge presses the target", "The overhang comes apart")),
+    'proto-dragonic-ultimate-regal-piledive': (2.6, 'jade-descent', ("A jade crest lifts", "The layered spine rolls into the dive", "The plated horn lands", "Loose scales float back")),
     'proto-electric-ultimate-lightning-strike': (2.36, 'heavenly-cataclysm', ("Distant electrodes flicker", "Two storm anvils lock", "The crown bolt hits", "The lower branches untether")),
     'proto-air-ultimate-spirewind-tornado': (2.64, 'divine-sky-collapse', ("Loose uplifts gather", "Twin vortices tilt inwards", "Three compression fronts hit", "The last spiral unwinds")),
     'proto-dark-ultimate-moonclaw-rend': (2.48, 'eclipse-reaper', ("Three crescents mark the route", "The caster reaps along the crescent", "The crescent scores one contact", "Lunar fragments return")),
@@ -227,6 +238,13 @@ MARKERS = {'Ranged': (.06, .30, .60, .82), 'Direct': (.08, .26, .56, .82), 'Debu
 
 # A short ranged signature can tighten the shared markers without introducing a runtime timing exception.
 MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
+                    'proto-metal-ultimate-plate-latch': tuple(time / 2.12 for time in (0.13, 0.51, 1.19, 1.72)),
+                    'proto-wood-ultimate-bough-lever': tuple(time / 2.41 for time in (0.11, 0.57, 1.42, 1.9)),
+                    'proto-fire-ultimate-ember-mantle': tuple(time / 2.06 for time in (0.12, 0.5, 1.22, 1.65)),
+                    'proto-ice-ultimate-glacial-bastion': tuple(time / 2.21 for time in (0.15, 0.53, 1.29, 1.72)),
+                    'proto-light-ultimate-radiant-lance-charge': tuple(time / 2.39 for time in (0.13, 0.51, 1.48, 1.94)),
+                    'proto-terra-ultimate-mesa-overturn': tuple(time / 2.64 for time in (0.14, 0.66, 1.71, 2.18)),
+                    'proto-dragonic-ultimate-regal-piledive': tuple(time / 2.6 for time in (0.15, 0.61, 1.65, 2.12)),
                     'proto-dark-ultimate-moonclaw-rend': tuple(time / 2.48 for time in (0.12, 0.55, 1.55, 1.95)),
                     'proto-psychic-ultimate-orbitfall-breaker': tuple(time / 2.69 for time in (0.13, 0.72, 1.72, 2.19)),
                     'proto-electric-ultimate-lightning-dash': tuple(time / 2.37 for time in (.11, .57, 1.10, 1.89)),
@@ -237,6 +255,10 @@ MARKER_OVERRIDES = {'proto-land-leafsplit-volley': (.05, .28, .50, .80),
 
 # Authored seconds for the large, local formations. Normalize against their cast duration.
 LOCAL_FORMATION_TIMES = {
+    'proto-crystal-ultimate-lattice-spear': (0.13, 0.55, 1.49, 1.8),
+    'proto-glass-ultimate-razor-refract': (0.15, 0.61, 1.59, 2.01),
+    'proto-tech-ultimate-grid-shear': (0.12, 0.53, 1.4, 1.85),
+    'proto-poison-ultimate-venomglass-dart': (0.12, 0.52, 1.49, 1.77),
     'proto-electric-ultimate-lightning-strike': (0.12, 0.52, 1.52, 1.81),
     'proto-air-ultimate-spirewind-tornado': (0.13, 0.53, 1.22, 2.2),
     'proto-dark-ultimate-abyssal-orb': (0.12, 0.58, 1.47, 1.98),

@@ -1,0 +1,742 @@
+fileFormatVersion: 2
+guid: aedbcfaf5d3776044b7f94c477b91fd6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8709045290566467578
+    second: ultimate-radiant-lance-charge-atlas_0
+  - first:
+      213: 5426346891859349532
+    second: ultimate-radiant-lance-charge-atlas_1
+  - first:
+      213: 5565815952403652081
+    second: ultimate-radiant-lance-charge-atlas_2
+  - first:
+      213: 4627431117308471268
+    second: ultimate-radiant-lance-charge-atlas_3
+  - first:
+      213: -4365043071973706638
+    second: ultimate-radiant-lance-charge-atlas_4
+  - first:
+      213: 1039227037884527912
+    second: ultimate-radiant-lance-charge-atlas_5
+  - first:
+      213: 6434234633277515854
+    second: ultimate-radiant-lance-charge-atlas_6
+  - first:
+      213: 1078164128833021002
+    second: ultimate-radiant-lance-charge-atlas_7
+  - first:
+      213: 6663597610089311725
+    second: ultimate-radiant-lance-charge-atlas_8
+  - first:
+      213: -2895356295268864870
+    second: ultimate-radiant-lance-charge-atlas_9
+  - first:
+      213: 2475749816267723686
+    second: ultimate-radiant-lance-charge-atlas_10
+  - first:
+      213: 1618631660318251753
+    second: ultimate-radiant-lance-charge-atlas_11
+  - first:
+      213: -3010326893132257241
+    second: ultimate-radiant-lance-charge-atlas_12
+  - first:
+      213: 7227031887508246155
+    second: ultimate-radiant-lance-charge-atlas_13
+  - first:
+      213: -7678248866333700478
+    second: ultimate-radiant-lance-charge-atlas_14
+  - first:
+      213: -7952752277262175704
+    second: ultimate-radiant-lance-charge-atlas_15
+  - first:
+      213: -2126757173474332558
+    second: ultimate-radiant-lance-charge-atlas_16
+  - first:
+      213: -4554100828820522708
+    second: ultimate-radiant-lance-charge-atlas_17
+  - first:
+      213: -5069469705473386636
+    second: ultimate-radiant-lance-charge-atlas_18
+  - first:
+      213: 5929527897021213473
+    second: ultimate-radiant-lance-charge-atlas_19
+  - first:
+      213: 6134723948869080276
+    second: ultimate-radiant-lance-charge-atlas_20
+  - first:
+      213: -8964795130443237426
+    second: ultimate-radiant-lance-charge-atlas_21
+  - first:
+      213: -1877974828365556482
+    second: ultimate-radiant-lance-charge-atlas_22
+  - first:
+      213: -6726131260040249822
+    second: ultimate-radiant-lance-charge-atlas_23
+  - first:
+      213: 2662671025380924350
+    second: ultimate-radiant-lance-charge-atlas_24
+  - first:
+      213: 2131664277468223646
+    second: ultimate-radiant-lance-charge-atlas_25
+  - first:
+      213: 5058818942678177401
+    second: ultimate-radiant-lance-charge-atlas_26
+  - first:
+      213: -6939834683671333300
+    second: ultimate-radiant-lance-charge-atlas_27
+  - first:
+      213: -404488586032017688
+    second: ultimate-radiant-lance-charge-atlas_28
+  - first:
+      213: -771429228020384849
+    second: ultimate-radiant-lance-charge-atlas_29
+  - first:
+      213: 6403741787694516254
+    second: ultimate-radiant-lance-charge-atlas_30
+  - first:
+      213: -3824662825015379332
+    second: ultimate-radiant-lance-charge-atlas_31
+  - first:
+      213: 3414277481600653245
+    second: ultimate-radiant-lance-charge-atlas_32
+  - first:
+      213: -2243337389664397948
+    second: ultimate-radiant-lance-charge-atlas_33
+  - first:
+      213: 4615427962281327268
+    second: ultimate-radiant-lance-charge-atlas_34
+  - first:
+      213: -5250760976842072518
+    second: ultimate-radiant-lance-charge-atlas_35
+  - first:
+      213: -2939293318377307572
+    second: ultimate-radiant-lance-charge-atlas_36
+  - first:
+      213: 4121163461708453891
+    second: ultimate-radiant-lance-charge-atlas_37
+  - first:
+      213: -1790850001880692604
+    second: ultimate-radiant-lance-charge-atlas_38
+  - first:
+      213: 3227919107509041443
+    second: ultimate-radiant-lance-charge-atlas_39
+  - first:
+      213: -7039428805067196
+    second: ultimate-radiant-lance-charge-atlas_40
+  - first:
+      213: -2875814966175365419
+    second: ultimate-radiant-lance-charge-atlas_41
+  - first:
+      213: 4597777311017848540
+    second: ultimate-radiant-lance-charge-atlas_42
+  - first:
+      213: -6310412835148066115
+    second: ultimate-radiant-lance-charge-atlas_43
+  - first:
+      213: -5692478245025420339
+    second: ultimate-radiant-lance-charge-atlas_44
+  - first:
+      213: -9014453819385420002
+    second: ultimate-radiant-lance-charge-atlas_45
+  - first:
+      213: 1056908820300529678
+    second: ultimate-radiant-lance-charge-atlas_46
+  - first:
+      213: -2938493923090540074
+    second: ultimate-radiant-lance-charge-atlas_47
+  - first:
+      213: 6008892203604903862
+    second: ultimate-radiant-lance-charge-atlas_48
+  - first:
+      213: 595387988455763382
+    second: ultimate-radiant-lance-charge-atlas_49
+  - first:
+      213: -2366426307564112653
+    second: ultimate-radiant-lance-charge-atlas_50
+  - first:
+      213: -3103118053519700255
+    second: ultimate-radiant-lance-charge-atlas_51
+  - first:
+      213: -1429720303728601767
+    second: ultimate-radiant-lance-charge-atlas_52
+  - first:
+      213: -2926372614356309093
+    second: ultimate-radiant-lance-charge-atlas_53
+  - first:
+      213: 4328420356139726125
+    second: ultimate-radiant-lance-charge-atlas_54
+  - first:
+      213: -5475610516107348746
+    second: ultimate-radiant-lance-charge-atlas_55
+  - first:
+      213: 918612991401783410
+    second: ultimate-radiant-lance-charge-atlas_56
+  - first:
+      213: 5619408738426005552
+    second: ultimate-radiant-lance-charge-atlas_57
+  - first:
+      213: 321432660275789731
+    second: ultimate-radiant-lance-charge-atlas_58
+  - first:
+      213: 6900174629714316160
+    second: ultimate-radiant-lance-charge-atlas_59
+  - first:
+      213: -4255566938965353808
+    second: ultimate-radiant-lance-charge-atlas_60
+  - first:
+      213: -3357291556835041114
+    second: ultimate-radiant-lance-charge-atlas_61
+  - first:
+      213: -5693835672169031844
+    second: ultimate-radiant-lance-charge-atlas_62
+  - first:
+      213: -1141680332541809008
+    second: ultimate-radiant-lance-charge-atlas_63
+  - first:
+      213: -3166680864192968417
+    second: ultimate-radiant-lance-charge-atlas_64
+  - first:
+      213: -560945017860009799
+    second: ultimate-radiant-lance-charge-atlas_65
+  - first:
+      213: -3512663300886929499
+    second: ultimate-radiant-lance-charge-atlas_66
+  - first:
+      213: -872815449174176714
+    second: ultimate-radiant-lance-charge-atlas_67
+  - first:
+      213: 1327743951440827410
+    second: ultimate-radiant-lance-charge-atlas_68
+  - first:
+      213: 6054610727447852842
+    second: ultimate-radiant-lance-charge-atlas_69
+  - first:
+      213: -6081027391900661076
+    second: ultimate-radiant-lance-charge-atlas_70
+  - first:
+      213: 5266601345739636433
+    second: ultimate-radiant-lance-charge-atlas_71
+  - first:
+      213: -3964321023796893605
+    second: ultimate-radiant-lance-charge-atlas_72
+  - first:
+      213: -8987419967052800964
+    second: ultimate-radiant-lance-charge-atlas_73
+  - first:
+      213: 4125066243224836409
+    second: ultimate-radiant-lance-charge-atlas_74
+  - first:
+      213: -7438994245176428105
+    second: ultimate-radiant-lance-charge-atlas_75
+  - first:
+      213: -2918796020800513950
+    second: ultimate-radiant-lance-charge-atlas_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4824e6495cfcda240b699d0eaf1687a9
+      internalID: 1490167123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d61ad7e1989a554dad432a00c44cc55
+      internalID: -450126425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a469b5625b0f0bc4c89466825f4286c2
+      internalID: -1739619538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85e795921fcf440469a9e70633cb949a
+      internalID: -510752716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b61935822da4d48852c09c6a4a6c5c
+      internalID: -491852849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef21b700dbe4ef419bbd2c207df9efb
+      internalID: -580102883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440497d4c88e27d43ada00ef383b54da
+      internalID: -2125068036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9daa44ef76f1b3744bc62ff552d9d08b
+      internalID: 91247443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81de432282170ba46a4500fe9eef4ee5
+      internalID: -416540905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9736140e5c667ca4f81f16823dcfd753
+      internalID: 1697582576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681bad6cc1b536a4da0af530793943f8
+      internalID: 657557836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae3d6645c0224584ebf748ee0cf3044f
+      internalID: -222232504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd81a0cd2f476140bdeff7dcd7e0acc
+      internalID: 837232674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c873824b3d4f9d241b62c712050d28b2
+      internalID: 1031327578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d439c941550c7c48af7735e553f6017
+      internalID: -808806726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-radiant-lance-charge-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae5594806375eb468904d2a1d94562a
+      internalID: 2046611827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9cdc2f5ab7573e498cab9d39f3fed11
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-radiant-lance-charge-00: 1490167123
+      ultimate-radiant-lance-charge-01: -450126425
+      ultimate-radiant-lance-charge-02: -1739619538
+      ultimate-radiant-lance-charge-03: -510752716
+      ultimate-radiant-lance-charge-04: -491852849
+      ultimate-radiant-lance-charge-05: -580102883
+      ultimate-radiant-lance-charge-06: -2125068036
+      ultimate-radiant-lance-charge-07: 91247443
+      ultimate-radiant-lance-charge-08: -416540905
+      ultimate-radiant-lance-charge-09: 1697582576
+      ultimate-radiant-lance-charge-10: 657557836
+      ultimate-radiant-lance-charge-11: -222232504
+      ultimate-radiant-lance-charge-12: 837232674
+      ultimate-radiant-lance-charge-13: 1031327578
+      ultimate-radiant-lance-charge-14: -808806726
+      ultimate-radiant-lance-charge-15: 2046611827
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,709 @@
+fileFormatVersion: 2
+guid: b39d89e4a83c0e1419c1e1f3367dd52d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9198227618461468109
+    second: ultimate-ember-mantle-atlas_0
+  - first:
+      213: -7880008022126514049
+    second: ultimate-ember-mantle-atlas_1
+  - first:
+      213: 108022069160551621
+    second: ultimate-ember-mantle-atlas_2
+  - first:
+      213: 4639032221729185199
+    second: ultimate-ember-mantle-atlas_3
+  - first:
+      213: 2614014286645700798
+    second: ultimate-ember-mantle-atlas_4
+  - first:
+      213: 7384015624851382855
+    second: ultimate-ember-mantle-atlas_5
+  - first:
+      213: 3976804162630258171
+    second: ultimate-ember-mantle-atlas_6
+  - first:
+      213: 1029959949920593047
+    second: ultimate-ember-mantle-atlas_7
+  - first:
+      213: -401293769560472690
+    second: ultimate-ember-mantle-atlas_8
+  - first:
+      213: -421728648037834509
+    second: ultimate-ember-mantle-atlas_9
+  - first:
+      213: 888604794464474619
+    second: ultimate-ember-mantle-atlas_10
+  - first:
+      213: -3273920144941245462
+    second: ultimate-ember-mantle-atlas_11
+  - first:
+      213: -408676708585316819
+    second: ultimate-ember-mantle-atlas_12
+  - first:
+      213: -3533618594434079327
+    second: ultimate-ember-mantle-atlas_13
+  - first:
+      213: -4810063729007829239
+    second: ultimate-ember-mantle-atlas_14
+  - first:
+      213: -5943135273795211456
+    second: ultimate-ember-mantle-atlas_15
+  - first:
+      213: -3558947035925702608
+    second: ultimate-ember-mantle-atlas_16
+  - first:
+      213: -4533172165498697993
+    second: ultimate-ember-mantle-atlas_17
+  - first:
+      213: -6652798470529486307
+    second: ultimate-ember-mantle-atlas_18
+  - first:
+      213: -5557800746329313593
+    second: ultimate-ember-mantle-atlas_19
+  - first:
+      213: -2108636132483051531
+    second: ultimate-ember-mantle-atlas_20
+  - first:
+      213: -4986949107659329972
+    second: ultimate-ember-mantle-atlas_21
+  - first:
+      213: -6496953017538706711
+    second: ultimate-ember-mantle-atlas_22
+  - first:
+      213: 2974018380288763437
+    second: ultimate-ember-mantle-atlas_23
+  - first:
+      213: -2594782450390024730
+    second: ultimate-ember-mantle-atlas_24
+  - first:
+      213: -8120300313265235567
+    second: ultimate-ember-mantle-atlas_25
+  - first:
+      213: 3183109765891503426
+    second: ultimate-ember-mantle-atlas_26
+  - first:
+      213: -3269814328456934059
+    second: ultimate-ember-mantle-atlas_27
+  - first:
+      213: 3761239089897439877
+    second: ultimate-ember-mantle-atlas_28
+  - first:
+      213: -3256125814676279791
+    second: ultimate-ember-mantle-atlas_29
+  - first:
+      213: 1973673210788339991
+    second: ultimate-ember-mantle-atlas_30
+  - first:
+      213: 666661819273656001
+    second: ultimate-ember-mantle-atlas_31
+  - first:
+      213: -672681133362650450
+    second: ultimate-ember-mantle-atlas_32
+  - first:
+      213: 1288490226654981227
+    second: ultimate-ember-mantle-atlas_33
+  - first:
+      213: -8176048954810354694
+    second: ultimate-ember-mantle-atlas_34
+  - first:
+      213: -8328881737034625354
+    second: ultimate-ember-mantle-atlas_35
+  - first:
+      213: 1396036000254241097
+    second: ultimate-ember-mantle-atlas_36
+  - first:
+      213: -4460408889261507156
+    second: ultimate-ember-mantle-atlas_37
+  - first:
+      213: -704552021951189355
+    second: ultimate-ember-mantle-atlas_38
+  - first:
+      213: -8946600916142405478
+    second: ultimate-ember-mantle-atlas_39
+  - first:
+      213: -880530066853588317
+    second: ultimate-ember-mantle-atlas_40
+  - first:
+      213: 770347781411661421
+    second: ultimate-ember-mantle-atlas_41
+  - first:
+      213: -4948955181223936756
+    second: ultimate-ember-mantle-atlas_42
+  - first:
+      213: 6545936934219319344
+    second: ultimate-ember-mantle-atlas_43
+  - first:
+      213: 5700768719131324648
+    second: ultimate-ember-mantle-atlas_44
+  - first:
+      213: 6239242605150976712
+    second: ultimate-ember-mantle-atlas_45
+  - first:
+      213: 4202721486401582726
+    second: ultimate-ember-mantle-atlas_46
+  - first:
+      213: -4367845978052574322
+    second: ultimate-ember-mantle-atlas_47
+  - first:
+      213: 7579551622976192596
+    second: ultimate-ember-mantle-atlas_48
+  - first:
+      213: -580528033296725730
+    second: ultimate-ember-mantle-atlas_49
+  - first:
+      213: 9075943766291694775
+    second: ultimate-ember-mantle-atlas_50
+  - first:
+      213: -4903795727698348483
+    second: ultimate-ember-mantle-atlas_51
+  - first:
+      213: -4868237826740094119
+    second: ultimate-ember-mantle-atlas_52
+  - first:
+      213: 3278132731040881038
+    second: ultimate-ember-mantle-atlas_53
+  - first:
+      213: -6108321916574835554
+    second: ultimate-ember-mantle-atlas_54
+  - first:
+      213: 668277959874532365
+    second: ultimate-ember-mantle-atlas_55
+  - first:
+      213: -2694185902441828079
+    second: ultimate-ember-mantle-atlas_56
+  - first:
+      213: -5791318558675782061
+    second: ultimate-ember-mantle-atlas_57
+  - first:
+      213: 7761743404044518235
+    second: ultimate-ember-mantle-atlas_58
+  - first:
+      213: 3528450215392541961
+    second: ultimate-ember-mantle-atlas_59
+  - first:
+      213: 6787562422318437864
+    second: ultimate-ember-mantle-atlas_60
+  - first:
+      213: 9046335799255598479
+    second: ultimate-ember-mantle-atlas_61
+  - first:
+      213: 5017861901205028887
+    second: ultimate-ember-mantle-atlas_62
+  - first:
+      213: 3220304357199899503
+    second: ultimate-ember-mantle-atlas_63
+  - first:
+      213: -7409798850622256562
+    second: ultimate-ember-mantle-atlas_64
+  - first:
+      213: -3575085642162894962
+    second: ultimate-ember-mantle-atlas_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c69087dfe4db6c47bb1ac72f0618467
+      internalID: -1154055097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c428b0b16c56614b831a9e393f66380
+      internalID: -1386245199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abd197c6d3086104283b08b9efe65fb4
+      internalID: 350090099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d1425529881a304c94c8b96711245a6
+      internalID: 1711714022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3458f607bae4c73478aa460caf1b66c5
+      internalID: -732843035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0f26d5fad534e44a3b2131a53ef7f4
+      internalID: 807654765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219823368d4446042b01192c069c4dc5
+      internalID: -2122896712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc61956e19e18e543825e41bef5604c3
+      internalID: -1807015775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3098fbbb98aed3747ae88cd89251b0ba
+      internalID: -191663980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de2f1c596953e1488618da152b8494f
+      internalID: -646962328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708c2adba9714414fa80cb033db054e3
+      internalID: -705787095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 833e3b07af41f994cb4dcbc2e14050d6
+      internalID: -572316080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3b1e97eec29e349a6b96e9bf5568a0
+      internalID: -379311736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba941ce5f09b064ba665cbd8eb64ee7
+      internalID: 811579094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f628eec1af34343ac3bc6d35c03eb0
+      internalID: 1291367527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-ember-mantle-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc7f990627d5a0f47ae3bc92e1c08f96
+      internalID: 1944887736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c933097626cdf474496e248937d637cb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-ember-mantle-00: -1154055097
+      ultimate-ember-mantle-01: -1386245199
+      ultimate-ember-mantle-02: 350090099
+      ultimate-ember-mantle-03: 1711714022
+      ultimate-ember-mantle-04: -732843035
+      ultimate-ember-mantle-05: 807654765
+      ultimate-ember-mantle-06: -2122896712
+      ultimate-ember-mantle-07: -1807015775
+      ultimate-ember-mantle-08: -191663980
+      ultimate-ember-mantle-09: -646962328
+      ultimate-ember-mantle-10: -705787095
+      ultimate-ember-mantle-11: -572316080
+      ultimate-ember-mantle-12: -379311736
+      ultimate-ember-mantle-13: 811579094
+      ultimate-ember-mantle-14: 1291367527
+      ultimate-ember-mantle-15: 1944887736
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

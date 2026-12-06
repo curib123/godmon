@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 5c6d164629484e147915ff5a0a24f57a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5041688954384892913
+    second: ultimate-grid-shear-atlas_0
+  - first:
+      213: -413539099178519476
+    second: ultimate-grid-shear-atlas_1
+  - first:
+      213: 4727096227275786256
+    second: ultimate-grid-shear-atlas_2
+  - first:
+      213: 225743949623885888
+    second: ultimate-grid-shear-atlas_3
+  - first:
+      213: 3180228982260035215
+    second: ultimate-grid-shear-atlas_4
+  - first:
+      213: 8292984036906735667
+    second: ultimate-grid-shear-atlas_5
+  - first:
+      213: -8933114619064613836
+    second: ultimate-grid-shear-atlas_6
+  - first:
+      213: -3269937256103416737
+    second: ultimate-grid-shear-atlas_7
+  - first:
+      213: 6857548043445082969
+    second: ultimate-grid-shear-atlas_8
+  - first:
+      213: -3269155739859892201
+    second: ultimate-grid-shear-atlas_9
+  - first:
+      213: -2303064546767575609
+    second: ultimate-grid-shear-atlas_10
+  - first:
+      213: -219657524573736474
+    second: ultimate-grid-shear-atlas_11
+  - first:
+      213: 5973640334613519413
+    second: ultimate-grid-shear-atlas_12
+  - first:
+      213: -7424281827901531718
+    second: ultimate-grid-shear-atlas_13
+  - first:
+      213: 3002874411132933022
+    second: ultimate-grid-shear-atlas_14
+  - first:
+      213: 6745609068381649158
+    second: ultimate-grid-shear-atlas_15
+  - first:
+      213: 7145701806859576268
+    second: ultimate-grid-shear-atlas_16
+  - first:
+      213: -5498999915208355550
+    second: ultimate-grid-shear-atlas_17
+  - first:
+      213: 4534977989197207533
+    second: ultimate-grid-shear-atlas_18
+  - first:
+      213: -2788780904463788268
+    second: ultimate-grid-shear-atlas_19
+  - first:
+      213: -4646792003926129734
+    second: ultimate-grid-shear-atlas_20
+  - first:
+      213: -71731487988196341
+    second: ultimate-grid-shear-atlas_21
+  - first:
+      213: 8568987304377030438
+    second: ultimate-grid-shear-atlas_22
+  - first:
+      213: -7014033392719864074
+    second: ultimate-grid-shear-atlas_23
+  - first:
+      213: -2491708822709812417
+    second: ultimate-grid-shear-atlas_24
+  - first:
+      213: -8341014910796874442
+    second: ultimate-grid-shear-atlas_25
+  - first:
+      213: -7230591114176728998
+    second: ultimate-grid-shear-atlas_26
+  - first:
+      213: -4634732084120120086
+    second: ultimate-grid-shear-atlas_27
+  - first:
+      213: -5033573624553827639
+    second: ultimate-grid-shear-atlas_28
+  - first:
+      213: -8678143279262349530
+    second: ultimate-grid-shear-atlas_29
+  - first:
+      213: 4994025847698087192
+    second: ultimate-grid-shear-atlas_30
+  - first:
+      213: 3653305982439251993
+    second: ultimate-grid-shear-atlas_31
+  - first:
+      213: -4911296105412391882
+    second: ultimate-grid-shear-atlas_32
+  - first:
+      213: 705400253383136487
+    second: ultimate-grid-shear-atlas_33
+  - first:
+      213: -7217583156282671446
+    second: ultimate-grid-shear-atlas_34
+  - first:
+      213: -1264049522079574782
+    second: ultimate-grid-shear-atlas_35
+  - first:
+      213: -5350446007614216844
+    second: ultimate-grid-shear-atlas_36
+  - first:
+      213: -7837985579747726556
+    second: ultimate-grid-shear-atlas_37
+  - first:
+      213: -7234704435607523322
+    second: ultimate-grid-shear-atlas_38
+  - first:
+      213: 2170336244058273401
+    second: ultimate-grid-shear-atlas_39
+  - first:
+      213: -8319414150422711227
+    second: ultimate-grid-shear-atlas_40
+  - first:
+      213: 3744827807696260306
+    second: ultimate-grid-shear-atlas_41
+  - first:
+      213: 4185959853273526810
+    second: ultimate-grid-shear-atlas_42
+  - first:
+      213: 604296683863326606
+    second: ultimate-grid-shear-atlas_43
+  - first:
+      213: 1346211504695939196
+    second: ultimate-grid-shear-atlas_44
+  - first:
+      213: -309352251540393348
+    second: ultimate-grid-shear-atlas_45
+  - first:
+      213: -3147878278368153457
+    second: ultimate-grid-shear-atlas_46
+  - first:
+      213: 34362399970600625
+    second: ultimate-grid-shear-atlas_47
+  - first:
+      213: 7811842616361674195
+    second: ultimate-grid-shear-atlas_48
+  - first:
+      213: -9068112920166643015
+    second: ultimate-grid-shear-atlas_49
+  - first:
+      213: -4175732618879410535
+    second: ultimate-grid-shear-atlas_50
+  - first:
+      213: -1335237996430937349
+    second: ultimate-grid-shear-atlas_51
+  - first:
+      213: -3347874518963388461
+    second: ultimate-grid-shear-atlas_52
+  - first:
+      213: 3880183129792168361
+    second: ultimate-grid-shear-atlas_53
+  - first:
+      213: -9133841567220064749
+    second: ultimate-grid-shear-atlas_54
+  - first:
+      213: 3096371471518265250
+    second: ultimate-grid-shear-atlas_55
+  - first:
+      213: -9109917041949291119
+    second: ultimate-grid-shear-atlas_56
+  - first:
+      213: -1290602881293237411
+    second: ultimate-grid-shear-atlas_57
+  - first:
+      213: -8696349942783423207
+    second: ultimate-grid-shear-atlas_58
+  - first:
+      213: -392332521228538785
+    second: ultimate-grid-shear-atlas_59
+  - first:
+      213: -5204116199766751377
+    second: ultimate-grid-shear-atlas_60
+  - first:
+      213: -2288006818810197762
+    second: ultimate-grid-shear-atlas_61
+  - first:
+      213: 7115766626828377932
+    second: ultimate-grid-shear-atlas_62
+  - first:
+      213: -5740675968050618093
+    second: ultimate-grid-shear-atlas_63
+  - first:
+      213: -555316888530393599
+    second: ultimate-grid-shear-atlas_64
+  - first:
+      213: 8672756419199180158
+    second: ultimate-grid-shear-atlas_65
+  - first:
+      213: -240141325067722656
+    second: ultimate-grid-shear-atlas_66
+  - first:
+      213: -746887965767175591
+    second: ultimate-grid-shear-atlas_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-grid-shear-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be43449fb3ab232429e263d7d1883945
+      internalID: 2033272259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c127bd2a95a01641b28d08a1b1666e0
+      internalID: 443359310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c3e9365867e1ce4e9c1a82c04bd11c7
+      internalID: -1998814032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac02d4089d2b63479f6e52b65ad9b34
+      internalID: -777860386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c82b40d6c22e64ea71c07d310b400a
+      internalID: -1559771422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68ac9e70fbab1548aca4276428c040d
+      internalID: -531612489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa352a83a06e8a6439e5c0be0b59e6a0
+      internalID: 213808751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19e6c23600e1cf9479092c5c1dddf507
+      internalID: -2069684089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dde6052ee9843448a70e27042f152a1
+      internalID: -796975652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93efd2bb30c3064ab3318de4bde6422
+      internalID: -1625387095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50decbeaeeca820448f4f51a8a4c3923
+      internalID: 1080736275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30a7498379fe5c4e84574f19d313736
+      internalID: -807724497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2824a668c4bfc0408fd71a157370359
+      internalID: 571361884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fde7290b9a063e245bfa98d943852160
+      internalID: 1085725807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a69643f525c70d4aad933a013336652
+      internalID: 106122266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-grid-shear-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce6b45a4183dbc47ac5956aa82010d5
+      internalID: -95321947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ee8cb3c784e3b5b46aaadd3782ffb23b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-grid-shear-00: 2033272259
+      ultimate-grid-shear-01: 443359310
+      ultimate-grid-shear-02: -1998814032
+      ultimate-grid-shear-03: -777860386
+      ultimate-grid-shear-04: -1559771422
+      ultimate-grid-shear-05: -531612489
+      ultimate-grid-shear-06: 213808751
+      ultimate-grid-shear-07: -2069684089
+      ultimate-grid-shear-08: -796975652
+      ultimate-grid-shear-09: -1625387095
+      ultimate-grid-shear-10: 1080736275
+      ultimate-grid-shear-11: -807724497
+      ultimate-grid-shear-12: 571361884
+      ultimate-grid-shear-13: 1085725807
+      ultimate-grid-shear-14: 106122266
+      ultimate-grid-shear-15: -95321947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

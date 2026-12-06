@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: d7bff868e1d25434699d8cf9932232d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1931931094309666439
+    second: ultimate-glacial-bastion-atlas_0
+  - first:
+      213: -3322576759910019539
+    second: ultimate-glacial-bastion-atlas_1
+  - first:
+      213: 4611249690045749330
+    second: ultimate-glacial-bastion-atlas_2
+  - first:
+      213: -7239341212883462714
+    second: ultimate-glacial-bastion-atlas_3
+  - first:
+      213: 6074156550923427087
+    second: ultimate-glacial-bastion-atlas_4
+  - first:
+      213: 6925039795082905386
+    second: ultimate-glacial-bastion-atlas_5
+  - first:
+      213: 6892707533133495382
+    second: ultimate-glacial-bastion-atlas_6
+  - first:
+      213: 7213388339512511646
+    second: ultimate-glacial-bastion-atlas_7
+  - first:
+      213: -2150328411668278236
+    second: ultimate-glacial-bastion-atlas_8
+  - first:
+      213: 5063723336872502437
+    second: ultimate-glacial-bastion-atlas_9
+  - first:
+      213: 6790227755268827942
+    second: ultimate-glacial-bastion-atlas_10
+  - first:
+      213: 3718926656838817595
+    second: ultimate-glacial-bastion-atlas_11
+  - first:
+      213: 9089312651185294255
+    second: ultimate-glacial-bastion-atlas_12
+  - first:
+      213: 9128160146786928958
+    second: ultimate-glacial-bastion-atlas_13
+  - first:
+      213: -1688187855477539247
+    second: ultimate-glacial-bastion-atlas_14
+  - first:
+      213: 4294766794999925893
+    second: ultimate-glacial-bastion-atlas_15
+  - first:
+      213: 8717960670027619863
+    second: ultimate-glacial-bastion-atlas_16
+  - first:
+      213: 3570027221067103007
+    second: ultimate-glacial-bastion-atlas_17
+  - first:
+      213: 8029348514388938330
+    second: ultimate-glacial-bastion-atlas_18
+  - first:
+      213: 3358533432614455903
+    second: ultimate-glacial-bastion-atlas_19
+  - first:
+      213: -8689976268071748619
+    second: ultimate-glacial-bastion-atlas_20
+  - first:
+      213: 4767917779920366130
+    second: ultimate-glacial-bastion-atlas_21
+  - first:
+      213: 6961597002810501838
+    second: ultimate-glacial-bastion-atlas_22
+  - first:
+      213: 70409104654883815
+    second: ultimate-glacial-bastion-atlas_23
+  - first:
+      213: 7308979344946574488
+    second: ultimate-glacial-bastion-atlas_24
+  - first:
+      213: -1281490346577084210
+    second: ultimate-glacial-bastion-atlas_25
+  - first:
+      213: -8382835676185417455
+    second: ultimate-glacial-bastion-atlas_26
+  - first:
+      213: 1496573618063609962
+    second: ultimate-glacial-bastion-atlas_27
+  - first:
+      213: 3682035154794758043
+    second: ultimate-glacial-bastion-atlas_28
+  - first:
+      213: -4350657622889804036
+    second: ultimate-glacial-bastion-atlas_29
+  - first:
+      213: -2978712433033512990
+    second: ultimate-glacial-bastion-atlas_30
+  - first:
+      213: -3335350080707831185
+    second: ultimate-glacial-bastion-atlas_31
+  - first:
+      213: 7057741502326719686
+    second: ultimate-glacial-bastion-atlas_32
+  - first:
+      213: 3814508585048692576
+    second: ultimate-glacial-bastion-atlas_33
+  - first:
+      213: 4368551558248577972
+    second: ultimate-glacial-bastion-atlas_34
+  - first:
+      213: 2302917794620925864
+    second: ultimate-glacial-bastion-atlas_35
+  - first:
+      213: -4140269954442629523
+    second: ultimate-glacial-bastion-atlas_36
+  - first:
+      213: -8612442767428140257
+    second: ultimate-glacial-bastion-atlas_37
+  - first:
+      213: -1927332400396805408
+    second: ultimate-glacial-bastion-atlas_38
+  - first:
+      213: 3037305041142767192
+    second: ultimate-glacial-bastion-atlas_39
+  - first:
+      213: -5073192675520699790
+    second: ultimate-glacial-bastion-atlas_40
+  - first:
+      213: 5901291651676051462
+    second: ultimate-glacial-bastion-atlas_41
+  - first:
+      213: 5177332310080565374
+    second: ultimate-glacial-bastion-atlas_42
+  - first:
+      213: 1836119837031484530
+    second: ultimate-glacial-bastion-atlas_43
+  - first:
+      213: 226251369951877698
+    second: ultimate-glacial-bastion-atlas_44
+  - first:
+      213: 3056240772978957245
+    second: ultimate-glacial-bastion-atlas_45
+  - first:
+      213: -7141829071724447008
+    second: ultimate-glacial-bastion-atlas_46
+  - first:
+      213: 4441121003140275362
+    second: ultimate-glacial-bastion-atlas_47
+  - first:
+      213: -7969297476463903427
+    second: ultimate-glacial-bastion-atlas_48
+  - first:
+      213: -1684332354422659962
+    second: ultimate-glacial-bastion-atlas_49
+  - first:
+      213: 8275799221838487266
+    second: ultimate-glacial-bastion-atlas_50
+  - first:
+      213: -6400228624742151804
+    second: ultimate-glacial-bastion-atlas_51
+  - first:
+      213: 3686990993392937075
+    second: ultimate-glacial-bastion-atlas_52
+  - first:
+      213: 3999152541119973629
+    second: ultimate-glacial-bastion-atlas_53
+  - first:
+      213: -4971224131737694852
+    second: ultimate-glacial-bastion-atlas_54
+  - first:
+      213: -4826786099823204064
+    second: ultimate-glacial-bastion-atlas_55
+  - first:
+      213: -4264554149379301863
+    second: ultimate-glacial-bastion-atlas_56
+  - first:
+      213: 7704192992893906812
+    second: ultimate-glacial-bastion-atlas_57
+  - first:
+      213: 2408226872010578855
+    second: ultimate-glacial-bastion-atlas_58
+  - first:
+      213: -5613710286394098533
+    second: ultimate-glacial-bastion-atlas_59
+  - first:
+      213: 7935404933685036493
+    second: ultimate-glacial-bastion-atlas_60
+  - first:
+      213: 3277620033168655101
+    second: ultimate-glacial-bastion-atlas_61
+  - first:
+      213: -3101789308635414551
+    second: ultimate-glacial-bastion-atlas_62
+  - first:
+      213: -8639576513178289129
+    second: ultimate-glacial-bastion-atlas_63
+  - first:
+      213: -7323879454290436489
+    second: ultimate-glacial-bastion-atlas_64
+  - first:
+      213: 2693578508275453309
+    second: ultimate-glacial-bastion-atlas_65
+  - first:
+      213: 6410863643795044428
+    second: ultimate-glacial-bastion-atlas_66
+  - first:
+      213: 5117128688939109987
+    second: ultimate-glacial-bastion-atlas_67
+  - first:
+      213: 8906793988882392628
+    second: ultimate-glacial-bastion-atlas_68
+  - first:
+      213: 8668560057957035868
+    second: ultimate-glacial-bastion-atlas_69
+  - first:
+      213: 2883900660262711284
+    second: ultimate-glacial-bastion-atlas_70
+  - first:
+      213: 4559125383582559131
+    second: ultimate-glacial-bastion-atlas_71
+  - first:
+      213: 4890418831045630069
+    second: ultimate-glacial-bastion-atlas_72
+  - first:
+      213: -4309035548876221430
+    second: ultimate-glacial-bastion-atlas_73
+  - first:
+      213: 2005747107113052090
+    second: ultimate-glacial-bastion-atlas_74
+  - first:
+      213: -7764763532354872094
+    second: ultimate-glacial-bastion-atlas_75
+  - first:
+      213: -3034822677612623040
+    second: ultimate-glacial-bastion-atlas_76
+  - first:
+      213: -466272071057239449
+    second: ultimate-glacial-bastion-atlas_77
+  - first:
+      213: 97240023647185158
+    second: ultimate-glacial-bastion-atlas_78
+  - first:
+      213: 2025992505482515749
+    second: ultimate-glacial-bastion-atlas_79
+  - first:
+      213: -953893381706996264
+    second: ultimate-glacial-bastion-atlas_80
+  - first:
+      213: 4141057115350942696
+    second: ultimate-glacial-bastion-atlas_81
+  - first:
+      213: 5156442180809503626
+    second: ultimate-glacial-bastion-atlas_82
+  - first:
+      213: 949396549127887490
+    second: ultimate-glacial-bastion-atlas_83
+  - first:
+      213: -6652869793487778797
+    second: ultimate-glacial-bastion-atlas_84
+  - first:
+      213: -236303981885910192
+    second: ultimate-glacial-bastion-atlas_85
+  - first:
+      213: 4913815113272363856
+    second: ultimate-glacial-bastion-atlas_86
+  - first:
+      213: 3389339382329814187
+    second: ultimate-glacial-bastion-atlas_87
+  - first:
+      213: -7329720484273513855
+    second: ultimate-glacial-bastion-atlas_88
+  - first:
+      213: 515834815340014863
+    second: ultimate-glacial-bastion-atlas_89
+  - first:
+      213: -4120732960831448385
+    second: ultimate-glacial-bastion-atlas_90
+  - first:
+      213: -8589996934446933026
+    second: ultimate-glacial-bastion-atlas_91
+  - first:
+      213: 235947051094044256
+    second: ultimate-glacial-bastion-atlas_92
+  - first:
+      213: -3638686316742248504
+    second: ultimate-glacial-bastion-atlas_93
+  - first:
+      213: -7522634595740014034
+    second: ultimate-glacial-bastion-atlas_94
+  - first:
+      213: -4688688923623042205
+    second: ultimate-glacial-bastion-atlas_95
+  - first:
+      213: -2437108724388610654
+    second: ultimate-glacial-bastion-atlas_96
+  - first:
+      213: -5424607417008092112
+    second: ultimate-glacial-bastion-atlas_97
+  - first:
+      213: 1734833175870916418
+    second: ultimate-glacial-bastion-atlas_98
+  - first:
+      213: 29308524882986051
+    second: ultimate-glacial-bastion-atlas_99
+  - first:
+      213: 5970170584831424584
+    second: ultimate-glacial-bastion-atlas_100
+  - first:
+      213: 1170886686465214810
+    second: ultimate-glacial-bastion-atlas_101
+  - first:
+      213: 4303256973496867499
+    second: ultimate-glacial-bastion-atlas_102
+  - first:
+      213: 1160261633454999748
+    second: ultimate-glacial-bastion-atlas_103
+  - first:
+      213: -6688734129067807196
+    second: ultimate-glacial-bastion-atlas_104
+  - first:
+      213: -1966972747970868589
+    second: ultimate-glacial-bastion-atlas_105
+  - first:
+      213: 92555731825576425
+    second: ultimate-glacial-bastion-atlas_106
+  - first:
+      213: 2450453797339931152
+    second: ultimate-glacial-bastion-atlas_107
+  - first:
+      213: -8776350752900966405
+    second: ultimate-glacial-bastion-atlas_108
+  - first:
+      213: 4189018623279848355
+    second: ultimate-glacial-bastion-atlas_109
+  - first:
+      213: -8192450732179884424
+    second: ultimate-glacial-bastion-atlas_110
+  - first:
+      213: -6158957225914210349
+    second: ultimate-glacial-bastion-atlas_111
+  - first:
+      213: -2175064330356936006
+    second: ultimate-glacial-bastion-atlas_112
+  - first:
+      213: 5317185017548714486
+    second: ultimate-glacial-bastion-atlas_113
+  - first:
+      213: 939073560363696990
+    second: ultimate-glacial-bastion-atlas_114
+  - first:
+      213: 2502685676354379057
+    second: ultimate-glacial-bastion-atlas_115
+  - first:
+      213: -7724861321170624734
+    second: ultimate-glacial-bastion-atlas_116
+  - first:
+      213: 3878701063772143058
+    second: ultimate-glacial-bastion-atlas_117
+  - first:
+      213: 411785703542115119
+    second: ultimate-glacial-bastion-atlas_118
+  - first:
+      213: 5581745475621631850
+    second: ultimate-glacial-bastion-atlas_119
+  - first:
+      213: 4102820453656045726
+    second: ultimate-glacial-bastion-atlas_120
+  - first:
+      213: -4683384331249728825
+    second: ultimate-glacial-bastion-atlas_121
+  - first:
+      213: -3265020252655360937
+    second: ultimate-glacial-bastion-atlas_122
+  - first:
+      213: -7009976449847318432
+    second: ultimate-glacial-bastion-atlas_123
+  - first:
+      213: -5809594333765055003
+    second: ultimate-glacial-bastion-atlas_124
+  - first:
+      213: 3801377728133491242
+    second: ultimate-glacial-bastion-atlas_125
+  - first:
+      213: -3433957116038193318
+    second: ultimate-glacial-bastion-atlas_126
+  - first:
+      213: -8158913023489699523
+    second: ultimate-glacial-bastion-atlas_127
+  - first:
+      213: -149572518724429297
+    second: ultimate-glacial-bastion-atlas_128
+  - first:
+      213: -5545736894676004751
+    second: ultimate-glacial-bastion-atlas_129
+  - first:
+      213: 7735200555149479202
+    second: ultimate-glacial-bastion-atlas_130
+  - first:
+      213: -505337363100498929
+    second: ultimate-glacial-bastion-atlas_131
+  - first:
+      213: -9077774881592816440
+    second: ultimate-glacial-bastion-atlas_132
+  - first:
+      213: 3206582451540564613
+    second: ultimate-glacial-bastion-atlas_133
+  - first:
+      213: -5451192991076777532
+    second: ultimate-glacial-bastion-atlas_134
+  - first:
+      213: -1851161369339788364
+    second: ultimate-glacial-bastion-atlas_135
+  - first:
+      213: -2038473490869790768
+    second: ultimate-glacial-bastion-atlas_136
+  - first:
+      213: -6433118988714559934
+    second: ultimate-glacial-bastion-atlas_137
+  - first:
+      213: -3021781998416942030
+    second: ultimate-glacial-bastion-atlas_138
+  - first:
+      213: 7990382693563262073
+    second: ultimate-glacial-bastion-atlas_139
+  - first:
+      213: 1336664925219580541
+    second: ultimate-glacial-bastion-atlas_140
+  - first:
+      213: 4216284765905974327
+    second: ultimate-glacial-bastion-atlas_141
+  - first:
+      213: 2318887808464123652
+    second: ultimate-glacial-bastion-atlas_142
+  - first:
+      213: -2574161832724019746
+    second: ultimate-glacial-bastion-atlas_143
+  - first:
+      213: -6589998508647481583
+    second: ultimate-glacial-bastion-atlas_144
+  - first:
+      213: -4168039725172484695
+    second: ultimate-glacial-bastion-atlas_145
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85514f2c69eefee4a9121693ce99119a
+      internalID: -391541776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8499d4857830dbd458c531c7211f2717
+      internalID: -280899524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7b8bb7b4122cc4daaedbc21456a8ee
+      internalID: -77894661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f017193131cd6aa4eb2d7b625dfbab54
+      internalID: -707791869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a851bdf2eb38f2744ab3af689b2c18a1
+      internalID: -842164047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094d37106a4be7e49a2d2703689fdda4
+      internalID: 76809965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8d583529fcfac4085035aa19822292
+      internalID: 2005764294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30a433f41d1cdd2459b0f75637a68308
+      internalID: -1771627108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4e7c28305047464caceadd782cad36a
+      internalID: 1812036765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee214b9d91992ba40bcd4a571725b11f
+      internalID: 1029247910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49ed619a6ea43a94ca50e08ebe0336a4
+      internalID: 1404052149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390132fbb176dcb40869f67d1d69328e
+      internalID: -1075040867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af23fab60f823dc43b542bb167d27bd0
+      internalID: 326643235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da84ec8829f7fd4591c8744dc5f278c
+      internalID: 1888970429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e19c274bc560f4ea81485d3c8afd5c
+      internalID: -155110286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-glacial-bastion-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33f0109c6066d04b97ee21720944289
+      internalID: 1042400510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 272e83eff90b9304b93e1f8c8d102bae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-glacial-bastion-00: -391541776
+      ultimate-glacial-bastion-01: -280899524
+      ultimate-glacial-bastion-02: -77894661
+      ultimate-glacial-bastion-03: -707791869
+      ultimate-glacial-bastion-04: -842164047
+      ultimate-glacial-bastion-05: 76809965
+      ultimate-glacial-bastion-06: 2005764294
+      ultimate-glacial-bastion-07: -1771627108
+      ultimate-glacial-bastion-08: 1812036765
+      ultimate-glacial-bastion-09: 1029247910
+      ultimate-glacial-bastion-10: 1404052149
+      ultimate-glacial-bastion-11: -1075040867
+      ultimate-glacial-bastion-12: 326643235
+      ultimate-glacial-bastion-13: 1888970429
+      ultimate-glacial-bastion-14: -155110286
+      ultimate-glacial-bastion-15: 1042400510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

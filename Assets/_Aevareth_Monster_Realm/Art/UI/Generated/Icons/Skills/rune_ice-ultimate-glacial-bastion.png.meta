@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: f2b94c16d96404044bb5b57a2536098f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 830524098759177324
+    second: rune_ice-ultimate-glacial-bastion_0
+  - first:
+      213: -847558055926934958
+    second: rune_ice-ultimate-glacial-bastion_1
+  - first:
+      213: -7518531775110593859
+    second: rune_ice-ultimate-glacial-bastion_2
+  - first:
+      213: -6489895395292773634
+    second: rune_ice-ultimate-glacial-bastion_3
+  - first:
+      213: -6048245776479092023
+    second: rune_ice-ultimate-glacial-bastion_4
+  - first:
+      213: -8000957214039222635
+    second: rune_ice-ultimate-glacial-bastion_5
+  - first:
+      213: 359323980997293110
+    second: rune_ice-ultimate-glacial-bastion_6
+  - first:
+      213: -2711907227590429014
+    second: rune_ice-ultimate-glacial-bastion_7
+  - first:
+      213: -6673066360830696413
+    second: rune_ice-ultimate-glacial-bastion_8
+  - first:
+      213: 7357648397465539209
+    second: rune_ice-ultimate-glacial-bastion_9
+  - first:
+      213: 8612776243790548120
+    second: rune_ice-ultimate-glacial-bastion_10
+  - first:
+      213: -4381599011577744389
+    second: rune_ice-ultimate-glacial-bastion_11
+  - first:
+      213: 5694692406199266546
+    second: rune_ice-ultimate-glacial-bastion_12
+  - first:
+      213: 7644892644070639981
+    second: rune_ice-ultimate-glacial-bastion_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 506
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6431fb744d968b00800000000000000
+      internalID: 830524098759177324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 474
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25254fd407edc34f0800000000000000
+      internalID: -847558055926934958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_2
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 469
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2cb087f2fc8a790800000000000000
+      internalID: -7518531775110593859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_3
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 480
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2812ed5824fe5a0800000000000000
+      internalID: -6489895395292773634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_4
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 419
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c205b2e280501ca0800000000000000
+      internalID: -6048245776479092023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 390
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596d7120ec3e6f090800000000000000
+      internalID: -8000957214039222635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 370
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6347f96c1439cf400800000000000000
+      internalID: 359323980997293110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_7
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 380
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa678abaebe5d5ad0800000000000000
+      internalID: -2711907227590429014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_8
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 334
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324e31010818463a0800000000000000
+      internalID: -6673066360830696413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_9
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 192
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982d7292c3e9b1660800000000000000
+      internalID: 7357648397465539209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_10
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 203
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c0f0d7c5ab68770800000000000000
+      internalID: 8612776243790548120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_11
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 149
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b4b6e9ee6133c0800000000000000
+      internalID: -4381599011577744389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_12
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 104
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc2f98529c970f40800000000000000
+      internalID: 5694692406199266546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rune_ice-ultimate-glacial-bastion_13
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69c3dbfa5d181a60800000000000000
+      internalID: 7644892644070639981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rune_ice-ultimate-glacial-bastion_0: 830524098759177324
+      rune_ice-ultimate-glacial-bastion_1: -847558055926934958
+      rune_ice-ultimate-glacial-bastion_10: 8612776243790548120
+      rune_ice-ultimate-glacial-bastion_11: -4381599011577744389
+      rune_ice-ultimate-glacial-bastion_12: 5694692406199266546
+      rune_ice-ultimate-glacial-bastion_13: 7644892644070639981
+      rune_ice-ultimate-glacial-bastion_2: -7518531775110593859
+      rune_ice-ultimate-glacial-bastion_3: -6489895395292773634
+      rune_ice-ultimate-glacial-bastion_4: -6048245776479092023
+      rune_ice-ultimate-glacial-bastion_5: -8000957214039222635
+      rune_ice-ultimate-glacial-bastion_6: 359323980997293110
+      rune_ice-ultimate-glacial-bastion_7: -2711907227590429014
+      rune_ice-ultimate-glacial-bastion_8: -6673066360830696413
+      rune_ice-ultimate-glacial-bastion_9: 7357648397465539209
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -30,9 +30,10 @@ MonoBehaviour:
   - poison-miasma-bloom
   - poison-thornshell-ward
   - ice-whiteout-basin
+  - poison-ultimate-venomglass-dart
   - poison-nettle-lash
   - poison-venom-rupture
-  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c0000005000000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f000000280000003c000000460000005000000064000000
   Front: {fileID: 4341131978036318938, guid: 594b7638b0e219d479183da14fbe5d1d, type: 3}
   Back: {fileID: 4341131978036318938, guid: 594b7638b0e219d479183da14fbe5d1d, type: 3}
   EvolutionFront:
