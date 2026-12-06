@@ -124,7 +124,7 @@ namespace Aevareth.Editor
                 {
                     var entry = registry.GetArrayElementAtIndex(i);
                     var map = (MapDefinition)entry.FindPropertyRelative("Map").objectReferenceValue;
-                    string path = AssetDatabase.GetAssetPath(entry.FindPropertyRelative("Template").objectReferenceValue);
+                    string path = PlatformerWorldSceneAuthoring.CourseTemplatePath(entry);
                     if (map == null || string.IsNullOrEmpty(path)) throw new InvalidOperationException("Incomplete saved course binding.");
                     courses.Add((map, path));
                 }

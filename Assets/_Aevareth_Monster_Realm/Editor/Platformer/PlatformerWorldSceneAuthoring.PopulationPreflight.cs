@@ -38,7 +38,7 @@ namespace Aevareth.Editor
                     var entry = entries.GetArrayElementAtIndex(index);
                     return (entry.FindPropertyRelative("Map").objectReferenceValue as MapDefinition,
                         entry.FindPropertyRelative("ScenePath").stringValue,
-                        AssetDatabase.GetAssetPath(entry.FindPropertyRelative("Template").objectReferenceValue));
+                        CourseTemplatePath(entry));
                 }).ToArray();
             }
             finally { EditorSceneManager.ClosePreviewScene(atlas); }

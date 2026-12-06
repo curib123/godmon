@@ -18,6 +18,27 @@ namespace Aevareth.Tests.EditMode
         private static readonly string[] CampaignWorldIds = WorldIds.Where(id => id != "aevareth-origin-realm").ToArray();
         private IReadOnlyDictionary<string, (string MapPath, string ScenePath)> _savedCoursePaths;
 
+        [Test]
+        public void AtlasDoesNotLoadCourseTemplatesAsSceneDependencies()
+        {
+            var atlas = EditorSceneManager.OpenPreviewScene(AtlasPath);
+            try
+            {
+                var owner = atlas.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<WorldMapScreen>(true)).Single();
+                var entries = new SerializedObject(owner).FindProperty("_courseScenes");
+                var dependencies = AssetDatabase.GetDependencies(AtlasPath, true);
+                Assert.That(entries.arraySize, Is.EqualTo(WorldIds.Length));
+                for (int i = 0; i < entries.arraySize; i++)
+                {
+                    var entry = entries.GetArrayElementAtIndex(i);
+                    string path = Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplatePath(entry);
+                    Assert.That(path, Is.Not.Empty);
+                    Assert.That(dependencies, Does.Not.Contain(path), path);
+                }
+            }
+            finally { EditorSceneManager.ClosePreviewScene(atlas); }
+        }
+
         [TestCase("Tideglass Coast", 116, 169)]
         [TestCase("Stormforge Reach", 120, 201)]
         public void PaintedTreadTopsMeetTheSupportingColliders(string world, int treadPixels, int spritePixels)
@@ -52,11 +73,15 @@ namespace Aevareth.Tests.EditMode
                 var owner = atlas.GetRootGameObjects().SelectMany(r => r.GetComponentsInChildren<WorldMapScreen>(true)).Single();
                 var entry = CourseEntry(owner, worldId);
                 var map = (MapDefinition)entry.FindPropertyRelative("Map").objectReferenceValue;
-                var template = (PlatformerAdventureView)entry.FindPropertyRelative("Template").objectReferenceValue;
+                var template = Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplate(entry);
+                var checkpoints = entry.FindPropertyRelative("TemplateLocations");
                 var overrides = entry.FindPropertyRelative("SceneOnlyLocations");
                 var sceneOnly = Enumerable.Range(0, overrides.arraySize).Select(i => overrides.GetArrayElementAtIndex(i).stringValue).ToArray();
                 string path = entry.FindPropertyRelative("ScenePath").stringValue;
                 Assert.That(template, Is.Not.Null, worldId);
+                Assert.That(Enumerable.Range(0, checkpoints.arraySize).Select(i => checkpoints.GetArrayElementAtIndex(i).stringValue),
+                    Is.EquivalentTo(map.Nodes.Where(node => node != null && template.CanRestoreLocation(map.Id, node.Id))
+                        .Select(node => node.Id).Distinct()), worldId);
                 Assert.That(EditorUtility.IsPersistent(template), Is.True, worldId + " needs a saved template asset.");
                 Assert.That(AssetDatabase.LoadAssetAtPath<SceneAsset>(path), Is.Not.Null, path);
                 Assert.That(EditorBuildSettings.scenes.Any(s => s.enabled && s.path == path), Is.True, path);
@@ -579,7 +604,7 @@ namespace Aevareth.Tests.EditMode
                 {
                     var entry = entries.GetArrayElementAtIndex(i);
                     var map = entry.FindPropertyRelative("Map").objectReferenceValue as MapDefinition;
-                    var template = entry.FindPropertyRelative("Template").objectReferenceValue as PlatformerAdventureView;
+                    var template = Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplate(entry);
                     Assert.That(map, Is.Not.Null);
                     Assert.That(template, Is.Not.Null);
                     Assert.That(worldIds.Add(map.Id), Is.True, "A world must be registered once: " + map.Id);

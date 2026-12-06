@@ -62,7 +62,7 @@ namespace Aevareth.Tests.EditMode
                 var owner = atlas.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<WorldMapScreen>(true)).Single();
                 var registry = new SerializedObject(owner).FindProperty("_courseScenes");
                 var registered = Enumerable.Range(0, registry.arraySize)
-                    .Select(index => AssetDatabase.GetAssetPath(registry.GetArrayElementAtIndex(index).FindPropertyRelative("Template").objectReferenceValue));
+                    .Select(index => Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplatePath(registry.GetArrayElementAtIndex(index)));
                 Assert.That(registered, Is.EquivalentTo(prefabs));
             }
             finally { EditorSceneManager.ClosePreviewScene(atlas); }

@@ -106,7 +106,7 @@ namespace Aevareth.Editor
                 {
                     var entry = Enumerable.Range(0, entries.arraySize).Select(entries.GetArrayElementAtIndex).Single(item =>
                         (item.FindPropertyRelative("Map").objectReferenceValue as MapDefinition)?.Id == world.Id);
-                    var template = entry.FindPropertyRelative("Template").objectReferenceValue as PlatformerAdventureView;
+                    var template = PlatformerWorldSceneAuthoring.CourseTemplate(entry);
                     string path = template != null ? AssetDatabase.GetAssetPath(template) : null;
                     string courseScene = entry.FindPropertyRelative("ScenePath").stringValue;
                     if (string.IsNullOrEmpty(path) || !EditorUtility.IsPersistent(template) || EditorUtility.IsDirty(template) ||

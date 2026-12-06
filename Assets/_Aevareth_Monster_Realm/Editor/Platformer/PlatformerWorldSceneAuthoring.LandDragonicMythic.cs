@@ -625,7 +625,7 @@ namespace Aevareth.Editor
                     {
                         var entry = registry.GetArrayElementAtIndex(batch.Prior + i);
                         entry.FindPropertyRelative("Map").objectReferenceValue = maps[i];
-                        entry.FindPropertyRelative("Template").objectReferenceValue = AssetDatabase.LoadAssetAtPath<GameObject>(AdditionalPrefabPath(maps[i].Id)).GetComponent<PlatformerAdventureView>();
+                        SetCourseTemplate(entry, AssetDatabase.LoadAssetAtPath<GameObject>(AdditionalPrefabPath(maps[i].Id)).GetComponent<PlatformerAdventureView>());
                         entry.FindPropertyRelative("ScenePath").stringValue = AdditionalScenePath(maps[i].Id);
                         entry.FindPropertyRelative("SceneOnlyLocations").arraySize = 0;
                     }

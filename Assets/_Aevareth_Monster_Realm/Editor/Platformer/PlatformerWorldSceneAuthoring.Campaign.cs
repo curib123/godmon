@@ -905,7 +905,7 @@ namespace Aevareth.Editor
                 var entry = entries.GetArrayElementAtIndex(index);string oldPath = entry.FindPropertyRelative("ScenePath").stringValue;
                 if (matches.Count == 1 && !string.IsNullOrEmpty(oldPath) && oldPath != scenePath) throw new InvalidOperationException("Preserve the existing Atlas scene binding for " + map.Id);
                 entry.FindPropertyRelative("Map").objectReferenceValue = map;
-                entry.FindPropertyRelative("Template").objectReferenceValue = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath).GetComponent<PlatformerAdventureView>();
+                SetCourseTemplate(entry, AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath).GetComponent<PlatformerAdventureView>());
                 entry.FindPropertyRelative("ScenePath").stringValue = scenePath;fields.ApplyModifiedPropertiesWithoutUndo();
                 EditorSceneManager.MarkSceneDirty(scene);if (!EditorSceneManager.SaveScene(scene)) throw new InvalidOperationException("Could not save the existing Atlas course registry.");
             }

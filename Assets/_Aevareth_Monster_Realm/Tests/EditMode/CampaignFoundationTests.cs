@@ -366,8 +366,8 @@ namespace Aevareth.Tests.EditMode
                 courses.arraySize = 1;
                 var course = courses.GetArrayElementAtIndex(0);
                 course.FindPropertyRelative("Map").objectReferenceValue = origin;
-                course.FindPropertyRelative("Template").objectReferenceValue = AssetDatabase.LoadAssetAtPath<GameObject>(
-                    "Assets/_Aevareth_Monster_Realm/Prefabs/AevarethOriginRealmCourse.prefab").GetComponent<PlatformerAdventureView>();
+                Aevareth.Editor.PlatformerWorldSceneAuthoring.SetCourseTemplate(course, AssetDatabase.LoadAssetAtPath<GameObject>(
+                    "Assets/_Aevareth_Monster_Realm/Prefabs/AevarethOriginRealmCourse.prefab").GetComponent<PlatformerAdventureView>());
                 course.FindPropertyRelative("ScenePath").stringValue = "Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Aevareth Origin Realm.unity";
                 serialized.ApplyModifiedPropertiesWithoutUndo();
                 var arguments = new object[] { origin.Id, gate.Id, null, null };

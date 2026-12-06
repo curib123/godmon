@@ -100,7 +100,7 @@ namespace Aevareth.Tests.EditMode
                 {
                     var entry = Enumerable.Range(0, entries.arraySize).Select(entries.GetArrayElementAtIndex).Single(item =>
                         ((MapDefinition)item.FindPropertyRelative("Map").objectReferenceValue).Id == id);
-                    Assert.That(entry.FindPropertyRelative("Template").objectReferenceValue, Is.Not.Null);
+                    Assert.That(Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplate(entry), Is.Not.Null);
                     Assert.That(entry.FindPropertyRelative("ScenePath").stringValue, Is.EqualTo(Root + "Scenes/Platformer/" + CourseName(id) + ".unity"));
                 }
             }

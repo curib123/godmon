@@ -63,7 +63,7 @@ namespace Aevareth.Editor
                 var entries = data.FindProperty("_courseScenes");
                 var entry = Enumerable.Range(0, entries.arraySize).Select(entries.GetArrayElementAtIndex).Single(course =>
                     (course.FindPropertyRelative("Map").objectReferenceValue as MapDefinition)?.Id == map.Id);
-                var template = entry.FindPropertyRelative("Template").objectReferenceValue as PlatformerAdventureView;
+                var template = CourseTemplate(entry);
                 if (template == null || entry.FindPropertyRelative("ScenePath").stringValue != VerdantScene ||
                     !EditorBuildSettings.scenes.Any(scene => scene.enabled && scene.path == VerdantScene))
                     throw new InvalidOperationException("Preserve the canonical Verdant scene and template binding.");

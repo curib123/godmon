@@ -1,5 +1,15 @@
 # Adventure Android device profiles
 
+The Atlas stores checkpoint IDs and loads the chosen course scene on demand. After editing checkpoint bindings in a
+course prefab, run **Tools → Aevareth → Project → Refresh Atlas Course Checkpoints**. The course scene bindings still
+validate the actual checkpoint when the player arrives.
+
+A paired Windows Unity run of the full 25-world Atlas route reduced the first Atlas scene load from **13.82 s to
+4.10 s**, median Atlas travel from **4.68 s to 2.70 s**, and median per-world Unity allocated memory from **1,623 MiB to
+1,410 MiB**. Both runs used Direct3D 12 at 640 × 480 with the same quality preset and game route. The steady course
+update p95 was similar. Use the device procedure below to measure Android frame pacing and thermal behavior.
+[Baseline](../Logs/GameplayOptimization/baseline.xml) · [Candidate](../Logs/GameplayOptimization/candidate.xml)
+
 The isolated adventure APK uses `com.aevareth.monster.adventure.test`. A profile requires an instrumented build, an explicit launch label and a physical phone. Ordinary builds exclude the sampler. Playtest APKs started from their launcher do not collect a profile.
 
 ## Build and identify the pair

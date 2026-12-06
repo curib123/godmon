@@ -170,7 +170,7 @@ namespace Aevareth.Editor
                     .Where(item => worldIds.Contains(item.Map.Id, StringComparer.Ordinal)).Select(item =>
                 {
                     var entry = PopulationAtlasEntry(data, item.Map);
-                    var template = entry.FindPropertyRelative("Template").objectReferenceValue as PlatformerAdventureView;
+                    var template = CourseTemplate(entry);
                     string scenePath = entry.FindPropertyRelative("ScenePath").stringValue;
                     string mapPath = AssetDatabase.GetAssetPath(item.Map);
                     if (EditorUtility.IsDirty(item.Map) || string.IsNullOrEmpty(mapPath) || template == null ||
@@ -372,7 +372,7 @@ namespace Aevareth.Editor
                 {
                     var entry = PopulationAtlasEntry(data, course.Map);
                     if (entry.FindPropertyRelative("ScenePath").stringValue != course.ScenePath ||
-                        entry.FindPropertyRelative("Template").objectReferenceValue != course.Template ||
+                        CourseTemplate(entry) != course.Template ||
                         !SamePopulationLocations(ReadPopulationRegistryLocations(entry.FindPropertyRelative("SceneOnlyLocations")),
                             course.SceneOnlyLocations))
                         throw new InvalidOperationException("Could not reopen the exact saved Atlas checkpoints for " + course.Map.Id);

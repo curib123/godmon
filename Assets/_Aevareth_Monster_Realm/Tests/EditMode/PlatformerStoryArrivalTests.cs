@@ -88,18 +88,14 @@ namespace Aevareth.Tests.EditMode
         {
             var catalog = RealmAdventureCatalog.Load();
             var entries = new SerializedObject(_screen).FindProperty("_courseScenes");
-            var canRestore = typeof(PlatformerAdventureView).GetMethod("CanRestoreLocation", BindingFlags.Instance | BindingFlags.NonPublic);
-            Assert.That(canRestore, Is.Not.Null);
             Assert.That(entries.arraySize, Is.EqualTo(catalog.Worlds.Length));
             foreach (var map in catalog.Worlds)
             {
                 var entry = Enumerable.Range(0, entries.arraySize).Select(entries.GetArrayElementAtIndex)
                     .Single(item => item.FindPropertyRelative("Map").objectReferenceValue == map);
-                var course = entry.FindPropertyRelative("Template").objectReferenceValue as PlatformerAdventureView;
-                Assert.That(course, Is.Not.Null, map.Id);
-                var sceneLocations = entry.FindPropertyRelative("SceneOnlyLocations");
-                var registered = Enumerable.Range(0, sceneLocations.arraySize)
-                    .Select(index => sceneLocations.GetArrayElementAtIndex(index).stringValue).ToArray();
+                var registered = new[] { "TemplateLocations", "SceneOnlyLocations" }
+                    .Select(entry.FindPropertyRelative).SelectMany(field => Enumerable.Range(0, field.arraySize)
+                        .Select(index => field.GetArrayElementAtIndex(index).stringValue)).ToArray();
                 var required = map.Nodes.Where(node => node.Trigger == NodeTrigger.Portal || node.Id == "arrival" ||
                     node.Id == map.GuardianChallengeNodeId || map.IsEndless && node.EndlessGameplay).Select(node => node.Id);
                 if (!map.IsEndless)
@@ -118,9 +114,8 @@ namespace Aevareth.Tests.EditMode
                     var published = saved.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<PlatformerAdventureView>(true)).Single();
                     foreach (string location in required.Distinct())
                     {
-                        var arguments = new object[] { map.Id, location };
-                        Assert.That((bool)canRestore.Invoke(course, arguments) || registered.Contains(location), Is.True, map.Id + "/" + location);
-                        Assert.That(canRestore.Invoke(published, arguments), Is.EqualTo(true), map.Id + "/" + location);
+                        Assert.That(registered, Does.Contain(location), map.Id + "/" + location);
+                        Assert.That(published.CanRestoreLocation(map.Id, location), Is.True, map.Id + "/" + location);
                     }
                 }
                 finally { EditorSceneManager.ClosePreviewScene(saved); }

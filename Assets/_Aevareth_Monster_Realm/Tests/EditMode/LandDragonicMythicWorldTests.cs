@@ -47,7 +47,7 @@ namespace Aevareth.Tests.EditMode
                     var entry = Enumerable.Range(0, registry.arraySize).Select(registry.GetArrayElementAtIndex)
                         .Single(item => item.FindPropertyRelative("Map").objectReferenceValue == Map(NewIds[i]));
                     Assert.That(entry.FindPropertyRelative("ScenePath").stringValue, Is.EqualTo(Root + "Scenes/Platformer/" + Names[i] + ".unity"));
-                    Assert.That(entry.FindPropertyRelative("Template").objectReferenceValue, Is.Not.Null);
+                    Assert.That(Aevareth.Editor.PlatformerWorldSceneAuthoring.CourseTemplate(entry), Is.Not.Null);
                 }
             }
             finally { EditorSceneManager.ClosePreviewScene(scene); }

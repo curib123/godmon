@@ -47,6 +47,12 @@ namespace Aevareth.UI
             if (_codexButton != null) _codexButton.onClick.AddListener(OpenCodex);
         }
 
+        internal void Activate(WorldMapScreen owner)
+        {
+            _owner = owner;
+            gameObject.SetActive(true);
+        }
+
         public void Bind(WorldMapScreen owner)
         {
             if (_owner != null && _owner != owner) _owner.UnregisterPlatformerView(this);
@@ -143,7 +149,7 @@ namespace Aevareth.UI
             return false;
         }
 
-        internal bool CanRestoreLocation(string worldId, string locationId)
+        public bool CanRestoreLocation(string worldId, string locationId)
         {
             if (_storyPoints == null) return false;
             foreach (var point in _storyPoints)

@@ -262566,7 +262566,11 @@ MonoBehaviour:
   _commerceHost: {fileID: 971408235}
   _courseScenes:
   - Map: {fileID: 11400000, guid: 2e4be58827207d14c869e82e99593f9c, type: 2}
-    Template: {fileID: 2754772347860227595, guid: cbdb2f57bc7a5794bb08a58f9fbfecf5, type: 3}
+    TemplateGuid: cbdb2f57bc7a5794bb08a58f9fbfecf5
+    TemplateLocations:
+    - arrival
+    - guardian
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Verdant Reach.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262584,7 +262588,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 3a80b3760d269ec4ea782c40f7e8a330, type: 2}
-    Template: {fileID: 8996247350732100569, guid: 91730493ce9d547488f2a4e0cad26349, type: 3}
+    TemplateGuid: 91730493ce9d547488f2a4e0cad26349
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-shalecrest
+    - habitat-siltwhisk
+    - habitat-dunelarva
+    - habitat-relicub
+    - habitat-dawnfen
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Terra Crown Badlands.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262599,7 +262614,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: eb8504cc185cfd447abb4587342d589e, type: 2}
-    Template: {fileID: 5571109002682810660, guid: 620be9ee46893634498fc61046be2b7b, type: 3}
+    TemplateGuid: 620be9ee46893634498fc61046be2b7b
+    TemplateLocations:
+    - arrival
+    - guardian
+    - world-passage
+    - sigil-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Tideglass Coast.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262623,7 +262643,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: ffef030fe3106c443a8c3a77e1f92b8d, type: 2}
-    Template: {fileID: 2889719112990100240, guid: 4c6a573a78e9de14ca2d61baf1db7913, type: 3}
+    TemplateGuid: 4c6a573a78e9de14ca2d61baf1db7913
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Emberfall Peaks.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262650,7 +262675,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 4ad7aee3142f3a44988f1c7cd9910e51, type: 2}
-    Template: {fileID: 8066372028383164280, guid: dfc285be8c973ea44b7ae08f92fad154, type: 3}
+    TemplateGuid: dfc285be8c973ea44b7ae08f92fad154
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Zephyr Heights.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262679,7 +262709,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: dd558f6faec1d2f4381642adb2a403fc, type: 2}
-    Template: {fileID: 5667651415221490161, guid: cea8d339086e1b54f8752514e2b3f640, type: 3}
+    TemplateGuid: cea8d339086e1b54f8752514e2b3f640
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-barkhart
+    - habitat-boughowl
+    - habitat-grovetort
+    - habitat-mossleap
+    - habitat-cedarhare
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Cedarheart Grove.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262704,7 +262745,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: f9abf48974880754193b8cea6f561022, type: 2}
-    Template: {fileID: 3929727232943265689, guid: 3267dff69cdd7b644845f1fd6d3009c2, type: 3}
+    TemplateGuid: 3267dff69cdd7b644845f1fd6d3009c2
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Frostveil Expanse.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262738,7 +262784,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 5357262367a868947a6055226c24c2e4, type: 2}
-    Template: {fileID: 6121209597900976743, guid: 63c7fcf28b9e637459ba690cb55a7491, type: 3}
+    TemplateGuid: 63c7fcf28b9e637459ba690cb55a7491
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Stormforge Reach.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262776,7 +262827,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: a8a3941d69007bb44a3832d4a4bbc207, type: 2}
-    Template: {fileID: 1841713865321879013, guid: 2bda0dccbe337b248ab9764b75aece6a, type: 3}
+    TemplateGuid: 2bda0dccbe337b248ab9764b75aece6a
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Venomfen Marsh.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -262815,7 +262871,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 8fe8ee08012490047a988d92ec61e7e3, type: 2}
-    Template: {fileID: 4679209771684115386, guid: 798ba88319351e84c9b2a523c2af7b8d, type: 3}
+    TemplateGuid: 798ba88319351e84c9b2a523c2af7b8d
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-cogwyrm
+    - habitat-bronzetalon
+    - habitat-hammerclad
+    - habitat-rivetsnout
+    - habitat-anviljack
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Steelcrest Citadel.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262850,7 +262917,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: e6307f950e236b448bdeaa1d0617a979, type: 2}
-    Template: {fileID: 5765185093617294153, guid: ad7d214ec5eff6747a2040a03e87bfba, type: 3}
+    TemplateGuid: ad7d214ec5eff6747a2040a03e87bfba
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-glasswing
+    - habitat-sharddrake
+    - habitat-prismotter
+    - habitat-gleamgecko
+    - habitat-coilglass
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Clearpane Terraces.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262888,7 +262966,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: cb9ad0eecf8081a4fb078e6cecf6fd13, type: 2}
-    Template: {fileID: 4683794949662200566, guid: 8b3ae4c05f4153448a1937bfb26287d0, type: 3}
+    TemplateGuid: 8b3ae4c05f4153448a1937bfb26287d0
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-sapphirlynx
+    - habitat-geodepaw
+    - habitat-facetwing
+    - habitat-quartzdrake
+    - habitat-opalume
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Sapphire Spires.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262927,7 +263016,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 7a2fb3cca19fb85459b49558900325c1, type: 2}
-    Template: {fileID: 4623834313076219336, guid: 2a62ea62bbbcaf34c9158f2b06f8496d, type: 3}
+    TemplateGuid: 2a62ea62bbbcaf34c9158f2b06f8496d
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-circuitbun
+    - habitat-voltsable
+    - habitat-neonraptor
+    - habitat-pulsefin
+    - habitat-bytebell
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Neonvault Sanctum.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -262972,7 +263072,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 7c39661b5afc55245a885f1768ab5a4f, type: 2}
-    Template: {fileID: 1854812055298007370, guid: c675fb2cd7072524c8f49334a493b99f, type: 3}
+    TemplateGuid: c675fb2cd7072524c8f49334a493b99f
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Dawnspire Sanctuary.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -263019,7 +263124,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 62875032f6f1cd64bac8aca55a097441, type: 2}
-    Template: {fileID: 7887962851490356745, guid: b621db8a29f6c294d92a4a38ed78918b, type: 3}
+    TemplateGuid: b621db8a29f6c294d92a4a38ed78918b
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Umbral Hollow.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -263069,7 +263179,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 245835c4d913b6f48bba72b49bc66de0, type: 2}
-    Template: {fileID: 2645441280629900366, guid: 770afd0475b8f474bb9fac4b8abbdb61, type: 3}
+    TemplateGuid: 770afd0475b8f474bb9fac4b8abbdb61
+    TemplateLocations:
+    - arrival
+    - guardian
+    - return-passage
+    - world-passage
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Astral Reverie.unity
     SceneOnlyLocations:
     - gameplay-wild-001
@@ -263123,7 +263238,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 5e0337ae903c90a4c9dae14047375526, type: 2}
-    Template: {fileID: 5432630931126771469, guid: 1df9273e56948204ca0e550a42d6ab5c, type: 3}
+    TemplateGuid: 1df9273e56948204ca0e550a42d6ab5c
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-garnetdrake
+    - habitat-cloudcoil
+    - habitat-verdantwing
+    - habitat-jadeplate
+    - habitat-veildrake
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Dragonspire Aerie.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263179,7 +263305,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: ad88011f5f7f3214783008ca7f7fba27, type: 2}
-    Template: {fileID: 1328576152116120313, guid: 9b16e7a1cfe360e49b5632b71f68a94f, type: 3}
+    TemplateGuid: 9b16e7a1cfe360e49b5632b71f68a94f
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-petalpixie
+    - habitat-auroracorn
+    - habitat-halogryph
+    - habitat-blossomvixen
+    - habitat-bloomhart
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Mythveil Gardens.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263237,7 +263374,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 7422b1e889a0f6b479b6f2138568a66a, type: 2}
-    Template: {fileID: 3345400797287485115, guid: 08c0e503703c4024996edd095e5e0247, type: 3}
+    TemplateGuid: 08c0e503703c4024996edd095e5e0247
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-rimeflare
+    - habitat-frostmane
+    - habitat-torchfrost
+    - habitat-rimecoil
+    - habitat-snowbrand
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Emberfrost Rift.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263300,7 +263448,19 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 136635fbddb53c740bea36c05e8893c3, type: 2}
-    Template: {fileID: 2337925271390056692, guid: 42bfa0cee5d9d4f4aa43fb4e7ffc467d, type: 3}
+    TemplateGuid: 42bfa0cee5d9d4f4aa43fb4e7ffc467d
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-prismwyrm
+    - habitat-shrineback
+    - habitat-coralaria
+    - habitat-tidepelt
+    - habitat-finflare
+    - habitat-inkspire
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Prismtide Lagoon.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263365,7 +263525,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 1b22282c0e068734ca0e5f2a32eb347b, type: 2}
-    Template: {fileID: 9041292687332019660, guid: c7d9c5252af2cc94b948481b7bbda6bf, type: 3}
+    TemplateGuid: c7d9c5252af2cc94b948481b7bbda6bf
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-thunderbough
+    - habitat-voltgrove
+    - habitat-sparkbloom
+    - habitat-flashplume
+    - habitat-rootshock
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Stormroot Wilds.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263436,7 +263607,18 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: abe304303ac3a604f98b8cc919aae462, type: 2}
-    Template: {fileID: 4939765895089467927, guid: dbc7dd80f60e19d46a31d9bbaf858e7d, type: 3}
+    TemplateGuid: dbc7dd80f60e19d46a31d9bbaf858e7d
+    TemplateLocations:
+    - arrival
+    - passage-back
+    - passage-next-landing
+    - world-passage
+    - guardian
+    - habitat-dualtalon
+    - habitat-equinohart
+    - habitat-steamwhisk
+    - habitat-duodawn
+    - habitat-tidegem
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Twinfold Confluence.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263511,7 +263693,19 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: f8c8779a35ca95e49995890c660bf7af, type: 2}
-    Template: {fileID: 6507812422534349496, guid: 9824705eb1b706e4ebd2ed491fe522e0, type: 3}
+    TemplateGuid: 9824705eb1b706e4ebd2ed491fe522e0
+    TemplateLocations:
+    - arrival
+    - campaign-completion
+    - passage-back
+    - world-passage
+    - passage-next-landing
+    - guardian
+    - habitat-psionhart
+    - habitat-nexusfennec
+    - habitat-mindstone
+    - habitat-prismcrest
+    - habitat-thoughtcoil
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Psionic Crystal Nexus.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263588,7 +263782,19 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: 8b951bbeb02d0c54c97dbc0e34a7b6d6, type: 2}
-    Template: {fileID: 4825092251075722079, guid: f1668644ebd93e146bc05e6804534d5a, type: 3}
+    TemplateGuid: f1668644ebd93e146bc05e6804534d5a
+    TemplateLocations:
+    - arrival
+    - campaign-completion
+    - passage-back
+    - world-passage
+    - passage-next-landing
+    - guardian
+    - habitat-eclipsedrake
+    - habitat-umbrahale
+    - habitat-duskphinx
+    - habitat-novarook
+    - habitat-mooncoil
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Eclipse Eternum.unity
     SceneOnlyLocations:
     - gameplay-trainer-001
@@ -263669,7 +263875,12 @@ MonoBehaviour:
     ArrivalCameraOffset: {x: 1.1, y: 0.45}
     ArrivalSound: 
   - Map: {fileID: 11400000, guid: dc2ca5ba6dd9942468e858d46a804269, type: 2}
-    Template: {fileID: 4153941192588890682, guid: 2f409e89286551c4caeeb8882dcd8335, type: 3}
+    TemplateGuid: 2f409e89286551c4caeeb8882dcd8335
+    TemplateLocations:
+    - arrival
+    - passage-next-landing
+    - passage-back
+    - convergence-gate
     ScenePath: Assets/_Aevareth_Monster_Realm/Scenes/Platformer/Aevareth Origin Realm.unity
     SceneOnlyLocations:
     - origin-wild-001

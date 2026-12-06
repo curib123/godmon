@@ -333,7 +333,7 @@ namespace Aevareth.Editor
                 {
                     var entry = entries.GetArrayElementAtIndex(22 + i);
                     if (entry.FindPropertyRelative("ScenePath").stringValue != ConvergenceScene(i) ||
-                        AssetDatabase.GetAssetPath(entry.FindPropertyRelative("Template").objectReferenceValue) != ConvergencePrefab(i))
+                        CourseTemplatePath(entry) != ConvergencePrefab(i))
                         throw new InvalidOperationException("Incomplete convergence registry: " + ConvergenceWorldIds[i]);
                     registered[i] = ReadPopulationRegistryLocations(entry.FindPropertyRelative("SceneOnlyLocations"));
                 }

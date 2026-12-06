@@ -19,6 +19,53 @@ namespace Aevareth.Editor
         private const string TideglassScene = PlatformerScenes + "/Tideglass Coast.unity";
         private const string PlaceholderPath = "Assets/_Aevareth_Monster_Realm/Prefabs/TideglassPlaceholder.prefab";
 
+        public static string CourseTemplatePath(SerializedProperty entry) =>
+            AssetDatabase.GUIDToAssetPath(entry.FindPropertyRelative("TemplateGuid").stringValue);
+
+        public static PlatformerAdventureView CourseTemplate(SerializedProperty entry) =>
+            AssetDatabase.LoadAssetAtPath<GameObject>(CourseTemplatePath(entry))?.GetComponent<PlatformerAdventureView>();
+
+        public static void SetCourseTemplate(SerializedProperty entry, PlatformerAdventureView template)
+        {
+            var map = (Aevareth.Adventure.MapDefinition)entry.FindPropertyRelative("Map").objectReferenceValue;
+            string prefabPath = AssetDatabase.GetAssetPath(template);
+            if (map == null || template == null || template.CourseCamera == null || string.IsNullOrEmpty(prefabPath))
+                throw new InvalidOperationException("A saved course with a camera and map is required for the Atlas.");
+            entry.FindPropertyRelative("TemplateGuid").stringValue = AssetDatabase.AssetPathToGUID(prefabPath);
+            var ids = map.Nodes.Where(node => node != null && template.CanRestoreLocation(map.Id, node.Id))
+                .Select(node => node.Id).Distinct(StringComparer.Ordinal).ToArray();
+            var locations = entry.FindPropertyRelative("TemplateLocations");
+            locations.arraySize = ids.Length;
+            for (int i = 0; i < ids.Length; i++) locations.GetArrayElementAtIndex(i).stringValue = ids[i];
+        }
+
+        [MenuItem("Tools/Aevareth/Project/Refresh Atlas Course Checkpoints")]
+        public static void RefreshAtlasCourseCheckpoints()
+        {
+            RequireIdleCleanScenes();
+            CommerceShellBuilder.Guard(allowScopedSession: true);
+            var scene = SceneManager.GetSceneByPath(ScenePath);
+            bool opened = !scene.IsValid() || !scene.isLoaded;
+            if (opened) scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Additive);
+            try
+            {
+                var owner = scene.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<WorldMapScreen>(true)).Single();
+                var fields = new SerializedObject(owner);
+                var entries = fields.FindProperty("_courseScenes");
+                for (int i = 0; i < entries.arraySize; i++)
+                {
+                    var entry = entries.GetArrayElementAtIndex(i);
+                    SetCourseTemplate(entry, CourseTemplate(entry));
+                }
+                if (fields.ApplyModifiedPropertiesWithoutUndo() && !EditorSceneManager.SaveScene(scene))
+                    throw new InvalidOperationException("Could not save the Atlas checkpoint registry.");
+            }
+            finally
+            {
+                if (opened) EditorSceneManager.CloseScene(scene, true);
+            }
+        }
+
         [MenuItem("Tools/Aevareth/Project/Author Independent Platformer Scenes")]
         public static void AuthorIndependentScenes()
         {
@@ -76,7 +123,7 @@ namespace Aevareth.Editor
                 {
                     var entry = courses.GetArrayElementAtIndex(i);
                     entry.FindPropertyRelative("Map").objectReferenceValue = maps[i];
-                    entry.FindPropertyRelative("Template").objectReferenceValue = templates[i];
+                    SetCourseTemplate(entry, templates[i]);
                     entry.FindPropertyRelative("ScenePath").stringValue = paths[i];
                 }
                 fields.ApplyModifiedPropertiesWithoutUndo();

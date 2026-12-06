@@ -13,7 +13,11 @@ namespace Aevareth.UI
         private sealed class CourseScene
         {
             public MapDefinition Map;
-            public PlatformerAdventureView Template;
+#if UNITY_EDITOR
+            public string TemplateGuid;
+#endif
+            [Tooltip("Checkpoints indexed from the course prefab by the Atlas authoring tool.")]
+            public string[] TemplateLocations = Array.Empty<string>();
             public string ScenePath;
             [Tooltip("Checkpoints authored as overrides in the saved course scene.")]
             public string[] SceneOnlyLocations = Array.Empty<string>();
@@ -89,7 +93,7 @@ namespace Aevareth.UI
         private IEnumerator LoadPlatformerCourse(MapDefinition map)
         {
             var entry = FindCourseScene(map);
-            if (entry == null || entry.Template == null || string.IsNullOrWhiteSpace(entry.ScenePath)) yield break;
+            if (entry == null || string.IsNullOrWhiteSpace(entry.ScenePath)) yield break;
             if (_loadedCourses.TryGetValue(map.Id, out var cached) && cached != null) yield break;
             if (!IsBuildScene(entry.ScenePath)) yield break;
             if (_loadingCourses.Add(map.Id))
@@ -187,9 +191,9 @@ namespace Aevareth.UI
             if (TryGetReadyCourse(map, location, out _)) return true;
             if (_loadedCourses.TryGetValue(map.Id, out var loaded) && loaded != null) return false;
             var entry = FindCourseScene(map);
-            return entry != null && entry.Template != null && entry.Template.CourseCamera != null &&
+            return entry != null &&
                    !string.IsNullOrWhiteSpace(entry.ScenePath) && IsBuildScene(entry.ScenePath) &&
-                   (entry.Template.CanRestoreLocation(map.Id, location) ||
+                   (entry.TemplateLocations != null && Array.IndexOf(entry.TemplateLocations, location) >= 0 ||
                     entry.SceneOnlyLocations != null && Array.IndexOf(entry.SceneOnlyLocations, location) >= 0);
         }
 
@@ -384,8 +388,7 @@ namespace Aevareth.UI
             if (_previousCanvasCamera != null && _previousCanvasCamera != camera) _previousCanvasCamera.enabled = false;
             canvas.worldCamera = camera;
             canvas.sortingOrder = Mathf.Max(canvas.sortingOrder, _platformerCanvasSortingOrder);
-            _activeCourse.Bind(this);
-            _activeCourse.gameObject.SetActive(true);
+            _activeCourse.Activate(this);
             TrimLoadedCourses();
         }
 
