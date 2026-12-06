@@ -2248,7 +2248,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: That flicker on the terrace is a Glissel. There is a supply cache on another path if you need it.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -2302,7 +2302,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Trainers wait along this trail. Beat them to move on.
+    Dialogue: The terraces reflect everything twice. Watch where Glintik lands to tell it from its reflection.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0

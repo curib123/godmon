@@ -1047,7 +1047,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: Noxip hides among these sandstone ledges. Bring a healthy lead with a move the wild won't resist.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0

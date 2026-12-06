@@ -11376,7 +11376,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: Lucikit follows the light across the Sanctuary. The old supply cache will do if it eludes you.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -11430,7 +11430,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Trainers wait along this trail. Beat them to move on.
+    Dialogue: That little bell calls the sanctuary watch. Expect a spar as you follow the gold stones.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -11484,7 +11484,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: The Guardian is near. Heal up first.
+    Dialogue: We leave the last lantern burning for travelers. Tend to your team before you meet the Guardian.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0

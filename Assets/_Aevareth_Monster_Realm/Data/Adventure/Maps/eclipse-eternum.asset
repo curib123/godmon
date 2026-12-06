@@ -3314,7 +3314,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: Vesperi comes out where the light thins. If you turn away from the hunt, look for the trail cache.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -3368,7 +3368,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Trainers wait along this trail. Beat them to move on.
+    Dialogue: The old sentries trained by the faint edge of the eclipse. Our trainers still keep that watch.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -3422,7 +3422,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: The Guardian is near. Heal up first.
+    Dialogue: I will wait here for the light to return. Take care of your companion before facing the Guardian.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0

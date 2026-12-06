@@ -11925,7 +11925,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: Mooncub moves between the dim lights. The trail cache offers another way to prove your passage.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -11979,7 +11979,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Trainers wait along this trail. Beat them to move on.
+    Dialogue: Helmi hugs the darker banks. Keep your companion close as you follow the stream.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -12033,7 +12033,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: The Guardian is near. Heal up first.
+    Dialogue: The lights thin out near the Guardian. Set your lead before you leave the last lit stretch.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0

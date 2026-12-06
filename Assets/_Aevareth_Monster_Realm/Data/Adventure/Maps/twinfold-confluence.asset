@@ -3463,7 +3463,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Walk into a wild monster to battle. Weaken it, then throw a Prism.
+    Dialogue: Puddiro drifts where the currents meet. You can follow the cache route if you want to pass it.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -3517,7 +3517,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: Trainers wait along this trail. Beat them to move on.
+    Dialogue: Watch the joined streams for Tintalo. A trainer keeps watch farther along the crossing.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
@@ -3571,7 +3571,7 @@ MonoBehaviour:
     TargetNodeId: 
     Speaker: Trail Guide
     Portrait: {fileID: 0}
-    Dialogue: The Guardian is near. Heal up first.
+    Dialogue: The two channels meet under the Guardian's crossing. Take a moment to tend to your companion here.
     TrainerMonster: {fileID: 0}
     TrainerTeam: []
     StandaloneWildEncounter: 0
