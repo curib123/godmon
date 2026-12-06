@@ -469,19 +469,28 @@ namespace Aevareth.UI
             _session != null && _session.HasEncounterRespawnDeadlineElapsed(deadline);
 
         /// <summary>
-        /// Read-only location of the active story objective; keeps existing quest and unlock authority. The arrow and the quest marker
-        /// both read it, so they can never disagree. It is the actual event location, wherever the player stands: the course routes
-        /// the player there itself, and walking elsewhere never changes it.
+        /// Read-only location shared by the course arrow and quest marker. An explicitly tracked location takes priority.
         /// </summary>
         public bool TryGetPlatformerGuideLocation(out string worldId, out string locationId)
         {
             worldId = _currentMap != null ? _currentMap.Id : null;
             locationId = null;
             if (_session == null || _currentMap == null) return false;
-            var target = _session.EndlessObjectiveDestination(_currentMap) ?? ExplorationGuidance.Destination(_session, _currentMap);
+            var target = TrackedPlatformerDestination() ?? _session.EndlessObjectiveDestination(_currentMap) ??
+                ExplorationGuidance.Destination(_session, _currentMap);
             if (target == null || string.IsNullOrEmpty(target.Id)) return false;
             locationId = target.Id;
             return true;
+        }
+
+        private MapNodeDefinition TrackedPlatformerDestination()
+        {
+            if (_guidedMap != _currentMap || string.IsNullOrEmpty(_guidedDestinationId)) return null;
+            if (_guidedCampaignObjectiveId != null && _session.Progress.HasGameplayObjective(_currentMap.Id, _guidedCampaignObjectiveId))
+                return null;
+            var node = FindNode(_guidedDestinationId);
+            return node != null && _session.IsNodeVisible(_currentMap, node) && _session.IsUnlocked(_currentMap, node) &&
+                _session.HasNodeEvent(_currentMap, node) ? node : null;
         }
 
         internal void CollectLocalOffers(PlatformerStoryPoint[] points,
@@ -628,12 +637,19 @@ namespace Aevareth.UI
             var before = _session.Progress;
             bool wasComplete = TreasureUnavailable(node);
             int coins = before.Coins;
+            var companion = _session.TrailCacheCompanion(_currentMap, node);
             if (!TryEnterPlatformerLocation(locationId) || !WorldSession.IsGameplayLocationCompleted(_session.Progress, _currentMap, node))
                 return false;
             title = node.Title;
             collected = !wasComplete;
             if (!collected) return true;
             var after = _session.Progress;
+            if (companion != null)
+            {
+                string prism = ItemIds.Prism(companion.Element);
+                if (after.GetItemCount(prism) > before.GetItemCount(prism))
+                    title = companion.GetFormName(before.GetMonsterStage(companion)) + "'s Find";
+            }
             var catalog = CommerceCatalog.Load();
             var lines = new List<string>();
             var rewardIcons = new List<Sprite>(3);

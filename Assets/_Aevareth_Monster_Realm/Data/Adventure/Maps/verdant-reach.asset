@@ -6817,6 +6817,7 @@ MonoBehaviour:
     UseCustomTreasureRewards: 0
     TreasureRewards: []
     RandomTreasureRewards: {fileID: 11400000, guid: cec6a609843e21048972e3dd776fc440, type: 2}
+    CompanionPrismFind: 1
     EventId: verdant-reach/gameplay-chest-001
     QuestId: 
     RequiredStoryFlag: 

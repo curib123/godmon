@@ -144,6 +144,7 @@ namespace Aevareth.UI
             }
             if(!_atHome&&_map!=null)
             {
+                if (!_sideQuests && !_challenges) BuildCampaignRouteChoice(ref index);
                 var navigation=Row("Journal Travel",index++,1);float top=18;
                 var home=CloneButton("Journal Return Home",navigation,"Return Home",_theme,0,0,1,1,()=>{Close();_goHome?.Invoke();},false,38);
                 PlaceRow((RectTransform)home.transform,top,144);top+=162;
@@ -154,7 +155,6 @@ namespace Aevareth.UI
             else if(_challenges)BuildChallenges(ref index);else
             {
                 string worldId = _session.Progress.CurrentMapId;
-                // The Journal is a record, not a task list: it tells only what has already happened, as a short storybook.
                 if(!_sideQuests)
                 {
                     var pages=StoryChronicle.Entries(_session.Progress);
@@ -221,6 +221,23 @@ namespace Aevareth.UI
             _list.sizeDelta=new Vector2(0,Mathf.Max(1,_rowTop));_panel.Ready();
             Canvas.ForceUpdateCanvases();_entries.StopMovement();_entries.verticalNormalizedPosition=_tabScroll[TabIndex];
             _building=false;_settlePasses=2;ReflowRows(true);
+        }
+
+        private void BuildCampaignRouteChoice(ref int index)
+        {
+            if (_guide == null || !_session.TryGetCampaignRouteChoice(_map, out _, out string hunt, out string cache)) return;
+            var row = Row("Journal Route Choice", index++, 1);
+            float top = 18;
+            RowText("Route Choice Title", row, "Hunt or find supplies", ref top, 42, true);
+            RowText("Route Choice Hint", row, "Either advances the story.", ref top, 38);
+            var huntButton = CloneButton("Journal Track Hunt", row, "Track hunt", _theme, 0, 0, 1, 1,
+                () => { Close(); _guide(hunt); }, false, 38);
+            PlaceRow((RectTransform)huntButton.transform, top, 144);
+            top += 162;
+            var cacheButton = CloneButton("Journal Track Cache", row, "Track cache", _theme, 0, 0, 1, 1,
+                () => { Close(); _guide(cache); }, false, 38);
+            PlaceRow((RectTransform)cacheButton.transform, top, 144);
+            FinishRow(row, top + 162);
         }
 
         private void BuildCampaignMilestones(ref int index)

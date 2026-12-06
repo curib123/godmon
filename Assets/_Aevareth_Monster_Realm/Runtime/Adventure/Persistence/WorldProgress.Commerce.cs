@@ -62,7 +62,7 @@ namespace Aevareth.Adventure
         internal int CommerceTransactionCount => _commerceTransactions.Count;
         internal int CommerceClaimCount => _commerceClaims.Count;
 
-        internal void GrantNodeCommerceReward(MapDefinition map,MapNodeDefinition node,ItemGrant[] treasureItems = null)
+        private void GrantNodeCommerceReward(MapDefinition map, MapNodeDefinition node, ItemGrant[] treasureItems, string companionPrism)
         {
             if(node.Trigger==NodeTrigger.Treasure)
             {
@@ -70,6 +70,7 @@ namespace Aevareth.Adventure
                 if(_commerceClaims.Contains(source))return;
                 if(!node.HasValidTreasureRewards(CommerceCatalog.Load()))throw new InvalidOperationException("This chest has invalid reward configuration.");
                 foreach(var reward in treasureItems ?? node.ChestItems)GrantRewardItem(reward.ItemId,reward.Count);
+                if (!string.IsNullOrEmpty(companionPrism)) GrantRewardItem(companionPrism, 1);
                 _commerceClaims.Add(source);
             }
             else if(node.Trigger==NodeTrigger.Boss) GrantCommerceReward("guardian:"+NodeKey(map.Id,node.Id),ItemIds.Prism(map.Element),GameBalance.Current.GuardianPrismReward);

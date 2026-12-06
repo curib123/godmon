@@ -40,6 +40,7 @@ namespace Aevareth.UI
         private EncounterContext _introducedTrainer;
         private string _guidedDestinationId;
         private MapDefinition _guidedMap;
+        private string _guidedCampaignObjectiveId;
         private bool _battleRecoveryRequired;
         private int _lastNodeCommandFrame = -1;
         private bool _courseSetupPending;
@@ -568,14 +569,16 @@ namespace Aevareth.UI
             if (!IsPlatformerOpen) OpenExploration();
             _guidedMap = _currentMap;
             _guidedDestinationId = nodeId;
-            ShowFeedback("Walk to " + destination.Title + ". Your story progress is preserved.");
+            _guidedCampaignObjectiveId = _session.TryGetCampaignRouteChoice(_currentMap, out string objectiveId,
+                out string hunt, out string cache) && (nodeId == hunt || nodeId == cache) ? objectiveId : null;
+            _platformerView?.RefreshObjective();
         }
 
         private void DispatchNode(MapNodeDefinition node,bool arrived=false)
         {
             try
             {
-                bool selected=_guidedMap==_currentMap&&_guidedDestinationId==node.Id;
+                bool selected=TrackedPlatformerDestination()?.Id==node.Id;
                 var activity=_session.GetAdventureActivity(_currentMap,node);
                 if(arrived&&!selected&&activity?.Kind!=AdventureKind.Camp&&!ExplorationGuidance.HasUnfinishedInteraction(_session,_currentMap,node))
                 {RefreshPresentation();return;}
@@ -770,15 +773,30 @@ namespace Aevareth.UI
                 string starter = AppRoot.Instance != null ? AppRoot.Instance.Profile.StarterId : null;
                 bool ownedDivine = _session.IsPostgameAdventureActive && encounter.Enemy.Kind == MonsterKind.Divine &&
                     _session.Progress.HasAcquiredScenarioMonster(encounter.Enemy.Id, starter);
+                var balance = GameBalance.Current;
+                bool verdantSideFight = !postgame && encounter.Enemy.Kind == MonsterKind.Wild &&
+                    encounter.Map.Id == balance.OpeningEnemyMapId && encounter.Node.Id != balance.OpeningEnemyNodeId &&
+                    !_session.Progress.HasGameplayEncounterVictory(encounter.Map.Id, encounter.Map.GuardianChallengeNodeId);
                 string introduction = encounter.Enemy.Kind == MonsterKind.Divine
                     ? "Level " + encounter.Level + (ownedDivine ? "\nA Divine rematch." : "\nA hidden Divine. Weaken it, then use a Prism.")
-                    : "A wild " + name + " appeared! Level " + encounter.Level + "." + FirstBattleGuidance();
+                    : "A wild " + name + " appeared! Level " + encounter.Level + ". " +
+                      Elements.DisplayName(encounter.Enemy.Element) + " type." + FirstBattleGuidance();
+                if (verdantSideFight)
+                    introduction += "\nOptional fight. The trail chest has supplies.";
+                string readiness = WildBattleReadiness(encounter, starter);
+                if (!string.IsNullOrEmpty(readiness)) introduction += "\n" + readiness;
                 var wildConversation = new List<DialogueLine> { new DialogueLine { Speaker = name,
                     Portrait = encounter.Enemy.GetFrontForStage(encounter.Stage),
                     Text = introduction } };
                 string guide = AdventureGuideFor(encounter, false, postgame,
                     encounter.Enemy.Kind == MonsterKind.Divine && encounter.Node.RequiresCapture && !ownedDivine);
                 OpenEncounterConversation(encounter, wildConversation, "Traveler", guide);
+                if (verdantSideFight && guide == null)
+                    _storyDialogue.ShowSkipAction("Walk away", () =>
+                    {
+                        _storyDialogue.Close();
+                        CancelEncounterDialogue(encounter);
+                    });
                 _session.RecordEncounterSeen();
                 return;
             }
@@ -828,6 +846,24 @@ namespace Aevareth.UI
             OpenEncounterConversation(encounter, conversation, guardianPlayer,
                 AdventureGuideFor(encounter, campaignBoss, postgame, false));
             _session.RecordEncounterSeen();
+        }
+
+        private string WildBattleReadiness(EncounterContext encounter, string starter)
+        {
+            var lead = _session.GetBattleReadyMonster(starter, _monsterCatalog);
+            if (lead == null) return string.Empty;
+            var progress = _session.Progress;
+            if (progress.GetMonsterHp(lead) * 2L <= progress.GetMonsterStats(lead).MaxHp)
+                return "Your lead is low on HP. Heal before fighting.";
+
+            bool hasAttack = false;
+            foreach (var skill in progress.GetEquippedSkills(lead))
+            {
+                if (skill == null || !skill.DealsDamage || progress.GetSkillUses(lead.Id, skill) == 0) continue;
+                if (Elements.EffectivenessPercent(skill.Element, encounter.Enemy.Element) >= 100) return string.Empty;
+                hasAttack = true;
+            }
+            return hasAttack ? "This wild resists your lead's ready attacks." : string.Empty;
         }
 
         private static string PostgameTrainerTitle(PostgameTrainerRole role) => role switch

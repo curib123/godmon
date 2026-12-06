@@ -391,14 +391,30 @@ namespace Aevareth.Tests.PlayMode
             Assert.That(world.IsWorldUnlocked(next), Is.False);
             AssertPilotObjectiveTarget(ActiveCampaignCourse(), guardian.Id);
 
+            var mapScreen = CurrentMapScreen();
+            yield return WaitFor(() => mapScreen.CanProcessPlatformerStory, "The course is ready after the opening fight.");
+            int experience = world.Progress.GetMonsterExperience(starterId);
+            Assert.That(mapScreen.TryEnterPlatformerLocation("gameplay-wild-001"), Is.True);
+            var preview = SceneComponent<StoryDialogueView>();
+            Assert.That(preview.CurrentText, Does.Contain("Level 5. Grass type.").And.Contain("Optional fight."));
+            var leave = preview.GetComponentsInChildren<Button>().Single(button =>
+                button.GetComponentInChildren<Text>()?.text == "Walk away");
+            yield return Click(leave);
+            yield return WaitFor(() => !preview.IsOpen && world.Encounter == null, "Walking away returns to the same trail.");
+            Assert.That(world.Progress.GetMonsterExperience(starterId), Is.EqualTo(experience));
+
             var draught = CommerceCatalog.Load().FindItem(ItemIds.GreaterVitalDraught);
             int coins = world.Progress.Coins;
+            string firePrism = ItemIds.Prism(MapElement.Fire);
+            int prisms = world.Progress.GetItemCount(firePrism);
             Assert.That(coins, Is.LessThan(draught.Price));
             yield return WalkToPilotActorAndTap(map, chest);
             yield return WaitFor(() => world.Progress.HasCompleted(map.Id, chest.Id), "The real chest awards its saved contents.");
             Assert.That(world.Progress.Coins - coins, Is.InRange(chest.RandomTreasureRewards.MinimumCoins,
                 chest.RandomTreasureRewards.MaximumCoins));
             Assert.That(world.Progress.Coins, Is.GreaterThanOrEqualTo(draught.Price));
+            Assert.That(world.Progress.GetItemCount(firePrism), Is.EqualTo(prisms + 1),
+                "The Fire lead finds one Fire Prism in the Grass realm's first chest.");
             yield return WaitFor(() => SceneComponent<StoryDialogueView>().IsOpen, "The chest shows its reward card.");
             yield return FinishStorySection();
 

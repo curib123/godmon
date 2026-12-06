@@ -82,6 +82,8 @@ namespace Aevareth.Adventure
         public ItemGrant[] TreasureRewards = Array.Empty<ItemGrant>();
         [Tooltip("Optional weighted rewards for new discovery chests. Empty retains the existing fixed rewards.")]
         public TreasureRewardTable RandomTreasureRewards;
+        [Tooltip("The lead companion finds a Prism of its element the first time this campaign chest is opened.")]
+        public bool CompanionPrismFind;
 
         public ItemGrant[] ChestItems => UseCustomTreasureRewards ? TreasureRewards : new[]
         {

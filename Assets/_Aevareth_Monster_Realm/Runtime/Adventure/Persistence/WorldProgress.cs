@@ -271,7 +271,8 @@ namespace Aevareth.Adventure
                 _monsterExperience.Add(monsterId, MonsterGrowth.ExperienceForLevel(level));
         }
 
-        internal void Complete(MapDefinition map, MapNodeDefinition node, int? rewardCoins = null, ItemGrant[] treasureItems = null, int? rewardCrystals = null)
+        internal void Complete(MapDefinition map, MapNodeDefinition node, int? rewardCoins = null, ItemGrant[] treasureItems = null,
+            int? rewardCrystals = null, string companionPrism = null)
         {
             string key = NodeKey(map.Id, node.Id);
             if (!_completedNodes.Contains(key))
@@ -282,7 +283,7 @@ namespace Aevareth.Adventure
                     Coins = (int)Math.Min(int.MaxValue, (long)Coins + Math.Max(0, rewardCoins ?? node.RewardCoins));
                     if(rewardCrystals.HasValue) Crystals = (int)Math.Min(int.MaxValue, (long)Crystals + Math.Max(0, rewardCrystals.Value));
                 }
-                GrantNodeCommerceReward(map,node,treasureItems);
+                GrantNodeCommerceReward(map, node, treasureItems, companionPrism);
             }
             if (!node.StandaloneGameplay && !string.IsNullOrWhiteSpace(node.GrantedStoryFlag))
                 GrantStoryFlag(node.GrantedStoryFlag);

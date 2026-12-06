@@ -86,7 +86,7 @@ namespace Aevareth.Adventure
         {
             var requirements = objective.Requirements;
             var alternatives = requirements?.Any ?? Array.Empty<ScenarioCondition>();
-            // The authored order guides players through the hunt. A reachable cache remains a fallback and a valid objective proof.
+            // Use the authored order until the player chooses an available alternative.
             foreach (var condition in (requirements?.All ?? Array.Empty<ScenarioCondition>()).Concat(alternatives))
             {
                 if (condition.Kind == ScenarioConditionKind.DefeatedEncounter || condition.Kind == ScenarioConditionKind.ResolvedEncounter ||
@@ -121,6 +121,32 @@ namespace Aevareth.Adventure
             nodeId = GetGameplayObjectives(map).FirstOrDefault(objective => !objective.Optional &&
                 !objective.Completed && objective.Available).LocationId;
             return !string.IsNullOrEmpty(nodeId);
+        }
+
+        internal bool TryGetCampaignRouteChoice(MapDefinition map, out string objectiveId, out string huntId, out string cacheId)
+        {
+            objectiveId = huntId = cacheId = null;
+            if (map == null || ScenariosEnabled) return false;
+            var next = GetGameplayObjectives(map).FirstOrDefault(objective =>
+                !objective.Optional && !objective.Completed && objective.Available);
+            if (string.IsNullOrEmpty(next.Id)) return false;
+            var objective = GameplayStory(map.Id)?.GameplayObjectives.FirstOrDefault(entry => entry.Id == next.Id);
+            var alternatives = objective?.Requirements?.Any;
+            if (alternatives == null || alternatives.Length != 2) return false;
+
+            foreach (var condition in alternatives)
+            {
+                var node = FindNode(map, condition.Key);
+                if (node == null || !IsNodeVisible(map, node) || !HasNodeEvent(map, node) ||
+                    !CanReachPlatformerLocation(map, node, out _)) return false;
+                if (node.Trigger == NodeTrigger.Wild &&
+                    (condition.Kind == ScenarioConditionKind.ResolvedEncounter || condition.Kind == ScenarioConditionKind.DefeatedEncounter))
+                    huntId = node.Id;
+                if (node.Trigger == NodeTrigger.Treasure && condition.Kind == ScenarioConditionKind.OpenedTreasure)
+                    cacheId = node.Id;
+            }
+            objectiveId = next.Id;
+            return huntId != null && cacheId != null;
         }
 
         private bool TryApplyGameplayObjectives(WorldProgress updated)

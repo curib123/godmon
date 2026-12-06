@@ -5,6 +5,10 @@ namespace Aevareth.Adventure
 {
     public sealed partial class WorldSession
     {
+        internal MonsterDefinition TrailCacheCompanion(MapDefinition map, MapNodeDefinition node) =>
+            node.Trigger == NodeTrigger.Treasure && node.CompanionPrismFind && !IsEndlessSlot(map, node)
+                ? GetActiveMonster(_recoveryStarter, _recoveryCatalog) : null;
+
         private void CompleteConfiguredNode(WorldProgress updated, MapDefinition map, MapNodeDefinition node)
         {
             var table = node.RandomTreasureRewards;
@@ -15,10 +19,12 @@ namespace Aevareth.Adventure
                 CompleteEndlessSlot(updated, map, node);
                 return;
             }
+            var companion = TrailCacheCompanion(map, node);
+            string companionPrism = companion != null ? ItemIds.Prism(companion.Element) : null;
             // A regenerated postgame slot is judged by its own slot, never by the campaign's lifetime completion.
             if (node.Trigger != NodeTrigger.Treasure || table == null || !endless && updated.HasCompleted(map.Id, node.Id))
             {
-                updated.Complete(map, node);
+                updated.Complete(map, node, companionPrism: companionPrism);
                 return;
             }
             // The existing persisted campaign seed and stable node key make retries/reloads identical.
@@ -47,7 +53,7 @@ namespace Aevareth.Adventure
                 }
             }
             if (endless) CompleteEndlessSlot(updated, map, node, coins, grants.ToArray(), crystals);
-            else updated.Complete(map, node, coins, grants.ToArray(), crystals);
+            else updated.Complete(map, node, coins, grants.ToArray(), crystals, companionPrism);
         }
     }
 }
