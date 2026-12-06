@@ -79,8 +79,8 @@ MonoBehaviour:
     ShadowScale: {x: 0.65, y: 0.13}
     ShadowOpacity: 0.24
   MaxHp: 72
-  Attack: 12
-  Defence: 6
+  Attack: 13
+  Defence: 5
   CritPercent: 5
   Passive: 3
   AcquisitionMethods: 0

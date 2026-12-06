@@ -10,6 +10,15 @@ The existing growth rules supply the starting stats and skills. Atlas entry
 and Home refresh retain the historical level-3 floor for returning starters.
 Healthy starters stay at full HP, and injured starters keep their current HP.
 
+The three starter species have the same base HP and Critical Chance. Each
+trades a different amount of Offence for Defence.
+
+| Starter | Role | Base Offence | Base Defence | Level 5 Offence | Level 5 Defence |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Fenna | Balanced | 12 | 6 | 13 | 7 |
+| Rillo | Defensive | 11 | 7 | 12 | 8 |
+| Flaro | Offensive | 13 | 5 | 15 | 6 |
+
 ## Current gameplay opening
 
 The active Verdant route is Trail Guide at the starting blocker, the wild just beyond it
@@ -43,7 +52,7 @@ does not create a repeatable training loop. Preparation checks must use the
 companions and battles actually available before the Guardian, rather than the
 retired story's practice reserves.
 
-### December 6 solo starter calibration
+### December 6 solo starter calibration before the stat split
 
 Reducing the opening reward alone left all three balanced level-5 solo starters at 0/64 against the previous Guardian
 budget. The level-12 Tuskroot Guardian now uses 65% HP, 45% offence and 60% defence, yielding 80 HP, 9 offence and
@@ -247,10 +256,11 @@ The full carousel and commitment controls are unavailable while inspecting detai
 controller Cancel returns to the same choice and focuses Details. Inspecting does not write the save or change the
 draft. There is no extra modal stack or automatic dismissal.
 
-**Leafkit is recommended.** The three starters share the same stats, and Verdant Reach's native creatures are Land:
-Land attacks deal extra damage to Water and Fire but normal damage to Land, and Leafkit also learns five Land skills first.
-Leafkit is the first card, carries a "Recommended" tab, and is the default choice for a new journey; a saved or drafted
-choice still wins. `ChoiceSelectionScreen._recommendedId` holds the choice in the Inspector.
+**Fenna is recommended.** Verdant Reach's Grass attacks deal extra damage to
+Water and Fire and normal damage to Grass. Fenna is the first card, carries a
+"Recommended" tab and is the default choice for a new journey. A saved or
+drafted choice takes precedence. `ChoiceSelectionScreen._recommendedId` holds
+the choice in the Inspector.
 
 The existing `StarterInsightAuthoring` owns the explicit presentation migration and its data bindings. It reuses the
 Victory paper, typography, rules and existing starter artwork. A rerun validates the authored contract and preserves

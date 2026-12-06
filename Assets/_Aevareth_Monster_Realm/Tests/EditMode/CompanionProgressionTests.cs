@@ -465,14 +465,16 @@ namespace Aevareth.Tests.EditMode
             Assert.That(new WorldSession(_savePath).Progress.GetMonsterExperience(starter.Id), Is.EqualTo(MonsterGrowth.MaxExperience));
         }
 
-        [TestCase("leafkit")]
-        [TestCase("aquafin")]
-        [TestCase("flampio")]
-        public void ANewJourneyBeginsItsFirstBondAtTheConfiguredStarterLevelWithFullHealth(string id)
+        [TestCase("leafkit", 13, 7)]
+        [TestCase("aquafin", 12, 8)]
+        [TestCase("flampio", 15, 6)]
+        public void ANewJourneyBeginsItsFirstBondAtTheConfiguredStarterLevelWithFullHealth(string id, int offence, int defence)
         {
             const int startingLevel = 5;
             Assert.That(GameBalance.Current.StarterLevel, Is.EqualTo(startingLevel));
-            MonsterDefinition starter = Monster(id);
+            const string definitions = "Assets/_Aevareth_Monster_Realm/Data/Adventure/Monsters/";
+            var starter = AssetDatabase.LoadAssetAtPath<MonsterDefinition>(definitions + id + ".asset");
+            Assert.That(starter, Is.Not.Null, id);
             var session = new WorldSession(_savePath);
             Assert.That(session.EnsureStarterLevel(id, new[] { starter }, startingJourney: true), Is.True, session.LastError);
 
@@ -481,6 +483,7 @@ namespace Aevareth.Tests.EditMode
             var startingStats = session.Progress.GetMonsterStats(starter);
             var previousStats = MonsterStats.For(starter, 3);
             Assert.That(startingStats, Is.EqualTo(MonsterStats.For(starter, startingLevel)));
+            Assert.That((startingStats.Offence, startingStats.Defence), Is.EqualTo((offence, defence)));
             Assert.That(startingStats.MaxHp, Is.GreaterThan(previousStats.MaxHp));
             Assert.That(startingStats.Offence, Is.GreaterThanOrEqualTo(previousStats.Offence));
             Assert.That(startingStats.Defence, Is.GreaterThan(previousStats.Defence));
