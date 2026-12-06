@@ -3049,10 +3049,10 @@ MonoBehaviour:
     width: 0.8723958
     height: 0.59375
   - serializedVersion: 2
-    x: 0.065104164
-    y: 0.1640625
-    width: 0.8697917
-    height: 0.35546875
+    x: 0.052083332
+    y: 0.15332031
+    width: 0.8958334
+    height: 0.6904297
   - serializedVersion: 2
     x: 0.0625
     y: 0.20019531
@@ -3074,10 +3074,10 @@ MonoBehaviour:
     width: 0.86328125
     height: 0.7158203
   - serializedVersion: 2
-    x: 0.067708336
-    y: 0.10839844
-    width: 0.86588544
-    height: 0.38867188
+    x: 0.14713542
+    y: 0.15332031
+    width: 0.70442706
+    height: 0.7939453
   - serializedVersion: 2
     x: 0.063802086
     y: 0.1640625
@@ -3099,10 +3099,10 @@ MonoBehaviour:
     width: 0.86588544
     height: 0.6933594
   - serializedVersion: 2
-    x: 0.067708336
-    y: 0.13964844
-    width: 0.86588544
-    height: 0.43164062
+    x: 0.05078125
+    y: 0.15332031
+    width: 0.89713544
+    height: 0.7871094
   - serializedVersion: 2
     x: 0.063802086
     y: 0.15429688
@@ -3124,10 +3124,10 @@ MonoBehaviour:
     width: 0.86328125
     height: 0.51660156
   - serializedVersion: 2
-    x: 0.063802086
-    y: 0.18164062
-    width: 0.8697917
-    height: 0.32226562
+    x: 0.052083332
+    y: 0.15429688
+    width: 0.8958334
+    height: 0.6826172
   - serializedVersion: 2
     x: 0.0703125
     y: 0.15527344
@@ -3139,10 +3139,10 @@ MonoBehaviour:
     width: 0.875
     height: 0.5917969
   - serializedVersion: 2
-    x: 0.059895832
-    y: 0.1796875
-    width: 0.8802083
-    height: 0.34765625
+    x: 0.0546875
+    y: 0.15429688
+    width: 0.88932294
+    height: 0.7919922
   - serializedVersion: 2
     x: 0.059895832
     y: 0.20214844

@@ -9651,14 +9651,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7728538513183594,
+              "transparentFraction": 0.737512,
               "visibleBounds": [
-                52,
-                512,
-                717,
-                914
+                113,
+                54,
+                654,
+                867
               ],
-              "sha256": "925a90f95f32dc230d69a4e1ca6cb75065ad15d3441e206d9a42741cab445687",
+              "sha256": "65d17582f4005cb5f57a31507636ef2b3328fa6838524e08085e5821e5b6f909",
               "spriteName": "Barkskip_Stage03"
             },
             "back": {
@@ -9670,14 +9670,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7728538513183594,
+              "transparentFraction": 0.737512,
               "visibleBounds": [
-                52,
-                512,
-                717,
-                914
+                113,
+                54,
+                654,
+                867
               ],
-              "sha256": "925a90f95f32dc230d69a4e1ca6cb75065ad15d3441e206d9a42741cab445687",
+              "sha256": "65d17582f4005cb5f57a31507636ef2b3328fa6838524e08085e5821e5b6f909",
               "spriteName": "Barkskip_Stage03"
             },
             "canonical": {
@@ -9689,16 +9689,22 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7728538513183594,
+              "transparentFraction": 0.737512,
               "visibleBounds": [
-                52,
-                512,
-                717,
-                914
+                113,
+                54,
+                654,
+                867
               ],
-              "sha256": "925a90f95f32dc230d69a4e1ca6cb75065ad15d3441e206d9a42741cab445687",
+              "sha256": "65d17582f4005cb5f57a31507636ef2b3328fa6838524e08085e5821e5b6f909",
               "spriteName": "Barkskip_Stage03"
             }
+          },
+          "artRevision": {
+            "generator": "image_gen built-in",
+            "sourceFile": "exec-184dfc5d-f5a0-483d-acca-38fb256e5816.png",
+            "prompt": "Redesign the existing third evolution Bloombuck as a production battle sprite for Aevareth. Image 1 is the exact older third form to revise, image 2 is the same family immediately before it evolves, image 3 is a proportion and rendering reference only. The output character is an elegant ivory-and-green woodland buck, recognizable tapered deer face, tall branched antlers, a simple flower collar and small leaf plume. Keep the feet under the body and lift the head high. Replace the sprawling vine curtain with just two localized leaves on the neck and flank. Match the character family identity, recognizable markings and the previous form's material and palette. A single original full-body adult creature, clean three-quarter SIDE view looking LEFT, like the body orientation in reference image 3. Give it a compact, tall balanced stance and a strong main silhouette, with 1 or 2 defining accents. Use big simple shape groups, quiet surfaces, and clean readable anatomy. Mature creature-collector fantasy, hand-painted 2D sprite with subtle beveled brush shading, restrained highlights and clear dark contours, high readability at 160 px. No duplicated appendages, extra heads, weapons, floating ornament field, text, scene, floor, glow cloud, ground shadow, borders or UI. One entire uncut isolated character on TRUE transparent background. Use a portrait 3:4 sprite canvas (ideally 768x1024), centered subject with ample clear margins: about 80% of canvas width, full body feet near the lower fifth. Use real alpha.",
+            "review": "The ivory woodland buck, leafy antlers, small flower collar and curled tail remain clear. Raised chest and spaced legs replace the long vine-heavy profile. Edges read on pale and dark panels."
           }
         },
         {
@@ -10029,14 +10035,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7266565958658854,
+              "transparentFraction": 0.557644,
               "visibleBounds": [
-                51,
-                439,
-                717,
-                882
+                39,
+                61,
+                728,
+                867
               ],
-              "sha256": "a8d2b4a1467910fe4c2770901ff9bf5581563dddfae764d001c1128600968636",
+              "sha256": "a6f982461fa6182857fc4ff8b2c35b00a1c6d56e66ee65f8460330b7a4a44a31",
               "spriteName": "Bramblekin_Stage03"
             },
             "back": {
@@ -10048,14 +10054,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7266565958658854,
+              "transparentFraction": 0.557644,
               "visibleBounds": [
-                51,
-                439,
-                717,
-                882
+                39,
+                61,
+                728,
+                867
               ],
-              "sha256": "a8d2b4a1467910fe4c2770901ff9bf5581563dddfae764d001c1128600968636",
+              "sha256": "a6f982461fa6182857fc4ff8b2c35b00a1c6d56e66ee65f8460330b7a4a44a31",
               "spriteName": "Bramblekin_Stage03"
             },
             "canonical": {
@@ -10067,16 +10073,22 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7266565958658854,
+              "transparentFraction": 0.557644,
               "visibleBounds": [
-                51,
-                439,
-                717,
-                882
+                39,
+                61,
+                728,
+                867
               ],
-              "sha256": "a8d2b4a1467910fe4c2770901ff9bf5581563dddfae764d001c1128600968636",
+              "sha256": "a6f982461fa6182857fc4ff8b2c35b00a1c6d56e66ee65f8460330b7a4a44a31",
               "spriteName": "Bramblekin_Stage03"
             }
+          },
+          "artRevision": {
+            "generator": "image_gen built-in",
+            "sourceFile": "exec-fd9f4cc8-d078-4717-bc63-013b78acb8f2.png",
+            "prompt": "Redesign the existing third evolution Thorncoil as a production battle sprite for Aevareth. Image 1 is the exact older third form to revise, image 2 is the same family immediately before it evolves, image 3 is a proportion and rendering reference only. The output character is a mature cream and moss green horned woodland serpent with a botanical ruff. Give it a vertically rising S-shaped neck above one round low coil, with two clean antler twigs and one tasteful cluster of ivory flowers. Keep the elegant snake anatomy and make the torso readable. Match the character family identity, recognizable markings and the previous form's material and palette. A single original full-body adult creature, clean three-quarter SIDE view looking LEFT, like the body orientation in reference image 3. Give it a compact, tall balanced stance and a strong main silhouette, with 1 or 2 defining accents. Use big simple shape groups, quiet surfaces, and clean readable anatomy. Mature creature-collector fantasy, hand-painted 2D sprite with subtle beveled brush shading, restrained highlights and clear dark contours, high readability at 160 px. No duplicated appendages, extra heads, weapons, floating ornament field, text, scene, floor, glow cloud, ground shadow, borders or UI. One entire uncut isolated character on TRUE transparent background. Use a portrait 3:4 sprite canvas (ideally 768x1024), centered subject with ample clear margins: about 80% of canvas width, full body feet near the lower fifth. Use real alpha.",
+            "review": "The horned flower-and-leaf serpent still reads as its own family. Its head rises naturally from one compact coil. The main scales, cream underbelly and botanical mane are clearly grouped."
           }
         },
         {
@@ -10407,14 +10419,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7852706909179688,
+              "transparentFraction": 0.595002,
               "visibleBounds": [
-                50,
-                492,
-                718,
-                857
+                39,
+                160,
+                728,
+                867
               ],
-              "sha256": "9209d264fbe03e23e4bbab65b2ddb0f86afb40723a798039950fa525a46b9f72",
+              "sha256": "836cd490564d7b850f40353dd5c820c37e6a5b2fa2998f11c7d4b45211dc1b70",
               "spriteName": "Leafkit_Stage03"
             },
             "back": {
@@ -10426,14 +10438,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7852706909179688,
+              "transparentFraction": 0.595002,
               "visibleBounds": [
-                50,
-                492,
-                718,
-                857
+                39,
+                160,
+                728,
+                867
               ],
-              "sha256": "9209d264fbe03e23e4bbab65b2ddb0f86afb40723a798039950fa525a46b9f72",
+              "sha256": "836cd490564d7b850f40353dd5c820c37e6a5b2fa2998f11c7d4b45211dc1b70",
               "spriteName": "Leafkit_Stage03"
             },
             "canonical": {
@@ -10445,16 +10457,22 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7852706909179688,
+              "transparentFraction": 0.595002,
               "visibleBounds": [
-                50,
-                492,
-                718,
-                857
+                39,
+                160,
+                728,
+                867
               ],
-              "sha256": "9209d264fbe03e23e4bbab65b2ddb0f86afb40723a798039950fa525a46b9f72",
+              "sha256": "836cd490564d7b850f40353dd5c820c37e6a5b2fa2998f11c7d4b45211dc1b70",
               "spriteName": "Leafkit_Stage03"
             }
+          },
+          "artRevision": {
+            "generator": "image_gen built-in",
+            "sourceFile": "exec-b1e2e928-7833-460e-8247-a2cef71fe5fb.png",
+            "prompt": "Redesign the existing third evolution Grovefox as a production battle sprite for Aevareth. Image 1 is the exact older third form to revise, image 2 is the same family immediately before it evolves, image 3 is a proportion and rendering reference only. The output character is an adult cream woodland fox with green leaf wings and a soft green tail. Give it a proud upright fox posture with a clearly raised head, visible front legs and a large single tidy leaf fan behind the shoulder. Keep a small restrained floral collar. Simplify the floating green orb and vines into integrated natural accent leaves. Match the character family identity, recognizable markings and the previous form's material and palette. A single original full-body adult creature, clean three-quarter SIDE view looking LEFT, like the body orientation in reference image 3. Give it a compact, tall balanced stance and a strong main silhouette, with 1 or 2 defining accents. Use big simple shape groups, quiet surfaces, and clean readable anatomy. Mature creature-collector fantasy, hand-painted 2D sprite with subtle beveled brush shading, restrained highlights and clear dark contours, high readability at 160 px. No duplicated appendages, extra heads, weapons, floating ornament field, text, scene, floor, glow cloud, ground shadow, borders or UI. One entire uncut isolated character on TRUE transparent background. Use a portrait 3:4 sprite canvas (ideally 768x1024), centered subject with ample clear margins: about 80% of canvas width, full body feet near the lower fifth. Use real alpha.",
+            "review": "Recognizable ivory fox, leaf-wing silhouette and tail reappear on a taller pose. Flowers and leaves are integrated into the torso. The paws and face are clear on both panels."
           }
         },
         {
@@ -10785,14 +10803,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7765680948893229,
+              "transparentFraction": 0.587124,
               "visibleBounds": [
-                49,
-                507,
-                718,
-                838
+                39,
+                166,
+                728,
+                867
               ],
-              "sha256": "e02a5a97d6e51214216e94b0bc037fe561f78fbb51b05710b13c93d3c410e03d",
+              "sha256": "5ceb3f3c63511eac03a97fa8b01a02bd509a3909866bbbec0f11726d9ef89c18",
               "spriteName": "Mosshellet_Stage03"
             },
             "back": {
@@ -10804,14 +10822,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7765680948893229,
+              "transparentFraction": 0.587124,
               "visibleBounds": [
-                49,
-                507,
-                718,
-                838
+                39,
+                166,
+                728,
+                867
               ],
-              "sha256": "e02a5a97d6e51214216e94b0bc037fe561f78fbb51b05710b13c93d3c410e03d",
+              "sha256": "5ceb3f3c63511eac03a97fa8b01a02bd509a3909866bbbec0f11726d9ef89c18",
               "spriteName": "Mosshellet_Stage03"
             },
             "canonical": {
@@ -10823,16 +10841,22 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7765680948893229,
+              "transparentFraction": 0.587124,
               "visibleBounds": [
-                49,
-                507,
-                718,
-                838
+                39,
+                166,
+                728,
+                867
               ],
-              "sha256": "e02a5a97d6e51214216e94b0bc037fe561f78fbb51b05710b13c93d3c410e03d",
+              "sha256": "5ceb3f3c63511eac03a97fa8b01a02bd509a3909866bbbec0f11726d9ef89c18",
               "spriteName": "Mosshellet_Stage03"
             }
+          },
+          "artRevision": {
+            "generator": "image_gen built-in",
+            "sourceFile": "exec-81f445e8-1cae-4681-bff1-cc99a0311296.png",
+            "prompt": "Redesign the existing third evolution Lotoad as a production battle sprite for Aevareth. Image 1 is the exact older third form to revise, image 2 is the same family immediately before it evolves, image 3 is a proportion and rendering reference only. The output character is a mature broad moss-and-earth armored woodland amphibian. Raise its chest and head so it stands sturdy and tall over the forelegs. Keep one expressive face, ribbed bark armor and three sculptural clusters of foliage on the shell. Trade the huge spreading canopy and round magical frame for a single close-set fern crest. Match the character family identity, recognizable markings and the previous form's material and palette. A single original full-body adult creature, clean three-quarter SIDE view looking LEFT, like the body orientation in reference image 3. Give it a compact, tall balanced stance and a strong main silhouette, with 1 or 2 defining accents. Use big simple shape groups, quiet surfaces, and clean readable anatomy. Mature creature-collector fantasy, hand-painted 2D sprite with subtle beveled brush shading, restrained highlights and clear dark contours, high readability at 160 px. No duplicated appendages, extra heads, weapons, floating ornament field, text, scene, floor, glow cloud, ground shadow, borders or UI. One entire uncut isolated character on TRUE transparent background. Use a portrait 3:4 sprite canvas (ideally 768x1024), centered subject with ample clear margins: about 80% of canvas width, full body feet near the lower fifth. Use real alpha.",
+            "review": "A single readable woodland shell, original bark-shell limbs and leafy shoulder armor retain the heavy woodland animal. The higher head and separated feet add depth with only a few foliage masses."
           }
         },
         {
@@ -11163,14 +11187,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7904040018717448,
+              "transparentFraction": 0.607132,
               "visibleBounds": [
-                46,
-                483,
-                723,
-                841
+                41,
+                55,
+                725,
+                866
               ],
-              "sha256": "c1d37adcaa0783323a2b4b0d9708f1fb9c412b4fdd6fa471d20f23149bcd6e25",
+              "sha256": "39b8f13880f6afcb6277012719e3035105a02e82eb2e30f9ee488255f7be420d",
               "spriteName": "Tuskroot_Stage03"
             },
             "back": {
@@ -11182,14 +11206,14 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7904040018717448,
+              "transparentFraction": 0.607132,
               "visibleBounds": [
-                46,
-                483,
-                723,
-                841
+                41,
+                55,
+                725,
+                866
               ],
-              "sha256": "c1d37adcaa0783323a2b4b0d9708f1fb9c412b4fdd6fa471d20f23149bcd6e25",
+              "sha256": "39b8f13880f6afcb6277012719e3035105a02e82eb2e30f9ee488255f7be420d",
               "spriteName": "Tuskroot_Stage03"
             },
             "canonical": {
@@ -11201,16 +11225,22 @@
                 0,
                 255
               ],
-              "transparentFraction": 0.7904040018717448,
+              "transparentFraction": 0.607132,
               "visibleBounds": [
-                46,
-                483,
-                723,
-                841
+                41,
+                55,
+                725,
+                866
               ],
-              "sha256": "c1d37adcaa0783323a2b4b0d9708f1fb9c412b4fdd6fa471d20f23149bcd6e25",
+              "sha256": "39b8f13880f6afcb6277012719e3035105a02e82eb2e30f9ee488255f7be420d",
               "spriteName": "Tuskroot_Stage03"
             }
+          },
+          "artRevision": {
+            "generator": "image_gen built-in",
+            "sourceFile": "exec-e2e15cf7-b35a-485b-a6c4-b0753f2390ed.png",
+            "prompt": "Redesign the existing third evolution Tuskroot's Stage 3 form as a production battle sprite for Aevareth. Image 1 is the exact older third form to revise, image 2 is the same family immediately before it evolves, image 3 is a proportion and rendering reference only. The output character is a swift mature ivory and jade quadruped woodland guardian with branching woodland horns, a strong chest and one curled leaf-plume tail. Stand tall on readable limbs with the head and horns elevated. Keep one broad leaf cluster and a small ivory flower motif, reducing swirling vine trails and floating decoration. Match the character family identity, recognizable markings and the previous form's material and palette. A single original full-body adult creature, clean three-quarter SIDE view looking LEFT, like the body orientation in reference image 3. Give it a compact, tall balanced stance and a strong main silhouette, with 1 or 2 defining accents. Use big simple shape groups, quiet surfaces, and clean readable anatomy. Mature creature-collector fantasy, hand-painted 2D sprite with subtle beveled brush shading, restrained highlights and clear dark contours, high readability at 160 px. No duplicated appendages, extra heads, weapons, floating ornament field, text, scene, floor, glow cloud, ground shadow, borders or UI. One entire uncut isolated character on TRUE transparent background. Use a portrait 3:4 sprite canvas (ideally 768x1024), centered subject with ample clear margins: about 80% of canvas width, full body feet near the lower fifth. Use real alpha.",
+            "review": "Recognizable plant guardian with pale face, antlers, leafy mane, four grounded limbs and one curled tail. The tail stays close to the body and the upright chest gives it weight."
           }
         },
         {

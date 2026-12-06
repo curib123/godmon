@@ -2155,8 +2155,8 @@ MonoBehaviour:
     OpticalSpan: 0.35399044
     CoreX: {x: 0.21744792, y: 0.8359375}
   - Sprite: {fileID: 9207541054723020084, guid: 4edcd5171cb88c246902a1bab50b3752, type: 3}
-    OpticalSpan: 0.34141418
-    CoreX: {x: 0.17708333, y: 0.8541667}
+    OpticalSpan: 0.46119112
+    CoreX: {x: 0.23697917, y: 0.75651044}
   - Sprite: {fileID: 21300000, guid: be0a9808703270b4d8a43278ce0ca1a4, type: 3}
     OpticalSpan: 0.38172597
     CoreX: {x: 0.15755208, y: 0.8619792}
@@ -2167,8 +2167,8 @@ MonoBehaviour:
     OpticalSpan: 0.31554353
     CoreX: {x: 0.1484375, y: 0.85546875}
   - Sprite: {fileID: 2622741462206141062, guid: 687c96a8fe1327c4bb6bab39b34fde9f, type: 3}
-    OpticalSpan: 0.39081472
-    CoreX: {x: 0.16796875, y: 0.83723956}
+    OpticalSpan: 0.572356
+    CoreX: {x: 0.17838542, y: 0.81901044}
   - Sprite: {fileID: -2690792559708188323, guid: f1f55c67b09e20c4694b55371faa0d57, type: 3}
     OpticalSpan: 0.33566278
     CoreX: {x: 0.2890625, y: 0.72526044}
@@ -2458,8 +2458,8 @@ MonoBehaviour:
     OpticalSpan: 0.3252816
     CoreX: {x: 0.17317708, y: 0.85026044}
   - Sprite: {fileID: -2690792559708188323, guid: 276987d5a0d5c65499caa603913b5eb5, type: 3}
-    OpticalSpan: 0.33932605
-    CoreX: {x: 0.16796875, y: 0.82421875}
+    OpticalSpan: 0.53738946
+    CoreX: {x: 0.13541667, y: 0.8333333}
   - Sprite: {fileID: -2690792559708188323, guid: 59c7cd74e538ae143966f8bfbf267c9d, type: 3}
     OpticalSpan: 0.34431008
     CoreX: {x: 0.16015625, y: 0.7994792}
@@ -2482,8 +2482,8 @@ MonoBehaviour:
     OpticalSpan: 0.35333526
     CoreX: {x: 0.1875, y: 0.8098958}
   - Sprite: {fileID: -2690792559708188323, guid: 074b2ff87f944154e919dd82c5be5583, type: 3}
-    OpticalSpan: 0.34101984
-    CoreX: {x: 0.14973958, y: 0.84375}
+    OpticalSpan: 0.5335254
+    CoreX: {x: 0.14973958, y: 0.84505206}
   - Sprite: {fileID: 21300000, guid: 0b4613d979ab43d18fdc447cf5cf178e, type: 3}
     OpticalSpan: 0.307194
     CoreX: {x: 0.19661458, y: 0.7760417}
@@ -2641,8 +2641,8 @@ MonoBehaviour:
     OpticalSpan: 0.5084861
     CoreX: {x: 0.15625, y: 0.8125}
   - Sprite: {fileID: -2690792559708188323, guid: ed4489024be98c14ba9ff8ba8e38445f, type: 3}
-    OpticalSpan: 0.32180744
-    CoreX: {x: 0.18880208, y: 0.86328125}
+    OpticalSpan: 0.54621905
+    CoreX: {x: 0.13671875, y: 0.8072917}
   - Sprite: {fileID: 9207541054723020084, guid: 0ef3267a28d72ba4ea9af8f2095ee69f, type: 3}
     OpticalSpan: 0.5074155
     CoreX: {x: 0.19010417, y: 0.8385417}
