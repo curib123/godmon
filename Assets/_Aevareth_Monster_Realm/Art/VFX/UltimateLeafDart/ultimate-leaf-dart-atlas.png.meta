@@ -1,0 +1,748 @@
+fileFormatVersion: 2
+guid: 748f32ab3973c2648bead947121eaf06
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6175147806182579203
+    second: ultimate-leaf-dart-atlas_0
+  - first:
+      213: -4100945650056140389
+    second: ultimate-leaf-dart-atlas_1
+  - first:
+      213: -4559089400199256614
+    second: ultimate-leaf-dart-atlas_2
+  - first:
+      213: 6208809908100678010
+    second: ultimate-leaf-dart-atlas_3
+  - first:
+      213: -227526080030989374
+    second: ultimate-leaf-dart-atlas_4
+  - first:
+      213: -8720022263774253396
+    second: ultimate-leaf-dart-atlas_5
+  - first:
+      213: 2485887327134288646
+    second: ultimate-leaf-dart-atlas_6
+  - first:
+      213: -6225824014448265459
+    second: ultimate-leaf-dart-atlas_7
+  - first:
+      213: -3595768118674043908
+    second: ultimate-leaf-dart-atlas_8
+  - first:
+      213: -3943210646362818371
+    second: ultimate-leaf-dart-atlas_9
+  - first:
+      213: 1919497207243726952
+    second: ultimate-leaf-dart-atlas_10
+  - first:
+      213: -5394433481271344047
+    second: ultimate-leaf-dart-atlas_11
+  - first:
+      213: -4429767886985845592
+    second: ultimate-leaf-dart-atlas_12
+  - first:
+      213: 3645540395919238459
+    second: ultimate-leaf-dart-atlas_13
+  - first:
+      213: 3244703325971533830
+    second: ultimate-leaf-dart-atlas_14
+  - first:
+      213: -3214382155260635728
+    second: ultimate-leaf-dart-atlas_15
+  - first:
+      213: -1961011822403156433
+    second: ultimate-leaf-dart-atlas_16
+  - first:
+      213: -7734499437632926928
+    second: ultimate-leaf-dart-atlas_17
+  - first:
+      213: 8496027161379859338
+    second: ultimate-leaf-dart-atlas_18
+  - first:
+      213: -888922435458282126
+    second: ultimate-leaf-dart-atlas_19
+  - first:
+      213: 965164245197040563
+    second: ultimate-leaf-dart-atlas_20
+  - first:
+      213: 4107715637059832097
+    second: ultimate-leaf-dart-atlas_21
+  - first:
+      213: 4397666273852434186
+    second: ultimate-leaf-dart-atlas_22
+  - first:
+      213: 2676328827278863452
+    second: ultimate-leaf-dart-atlas_23
+  - first:
+      213: -6764415636553262082
+    second: ultimate-leaf-dart-atlas_24
+  - first:
+      213: -1624876117273536448
+    second: ultimate-leaf-dart-atlas_25
+  - first:
+      213: 4968700592873017251
+    second: ultimate-leaf-dart-atlas_26
+  - first:
+      213: -6875597703926183429
+    second: ultimate-leaf-dart-atlas_27
+  - first:
+      213: -5204988261555973623
+    second: ultimate-leaf-dart-atlas_28
+  - first:
+      213: -5685503955261265366
+    second: ultimate-leaf-dart-atlas_29
+  - first:
+      213: -8556551405502797415
+    second: ultimate-leaf-dart-atlas_30
+  - first:
+      213: 3827700706965181660
+    second: ultimate-leaf-dart-atlas_31
+  - first:
+      213: 6516773317790932692
+    second: ultimate-leaf-dart-atlas_32
+  - first:
+      213: 6356061376613523268
+    second: ultimate-leaf-dart-atlas_33
+  - first:
+      213: -2818224416939429388
+    second: ultimate-leaf-dart-atlas_34
+  - first:
+      213: -7950091733568607561
+    second: ultimate-leaf-dart-atlas_35
+  - first:
+      213: 6266315236240093874
+    second: ultimate-leaf-dart-atlas_36
+  - first:
+      213: 7989568767568780044
+    second: ultimate-leaf-dart-atlas_37
+  - first:
+      213: -8081056790413449875
+    second: ultimate-leaf-dart-atlas_38
+  - first:
+      213: 3903018180283883862
+    second: ultimate-leaf-dart-atlas_39
+  - first:
+      213: -4251810690697525809
+    second: ultimate-leaf-dart-atlas_40
+  - first:
+      213: -4363162244749743380
+    second: ultimate-leaf-dart-atlas_41
+  - first:
+      213: -5708030084170029056
+    second: ultimate-leaf-dart-atlas_42
+  - first:
+      213: 6471999649124170514
+    second: ultimate-leaf-dart-atlas_43
+  - first:
+      213: -3921526043977288479
+    second: ultimate-leaf-dart-atlas_44
+  - first:
+      213: -8786722801403694773
+    second: ultimate-leaf-dart-atlas_45
+  - first:
+      213: -681778342874013579
+    second: ultimate-leaf-dart-atlas_46
+  - first:
+      213: 1913815164534632664
+    second: ultimate-leaf-dart-atlas_47
+  - first:
+      213: 8423478686730908913
+    second: ultimate-leaf-dart-atlas_48
+  - first:
+      213: 8219645730590374473
+    second: ultimate-leaf-dart-atlas_49
+  - first:
+      213: 1985321227058832880
+    second: ultimate-leaf-dart-atlas_50
+  - first:
+      213: -8068544796466271506
+    second: ultimate-leaf-dart-atlas_51
+  - first:
+      213: -3870005533350865544
+    second: ultimate-leaf-dart-atlas_52
+  - first:
+      213: 5418257425446490074
+    second: ultimate-leaf-dart-atlas_53
+  - first:
+      213: 290367241754814200
+    second: ultimate-leaf-dart-atlas_54
+  - first:
+      213: -7468270183122969389
+    second: ultimate-leaf-dart-atlas_55
+  - first:
+      213: -30300013856702839
+    second: ultimate-leaf-dart-atlas_56
+  - first:
+      213: -4231797597095804610
+    second: ultimate-leaf-dart-atlas_57
+  - first:
+      213: 3181666514942055630
+    second: ultimate-leaf-dart-atlas_58
+  - first:
+      213: 741718414094997169
+    second: ultimate-leaf-dart-atlas_59
+  - first:
+      213: -2551132417399526681
+    second: ultimate-leaf-dart-atlas_60
+  - first:
+      213: 3610170826919800146
+    second: ultimate-leaf-dart-atlas_61
+  - first:
+      213: 1273102668678231425
+    second: ultimate-leaf-dart-atlas_62
+  - first:
+      213: 5965761396444500589
+    second: ultimate-leaf-dart-atlas_63
+  - first:
+      213: -6170635508264409539
+    second: ultimate-leaf-dart-atlas_64
+  - first:
+      213: -7940656689956395870
+    second: ultimate-leaf-dart-atlas_65
+  - first:
+      213: 1313627757822786755
+    second: ultimate-leaf-dart-atlas_66
+  - first:
+      213: -3679697558293614781
+    second: ultimate-leaf-dart-atlas_67
+  - first:
+      213: 609564734646815625
+    second: ultimate-leaf-dart-atlas_68
+  - first:
+      213: 4778436237912695008
+    second: ultimate-leaf-dart-atlas_69
+  - first:
+      213: -4713501335950694575
+    second: ultimate-leaf-dart-atlas_70
+  - first:
+      213: 2488056472227694054
+    second: ultimate-leaf-dart-atlas_71
+  - first:
+      213: 5108184160555844633
+    second: ultimate-leaf-dart-atlas_72
+  - first:
+      213: 3627991630233430245
+    second: ultimate-leaf-dart-atlas_73
+  - first:
+      213: -266520198861027060
+    second: ultimate-leaf-dart-atlas_74
+  - first:
+      213: -4794250688980765445
+    second: ultimate-leaf-dart-atlas_75
+  - first:
+      213: 2474439661572640045
+    second: ultimate-leaf-dart-atlas_76
+  - first:
+      213: -3722771473305405921
+    second: ultimate-leaf-dart-atlas_77
+  - first:
+      213: 8092067375057101654
+    second: ultimate-leaf-dart-atlas_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7fb81ecb5a5fae47a792918cae8f812
+      internalID: -172210123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef67c7ac9466b1842a105ee1c5f338df
+      internalID: 320453393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4fd366fc0601b4aa24899f38cb4503
+      internalID: 1195703588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba2fae323d35fde459b00182696181ed
+      internalID: 488449427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b109b9320bbe8034fb8e44517eb04b95
+      internalID: -350233589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b37e55f5791d6624f8d284060b26521b
+      internalID: 1806087083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8eb0beb6ca83e4d9e4f5cb8acf6023
+      internalID: 212058116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9037048a984e0b4f91578413b6dab88
+      internalID: -237279477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 457b59b230c98a942b015db3deb787d9
+      internalID: 1316560632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b4b41219bb7ee43a9dea3f092dcd5e
+      internalID: 346389893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f115899c5e13744aae62cf1aea5161
+      internalID: -198069127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c7d1fd9e26cfa418dd2b4b4a376e0f
+      internalID: -1235834925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9848a4f4973d70145b5914263b14644d
+      internalID: -907750874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d863adaa6a0a53b4aa757fe09df028c0
+      internalID: -95236468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30ea3780c7ad1c3448a68cbd28a205cc
+      internalID: 824878173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-leaf-dart-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eca5c832127417646a59979ec4c5df6a
+      internalID: 1681958949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ec83604096fac764a9c6d62612454a34
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-leaf-dart-00: -172210123
+      ultimate-leaf-dart-01: 320453393
+      ultimate-leaf-dart-02: 1195703588
+      ultimate-leaf-dart-03: 488449427
+      ultimate-leaf-dart-04: -350233589
+      ultimate-leaf-dart-05: 1806087083
+      ultimate-leaf-dart-06: 212058116
+      ultimate-leaf-dart-07: -237279477
+      ultimate-leaf-dart-08: 1316560632
+      ultimate-leaf-dart-09: 346389893
+      ultimate-leaf-dart-10: -198069127
+      ultimate-leaf-dart-11: -1235834925
+      ultimate-leaf-dart-12: -907750874
+      ultimate-leaf-dart-13: -95236468
+      ultimate-leaf-dart-14: 824878173
+      ultimate-leaf-dart-15: 1681958949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

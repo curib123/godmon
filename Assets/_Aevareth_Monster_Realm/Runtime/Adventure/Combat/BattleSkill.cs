@@ -17,6 +17,7 @@ namespace Aevareth.Adventure
     public sealed partial class BattleSkill
     {
         public string Id { get; }
+        public string UltimateOf { get; }
         public string DisplayName { get; }
         public MapElement Element { get; }
         public int EnergyCost { get; }
@@ -61,7 +62,7 @@ namespace Aevareth.Adventure
             SkillEffects effects = null, int supportOffencePercent = 0, int supportDefencePercent = 0,
             int supportCriticalPoints = 0, int shieldHpPercent = 0, int applicationChancePercent = 100,
             SkillReadiness readiness = SkillReadiness.ProductionReady, string visualProductionSpecification = null,
-            SkillDeliveryMethod deliveryMethod = SkillDeliveryMethod.Inferred, SkillTier? tier = null)
+            SkillDeliveryMethod deliveryMethod = SkillDeliveryMethod.Inferred, SkillTier? tier = null, string ultimateOf = null)
         {
             if (maxUses < 0 || maxUses > 99) throw new ArgumentOutOfRangeException(nameof(maxUses));
             if (Math.Abs(supportOffencePercent) > 60 || Math.Abs(supportDefencePercent) > 60 ||
@@ -103,6 +104,7 @@ namespace Aevareth.Adventure
             DurationHits = durationHits > 0 ? durationHits :
                 status != StatusKind.None || kind == SkillKind.Shield ? durationTurns : 0;
             UnlockLevel = unlockLevel;
+            UltimateOf = ultimateOf;
             Behavior = behavior;
             DeliveryMethod = ResolveDeliveryMethod(deliveryMethod);
             Tier = tier ?? TierAtLevel(unlockLevel);

@@ -70,7 +70,9 @@ namespace Aevareth.Tests.EditMode
                         Assert.That(score.CasterAdvance.Evaluate(spec.contact), Is.EqualTo(1).Within(.01f), spec.productionId + " reaches the target at contact.");
                     for (float t = 0; t <= 1; t += .01f)
                         Assert.That(score.CasterOpacity.Evaluate(t), Is.InRange(-.001f, 1.001f), spec.productionId);
-                    if (spec.UsesLargeFormation)
+                    if (spec.motion == "world-tree")
+                        Assert.That(score.Sprites.Select(track => track.Frames.Length), Is.EqualTo(new[] { 4, 4, 4, 4 }), spec.productionId);
+                    else if (spec.UsesLargeFormation)
                         Assert.That(score.Sprites.Select(track => track.Frames.Length), Is.EqualTo(new[] { 4, 8, 4 }), spec.productionId);
                     else if (spec.motion is "heartwood-cadence" or "clearvault-ward")
                     {
@@ -93,7 +95,13 @@ namespace Aevareth.Tests.EditMode
                         Assert.That(score.Sprites.Any(track => track.Anchor == SkillAuthoredSequence.Anchor.Caster &&
                             track.Start == spec.recovery), Is.True);
                     }
-                    if (spec.UsesTargetFormation)
+                    if (spec.motion == "world-tree")
+                    {
+                        Assert.That(score.Sprites[1].Anchor, Is.EqualTo(SkillAuthoredSequence.Anchor.TargetGround));
+                        Assert.That(score.Sprites[2].Anchor, Is.EqualTo(SkillAuthoredSequence.Anchor.Target));
+                        Assert.That(score.Sprites[2].End, Is.EqualTo(spec.contact));
+                    }
+                    else if (spec.UsesTargetFormation)
                         AssertTargetFormation(spec, presentation);
                 }
                 finally { Object.DestroyImmediate(root); }

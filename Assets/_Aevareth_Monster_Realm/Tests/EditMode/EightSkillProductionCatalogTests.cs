@@ -26,7 +26,7 @@ namespace Aevareth.Tests.EditMode
         {
             Assert.That(BattleSkills.All.Select(skill => skill.Id),
                 Is.EqualTo(HandAuthored.Concat(BattleSkillPipeline.Promoted)));
-            Assert.That(BattleSkills.All, Has.Count.EqualTo(125));
+            Assert.That(BattleSkills.All.Count(skill => skill.UltimateOf == null), Is.EqualTo(125));
             Assert.That(BattleSkills.All.All(skill => skill.EnergyCost == 0 && skill.MaxUses > 0), Is.True);
             foreach (MapElement element in Elements.All)
             {
@@ -35,6 +35,41 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(BattleSkills.ForElement(element), Is.EqualTo(own.Where(skill => skill.DealsDamage).Take(4)), element.ToString());
             }
             Assert.That(BattleSkills.Find("unknown-move"), Is.Null);
+        }
+
+        [TestCase("grass-ultimate-leaf-dart", "barkhart", 70, 1)]
+        [TestCase("electric-ultimate-lightning-dash", "sparkit", 95, 3)]
+        [TestCase("electric-ultimate-faraday-lattice", "voltalet", 90, 0)]
+        public void UltimateCounterpartUsesTheAuthoredFamilyUnlock(string id, string familyId, int level, int hits)
+        {
+            var skill = BattleSkills.Find(id);
+            Assert.That(skill, Is.Not.Null);
+            var original = BattleSkills.Find(skill.UltimateOf);
+            Assert.That(original, Is.Not.Null);
+            Assert.That((skill.Element, skill.Kind, skill.HitCount), Is.EqualTo((original.Element, original.Kind, hits)));
+            Assert.That(skill.MaxUses, Is.LessThan(original.MaxUses));
+            var monster = AssetDatabase.LoadAssetAtPath<MonsterDefinition>(Root + "Data/Adventure/Monsters/" + familyId + ".asset");
+            Assert.That(SkillLearning.UnlockLevel(monster, skill, new[] { new InstanceSkillUnlock(id, 5) }), Is.EqualTo(level));
+            var stats = MonsterStats.For(monster, level);
+            Assert.That(SkillLearning.Eligible(skill, monster, level - 1, stats), Is.False);
+            Assert.That(SkillLearning.Eligible(skill, monster, level, stats), Is.True);
+            var spec = PipelineSkillProduction.FindSpec(id);
+            var presentation = LoadPresentationCatalog().Find(id);
+            Assert.That(PipelineSkillProduction.Validate(spec, presentation), Is.Empty);
+            if (hits > 1)
+            {
+                var contacts = presentation.AuthoredSequence.StrikeMarkers;
+                Assert.That(contacts, Has.Length.EqualTo(hits));
+                Assert.That(contacts, Is.Ordered.Ascending.And.Unique);
+                Assert.That(contacts[0], Is.EqualTo(presentation.ContactTime).Within(.0001f));
+                Assert.That(contacts[^1], Is.LessThan(presentation.RecoveryTime));
+            }
+            if (skill.Kind == SkillKind.Shield)
+            {
+                var orbit = presentation.GetComponentInChildren<SkillStatusPresentation>(true).Aura;
+                Assert.That(orbit.HasShieldOrbit, Is.True);
+                Assert.That(AssetDatabase.GetAssetPath(orbit.FrontRibbon.Style.Master), Is.EqualTo(spec.shieldMaster));
+            }
         }
 
         [Test]

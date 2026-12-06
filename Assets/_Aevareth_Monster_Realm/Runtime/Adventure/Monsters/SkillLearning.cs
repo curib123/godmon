@@ -61,7 +61,7 @@ namespace Aevareth.Adventure
             if (monster?.SkillProgression == null || skill == null || BattleSkills.Find(skill.Id) != skill) return 0;
             int index = Array.FindIndex(monster.SkillProgression, id => BattleSkills.MigrateRetiredId(id) == skill.Id);
             int authored = index >= 0 ? AuthoredUnlockLevel(monster, index) : 0;
-            if (instanceSkills == null || skill.Type != SkillType.Attack ||
+            if (instanceSkills == null || skill.Type != SkillType.Attack || skill.UltimateOf != null ||
                 skill.Readiness == SkillReadiness.ReadyForVisualProduction) return authored;
             // The family authoring limit bounds new rolls. A later family update cannot take away a saved unlock.
             int capacity = Math.Min(instanceSkills.Count, ElementalLearnsets.MaximumInstanceSkills);

@@ -541,6 +541,12 @@ MonoBehaviour:
     Sprite: {fileID: 21300000, guid: 948b961915cef354c8f911c5c21d9e97, type: 3}
   - Id: rune_mythic-meteor-crown
     Sprite: {fileID: 21300000, guid: 745868daf7e90344f8276b9576fe291b, type: 3}
+  - Id: rune_grass-ultimate-leaf-dart
+    Sprite: {fileID: 21300000, guid: dbd72903aa1328c4cba3fb761553477f, type: 3}
+  - Id: rune_electric-ultimate-lightning-dash
+    Sprite: {fileID: 21300000, guid: 28dc60990d581b849a1cdacf3af5b23a, type: 3}
+  - Id: rune_electric-ultimate-faraday-lattice
+    Sprite: {fileID: 21300000, guid: a2f77107add9edf4e865e90dfe292bc4, type: 3}
   _cues:
   - Id: ui_cancel
     Clip: {fileID: 8300000, guid: 8e1ec39c72035249b1da5fb23f9528be, type: 3}

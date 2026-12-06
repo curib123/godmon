@@ -120,6 +120,9 @@ namespace Aevareth.Adventure
             "ice-whitecrag-avalanche",
             "ice-needlestorm-rain",
             "mythic-meteor-crown",
+            "grass-ultimate-leaf-dart",
+            "electric-ultimate-lightning-dash",
+            "electric-ultimate-faraday-lattice",
         };
     }
 }

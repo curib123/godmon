@@ -9335,6 +9335,243 @@
      ]
     }
    ]
+  },
+  {
+   "skill": "grass-ultimate-leaf-dart",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-charge.wav",
+     "beats": [
+      {
+       "name": "Amber seed kindles begins",
+       "normalized": 0.060086,
+       "seconds": 0.14
+      },
+      {
+       "name": "Amber seed kindles peaks",
+       "normalized": 0.188841,
+       "seconds": 0.44
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-release.wav",
+     "beats": [
+      {
+       "name": "Yggdrasil shelters the spear",
+       "normalized": 0.23176,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-impact.wav",
+     "beats": [
+      {
+       "name": "Leaf spear descends",
+       "normalized": 0.690987,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-block.wav",
+     "beats": [
+      {
+       "name": "shield catches yggdrasil's divine judgment",
+       "normalized": 0.690987,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-recovery.wav",
+     "beats": [
+      {
+       "name": "Canopy sheds its leaves",
+       "normalized": 0.802575,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "electric-ultimate-lightning-dash",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-charge.wav",
+     "beats": [
+      {
+       "name": "Twin electrodes charge begins",
+       "normalized": 0.03,
+       "seconds": 0.0711
+      },
+      {
+       "name": "Twin electrodes charge peaks",
+       "normalized": 0.18788,
+       "seconds": 0.4453
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-release.wav",
+     "beats": [
+      {
+       "name": "Current carries the caster",
+       "normalized": 0.240506,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-impact.wav",
+     "beats": [
+      {
+       "name": "Three lightning cuts",
+       "normalized": 0.464135,
+       "seconds": 0.0
+      },
+      {
+       "name": "Three lightning cuts hit 2",
+       "normalized": 0.544304,
+       "seconds": 0.255
+      },
+      {
+       "name": "Three lightning cuts hit 3",
+       "normalized": 0.679325,
+       "seconds": 0.575
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-block.wav",
+     "beats": [
+      {
+       "name": "shield catches godspeed oblivion",
+       "normalized": 0.464135,
+       "seconds": 0.0
+      },
+      {
+       "name": "shield catches godspeed oblivion hit 2",
+       "normalized": 0.544304,
+       "seconds": 0.255
+      },
+      {
+       "name": "shield catches godspeed oblivion hit 3",
+       "normalized": 0.679325,
+       "seconds": 0.575
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-recovery.wav",
+     "beats": [
+      {
+       "name": "Afterimage unwinds",
+       "normalized": 0.797468,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "electric-ultimate-faraday-lattice",
+   "cues": [
+    {
+     "phase": "charge",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-charge.wav",
+     "beats": [
+      {
+       "name": "Pylons rise from the floor begins",
+       "normalized": 0.051546,
+       "seconds": 0.1
+      },
+      {
+       "name": "Pylons rise from the floor peaks",
+       "normalized": 0.179124,
+       "seconds": 0.3475
+      }
+     ]
+    },
+    {
+     "phase": "release",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-release.wav",
+     "beats": [
+      {
+       "name": "Electrum gateway assembles",
+       "normalized": 0.221649,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "impact",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-impact.wav",
+     "beats": [
+      {
+       "name": "Fortress closes around the caster",
+       "normalized": 0.592784,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "block",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-block.wav",
+     "beats": [
+      {
+       "name": "shield catches olympus divine fortress",
+       "normalized": 0.592784,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "recovery",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-recovery.wav",
+     "beats": [
+      {
+       "name": "Fortress closes around the caster settles",
+       "normalized": 0.814433,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-hit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-status-hit.wav",
+     "beats": [
+      {
+       "name": "Armour seams discharge reacts",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    },
+    {
+     "phase": "status-exit",
+     "path": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-status-exit.wav",
+     "beats": [
+      {
+       "name": "Armour seams discharge fades",
+       "normalized": -1.0,
+       "seconds": 0.0
+      }
+     ]
+    }
+   ]
   }
  ]
 }

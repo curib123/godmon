@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: bb4207d74702a644993dc37f1730597a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1665831174336579812
+    second: ultimate-faraday-lattice-atlas_0
+  - first:
+      213: 2065238643095503140
+    second: ultimate-faraday-lattice-atlas_1
+  - first:
+      213: -2483605861589162825
+    second: ultimate-faraday-lattice-atlas_2
+  - first:
+      213: 4672442648943289818
+    second: ultimate-faraday-lattice-atlas_3
+  - first:
+      213: -3373286714365174555
+    second: ultimate-faraday-lattice-atlas_4
+  - first:
+      213: 3565036790581191425
+    second: ultimate-faraday-lattice-atlas_5
+  - first:
+      213: 3537231112928935717
+    second: ultimate-faraday-lattice-atlas_6
+  - first:
+      213: 2998128529264343176
+    second: ultimate-faraday-lattice-atlas_7
+  - first:
+      213: 1755591120054458673
+    second: ultimate-faraday-lattice-atlas_8
+  - first:
+      213: 8326290681556157076
+    second: ultimate-faraday-lattice-atlas_9
+  - first:
+      213: -1146114762825437453
+    second: ultimate-faraday-lattice-atlas_10
+  - first:
+      213: 9052879234321017077
+    second: ultimate-faraday-lattice-atlas_11
+  - first:
+      213: -1135476141950874671
+    second: ultimate-faraday-lattice-atlas_12
+  - first:
+      213: -7943568927629165638
+    second: ultimate-faraday-lattice-atlas_13
+  - first:
+      213: 184306005019356412
+    second: ultimate-faraday-lattice-atlas_14
+  - first:
+      213: 4485681406421913462
+    second: ultimate-faraday-lattice-atlas_15
+  - first:
+      213: 639428557158134936
+    second: ultimate-faraday-lattice-atlas_16
+  - first:
+      213: 7192129600487272620
+    second: ultimate-faraday-lattice-atlas_17
+  - first:
+      213: -8479690639825292121
+    second: ultimate-faraday-lattice-atlas_18
+  - first:
+      213: 790102878800337211
+    second: ultimate-faraday-lattice-atlas_19
+  - first:
+      213: 7191137583294527483
+    second: ultimate-faraday-lattice-atlas_20
+  - first:
+      213: 2931701445319317256
+    second: ultimate-faraday-lattice-atlas_21
+  - first:
+      213: -5348816718601021378
+    second: ultimate-faraday-lattice-atlas_22
+  - first:
+      213: -9183946608441686839
+    second: ultimate-faraday-lattice-atlas_23
+  - first:
+      213: -8533767257622311366
+    second: ultimate-faraday-lattice-atlas_24
+  - first:
+      213: 2125650369445610234
+    second: ultimate-faraday-lattice-atlas_25
+  - first:
+      213: 8195112617271074463
+    second: ultimate-faraday-lattice-atlas_26
+  - first:
+      213: -8252743342364553661
+    second: ultimate-faraday-lattice-atlas_27
+  - first:
+      213: -6355729770084150605
+    second: ultimate-faraday-lattice-atlas_28
+  - first:
+      213: 4323106827084972561
+    second: ultimate-faraday-lattice-atlas_29
+  - first:
+      213: -3088545330619151054
+    second: ultimate-faraday-lattice-atlas_30
+  - first:
+      213: 6481699114738331587
+    second: ultimate-faraday-lattice-atlas_31
+  - first:
+      213: 1617699142401779120
+    second: ultimate-faraday-lattice-atlas_32
+  - first:
+      213: 6977007123089128265
+    second: ultimate-faraday-lattice-atlas_33
+  - first:
+      213: 4556103483473733494
+    second: ultimate-faraday-lattice-atlas_34
+  - first:
+      213: 1885371675076963870
+    second: ultimate-faraday-lattice-atlas_35
+  - first:
+      213: -6904715073646997224
+    second: ultimate-faraday-lattice-atlas_36
+  - first:
+      213: 8636614392764115713
+    second: ultimate-faraday-lattice-atlas_37
+  - first:
+      213: -5584269454778567826
+    second: ultimate-faraday-lattice-atlas_38
+  - first:
+      213: -4920721052768826869
+    second: ultimate-faraday-lattice-atlas_39
+  - first:
+      213: -3689258575835639144
+    second: ultimate-faraday-lattice-atlas_40
+  - first:
+      213: 4478927560031509736
+    second: ultimate-faraday-lattice-atlas_41
+  - first:
+      213: 7479357208719972981
+    second: ultimate-faraday-lattice-atlas_42
+  - first:
+      213: -7164468996458009441
+    second: ultimate-faraday-lattice-atlas_43
+  - first:
+      213: 6124483118415926174
+    second: ultimate-faraday-lattice-atlas_44
+  - first:
+      213: 1687962439126900823
+    second: ultimate-faraday-lattice-atlas_45
+  - first:
+      213: 990566947651193012
+    second: ultimate-faraday-lattice-atlas_46
+  - first:
+      213: -1542651143507436000
+    second: ultimate-faraday-lattice-atlas_47
+  - first:
+      213: 1113531689080308551
+    second: ultimate-faraday-lattice-atlas_48
+  - first:
+      213: -1344028946330748947
+    second: ultimate-faraday-lattice-atlas_49
+  - first:
+      213: -1646132359853688039
+    second: ultimate-faraday-lattice-atlas_50
+  - first:
+      213: 6714951931067950080
+    second: ultimate-faraday-lattice-atlas_51
+  - first:
+      213: -3276432702688590570
+    second: ultimate-faraday-lattice-atlas_52
+  - first:
+      213: -5166919447542697466
+    second: ultimate-faraday-lattice-atlas_53
+  - first:
+      213: -425578426914123689
+    second: ultimate-faraday-lattice-atlas_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 65
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a453dc2a486a6ed40ba4e2a084ec146c
+      internalID: -637348498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-01
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32aae314125887e4081075e4ad9c4f81
+      internalID: 1878925836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-02
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2870a9dc8e19de846820d7b64ae8c50a
+      internalID: -942673288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-03
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730dd8b5708ea4646b804e1df5d87f67
+      internalID: 146657085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a729cef4d64bbdd4db0d9c0e06655ee1
+      internalID: -2058398346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-05
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8520cb31d611a84c91774e31c92e85e
+      internalID: -1998965584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-06
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cffa8339d7c8f84b8e8f06695bb9882
+      internalID: -1805306523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-07
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c070c1c1c6b44694c913dac2028b9a64
+      internalID: 448592284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb9d2b29d8a9ea541bcfd82326f4aadf
+      internalID: 1072015214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-09
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cecc7e7f9e54749b46e52d32dd3f18
+      internalID: -1605927292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2516fa1166777fd45bc0f25987cb6b0b
+      internalID: 57812653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ae917d69232a14ba963dce396c10ca
+      internalID: -161565950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe09cf2b517d3f48b8b27c055b42a7a
+      internalID: -831817032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa5c8c20ce41e740898aefd9c7b8d99
+      internalID: 278546132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3692f3db72591e546ba6395120a780ed
+      internalID: -1500570724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ultimate-faraday-lattice-15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914a783b3016332488fae3d9df7c36a3
+      internalID: -1226887373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8aa6fe8d9e2831e488d05b851cf234a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ultimate-faraday-lattice-00: -637348498
+      ultimate-faraday-lattice-01: 1878925836
+      ultimate-faraday-lattice-02: -942673288
+      ultimate-faraday-lattice-03: 146657085
+      ultimate-faraday-lattice-04: -2058398346
+      ultimate-faraday-lattice-05: -1998965584
+      ultimate-faraday-lattice-06: -1805306523
+      ultimate-faraday-lattice-07: 448592284
+      ultimate-faraday-lattice-08: 1072015214
+      ultimate-faraday-lattice-09: -1605927292
+      ultimate-faraday-lattice-10: 57812653
+      ultimate-faraday-lattice-11: -161565950
+      ultimate-faraday-lattice-12: -831817032
+      ultimate-faraday-lattice-13: 278546132
+      ultimate-faraday-lattice-14: -1500570724
+      ultimate-faraday-lattice-15: -1226887373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

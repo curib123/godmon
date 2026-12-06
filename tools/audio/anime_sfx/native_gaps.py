@@ -20,6 +20,9 @@ STORM_SCORES = {
 
 # Each phase names its lead gesture and a quieter reply. Pitch and reply timing belong to the skill's score.
 SCORES = {
+    'grass-ultimate-leaf-dart': (175, .082, ('grain seed', 'heartwood-rise leaf', 'heartwood-break seed', 'wood plate', 'leaf mulch')),
+    'electric-ultimate-lightning-dash': (312, .026, ('static grit', 'static spring', 'thunder-snap iron', 'plate static', 'static hush')),
+    'electric-ultimate-faraday-lattice': (207, .065, ('spring plate', 'vault-unfold static', 'forge-lock chime', 'vault-guard plate', 'static spring', 'plate static', 'chime hush')),
     'wood-acorn-knock': (465, .021, ('seed leaf', 'seed air', 'seed wood', 'wood sap', 'leaf seed')),
     'wood-bough-lever': (209, .037, ('grain fiber', 'snap grain', 'wood grit', 'wood plate', 'fiber leaf')),
     'wood-sapwood-mend': (321, .062, ('sap grain', 'leaf sap', 'drop wood', 'fiber drop', 'leaf drop', 'drop leaf', 'fiber sap')),

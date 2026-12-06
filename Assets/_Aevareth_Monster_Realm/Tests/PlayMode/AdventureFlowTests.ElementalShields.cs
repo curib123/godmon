@@ -207,8 +207,16 @@ namespace Aevareth.Tests.PlayMode
             var aura = AssertElementalShieldLayers(view, actor, id);
             var style = aura.FrontRibbon.Style;
             Assert.That(style.Element, Is.EqualTo(skill.Element));
-            Assert.That(presentation.AuthoredSequence.Sprites.Where(track => !track.Suppressed && track.Image != null)
-                .Select(track => track.Frames.Single().texture), Is.All.SameAs(style.Master));
+            var castTextures = presentation.AuthoredSequence.Sprites
+                .Where(track => !track.Suppressed && track.Image != null)
+                .SelectMany(track => track.Frames).Select(frame => frame.texture).Distinct().ToArray();
+            if (skill.UltimateOf == null)
+                Assert.That(castTextures, Is.EqualTo(new[] { style.Master }));
+            else
+            {
+                Assert.That(castTextures, Has.Length.EqualTo(1));
+                Assert.That(castTextures[0], Is.Not.SameAs(style.Master), "The individual animated cast has its own atlas.");
+            }
             Assert.That(view.ShieldHp, Is.EqualTo(shieldHp));
             Assert.That(view.RemainingHits, Is.EqualTo(skill.DurationHits));
             Assert.That(statuses.Find(!enemyCaster, StatusKind.None), Is.Null);

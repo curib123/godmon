@@ -106,7 +106,7 @@ namespace Aevareth.Editor
             catalog.Configure(prefabs);
             EditorUtility.SetDirty(catalog);
             var runes = AssetDatabase.LoadAssetAtPath<SkillRuneLibrary>(Root + "Resources/Aevareth/SkillRunes.asset");
-            if (runes != null) { runes.Configure(prefabs); EditorUtility.SetDirty(runes); }
+            if (runes != null) { runes.Configure(prefabs, preserveOtherRunes: true); EditorUtility.SetDirty(runes); }
             var theme = AssetDatabase.LoadAssetAtPath<AevarethUiTheme>(ThemePath);
             foreach (var pair in added)
             {

@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 namespace Aevareth.UI
@@ -16,16 +18,19 @@ namespace Aevareth.UI
             return null;
         }
 
-        public void Configure(BattleSkillPresentation[] presentations)
+        public void Configure(BattleSkillPresentation[] presentations, bool preserveOtherRunes = false)
         {
             if (presentations == null) throw new ArgumentNullException(nameof(presentations));
-            _ids = new string[presentations.Length]; _sprites = new Sprite[presentations.Length];
-            for (int i = 0; i < presentations.Length; i++)
-            {
-                if (presentations[i] == null || presentations[i].Artwork == null)
-                    throw new ArgumentException("Every skill needs a rune sprite.", nameof(presentations));
-                _ids[i] = presentations[i].SkillId; _sprites[i] = presentations[i].Artwork;
-            }
+            if (presentations.Any(presentation => presentation == null || presentation.Artwork == null))
+                throw new ArgumentException("Every skill needs a rune sprite.", nameof(presentations));
+            var runes = new Dictionary<string, Sprite>(StringComparer.Ordinal);
+            if (preserveOtherRunes)
+                for (int i = 0; i < _ids.Length && i < _sprites.Length; i++)
+                    runes.TryAdd(_ids[i], _sprites[i]);
+            foreach (var presentation in presentations)
+                runes[presentation.SkillId] = presentation.Artwork;
+            _ids = runes.Keys.ToArray();
+            _sprites = runes.Values.ToArray();
         }
     }
 }

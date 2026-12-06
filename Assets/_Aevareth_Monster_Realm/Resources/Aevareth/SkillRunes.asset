@@ -170,6 +170,9 @@ MonoBehaviour:
   - ice-whitecrag-avalanche
   - ice-needlestorm-rain
   - mythic-meteor-crown
+  - grass-ultimate-leaf-dart
+  - electric-ultimate-lightning-dash
+  - electric-ultimate-faraday-lattice
   _sprites:
   - {fileID: 21300000, guid: 591973c603b35b609d42e1119d2d2212, type: 3}
   - {fileID: 21300000, guid: 44f9bfcd5f60568581114846d87687ed, type: 3}
@@ -328,3 +331,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7bda36da9b02e484c8a8d66f75c06cf7, type: 3}
   - {fileID: 21300000, guid: 948b961915cef354c8f911c5c21d9e97, type: 3}
   - {fileID: 21300000, guid: 745868daf7e90344f8276b9576fe291b, type: 3}
+  - {fileID: 21300000, guid: dbd72903aa1328c4cba3fb761553477f, type: 3}
+  - {fileID: 21300000, guid: 28dc60990d581b849a1cdacf3af5b23a, type: 3}
+  - {fileID: 21300000, guid: a2f77107add9edf4e865e90dfe292bc4, type: 3}

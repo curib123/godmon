@@ -24,7 +24,7 @@ def main(skill_id, legacy_atlas=False):
     if skill_id not in specs:
         raise SystemExit('Unknown pipeline skill ' + skill_id)
     s = specs[skill_id]
-    modern_shield = s['category'] == 'Shield' and (REPO / 'Assets/_Aevareth_Monster_Realm/Data/Adventure/Skills/ElementalShields'
+    modern_shield = s['category'] == 'Shield' and not s.get('shieldMaster') and (REPO / 'Assets/_Aevareth_Monster_Realm/Data/Adventure/Skills/ElementalShields'
                                                   / (s['element'] + '.asset')).is_file()
     if legacy_atlas and not modern_shield:
         raise SystemExit('--legacy-atlas applies only to migrated elemental Shields.')
@@ -52,7 +52,8 @@ def main(skill_id, legacy_atlas=False):
         art.build_icons()
     import numpy as np
     from PIL import Image
-    alpha = np.asarray(Image.open(art.ATLAS))[..., 3]
+    atlas = Image.open(art.ATLAS)
+    alpha = np.asarray(atlas)[..., 3]
     assert alpha.shape == (2048, 2048), alpha.shape
     assert ((alpha > 0) & (alpha <= 25)).mean() < .12, 'too much faint haze'
     for frame in range(16):
@@ -60,6 +61,9 @@ def main(skill_id, legacy_atlas=False):
         cell = alpha[y:y + 512, x:x + 512]
         assert max(cell[0].max(), cell[-1].max(), cell[:, 0].max(), cell[:, -1].max()) <= 8, f'frame {frame} touches its cell edge'
         assert (cell > 100).sum() > 100, f'frame {frame} is empty'
+    if s.get('shieldMaster'):
+        # The settled third row contains the clear, fully formed orbit silhouette.
+        atlas.crop((1024, 1024, 1536, 1536)).save(REPO / s['shieldMaster'], optimize=True)
     print('Validated sixteen transparent ' + s['name'] + ' frames'
           + (f' at {art.ATLAS}.' if legacy_atlas else ' and two rune sizes.'))
 

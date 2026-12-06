@@ -28,7 +28,7 @@ namespace Aevareth.Adventure
             var authoredLevels = new HashSet<int>(authored.Select(skill => SkillLearning.UnlockLevel(monster, skill)));
             var freeLevels = Enumerable.Range(1, MonsterGrowth.MaxLevel / 5).Select(step => step * 5)
                 .Where(level => !authoredLevels.Contains(level)).ToArray();
-            var moves = BattleSkills.All.Where(skill => skill.Type == SkillType.Attack &&
+            var moves = BattleSkills.All.Where(skill => skill.Type == SkillType.Attack && skill.UltimateOf == null &&
                 skill.Readiness != SkillReadiness.ReadyForVisualProduction && !authored.Contains(skill))
                 .OrderBy(skill => skill.Id, StringComparer.Ordinal).ToList();
             var random = new Random(SkillLearning.Seed(seed, monster.Id));
@@ -123,7 +123,7 @@ namespace Aevareth.Adventure
             for (int i = 0; i < quota; i++)
             {
                 bool support = selected.Count(s => s.Type != SkillType.Attack) < 2 && i == quota - 1 && random.Next(3) == 0;
-                var candidates = BattleSkills.All.Where(s => s.Element != primary && !foreignElements.Contains(s.Element) &&
+                var candidates = BattleSkills.All.Where(s => s.UltimateOf == null && s.Element != primary && !foreignElements.Contains(s.Element) &&
                     (support ? s.Type != SkillType.Attack : s.Type == SkillType.Attack) &&
                     (i == 0 ? s.UnlockLevel <= 35 : s.UnlockLevel >= 15)).OrderBy(s => s.Id, StringComparer.Ordinal).ToArray();
                 if (candidates.Length == 0) continue;

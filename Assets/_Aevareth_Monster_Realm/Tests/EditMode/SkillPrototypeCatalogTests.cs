@@ -27,7 +27,7 @@ namespace Aevareth.Tests.EditMode
 
         [Test] public void OriginalNinetyFourDefinitionsKeepTheirShapeAlongsideNewPreparations()
         {
-            Assert.That(_catalog, Has.Count.EqualTo(145));
+            Assert.That(_catalog.Count(p => p.Record.wave < 14), Is.EqualTo(145));
             var original = _catalog.Where(p => p.Record.wave < 4).ToArray();
             Assert.That(original, Has.Length.EqualTo(94));
             var byKind = original.GroupBy(p => p.Skill.Kind).ToDictionary(g => g.Key, g => g.Count());

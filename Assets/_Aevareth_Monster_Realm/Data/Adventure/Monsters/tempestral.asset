@@ -33,8 +33,9 @@ MonoBehaviour:
   - electric-thunderhead-verdict
   - water-torrent-combo
   - electric-lightning-dash
+  - electric-ultimate-faraday-lattice
   - electric-chainspark-lash
-  SkillUnlockLevels: 01000000050000000a0000000f000000230000003200000037000000460000005500000064000000
+  SkillUnlockLevels: 01000000050000000a0000000f00000023000000320000003700000046000000550000005a00000064000000
   Front: {fileID: -2690792559708188323, guid: e6a80ab90af1eae49a58cf3764f6678f, type: 3}
   Back: {fileID: -2690792559708188323, guid: e6a80ab90af1eae49a58cf3764f6678f, type: 3}
   EvolutionFront:

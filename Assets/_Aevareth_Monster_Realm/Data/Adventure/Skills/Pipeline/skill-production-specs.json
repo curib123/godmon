@@ -5946,6 +5946,173 @@
    "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/mythic-meteor-crown.prefab",
    "artSource": "tools/artwork/sources/meteor-crown",
    "finalFrameAlphaGain": 1.5
+  },
+  {
+   "productionId": "grass-ultimate-leaf-dart",
+   "prototypeId": "proto-grass-ultimate-leaf-dart",
+   "name": "Yggdrasil's Divine Judgment",
+   "element": "Grass",
+   "category": "Ranged",
+   "motion": "world-tree",
+   "duration": 2.33,
+   "preparation": 0.06008583690987125,
+   "release": 0.23175965665236054,
+   "contact": 0.6909871244635193,
+   "recovery": 0.8025751072961373,
+   "hits": 1,
+   "delivery": "Area",
+   "tracks": [
+    "Amber seed kindles",
+    "Yggdrasil shelters the spear",
+    "Leaf spear descends",
+    "Canopy sheds its leaves"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    0.55,
+    0.78,
+    0.28
+   ],
+   "edge": [
+    0.16,
+    0.1,
+    0.04,
+    0.55
+   ],
+   "core": [
+    0.92,
+    1,
+    0.62,
+    0.6
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateLeafDart/ultimate-leaf-dart-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-leaf-dart.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_grass-ultimate-leaf-dart-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/grass-ultimate-leaf-dart-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/grass-ultimate-leaf-dart.prefab",
+   "artSource": "tools/artwork/sources/ultimate-leaf-dart"
+  },
+  {
+   "productionId": "electric-ultimate-lightning-dash",
+   "prototypeId": "proto-electric-ultimate-lightning-dash",
+   "name": "Godspeed Oblivion",
+   "element": "Electric",
+   "category": "Direct",
+   "motion": "godspeed",
+   "duration": 2.37,
+   "preparation": 0.04641350210970464,
+   "release": 0.24050632911392403,
+   "contact": 0.4641350210970464,
+   "recovery": 0.7974683544303797,
+   "hits": 3,
+   "delivery": "MultiHit",
+   "tracks": [
+    "Twin electrodes charge",
+    "Current carries the caster",
+    "Three lightning cuts",
+    "Afterimage unwinds"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery"
+   ],
+   "persistent": false,
+   "conditionIndicator": false,
+   "accent": [
+    1,
+    0.86,
+    0.22
+   ],
+   "edge": [
+    0.2,
+    0.12,
+    0.02,
+    0.5
+   ],
+   "core": [
+    1,
+    1,
+    0.75,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateLightningDash/ultimate-lightning-dash-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-lightning-dash.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-lightning-dash-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-lightning-dash-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/electric-ultimate-lightning-dash.prefab",
+   "artSource": "tools/artwork/sources/ultimate-lightning-dash",
+   "strikeMarkers": [
+    0.4641350210970464,
+    0.5443037974683544,
+    0.679324894514768
+   ]
+  },
+  {
+   "productionId": "electric-ultimate-faraday-lattice",
+   "prototypeId": "proto-electric-ultimate-faraday-lattice",
+   "name": "Olympus Divine Fortress",
+   "element": "Electric",
+   "category": "Shield",
+   "motion": "olympus-fortress",
+   "duration": 1.94,
+   "preparation": 0.051546391752577324,
+   "release": 0.22164948453608246,
+   "contact": 0.5927835051546392,
+   "recovery": 0.8144329896907218,
+   "hits": 1,
+   "delivery": "Standard",
+   "tracks": [
+    "Pylons rise from the floor",
+    "Electrum gateway assembles",
+    "Fortress closes around the caster",
+    "Armour seams discharge"
+   ],
+   "phases": [
+    "charge",
+    "release",
+    "impact",
+    "block",
+    "recovery",
+    "status-hit",
+    "status-exit"
+   ],
+   "persistent": true,
+   "conditionIndicator": false,
+   "accent": [
+    1,
+    0.86,
+    0.22
+   ],
+   "edge": [
+    0.2,
+    0.12,
+    0.02,
+    0.5
+   ],
+   "core": [
+    1,
+    1,
+    0.75,
+    0.65
+   ],
+   "atlas": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFaradayLattice/ultimate-faraday-lattice-atlas.png",
+   "icon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-faraday-lattice.png",
+   "smallIcon": "Assets/_Aevareth_Monster_Realm/Art/UI/Generated/Icons/Skills/rune_electric-ultimate-faraday-lattice-small.png",
+   "audioPrefix": "Assets/_Aevareth_Monster_Realm/Audio/Skills/V2/electric-ultimate-faraday-lattice-",
+   "prefab": "Assets/_Aevareth_Monster_Realm/Prefabs/Skills/electric-ultimate-faraday-lattice.prefab",
+   "artSource": "tools/artwork/sources/ultimate-faraday-lattice",
+   "shieldMaster": "Assets/_Aevareth_Monster_Realm/Art/VFX/UltimateFaradayLattice/ultimate-faraday-lattice-master.png"
   }
  ]
 }

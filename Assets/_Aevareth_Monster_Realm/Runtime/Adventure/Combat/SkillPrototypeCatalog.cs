@@ -10,7 +10,7 @@ namespace Aevareth.Adventure
     [Serializable]
     public sealed class SkillPrototypeRecord
     {
-        public string id, name, element, category, readiness, status, behavior, applies, exploits, delivery, deliveryMethod;
+        public string id, name, element, category, readiness, status, behavior, applies, exploits, delivery, deliveryMethod, ultimateOf;
         public int wave, power, uses, unlockLevel, statusTurns;
         public int supportOffencePercent, supportDefencePercent, supportCriticalPoints, shieldHpPercent;
         public int applicationChancePercent = 100;
@@ -56,6 +56,7 @@ namespace Aevareth.Adventure
                 throw new InvalidDataException("Unknown skill prototype document.");
             var ids = new HashSet<string>(StringComparer.Ordinal);
             var names = new HashSet<string>(StringComparer.Ordinal);
+            var ultimateOriginals = new HashSet<string>(StringComparer.Ordinal);
             var result = new List<SkillPrototype>(document.skills.Length);
             foreach (var record in document.skills)
             {
@@ -66,6 +67,8 @@ namespace Aevareth.Adventure
                 if (!ids.Add(record.id) || string.IsNullOrWhiteSpace(record.name) || !names.Add(record.name))
                     throw new InvalidDataException(where + ": ids and names must be unique.");
                 if (BattleSkills.Find(record.id) != null) throw new InvalidDataException(where + ": collides with a production skill.");
+                if (!string.IsNullOrEmpty(record.ultimateOf) && !ultimateOriginals.Add(record.ultimateOf))
+                    throw new InvalidDataException(where + ": a skill can have only one Ultimate counterpart.");
                 var readiness = Parse<SkillReadiness>(record.readiness, where);
                 if (readiness == SkillReadiness.ProductionReady)
                     throw new InvalidDataException(where + ": a production-ready skill belongs in the production catalog, not here.");
@@ -89,7 +92,16 @@ namespace Aevareth.Adventure
             var delivery = string.IsNullOrEmpty(r.delivery) ? SkillDelivery.Standard : Parse<SkillDelivery>(r.delivery, where);
             var method = string.IsNullOrEmpty(r.deliveryMethod) ? SkillDeliveryMethod.Inferred : Parse<SkillDeliveryMethod>(r.deliveryMethod, where);
             bool damaging = BattleSkill.HasDamage(kind, r.power);
-            if (damaging ? r.power < 40 || r.power > 220 : r.power != 0) throw new InvalidDataException(where + ": power is outside the supported range.");
+            bool ultimate = !string.IsNullOrEmpty(r.ultimateOf);
+            if (ultimate)
+            {
+                var original = BattleSkills.Find(r.ultimateOf);
+                if (original == null || original.UltimateOf != null || original.Element != element || original.Kind != kind ||
+                    r.uses >= original.MaxUses)
+                    throw new InvalidDataException(where + ": an Ultimate needs an original of the same element and kind, with more uses.");
+            }
+            if (damaging ? r.power < 40 || r.power > (ultimate ? 225 : 220) : r.power != 0)
+                throw new InvalidDataException(where + ": power is outside the supported range.");
             if (r.uses < 1 || r.uses > 30 || r.statusTurns < 0 || r.statusTurns > 5) throw new InvalidDataException(where + ": uses or duration out of range.");
             bool anyEffect = r.hits != 1 || r.pierce > 0 || r.breakShield || r.shieldPierce > 0 || r.lifesteal > 0 || r.critBonus > 0 ||
                 r.finisherBonus > 0 || r.finisherThreshold > 0 || applies != ElementalCondition.None || r.conditionTurns > 0 ||
@@ -104,7 +116,7 @@ namespace Aevareth.Adventure
                     maxUses: r.uses, effects: effects,
                     supportOffencePercent:r.supportOffencePercent, supportDefencePercent:r.supportDefencePercent,
                     supportCriticalPoints:r.supportCriticalPoints, shieldHpPercent:r.shieldHpPercent,
-                    applicationChancePercent:r.applicationChancePercent, deliveryMethod:method);
+                    applicationChancePercent:r.applicationChancePercent, deliveryMethod:method, ultimateOf:ultimate ? r.ultimateOf : null);
             }
             catch (ArgumentException error)
             {

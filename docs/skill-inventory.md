@@ -4,6 +4,10 @@ The playable CSV comes from the running `BattleSkills.All` registry and the save
 
 The unpublished CSV lists the `BattleSkillPipeline.All` entries whose IDs are absent from `BattleSkills.All`. Lab designs outside the code-ready pipeline live in the existing prototype catalog. [Unpublished CSV](skill-pipeline-unpublished.csv)
 
+## December 6 Ultimate release
+
+The native export contains 128 published skills and 841 cue bindings. Yggdrasil's Divine Judgment, Godspeed Oblivion and Olympus Divine Fortress are the first three Ultimate counterparts. The 125 original rows match the December 6 pre-expansion export field for field. [Ultimate designs and production evidence](divine-ultimate-design.md#first-production-wave)
+
 ## December 5 roster
 
 The current native export validates 125 published skills, 818 cast and Shield cue bindings,

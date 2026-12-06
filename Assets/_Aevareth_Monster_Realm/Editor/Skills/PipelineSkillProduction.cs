@@ -38,7 +38,7 @@ namespace Aevareth.Editor
             public string[] tracks, phases;
             public bool persistent, conditionIndicator;
             public float[] accent, edge, core;
-            public string atlas, icon, smallIcon, audioPrefix, prefab, artSource;
+            public string atlas, icon, smallIcon, audioPrefix, prefab, artSource, shieldMaster;
             public bool UsesLargeFormation => motion != null && LargeFormations.ContainsKey(motion);
             public bool UsesTargetFormation => UsesLargeFormation || motion is "ground-crown" or "mirror-bloom" or "grid-shear"
                 or "undertow-collapse" or "wyrmcoil" or "alloy-reforge" or "heartwood-cadence" or "clearvault-ward";
@@ -68,13 +68,14 @@ namespace Aevareth.Editor
         {
             string artPath = shieldStyle != null ? WaterShieldOrbitAuthoring.MasterArtworkPath(shieldStyle.Element) : spec.atlas;
             var paths = new[] { artPath, spec.icon, spec.smallIcon }.Concat(spec.phases.Select(p => spec.audioPrefix + p + ".wav"));
+            if (!string.IsNullOrEmpty(spec.shieldMaster)) paths = paths.Append(spec.shieldMaster);
             if (spec.hits > 1) paths = paths.Concat(StrikePaths(spec, "impact")).Concat(StrikePaths(spec, "block"));
             return paths.Where(p => !File.Exists(p)).ToArray();
         }
 
         private static ElementalShieldStyle SavedShieldStyle(Spec spec)
         {
-            if (spec.category != "Shield") return null;
+            if (spec.category != "Shield" || !string.IsNullOrEmpty(spec.shieldMaster)) return null;
             var presentation = AssetDatabase.LoadAssetAtPath<BattleSkillPresentation>(spec.prefab);
             var aura = presentation != null ? presentation.GetComponentInChildren<SkillStatusPresentation>(true)?.Aura : null;
             return aura != null && aura.HasShieldOrbit ? aura.FrontRibbon.Style : null;
@@ -268,6 +269,8 @@ namespace Aevareth.Editor
                         aura.RearRibbon.GetComponent<Canvas>()?.overrideSorting != true ||
                         aura.Voice == null || aura.HitCue == null || aura.ExitCue == null)
                         problems.Add("persistent shield master, orbit layers or status cues");
+                    else if (!string.IsNullOrEmpty(spec.shieldMaster) && AssetDatabase.GetAssetPath(style.Master) != spec.shieldMaster)
+                        problems.Add("incorrect individual shield master");
                 }
                 else if (art == null || art.Loops.Length == 0 || art.Loops.Any(l => l.Image == null || l.Frames.Length != 4))
                     problems.Add("persistent loop artwork");
@@ -309,6 +312,8 @@ namespace Aevareth.Editor
             var root = BuildPresentation(spec, skill);
             try
             {
+                if (!string.IsNullOrEmpty(spec.shieldMaster))
+                    WaterShieldOrbitAuthoring.BindIndividualOrbit(root, skill, spec.shieldMaster);
                 var saved = PrefabUtility.SaveAsPrefabAsset(root, spec.prefab);
                 if (saved == null) throw new InvalidOperationException("Could not save " + spec.name + ".");
                 SkillPresentationPolishAuthoring.MarkRefinedContact(saved);
@@ -367,6 +372,8 @@ namespace Aevareth.Editor
                 }
                 if (spec.persistent) AuthorStatus(spec, root, skill, frames);
                 SkillPresentationPolishAuthoring.RefineSkill(view, skill, spec);
+                if (spec.motion == "godspeed") GodspeedScore(spec, score);
+                if (spec.motion == "olympus-fortress") FortressScore(score);
                 score.ResetEffect();
                 return root;
             }
@@ -379,6 +386,23 @@ namespace Aevareth.Editor
 
         private static AudioClip Cue(Spec spec, string phase) => AssetDatabase.LoadAssetAtPath<AudioClip>(spec.audioPrefix + phase + ".wav") ??
             throw new InvalidOperationException("Missing " + spec.name + " cue: " + phase);
+
+        private static void FortressScore(SkillAuthoredSequence score)
+        {
+            score.AnchorCasterSpritesAboveMonster = false;
+            score.CameraZoom = Curve(0, 1, 1, 1);
+            var gather = score.Sprites[0];
+            gather.Size = Vector2.one * 335;
+            gather.Offset = new Vector2(0, -125);
+            gather.Travel = new Vector2(0, 80);
+            gather.TravelProgress = Curve(0, 0, .55f, .28f, 1, 1);
+            var gate = score.Sprites[1];
+            gate.Size = Vector2.one * 395;
+            gate.Offset = new Vector2(0, 12);
+            gate.Travel = new Vector2(0, 24);
+            gate.ScaleX = Curve(0, .66f, .61f, .93f, 1, 1.04f);
+            gate.Opacity = Curve(0, 0, .2f, .54f, .76f, .78f, 1, .42f);
+        }
 
         private static SkillAuthoredSequence.SpriteTrack Row(Spec s, GameObject root, Sprite[] frames, int row, int count,
             SkillAuthoredSequence.Anchor anchor, float start, float end, float size, Vector2 offset, bool aim, AnimationCurve scale, AnimationCurve opacity) =>

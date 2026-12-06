@@ -20,7 +20,8 @@ namespace Aevareth.Editor
             ["iceberg-rise"] = (530, 242, -4),
             ["whitecrag-avalanche"] = (524, 209, -5),
             ["needlestorm-rain"] = (510, 226, -2),
-            ["meteor-crown"] = (540, 224, -5)
+            ["meteor-crown"] = (540, 224, -5),
+            ["world-tree"] = (625, 282, -4)
         };
 
         private static void LargeFormationScore(Spec spec, GameObject root, SkillAuthoredSequence score, Sprite[] frames)
@@ -43,13 +44,49 @@ namespace Aevareth.Editor
             var charge = Row(spec, root, frames, 0, 4, SkillAuthoredSequence.Anchor.Caster, spec.preparation, release,
                 245, new Vector2(48, 42), false, Curve(0, .76f, .66f, 1, 1, 1), Curve(0, 0, .22f, .9f, 1, .8f));
             // The two middle rows form one continuous silhouette. Native emitters handle all resolved contacts.
-            var formation = Track(root, spec.tracks[1], frames.Skip(4).Take(8).ToArray(), SkillAuthoredSequence.Anchor.TargetGround,
-                release, end, Vector2.one * size, new Vector2(0, height), Fps(spec, 8, release, end), false, false,
+            bool tree = spec.motion == "world-tree";
+            float formationEnd = tree ? Mathf.Lerp(release, contact, .72f) : end;
+            int formationFrames = tree ? 4 : 8;
+            var formation = Track(root, spec.tracks[1], frames.Skip(4).Take(formationFrames).ToArray(), SkillAuthoredSequence.Anchor.TargetGround,
+                release, formationEnd, Vector2.one * size, new Vector2(0, height), Fps(spec, formationFrames, release, formationEnd), false, false,
                 Curve(0, .86f, .48f, 1, 1, 1), Curve(0, .34f, .27f, .89f, .79f, .95f, 1, 0));
             ShapeLargeFormation(spec.motion, formation, score.StrikeMarkers);
             var settle = Row(spec, root, frames, 3, 4, SkillAuthoredSequence.Anchor.Caster, recovery, .985f,
                 180, new Vector2(38, -25), false, Curve(0, .96f, 1, .82f), Curve(0, .55f, .45f, .4f, 1, 0));
             score.Sprites = new[] { charge, formation, settle };
+            if (tree)
+            {
+                formation.Offset.y -= 35;
+                formation.Travel = new Vector2(0, 35);
+                formation.TravelProgress = Curve(0, 0, 1, 1);
+                formation.ScaleX = Curve(0, .41f, .55f, .88f, .85f, 1.08f, 1, 1);
+                formation.ScaleY = Curve(0, .56f, .42f, .92f, 1, 1.05f);
+                var spear = Row(spec, root, frames, 2, 4, SkillAuthoredSequence.Anchor.Target,
+                    formationEnd - .065f, contact, 385, new Vector2(0, 258), false,
+                    Curve(0, .7f, .48f, .82f, 1, 1), Curve(0, 0, .24f, .96f, 1, 1));
+                spear.Rotation = Curve(0, -66, 1, -88);
+                spear.Travel = new Vector2(0, -234);
+                spear.TravelProgress = Curve(0, 0, .4f, .13f, .76f, .62f, 1, 1);
+                score.Sprites = new[] { charge, formation, spear, settle };
+            }
+        }
+
+        private static void GodspeedScore(Spec spec, SkillAuthoredSequence score)
+        {
+            var strikes = spec.strikeMarkers;
+            float r = spec.release, first = strikes[0], second = strikes[1], last = strikes[2];
+            score.StrikeMarkers = strikes;
+            score.CasterAdvance = Curve(0, 0, r, 0, first - .05f, .76f, first, 1,
+                second - .04f, .91f, second, 1, last - .055f, .79f, last, 1, last + .07f, 1, .94f, .13f, 1, 0);
+            score.CasterLift = Curve(0, 0, r, 0, first - .035f, 31, first, 4, second - .026f, 19,
+                second, 0, last - .08f, 55, last, 3, last + .07f, 3, .92f, 0, 1, 0);
+            score.CasterOpacity = Curve(0, 1, r - .035f, 1, r + .027f, 0, first - .038f, 0,
+                first, 1, second, 1, last - .085f, .62f, last - .025f, 1, 1, 1);
+            score.CasterLean = Curve(0, 0, r, -8, first, 10, second, -7, last - .075f, -12, last, 15,
+                last + .07f, 9, .92f, -3, 1, 0);
+            score.Sprites[1].End = last + .035f;
+            score.Sprites[1].FramesPerSecond = Fps(spec, 4, r, score.Sprites[1].End);
+            score.Sprites[1].Opacity = Curve(0, 1, .59f, .8f, .68f, .36f, .91f, .87f, 1, 0);
         }
 
         private static void ShapeLargeFormation(string motion, SkillAuthoredSequence.SpriteTrack shape, float[] strikes)

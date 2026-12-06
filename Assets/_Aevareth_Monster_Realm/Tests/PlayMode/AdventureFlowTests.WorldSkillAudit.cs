@@ -255,7 +255,7 @@ namespace Aevareth.Tests.PlayMode
             // A non-damaging opening turn keeps the opposing caster alive. Both fighters legally
             // know their moves. Only this isolated encounter's planned enemy move is supplied.
             bool verifyShieldBreak = id is "tech-grid-shear" or "ice-iceberg-rise";
-            var openingMove = BattleSkills.Find(verifyShieldBreak ? "metal-plate-latch" : "fire-kiln-heart");
+            var openingMove = BattleSkills.Find(verifyShieldBreak ? "metal-plate-latch" : "fire-ember-mantle");
             var lead = AuditLearner(openingMove);
             int enemyLevel = Mathf.Max(15, SkillLearning.UnlockLevel(enemy, skill));
             yield return OpenAuthoredSkillBattle(lead.Id, openingMove.Id, 100, auditArena: map, auditOpponent: enemy, auditOpponentLevel: enemyLevel);
@@ -314,7 +314,7 @@ namespace Aevareth.Tests.PlayMode
                 var marks = new List<float> { prefab.ReleaseTime * .5f, Mathf.Lerp(prefab.ReleaseTime, prefab.ContactTime, .55f),
                     Mathf.Lerp(prefab.ReleaseTime, prefab.ContactTime, .75f), prefab.ContactTime + .065f / prefab.Duration };
                 var names = new List<string> { "gather", "release", "arrival", "contact" };
-                bool captureStrikes = id is HeartwoodCadence or SpirewindTornado or WhitecragAvalanche or NeedlestormRain;
+                bool captureStrikes = prefab.AuthoredSequence.StrikeMarkers.Length > 1;
                 if (captureStrikes && expected.LastEnemyHits > 1)
                 {
                     marks.AddRange(prefab.AuthoredSequence.StrikeMarkers.Skip(1).Take(expected.LastEnemyHits - 1)

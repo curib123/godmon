@@ -38,6 +38,11 @@ def track_windows(s):
         return [(p, r, 4), (r, v, 13), (v, .98, 4)]
     if s['motion'] == 'clearvault-ward':
         return [(p, r, 3), (r, v, 10), (v, .98, 2)]
+    if s['motion'] == 'world-tree':
+        return [(p, r, 4), (r, r + (c - r) * .72, 4), (c, v, 4)]
+    if s['motion'] == 'godspeed':
+        last = s['strikeMarkers'][-1]
+        return [(.03, r, 4), (r, last + .035, 4), (c, v, 4), (v, .98, 4)]
     if s['productionId'] in native_gaps.STORM_SCORES:
         last = (s.get('strikeMarkers') or [c])[-1]
         return [(p, r, 4), (r, min(v, last + .12 / s['duration']), 8), (v, .985, 4)]
@@ -109,7 +114,8 @@ def arrangement(s):
         'recovery': [(t[3] if attack or s['motion'] in ('alloy-reforge', 'clearvault-ward') else t[2] + ' settles', 'recovery', True)],
     }
     if s['category'] == 'Direct':
-        events['release'].append((t[1] + ' travel', (t[1], 2), False))
+        travel = (s['release'] + s['contact']) / 2 if s['motion'] == 'godspeed' else (t[1], 2)
+        events['release'].append((t[1] + ' travel', travel, False))
     if s['productionId'] == 'metal-ferric-salvo':
         for index in range(1, s['hits']):
             events['release'].append((f'Wedge {index + 1} releases', s['release'] + index * .065, True))

@@ -35,7 +35,7 @@ namespace Aevareth.Editor
         {
             RequireScopedEditor();
             var elements = ConfiguredElements(allowAll: false);
-            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && elements.Contains(skill.Element)))
+            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && elements.Contains(skill.Element)))
                 DetachLegacyBindings(skill);
             AssetDatabase.SaveAssets();
         }
@@ -46,7 +46,7 @@ namespace Aevareth.Editor
             RequireScopedEditor();
             var elements = ConfiguredElements(allowAll: false);
             var candidates = new HashSet<string>(StringComparer.Ordinal);
-            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && elements.Contains(skill.Element)))
+            foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && elements.Contains(skill.Element)))
             {
                 var owner = AssetDatabase.LoadAssetAtPath<BattleSkillPresentation>(SkillPresentationPolishAuthoring.PrefabPath(skill.Id));
                 var status = owner != null ? owner.GetComponentInChildren<SkillStatusPresentation>(true) : null;
@@ -130,10 +130,58 @@ namespace Aevareth.Editor
                 var preset = AssetDatabase.LoadAssetAtPath<ElementalVfxPreset>(CinematicVfxFoundationAuthoring.Root + "Presets/" + element + ".asset");
                 if (preset == null) throw new InvalidOperationException("Missing elemental preset for " + element);
                 var style = AuthorStyle(element, texture);
-                foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.Element == element))
+                foreach (var skill in BattleSkills.All.Where(skill => skill.Kind == SkillKind.Shield && skill.UltimateOf == null && skill.Element == element))
                     AuthorPrefab(skill, style, sprite, preset);
             }
             AssetDatabase.SaveAssets();
+        }
+
+        internal static void BindIndividualOrbit(GameObject root, BattleSkill skill, string masterPath)
+        {
+            var (texture, _) = ImportArtwork(masterPath);
+            string stylePath = StyleFolder + "/" + skill.Id + ".asset";
+            var style = AssetDatabase.LoadAssetAtPath<ElementalShieldStyle>(stylePath);
+            if (style == null)
+            {
+                style = ScriptableObject.CreateInstance<ElementalShieldStyle>();
+                style.Element = skill.Element;
+                style.Master = texture;
+                style.Period = 4.35f;
+                style.GatherSeconds = .43f;
+                style.ExpireSeconds = .45f;
+                style.Recoil = .68f;
+                AssetDatabase.CreateAsset(style, stylePath);
+            }
+            var status = root.GetComponentInChildren<SkillStatusPresentation>(true);
+            var previous = status.Artwork;
+            var orbit = CreateOrbit(status.transform);
+            orbit.Voice = previous.Voice;
+            orbit.HitCue = previous.HitCue;
+            orbit.ExitCue = previous.ExitCue;
+            orbit.ShieldCueVolume = previous.Volume;
+            orbit.Preset = AssetDatabase.LoadAssetAtPath<ElementalVfxPreset>(
+                CinematicVfxFoundationAuthoring.Root + "Presets/" + skill.Element + ".asset");
+            BindOrbitLayers(status, orbit, style);
+            foreach (var loop in previous.Loops)
+                UnityEngine.Object.DestroyImmediate(loop.Image.gameObject);
+            UnityEngine.Object.DestroyImmediate(previous.Reaction.gameObject);
+            UnityEngine.Object.DestroyImmediate(previous);
+        }
+
+        private static void BindOrbitLayers(SkillStatusPresentation status, SkillAuraPresentation orbit, ElementalShieldStyle style)
+        {
+            orbit.gameObject.name = style.Element + " Shield Orbit";
+            orbit.RearRibbon = AuthorLayer(orbit.transform, orbit.RearRibbon, style, true, 9);
+            orbit.FrontRibbon = AuthorLayer(orbit.transform, orbit.FrontRibbon, style, false, 12);
+            orbit.FollowMonsterHead = false;
+            orbit.ShieldCenterHeight = .53f;
+            orbit.ShieldRadiusHeight = .38f;
+            orbit.ShieldEdgePadding = 74f;
+            status.ConfigureArtwork(null);
+            if (status.Energy != null) status.Energy.gameObject.SetActive(false);
+            status.ConfigureEnergy(null);
+            status.ConfigureAura(orbit);
+            orbit.Stop();
         }
 
         private static void AuthorPrefab(BattleSkill skill, ElementalShieldStyle style, Sprite sprite, ElementalVfxPreset preset)
@@ -157,24 +205,13 @@ namespace Aevareth.Editor
                     orbit.ExitCue = oldArtwork.ExitCue;
                     orbit.ShieldCueVolume = oldArtwork.Volume;
                 }
-                orbit.gameObject.name = skill.Element + " Shield Orbit";
                 orbit.Preset = preset;
-                orbit.RearRibbon = AuthorLayer(orbit.transform, orbit.RearRibbon, style, true, 9);
-                orbit.FrontRibbon = AuthorLayer(orbit.transform, orbit.FrontRibbon, style, false, 12);
-                orbit.FollowMonsterHead = false;
-                orbit.ShieldCenterHeight = .53f;
-                orbit.ShieldRadiusHeight = .38f;
-                orbit.ShieldEdgePadding = 74f;
                 if (oldArtwork != null)
                 {
                     oldArtwork.Stop();
                     oldArtwork.enabled = false;
                 }
-                status.ConfigureArtwork(null);
-                if (status.Energy != null) status.Energy.gameObject.SetActive(false);
-                status.ConfigureEnergy(null);
-                status.ConfigureAura(orbit);
-                orbit.Stop();
+                BindOrbitLayers(status, orbit, style);
 
                 var score = owner.AuthoredSequence;
                 score.AnchorCasterSpritesAboveMonster = false;
