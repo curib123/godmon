@@ -917,14 +917,17 @@ namespace Aevareth.UI
         {
             RectTransform socket = art.rectTransform;
             Rect visible = VisibleRect(art.sprite);
+            Rect socketBounds = socket.rect;
+            Vector2 first = Rect.NormalizedToPoint(socketBounds, FacingPoint(art, visible.min));
+            Vector2 last = Rect.NormalizedToPoint(socketBounds, FacingPoint(art, visible.max));
+            Matrix4x4 projection = space.worldToLocalMatrix * socket.localToWorldMatrix;
             Vector2 min = new Vector2(float.PositiveInfinity, float.PositiveInfinity);
             Vector2 max = new Vector2(float.NegativeInfinity, float.NegativeInfinity);
             for (int corner = 0; corner < 4; corner++)
             {
-                Vector2 normalized = new Vector2((corner & 1) == 0 ? visible.xMin : visible.xMax,
-                    (corner & 2) == 0 ? visible.yMin : visible.yMax);
-                Vector2 local = Rect.NormalizedToPoint(socket.rect, FacingPoint(art, normalized));
-                Vector2 projected = space.InverseTransformPoint(socket.TransformPoint(local));
+                Vector2 local = new Vector2((corner & 1) == 0 ? first.x : last.x,
+                    (corner & 2) == 0 ? first.y : last.y);
+                Vector2 projected = projection.MultiplyPoint3x4(local);
                 min = Vector2.Min(min, projected);
                 max = Vector2.Max(max, projected);
             }

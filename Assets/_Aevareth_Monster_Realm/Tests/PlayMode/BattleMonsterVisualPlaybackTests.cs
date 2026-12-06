@@ -36,6 +36,12 @@ namespace Aevareth.Tests.PlayMode
                 yield return null;
                 Assert.That(renderer.flipX, Is.True);
                 Assert.That(renderer.sprite, Is.SameAs(sprite));
+                var previousScale = renderer.transform.localScale;
+                image.rectTransform.sizeDelta = new Vector2(270, 180);
+                image.rectTransform.pivot = new Vector2(.25f, .5f);
+                yield return null;
+                Assert.That(renderer.transform.localScale.x, Is.EqualTo(previousScale.x * 1.5f).Within(.001f));
+                Assert.That(renderer.transform.localPosition.x, Is.EqualTo(270f * .25f).Within(.001f));
                 root.SetActive(false);
                 Assert.That(renderer.enabled, Is.False);
                 root.SetActive(true);
