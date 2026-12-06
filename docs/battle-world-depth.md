@@ -8,13 +8,11 @@ form at both contacts and uses a fixed Stage 1 size within each viewport.
 Stage 1 targets 0.80× the unscaled fitted silhouette. The shared viewport
 fit can reduce that target to leave room for Stage 3. Stage 2 uses 1.3×
 the resulting Stage 1 size. The Stage 3 reference slot is 1.5× the Stage 1
-slot. Painted area, body height and attack clearance determine each form's
-initial fit in that slot.
-The battle scene displays Stage 3 at 92% of that reference fit and uses a 1.0×
-height multiplier. The resulting cap on its longest visible axis is about 6%
-above Stage 2. Wide forms fit within that cap through uniform scaling after
-the existing optical fit. Side margins and direct-attack clearance still
-apply at both depths. Stage 1 and Stage 2 use the same reference reserve.
+slot. The battle scene targets 92% of that fit at Stage 3, placing its longest
+visible axis up to about 6% above Stage 2. Each final form scales uniformly
+around its ground contact. Its full silhouette fits the margins and health
+plates at both battle depths, and the painted body retains approach space
+for direct attacks. Stage 1 and Stage 2 use the same reference reserve.
 
 To refresh the measurements after an art edit, run
 `Aevareth.Editor.MonsterStageSizingAuthoring.BakeBattleFinalFormSizes`
@@ -67,7 +65,7 @@ their horizon defaults. The second styles and positions the saved battle HUD.
 - `Aevareth.Editor.BattleGroundPerspectiveAuthoring.AuthorReferenceComposition`
 
 Use `Aevareth.Editor.BattleGroundPerspectiveAuthoring.AuthorFinalFormHeight`
-to apply the two saved Stage 3 display settings.
+to apply the saved Stage 3 display scale.
 
 For portrait camera evidence, run
 `Aevareth.Editor.BattleGroundPerspectiveAuthoring.CaptureBattleWorlds` with

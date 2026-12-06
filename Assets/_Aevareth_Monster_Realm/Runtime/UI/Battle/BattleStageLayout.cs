@@ -63,10 +63,6 @@ namespace Aevareth.UI
         [SerializeField, Min(1f)] private float _referenceStageThreeScale = 1.5f;
         [Tooltip("Uniform scale applied to the fitted Stage 3 fighter about its ground contact.")]
         [SerializeField, Range(.1f, 1.5f)] private float _finalFormDisplayScale = .92f;
-        [Tooltip("Additional Stage 3 height when there is room between the health plates.")]
-        [SerializeField, Range(1f, 1.35f)] private float _finalFormHeightScale = 1f;
-        [Tooltip("Horizontal size target for lighter Stage 3 silhouettes. Painted height fills the fighter slot.")]
-        [SerializeField, Range(.1f, 1f)] private float _finalFormBodyFraction = .68f;
         [Tooltip("Horizontal space between final-form bodies for a direct attack, in arena units.")]
         [SerializeField, Min(16f)] private float _finalFormApproachGap = 80f;
         [SerializeField] private Vector2 _referenceShadowScale = new Vector2(1.15f, 1f);
@@ -117,8 +113,6 @@ namespace Aevareth.UI
         {
             public Sprite Sprite;
             public Rect Bounds;
-            public Vector2 OriginalCenter;
-            public Vector2 Gain;
         }
         private DirectBody _enemyDirectBody, _playerDirectBody;
         private MonsterBattlePresentation _enemyPresentation, _playerPresentation;
@@ -812,29 +806,27 @@ namespace Aevareth.UI
                 : pixels * scale;
             MonsterBattlePresentation presentation = Presentation(art);
             int stage = art == _enemyArt ? _enemyStage : _playerStage;
-            Vector2 finalGain = Vector2.one;
             Vector2 coreX = default;
-            if (referenceBand.HasValue && stage == MonsterGrowth.MaxEvolutionStage)
+            bool finalForm = referenceBand.HasValue && stage == MonsterGrowth.MaxEvolutionStage;
+            if (finalForm)
             {
-                Vector2 basePaintedSize = Vector2.Scale(fittedSize, visible.size);
                 float farScale = PerspectiveScaleAt(EnemyGround.y);
-                Vector2 nearSize = art == _enemyArt ? fittedSize / farScale : fittedSize;
+                float depth = art == _enemyArt ? farScale : 1f;
+                Vector2 nearSize = fittedSize / depth;
                 MonsterStageSizing.BattleFinalFormMeasure measure = default;
                 _monsterSizing?.TryGetBattleFinalFormMeasure(sprite, out measure);
-                finalGain = FinalFormMagnification(nearSize, visible, contact, presentation.HoverHeight,
-                    measure, referenceBand.Value, farScale);
-                fittedSize = Vector2.Scale(fittedSize, finalGain) * _finalFormDisplayScale;
-                Vector2 paintedSize = Vector2.Scale(fittedSize, visible.size);
-                float stageExtent = Mathf.Max(basePaintedSize.x, basePaintedSize.y) * _finalFormDisplayScale * _finalFormHeightScale;
-                fittedSize *= Mathf.Min(1f, stageExtent / Mathf.Max(paintedSize.x, paintedSize.y));
                 coreX = measure.OpticalSpan > 0f ? measure.CoreX : new Vector2(visible.xMin, visible.xMax);
+                float halfSlot = maximum.x / depth * Mathf.Max(_referenceStageTwoScale, _referenceStageThreeScale)
+                    / _referenceStageThreeScale * .5f;
+                fittedSize *= FinalFormScale(nearSize, visible, contact, coreX, presentation.HoverHeight,
+                    referenceBand.Value, farScale, halfSlot);
             }
-            SetDirectBody(art, visible, contact, coreX, finalGain);
+            SetDirectBody(art, visible, coreX, finalForm);
             rect.sizeDelta = fittedSize;
             rect.anchoredPosition = ground + Vector2.up * HoverHeight(art, presentation);
             RefreshFrameBody(art, ground, referenceBand);
             rect.localScale = Vector3.one;
-            art.preserveAspect = Mathf.Approximately(finalGain.x, finalGain.y);
+            art.preserveAspect = true;
             art.type = Image.Type.Simple;
             art.color = Color.white;
 
@@ -885,64 +877,33 @@ namespace Aevareth.UI
             else _playerFrameBody = frameBody;
         }
 
-        private Vector2 FinalFormMagnification(Vector2 nearSize, Rect visible, Vector2 contact, float hover,
-            MonsterStageSizing.BattleFinalFormMeasure measure, Rect band, float farScale)
+        private float FinalFormScale(Vector2 nearSize, Rect visible, Vector2 contact, Vector2 core, float hover,
+            Rect band, float farScale, float halfSlot)
         {
-            Vector2 bodySize = Vector2.Scale(nearSize, visible.size);
-            float slotHeight = Mathf.Max(bodySize.x, bodySize.y);
-            float lift = bodySize.y * hover;
-            float bottom = (visible.yMin - contact.y) * nearSize.y + lift;
-            float top = (visible.yMax - contact.y) * nearSize.y + lift;
-            // Both depths use the same gains. An authored hover or foot pivot can limit vertical HUD clearance.
-            float verticalRoom = Mathf.Min(VerticalExtentAt(PlayerGround.y, band, bottom, top),
-                VerticalExtentAt(EnemyGround.y, band, bottom, top) / farScale);
-            float heightGain = Mathf.Min(slotHeight / bodySize.y, verticalRoom);
-            Vector2 gain = new Vector2(1f, heightGain);
-            Vector2 core = measure.OpticalSpan > 0f ? measure.CoreX : new Vector2(visible.xMin, visible.xMax);
-            if (measure.OpticalSpan > 0f)
-            {
-                float magnification = slotHeight * _finalFormBodyFraction / (Mathf.Max(nearSize.x, nearSize.y) * measure.OpticalSpan);
-                float coreRadius = nearSize.x * Mathf.Max(contact.x - core.x, core.y - contact.x);
-                float nearWidth = Mathf.Min(PlayerGround.x - band.xMin, band.xMax - PlayerGround.x);
-                float farWidth = Mathf.Min(EnemyGround.x - band.xMin, band.xMax - EnemyGround.x);
-                float safe = Mathf.Min(verticalRoom, Mathf.Min(nearWidth, farWidth / farScale) / coreRadius);
-                float lane = (EnemyGround.x - PlayerGround.x - _finalFormApproachGap) / (coreRadius * (1f + farScale));
-                gain.x = Mathf.Max(1f, Mathf.Min(magnification, safe, lane));
-            }
-
-            Vector2 fitted = Vector2.Scale(nearSize, gain);
-            float radius = fitted.x * Mathf.Max(contact.x - core.x, core.y - contact.x);
-            float fittedLift = fitted.y * visible.height * hover;
-            var body = Rect.MinMaxRect(-radius, (visible.yMin - contact.y) * fitted.y + fittedLift,
-                radius, (visible.yMax - contact.y) * fitted.y + fittedLift);
+            // Use the complete silhouette for framing and the painted body for encounter spacing.
+            float radius = nearSize.x * Mathf.Max(contact.x - visible.xMin, visible.xMax - contact.x);
+            float coreRadius = nearSize.x * Mathf.Max(contact.x - core.x, core.y - contact.x);
+            float lift = nearSize.y * visible.height * hover;
+            var body = Rect.MinMaxRect(-radius, (visible.yMin - contact.y) * nearSize.y + lift,
+                radius, (visible.yMax - contact.y) * nearSize.y + lift);
             float limit = RoomAt(PlayerGround, EnemyGround);
-            float heightLimit = HeightRoomAt(PlayerGround, EnemyGround);
             if (_environmentMotion != null && _environmentMotion.PaintingTransform != null && _map?.BattleArt != null &&
                 TryGroundAnchors(_map.Element, out Vector2 paintedPlayer, out Vector2 paintedEnemy))
             {
                 var arena = (RectTransform)_stageBackground.transform.parent;
                 paintedPlayer = _environmentMotion.ProjectPaintingContact(paintedPlayer, arena);
                 paintedEnemy = _environmentMotion.ProjectPaintingContact(paintedEnemy, arena);
-                float halfSlot = slotHeight * Mathf.Max(_referenceStageTwoScale, _referenceStageThreeScale) / _referenceStageThreeScale * .5f;
                 paintedPlayer.x = Mathf.Clamp(paintedPlayer.x, band.xMin + halfSlot, band.xMax - halfSlot);
                 paintedEnemy.x = Mathf.Clamp(paintedEnemy.x, band.xMin + halfSlot * farScale, band.xMax - halfSlot * farScale);
                 // Reserve both placements so painting changes and mixed matchups cannot resize the other fighter.
                 limit = Mathf.Min(limit, RoomAt(paintedPlayer, paintedEnemy));
-                heightLimit = Mathf.Min(heightLimit, HeightRoomAt(paintedPlayer, paintedEnemy));
             }
 
-            float displayScale = Mathf.Min(_finalFormDisplayScale, Mathf.Max(.01f, limit));
-            float displayHeight = Mathf.Max(displayScale, Mathf.Min(_finalFormDisplayScale * _finalFormHeightScale, heightLimit));
-            float y = gain.y * displayHeight;
-            // Width still respects the approach lane. It must never magnify the art more than its height.
-            return new Vector2(Mathf.Min(gain.x * displayScale, y), y) / _finalFormDisplayScale;
+            return Mathf.Clamp(limit, .01f, _finalFormDisplayScale);
 
             float RoomAt(Vector2 player, Vector2 enemy) => Mathf.Min(ExtentAt(player, band, body),
                 ExtentAt(enemy, band, body) / farScale,
-                (enemy.x - player.x - _finalFormApproachGap) / (radius * (1f + farScale)));
-            float HeightRoomAt(Vector2 player, Vector2 enemy) => Mathf.Min(
-                VerticalExtentAt(player.y, band, body.yMin, body.yMax),
-                VerticalExtentAt(enemy.y, band, body.yMin, body.yMax) / farScale);
+                (enemy.x - player.x - _finalFormApproachGap) / (coreRadius * (1f + farScale)));
         }
 
         public Vector2 VisualCenter(Image art) => VisualPoint(art, 0.5f);
@@ -993,24 +954,13 @@ namespace Aevareth.UI
         private float HoverHeight(Image art, MonsterBattlePresentation presentation) =>
             Visual(art) != null && art != null && art.sprite != null ? art.rectTransform.rect.height * VisibleRect(art.sprite).height * presentation.HoverHeight : 0f;
 
-        private void SetDirectBody(Image art, Rect visible, Vector2 contact, Vector2 coreX, Vector2 gain)
+        private void SetDirectBody(Image art, Rect visible, Vector2 coreX, bool finalForm)
         {
             DirectBody body = default;
-            if (gain.x > 1f || gain.y > 1f)
+            if (finalForm)
             {
                 body.Sprite = art.sprite;
-                body.Bounds = visible;
-                if (gain.x > 1f && coreX.y > coreX.x)
-                {
-                    // Reserve both the original silhouette and the enlarged painted body.
-                    float left = contact.x + (visible.xMin - contact.x) / gain.x;
-                    float right = contact.x + (visible.xMax - contact.x) / gain.x;
-                    body.Bounds.xMin = Mathf.Min(left, coreX.x);
-                    body.Bounds.xMax = Mathf.Max(right, coreX.y);
-                }
-                Vector2 offset = visible.center - contact;
-                body.OriginalCenter = contact + new Vector2(offset.x / gain.x, offset.y / gain.y);
-                body.Gain = gain;
+                body.Bounds = Rect.MinMaxRect(coreX.x, visible.yMin, coreX.y, visible.yMax);
             }
             if (art == _enemyArt) _enemyDirectBody = body;
             else if (art == _playerArt) _playerDirectBody = body;
@@ -1020,15 +970,7 @@ namespace Aevareth.UI
         {
             DirectBody body = art == _enemyArt ? _enemyDirectBody : art == _playerArt ? _playerDirectBody : default;
             return body.Sprite == art.sprite ? body :
-                new DirectBody { Bounds = visible, OriginalCenter = visible.center, Gain = Vector2.one };
-        }
-
-        private Vector2 DirectCenter(Image art, DirectBody body)
-        {
-            Vector2 center = NormalizedPoint(art, body.OriginalCenter);
-            if (body.Gain.y > 1f)
-                center.y -= HoverHeight(art, Presentation(art)) * (1f - 1f / body.Gain.y);
-            return center;
+                new DirectBody { Bounds = visible };
         }
 
         private float LeadingEdge(Image art, Rect body, float direction)
@@ -1049,12 +991,11 @@ namespace Aevareth.UI
             if (caster == null || target == null || caster.sprite == null || target.sprite == null) return Vector2.zero;
             Rect casterVisible = VisibleRect(caster.sprite), targetVisible = VisibleRect(target.sprite);
             DirectBody casterBody = DirectBodyFor(caster, casterVisible), targetBody = DirectBodyFor(target, targetVisible);
-            Vector2 separation = DirectCenter(target, targetBody) - DirectCenter(caster, casterBody);
+            Vector2 separation = NormalizedPoint(target, targetBody.Bounds.center) - NormalizedPoint(caster, casterBody.Bounds.center);
             float horizontal = Mathf.Abs(separation.x);
             if (horizontal < .001f) return Vector2.zero;
-            float casterWidth = caster.rectTransform.rect.width * casterVisible.width * Mathf.Abs(caster.rectTransform.localScale.x) / casterBody.Gain.x;
-            float targetWidth = target.rectTransform.rect.width * targetVisible.width * Mathf.Abs(target.rectTransform.localScale.x) / targetBody.Gain.x;
-            // An enlarged sprite keeps the original attack direction and maximum run-up.
+            float casterWidth = caster.rectTransform.rect.width * casterBody.Bounds.width * Mathf.Abs(caster.rectTransform.localScale.x);
+            float targetWidth = target.rectTransform.rect.width * targetBody.Bounds.width * Mathf.Abs(target.rectTransform.localScale.x);
             float clearance = (casterWidth + targetWidth) * .5f + 16f;
             float fraction = DirectStrikeTravelFraction(horizontal, clearance);
             if (casterBody.Sprite != null || targetBody.Sprite != null)

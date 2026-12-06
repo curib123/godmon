@@ -68,7 +68,6 @@ namespace Aevareth.Tests.EditMode
                 var stageTwoScale = settings.FindProperty("_referenceStageTwoScale");
                 var stageThreeScale = settings.FindProperty("_referenceStageThreeScale");
                 var displayScale = settings.FindProperty("_finalFormDisplayScale");
-                var heightScale = settings.FindProperty("_finalFormHeightScale");
                 Assert.That(stage.DirectStrikeFarScale, Is.EqualTo(.80f).Within(.001f));
                 var extent = settings.FindProperty("_referenceMonsterExtent");
                 Assert.That(extent.floatValue, Is.EqualTo(540f));
@@ -79,7 +78,6 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(stageThreeScale.floatValue, Is.EqualTo(1.5f));
                 const float authoredDisplayScale = .92f;
                 Assert.That(displayScale.floatValue, Is.EqualTo(authoredDisplayScale));
-                Assert.That(heightScale.floatValue, Is.EqualTo(1f));
                 float stageThreeToStageTwo = stageThreeScale.floatValue * displayScale.floatValue / stageTwoScale.floatValue;
                 Assert.That(stageThreeToStageTwo, Is.InRange(1.05f, 1.08f));
 
@@ -215,8 +213,7 @@ namespace Aevareth.Tests.EditMode
                 var sizing = MonsterStageSizing.Load();
                 var finals = new List<(MonsterDefinition monster, Vector2 near, Vector2 far)>();
                 float finalExtentRatio = settings.FindProperty("_referenceStageThreeScale").floatValue *
-                    settings.FindProperty("_finalFormDisplayScale").floatValue *
-                    settings.FindProperty("_finalFormHeightScale").floatValue;
+                    settings.FindProperty("_finalFormDisplayScale").floatValue;
                 foreach (var monster in families)
                 {
                     Assert.That(monster.EvolutionFront.Length, Is.GreaterThanOrEqualTo(MonsterGrowth.MaxEvolutionStage), monster.Id);
@@ -280,11 +277,8 @@ namespace Aevareth.Tests.EditMode
                         foreach (Image art in new[] { near, far })
                         {
                             Rect body = art == near ? nearBody : farBody;
-                            AssertIdleBounds(stage, content, art, body, finalForm, lower, upper, label);
-                            if (finalForm)
-                                Assert.That(body.width / body.height, Is.LessThanOrEqualTo(aspect + .01f), label + " avoids horizontal stretching.");
-                            else
-                                Assert.That(body.width / body.height, Is.EqualTo(aspect).Within(.01f), label);
+                            AssertIdleBounds(content, body, lower, upper, label);
+                            Assert.That(body.width / body.height, Is.EqualTo(aspect).Within(.01f), label);
                         }
                         Rect nearMainBody = finalForm ? VisibleBounds(stage, content, near, true) : nearBody;
                         Rect farMainBody = finalForm ? VisibleBounds(stage, content, far, true) : farBody;
@@ -366,7 +360,7 @@ namespace Aevareth.Tests.EditMode
 
         [TestCase(false)]
         [TestCase(true)]
-        public void CroppedFinalFormKeepsItsRestingPoseWhenCinematicContainmentStarts(bool sharedCamera)
+        public void WideFinalFormKeepsItsRestingPoseWhenCinematicContainmentStarts(bool sharedCamera)
         {
             var scene = EditorSceneManager.OpenPreviewScene(Root + "Scenes/Battle/Battle.unity");
             try
@@ -374,9 +368,7 @@ namespace Aevareth.Tests.EditMode
                 var stage = scene.GetRootGameObjects().SelectMany(go => go.GetComponentsInChildren<BattleStageLayout>(true)).Single();
                 PreparePreviewCanvas(stage, 1080f, 1760f);
                 UseFullSizeFinalForms(stage);
-                // Use the upper authored height allowance to retain a cropped-tip stress case.
                 var settings = new SerializedObject(stage);
-                settings.FindProperty("_finalFormHeightScale").floatValue = 1.35f;
                 settings.FindProperty("_finalFormApproachGap").floatValue = 16f;
                 settings.ApplyModifiedPropertiesWithoutUndo();
                 var content = (RectTransform)stage.transform.Find("Portrait Content");
@@ -390,8 +382,8 @@ namespace Aevareth.Tests.EditMode
                 var far = images.Single(art => art.name == "Enemy Front Art");
                 var fighters = new[] { near, far };
                 var idleBodies = fighters.Select(art => VisibleBounds(stage, content, art)).ToArray();
-                Assert.That(idleBodies.Any(body => body.xMin < -.1f || body.xMax > content.rect.width + .1f),
-                    Is.True, "Reefspire should actually have a cropped tip at rest in this frame.");
+                Assert.That(idleBodies.All(body => body.xMin >= 0f && body.xMax <= content.rect.width),
+                    Is.True, "Both complete silhouettes should fit at rest.");
                 float lower = Bounds(content, (RectTransform)HealthPanel(content, "Player").transform).yMax;
                 float upper = Bounds(content, (RectTransform)HealthPanel(content, "Enemy").transform).yMin;
                 Vector2 arenaPosition = arena.anchoredPosition;
@@ -409,7 +401,7 @@ namespace Aevareth.Tests.EditMode
                     Rect body = VisibleBounds(stage, content, fighters[i]);
                     Assert.That(Vector2.Distance(body.min, idleBodies[i].min), Is.LessThan(.05f), fighters[i].name);
                     Assert.That(Vector2.Distance(body.max, idleBodies[i].max), Is.LessThan(.05f), fighters[i].name);
-                    AssertIdleBounds(stage, content, fighters[i], body, true, lower, upper, fighters[i].name);
+                    AssertIdleBounds(content, body, lower, upper, fighters[i].name);
                 }
             }
             finally { EditorSceneManager.ClosePreviewScene(scene); }
@@ -453,7 +445,7 @@ namespace Aevareth.Tests.EditMode
                     target.rectTransform.localRotation = Quaternion.Euler(0f, 0f, 13f);
                     arena.localScale *= 1.16f;
                     arena.localRotation = Quaternion.Euler(0f, 0f, tilt);
-                    arena.anchoredPosition += new Vector2(Mathf.Sign(tilt) * 80f, -160f);
+                    arena.anchoredPosition += new Vector2(Mathf.Sign(tilt) * content.rect.width * .25f, -160f);
                     float lower = idleUi[0].yMax, upper = idleUi[1].yMin;
                     Assert.That(new[] { near, far }.Select(art => VisibleBounds(stage, content, art)).Any(body =>
                         body.xMin < 0f || body.xMax > content.rect.width || body.yMin <= lower || body.yMax >= upper),
@@ -1097,8 +1089,7 @@ namespace Aevareth.Tests.EditMode
                         art.rectTransform.localScale = new Vector3(1.003f, 1.008f, 1f);
                         Rect visible = VisibleBounds(stage, content, art);
                         string label = map.Id + "/" + (nearFinal ? "near-final" : "far-final") + "/" + name;
-                        bool isFinal = (name == "Player Back Art") == nearFinal;
-                        AssertIdleBounds(stage, content, art, visible, isFinal, lower, upper, label);
+                        AssertIdleBounds(content, visible, lower, upper, label);
                         // Painted contacts come from transform math, so compare within a sub-pixel tolerance.
                         Assert.That(Vector2.Distance(art.rectTransform.anchoredPosition,
                             name == "Enemy Front Art" ? stage.EnemyGround : stage.PlayerGround), Is.LessThan(.001f), label);
@@ -1122,12 +1113,10 @@ namespace Aevareth.Tests.EditMode
             return (Vector2)content.InverseTransformPoint(world) - content.rect.min;
         }
 
-        private static void AssertIdleBounds(BattleStageLayout stage, RectTransform content, Image art, Rect full,
-            bool finalStage, float lower, float upper, string label)
+        private static void AssertIdleBounds(RectTransform content, Rect full, float lower, float upper, string label)
         {
-            Rect protectedBody = finalStage ? VisibleBounds(stage, content, art, true) : full;
-            Assert.That(protectedBody.xMin, Is.GreaterThanOrEqualTo(0f), label);
-            Assert.That(protectedBody.xMax, Is.LessThanOrEqualTo(content.rect.width), label);
+            Assert.That(full.xMin, Is.GreaterThanOrEqualTo(0f), label);
+            Assert.That(full.xMax, Is.LessThanOrEqualTo(content.rect.width), label);
             Assert.That(full.yMin, Is.GreaterThan(lower), label);
             Assert.That(full.yMax, Is.LessThan(upper), label);
         }

@@ -16,9 +16,8 @@ namespace Aevareth.Editor
     public static partial class BattleGroundPerspectiveAuthoring
     {
         private const float FinalFormDisplayScale = .92f;
-        private const float FinalFormHeightScale = 1f;
 
-        [MenuItem("Tools/Aevareth/Battle/Author Final Form Height")]
+        [MenuItem("Tools/Aevareth/Battle/Author Final Form Size")]
         public static void AuthorFinalFormHeight()
         {
             PlatformerWorldSceneAuthoring.RequireIdleCleanScenes();
@@ -31,7 +30,6 @@ namespace Aevareth.Editor
                 var stage = scene.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<BattleStageLayout>(true)).Single();
                 var data = new SerializedObject(stage);
                 data.FindProperty("_finalFormDisplayScale").floatValue = FinalFormDisplayScale;
-                data.FindProperty("_finalFormHeightScale").floatValue = FinalFormHeightScale;
                 if (!data.ApplyModifiedPropertiesWithoutUndo()) return;
                 EditorSceneManager.MarkSceneDirty(scene);
                 if (!EditorSceneManager.SaveScene(scene)) throw new InvalidOperationException("Could not save final form sizing.");
@@ -109,8 +107,6 @@ namespace Aevareth.Editor
                 data.FindProperty("_referenceStageTwoScale").floatValue = 1.3f;
                 data.FindProperty("_referenceStageThreeScale").floatValue = 1.5f;
                 data.FindProperty("_finalFormDisplayScale").floatValue = FinalFormDisplayScale;
-                data.FindProperty("_finalFormHeightScale").floatValue = FinalFormHeightScale;
-                data.FindProperty("_finalFormBodyFraction").floatValue = .68f;
                 data.FindProperty("_finalFormApproachGap").floatValue = 80f;
                 data.FindProperty("_directStrikeFarScale").floatValue = .80f;
                 data.FindProperty("_referenceShadowScale").vector2Value = new Vector2(1.15f, 1f);

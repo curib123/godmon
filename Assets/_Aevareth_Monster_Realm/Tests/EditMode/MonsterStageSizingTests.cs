@@ -58,8 +58,7 @@ namespace Aevareth.Tests.EditMode
                 Assert.That(policy, Is.SameAs(MonsterStageSizing.Load()));
                 float stageTwoScale = settings.FindProperty("_referenceStageTwoScale").floatValue;
                 float finalExtentRatio = settings.FindProperty("_referenceStageThreeScale").floatValue *
-                    settings.FindProperty("_finalFormDisplayScale").floatValue *
-                    settings.FindProperty("_finalFormHeightScale").floatValue;
+                    settings.FindProperty("_finalFormDisplayScale").floatValue;
                 var map = AssetDatabase.LoadAssetAtPath<MapDefinition>(Root + "Data/Adventure/Maps/verdant-reach.asset");
                 var images = layout.GetComponentsInChildren<Image>(true);
                 var near = images.Single(image => image.name == "Player Back Art");
